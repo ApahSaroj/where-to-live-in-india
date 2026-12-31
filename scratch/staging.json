@@ -1,0 +1,12161 @@
+{
+ "plfs": {
+  "sheet_rows": 5214,
+  "unique_districts": 585,
+  "states_covered": 30,
+  "districts_per_state": {
+   "Andhra Pradesh": 24,
+   "Arunachal Pradesh": 2,
+   "Assam": 28,
+   "Bihar": 32,
+   "Chhattisgarh": 24,
+   "Delhi": 9,
+   "Goa": 2,
+   "Gujarat": 26,
+   "Haryana": 20,
+   "Himachal Pradesh": 10,
+   "Jammu and Kashmir": 16,
+   "Jharkhand": 19,
+   "Karnataka": 28,
+   "Keralam": 12,
+   "Madhya Pradesh": 48,
+   "Maharashtra": 30,
+   "Manipur": 4,
+   "Meghalaya": 2,
+   "Mizoram": 2,
+   "Nagaland": 2,
+   "Odisha": 26,
+   "Punjab": 20,
+   "Rajasthan": 43,
+   "Sikkim": 2,
+   "Tamil Nadu": 33,
+   "Telangana": 25,
+   "Tripura": 2,
+   "Uttar Pradesh": 65,
+   "Uttarakhand": 9,
+   "West Bengal": 20
+  },
+  "districts_marked_small_sample": 480,
+  "districts_with_high_rse": 569,
+  "ut_like_states": {
+   "Delhi": 9
+  },
+  "district_names": [
+   "Andhra Pradesh|Alluri Sitharama Raju, Anakapalli, Dr. BR Ambedkar Konaseema, Parvathipuram Manyam",
+   "Andhra Pradesh|Ananthapuramu",
+   "Andhra Pradesh|Annamayya",
+   "Andhra Pradesh|Bapatla",
+   "Andhra Pradesh|Bapatlar",
+   "Andhra Pradesh|Chittoor",
+   "Andhra Pradesh|East Godavari",
+   "Andhra Pradesh|Eluru",
+   "Andhra Pradesh|Guntur",
+   "Andhra Pradesh|Kakinada",
+   "Andhra Pradesh|Krishna",
+   "Andhra Pradesh|Kurnool",
+   "Andhra Pradesh|NTR",
+   "Andhra Pradesh|Nandyal",
+   "Andhra Pradesh|Palnadu",
+   "Andhra Pradesh|Prakasam",
+   "Andhra Pradesh|Sri Potti Sriramulu Nellore",
+   "Andhra Pradesh|Sri Satya Sai",
+   "Andhra Pradesh|Srikakulam",
+   "Andhra Pradesh|Tirupathi",
+   "Andhra Pradesh|Visakhapatnam",
+   "Andhra Pradesh|Vizianagaram",
+   "Andhra Pradesh|West Godavari",
+   "Andhra Pradesh|Y.S.R. (Cuddapah)",
+   "Arunachal Pradesh|All districts except Papum Pare",
+   "Arunachal Pradesh|Papum Pare",
+   "Assam|Barpeta",
+   "Assam|Bongaigaon",
+   "Assam|Cachar",
+   "Assam|Chirang, Baksa, South Salmara Mankachar, Tamulpur",
+   "Assam|Darrang",
+   "Assam|Dhemaji, Charaideo, Majuli",
+   "Assam|Dhubri",
+   "Assam|Dibrugarh",
+   "Assam|Dima Hasao",
+   "Assam|Goalpara",
+   "Assam|Golaghat",
+   "Assam|Hailakandi",
+   "Assam|Hojai",
+   "Assam|Jorhat",
+   "Assam|Kamrup",
+   "Assam|Kamrup Metropolitan",
+   "Assam|Karbi Anglong",
+   "Assam|Karimganj",
+   "Assam|Kokrajhar",
+   "Assam|Lakhimpur",
+   "Assam|Morigaon",
+   "Assam|Nagaon",
+   "Assam|Nalbari",
+   "Assam|Sivasagar",
+   "Assam|Sonitpur",
+   "Assam|Tinsukia",
+   "Assam|Udalguri, Biswanath",
+   "Assam|West Karbi Anglong",
+   "Bihar|Araria",
+   "Bihar|Aurangabad",
+   "Bihar|Banka, Sheikhpura, Kaimur (Bhabua), Arwal",
+   "Bihar|Begusarai",
+   "Bihar|Bhagalpur",
+   "Bihar|Bhojpur",
+   "Bihar|Buxar",
+   "Bihar|Darbhanga",
+   "Bihar|Gaya",
+   "Bihar|Gopalganj",
+   "Bihar|Jamui",
+   "Bihar|Jehanabad",
+   "Bihar|Katihar",
+   "Bihar|Kishanganj",
+   "Bihar|Lakhisarai",
+   "Bihar|Madhubani",
+   "Bihar|Munger",
+   "Bihar|Muzaffarpur",
+   "Bihar|Nalanda",
+   "Bihar|Nawada",
+   "Bihar|Pashchim Champaran",
+   "Bihar|Patna",
+   "Bihar|Purba Champaran",
+   "Bihar|Purnia",
+   "Bihar|Rohtas",
+   "Bihar|Saharsa",
+   "Bihar|Samastipur",
+   "Bihar|Saran",
+   "Bihar|Sheohar, Supaul, Madhepura, Khagaria",
+   "Bihar|Sitamarhi",
+   "Bihar|Siwan",
+   "Bihar|Vaishali",
+   "Chhattisgarh|Balod",
+   "Chhattisgarh|Balodabazar-Bhatapara",
+   "Chhattisgarh|Bastar",
+   "Chhattisgarh|Bemetara",
+   "Chhattisgarh|Bilaspur",
+   "Chhattisgarh|Dakshin Bastar Dantewada",
+   "Chhattisgarh|Dhamtari",
+   "Chhattisgarh|Durg",
+   "Chhattisgarh|Janjgir-Champa",
+   "Chhattisgarh|Jashpur, Gariyaband, Sarangarh-Bilaigarh, Gaurella-Pendra-Marwahi, Khairagarh-Chhuikhad, Mohla-Manpur-Ambagar",
+   "Chhattisgarh|Kabeerdham",
+   "Chhattisgarh|Kondagaon",
+   "Chhattisgarh|Korba",
+   "Chhattisgarh|Korea, Surajpur, Balrampur-Ramanujganj",
+   "Chhattisgarh|Mahasamund",
+   "Chhattisgarh|Manendragarh-Chirmiri-Bharat",
+   "Chhattisgarh|Mungeli",
+   "Chhattisgarh|Narayanpur, Bijapur, Sukma",
+   "Chhattisgarh|Raigarh",
+   "Chhattisgarh|Raipur",
+   "Chhattisgarh|Rajnandgaon",
+   "Chhattisgarh|Sakti",
+   "Chhattisgarh|Surguja",
+   "Chhattisgarh|Uttar Bastar Kanker",
+   "Delhi|Central Delhi",
+   "Delhi|East Delhi",
+   "Delhi|New Delhi, Shahdara, South East Delhi",
+   "Delhi|North Delhi",
+   "Delhi|North East Delhi",
+   "Delhi|North West Delhi",
+   "Delhi|South Delhi",
+   "Delhi|South West Delhi",
+   "Delhi|West Delhi",
+   "Goa|North Goa",
+   "Goa|South Goa",
+   "Gujarat|Ahmedabad",
+   "Gujarat|Amreli",
+   "Gujarat|Anand",
+   "Gujarat|Banas Kantha",
+   "Gujarat|Bharuch",
+   "Gujarat|Bhavnagar",
+   "Gujarat|Botad, Devbhumi Dwarka",
+   "Gujarat|Dohad, Narmada, Dang, Tapi, Chhota Udepur, Mahisagar",
+   "Gujarat|Gandhinagar",
+   "Gujarat|Gir Somnath",
+   "Gujarat|Jamnagar",
+   "Gujarat|Junagadh",
+   "Gujarat|Kachchh",
+   "Gujarat|Kheda",
+   "Gujarat|Mahesana",
+   "Gujarat|Morbi",
+   "Gujarat|Navsari",
+   "Gujarat|Panch Mahals",
+   "Gujarat|Patan",
+   "Gujarat|Porbandar",
+   "Gujarat|Rajkot",
+   "Gujarat|Sabar Kantha, Arvalli",
+   "Gujarat|Surat",
+   "Gujarat|Surendranagar",
+   "Gujarat|Vadodara",
+   "Gujarat|Valsad",
+   "Haryana|Ambala",
+   "Haryana|Bhiwani",
+   "Haryana|Faridabad",
+   "Haryana|Fatehabad, Mahendragarh, Charkhi Dadri",
+   "Haryana|Gurugram",
+   "Haryana|Hisar",
+   "Haryana|Jhajjar",
+   "Haryana|Jind",
+   "Haryana|Kaithal",
+   "Haryana|Karnal",
+   "Haryana|Kurukshetra",
+   "Haryana|Nuh (Mewat)",
+   "Haryana|Palwal",
+   "Haryana|Panchkula",
+   "Haryana|Panipat",
+   "Haryana|Rewari",
+   "Haryana|Rohtak",
+   "Haryana|Sirsa",
+   "Haryana|Sonipat",
+   "Haryana|Yamunanagar",
+   "Himachal Pradesh|Chamba",
+   "Himachal Pradesh|Hamirpur",
+   "Himachal Pradesh|Kangra",
+   "Himachal Pradesh|Kullu",
+   "Himachal Pradesh|Lahul & Spiti, Bilaspur, Kinnaur",
+   "Himachal Pradesh|Mandi",
+   "Himachal Pradesh|Shimla",
+   "Himachal Pradesh|Sirmaur",
+   "Himachal Pradesh|Solan",
+   "Himachal Pradesh|Una",
+   "Jammu and Kashmir|Anantnag",
+   "Jammu and Kashmir|Bandipore",
+   "Jammu and Kashmir|Baramulla",
+   "Jammu and Kashmir|Budgam",
+   "Jammu and Kashmir|Ganderbal",
+   "Jammu and Kashmir|Jammu",
+   "Jammu and Kashmir|Kathua",
+   "Jammu and Kashmir|Kulgam",
+   "Jammu and Kashmir|Kupwara",
+   "Jammu and Kashmir|Poonch, Doda, Ramban, Kishtwar, Reasi",
+   "Jammu and Kashmir|Pulwama",
+   "Jammu and Kashmir|Rajouri",
+   "Jammu and Kashmir|Samba",
+   "Jammu and Kashmir|Shopian",
+   "Jammu and Kashmir|Srinagar",
+   "Jammu and Kashmir|Udhampur",
+   "Jharkhand|Bokaro",
+   "Jharkhand|Chatra, Godda",
+   "Jharkhand|Deoghar",
+   "Jharkhand|Dhanbad",
+   "Jharkhand|Dumka",
+   "Jharkhand|Garhwa",
+   "Jharkhand|Giridih",
+   "Jharkhand|Hazaribagh",
+   "Jharkhand|Jamtara",
+   "Jharkhand|Koderma",
+   "Jharkhand|Lohardaga, Latehar, Khunti, Gumla, Simdega",
+   "Jharkhand|Pakur",
+   "Jharkhand|Palamu",
+   "Jharkhand|Pashchimi Singhbhum",
+   "Jharkhand|Purbi Singhbhum",
+   "Jharkhand|Ramgarh",
+   "Jharkhand|Ranchi",
+   "Jharkhand|Sahibganj",
+   "Jharkhand|Saraikela-Kharsawan",
+   "Karnataka|Bagalkote",
+   "Karnataka|Ballari",
+   "Karnataka|Belagavi",
+   "Karnataka|Bengaluru (Rural)",
+   "Karnataka|Bengaluru (Urban)",
+   "Karnataka|Bidar",
+   "Karnataka|Bijapur",
+   "Karnataka|Chamarajanagar, Ramanagara",
+   "Karnataka|Chikkaballapura",
+   "Karnataka|Chikkamagaluru, Kodagu",
+   "Karnataka|Chitradurga",
+   "Karnataka|Dakshina Kannada",
+   "Karnataka|Davanagere",
+   "Karnataka|Dharwad",
+   "Karnataka|Gadag",
+   "Karnataka|Hassan",
+   "Karnataka|Haveri",
+   "Karnataka|Kalaburagi",
+   "Karnataka|Kolar",
+   "Karnataka|Koppal",
+   "Karnataka|Mandya",
+   "Karnataka|Mysuru",
+   "Karnataka|Raichur",
+   "Karnataka|Shivamogga",
+   "Karnataka|Tumakuru",
+   "Karnataka|Udupi",
+   "Karnataka|Uttara Kannada",
+   "Karnataka|Yadgir, Vijayanagara",
+   "Keralam|Alappuzha",
+   "Keralam|Ernakulam",
+   "Keralam|Idukki, Kottayam, Pathanamthitta",
+   "Keralam|Kannur",
+   "Keralam|Kasaragod",
+   "Keralam|Kollam",
+   "Keralam|Kozhikode",
+   "Keralam|Malappuram",
+   "Keralam|Palakkad",
+   "Keralam|Thiruvananthapuram",
+   "Keralam|Thrissur",
+   "Keralam|Wayanad",
+   "Madhya Pradesh|Anuppur",
+   "Madhya Pradesh|Ashoknagar",
+   "Madhya Pradesh|Balaghat",
+   "Madhya Pradesh|Barwani",
+   "Madhya Pradesh|Betul",
+   "Madhya Pradesh|Bhind",
+   "Madhya Pradesh|Bhopal",
+   "Madhya Pradesh|Burhanpur",
+   "Madhya Pradesh|Chhatarpur",
+   "Madhya Pradesh|Chhindwara",
+   "Madhya Pradesh|Damoh",
+   "Madhya Pradesh|Datia",
+   "Madhya Pradesh|Dewas",
+   "Madhya Pradesh|Dhar",
+   "Madhya Pradesh|Dindori, Pandhurna",
+   "Madhya Pradesh|Guna",
+   "Madhya Pradesh|Gwalior",
+   "Madhya Pradesh|Harda",
+   "Madhya Pradesh|Indore",
+   "Madhya Pradesh|Jabalpur",
+   "Madhya Pradesh|Jhabua, Alirajpur, Agar Malwa",
+   "Madhya Pradesh|Katni",
+   "Madhya Pradesh|Khandwa (East Nimar)",
+   "Madhya Pradesh|Khargone (West Nimar)",
+   "Madhya Pradesh|Mandla",
+   "Madhya Pradesh|Mandsaur",
+   "Madhya Pradesh|Morena",
+   "Madhya Pradesh|Narmadapuram",
+   "Madhya Pradesh|Narsinghpur",
+   "Madhya Pradesh|Neemuch",
+   "Madhya Pradesh|Panna",
+   "Madhya Pradesh|Raisen",
+   "Madhya Pradesh|Rajgarh",
+   "Madhya Pradesh|Ratlam",
+   "Madhya Pradesh|Rewa",
+   "Madhya Pradesh|Sagar",
+   "Madhya Pradesh|Satna",
+   "Madhya Pradesh|Sehore",
+   "Madhya Pradesh|Seoni",
+   "Madhya Pradesh|Shahdol",
+   "Madhya Pradesh|Shajapur",
+   "Madhya Pradesh|Sheopur",
+   "Madhya Pradesh|Shivpuri",
+   "Madhya Pradesh|Singrauli",
+   "Madhya Pradesh|Tikamgarh",
+   "Madhya Pradesh|Ujjain",
+   "Madhya Pradesh|Umaria, Sidhi, Niwari, Mauganj, Maihar",
+   "Madhya Pradesh|Vidisha",
+   "Maharashtra|Ahmednagar",
+   "Maharashtra|Akola",
+   "Maharashtra|Amravati",
+   "Maharashtra|Beed",
+   "Maharashtra|Bhandara, Gondia, Gadchiroli",
+   "Maharashtra|Buldhana",
+   "Maharashtra|Chandrapur",
+   "Maharashtra|Chhatrapati Sambhajinagar",
+   "Maharashtra|Dhule",
+   "Maharashtra|Hingoli, Dharashiv",
+   "Maharashtra|Jalgaon",
+   "Maharashtra|Jalna",
+   "Maharashtra|Kolhapur",
+   "Maharashtra|Latur",
+   "Maharashtra|Mumbai Suburban",
+   "Maharashtra|Mumbai, Ratnagiri, Sindhudurgr",
+   "Maharashtra|Nagpur",
+   "Maharashtra|Nanded",
+   "Maharashtra|Nandurbar",
+   "Maharashtra|Nashik",
+   "Maharashtra|Palghar",
+   "Maharashtra|Parbhani",
+   "Maharashtra|Pune",
+   "Maharashtra|Raigad",
+   "Maharashtra|Sangli",
+   "Maharashtra|Satara",
+   "Maharashtra|Solapur",
+   "Maharashtra|Thane",
+   "Maharashtra|Washim, Wardha",
+   "Maharashtra|Yavatmal",
+   "Manipur|Bishnupur, Thoubal, Jiribam, Kakching",
+   "Manipur|Imphal East",
+   "Manipur|Imphal West",
+   "Manipur|Senapati, Tamenglong, Churachandpur, Ukhrul, Chandel, Kangpokpi, Tengnoupal",
+   "Meghalaya|All districts except East Khasi Hills",
+   "Meghalaya|East Khasi Hills",
+   "Mizoram|Aizawl",
+   "Mizoram|All districts except Aizawl",
+   "Nagaland|All districts except Kohima",
+   "Nagaland|Kohima",
+   "Odisha|Anugul",
+   "Odisha|Balangir",
+   "Odisha|Baleshwar",
+   "Odisha|Bargarh",
+   "Odisha|Bhadrak",
+   "Odisha|Cuttack",
+   "Odisha|Deogarh",
+   "Odisha|Dhenkanal",
+   "Odisha|Gajapati, Kandhamal, Baudh, Nuapada, Malkangiri",
+   "Odisha|Ganjam",
+   "Odisha|Jagatsinghapur",
+   "Odisha|Jajapur",
+   "Odisha|Jharsuguda",
+   "Odisha|Kalahandi",
+   "Odisha|Kendrapara",
+   "Odisha|Kendujhar",
+   "Odisha|Khordha",
+   "Odisha|Koraput",
+   "Odisha|Mayurbhanj",
+   "Odisha|Nabarangapur",
+   "Odisha|Nayagarh",
+   "Odisha|Puri",
+   "Odisha|Rayagada",
+   "Odisha|Sambalpur",
+   "Odisha|Subarnapur",
+   "Odisha|Sundargarh",
+   "Punjab|Amritsar",
+   "Punjab|Barnala",
+   "Punjab|Bathinda",
+   "Punjab|Faridkot",
+   "Punjab|Fatehgarh Sahib",
+   "Punjab|Fazilka",
+   "Punjab|Ferozepur",
+   "Punjab|Gurdaspur",
+   "Punjab|Hoshiarpur",
+   "Punjab|Jalandhar",
+   "Punjab|Kapurthala",
+   "Punjab|Ludhiana",
+   "Punjab|Mansa",
+   "Punjab|Moga",
+   "Punjab|Pathankot",
+   "Punjab|Patiala",
+   "Punjab|Sahibzada Ajit Singh Nagar",
+   "Punjab|Sangrur",
+   "Punjab|Shahid Bhagat Singh Nagar, Tarn Taran, Rupnagar",
+   "Punjab|Sri Muktsar Sahib",
+   "Rajasthan|Ajmer",
+   "Rajasthan|Alwar",
+   "Rajasthan|Anupgarh",
+   "Rajasthan|Banswara",
+   "Rajasthan|Baran",
+   "Rajasthan|Beawar",
+   "Rajasthan|Bharatpur",
+   "Rajasthan|Bhilwara",
+   "Rajasthan|Bikaner",
+   "Rajasthan|Bundi",
+   "Rajasthan|Chittorgarh",
+   "Rajasthan|Churu",
+   "Rajasthan|Dausa",
+   "Rajasthan|Deeg",
+   "Rajasthan|Dholpur",
+   "Rajasthan|Didwana-Kuchaman",
+   "Rajasthan|Dudu, Kekri, Shahpura",
+   "Rajasthan|Dungarpur, Salumber",
+   "Rajasthan|Gangapur City",
+   "Rajasthan|Hanumangarh",
+   "Rajasthan|Jaipur",
+   "Rajasthan|Jaipur(Rural)",
+   "Rajasthan|Jaisalmer, Barmer, Balotra, Sanchore, Phalodi",
+   "Rajasthan|Jalore",
+   "Rajasthan|Jhalawar",
+   "Rajasthan|Jhunjhunu",
+   "Rajasthan|Jodhpur",
+   "Rajasthan|Jodhpur(Rural)",
+   "Rajasthan|Karauli",
+   "Rajasthan|Khairthal Tijara",
+   "Rajasthan|Kota",
+   "Rajasthan|Kotputli-Behror",
+   "Rajasthan|Nagaur",
+   "Rajasthan|Neem ka thana",
+   "Rajasthan|Pali",
+   "Rajasthan|Pratapgarh",
+   "Rajasthan|Rajsamand",
+   "Rajasthan|Sawai Madhopur",
+   "Rajasthan|Sikar",
+   "Rajasthan|Sirohi",
+   "Rajasthan|Sri Ganganagar",
+   "Rajasthan|Tonk",
+   "Rajasthan|Udaipur",
+   "Sikkim|Gangtok",
+   "Sikkim|Mangan, Soreng, Namchi, Pakyong, Gyalshing",
+   "Tamil Nadu|Chengalpattu",
+   "Tamil Nadu|Chennai",
+   "Tamil Nadu|Coimbatore",
+   "Tamil Nadu|Cuddalore",
+   "Tamil Nadu|Dharmapuri",
+   "Tamil Nadu|Dindigul",
+   "Tamil Nadu|Erode",
+   "Tamil Nadu|Kallakurichi",
+   "Tamil Nadu|Kancheepuram",
+   "Tamil Nadu|Kanniyakumari",
+   "Tamil Nadu|Karur",
+   "Tamil Nadu|Krishnagiri",
+   "Tamil Nadu|Madurai",
+   "Tamil Nadu|Namakkal",
+   "Tamil Nadu|Perambalur, Ariyalur, Nagapattinam, Thiruvarur, Pudukkottai, Mayiladuthurai",
+   "Tamil Nadu|Ramanathapuram",
+   "Tamil Nadu|Ranipet",
+   "Tamil Nadu|Salem",
+   "Tamil Nadu|Sivaganga",
+   "Tamil Nadu|Tenkasi",
+   "Tamil Nadu|Thanjavur",
+   "Tamil Nadu|The Nilgiris",
+   "Tamil Nadu|Theni",
+   "Tamil Nadu|Thiruvallur",
+   "Tamil Nadu|Thoothukudi",
+   "Tamil Nadu|Tiruchirappalli",
+   "Tamil Nadu|Tirunelveli",
+   "Tamil Nadu|Tirupathur",
+   "Tamil Nadu|Tiruppur",
+   "Tamil Nadu|Tiruvannamalai",
+   "Tamil Nadu|Vellore",
+   "Tamil Nadu|Viluppuram",
+   "Tamil Nadu|Virudhunagar",
+   "Telangana|Adilabad",
+   "Telangana|Bhadradri Kothagudem",
+   "Telangana|Hanamkonda",
+   "Telangana|Hyderabad",
+   "Telangana|Jagtial",
+   "Telangana|Jayashankar Bhupalpally, Mahabubabad, Warangal, Jangaon, Mulugu",
+   "Telangana|Kamareddy",
+   "Telangana|Karimnagar",
+   "Telangana|Khammam",
+   "Telangana|Kumuram Bheem Asifabad, Jogulamba Gadwal, Wanaparthy, Nagarkurnool, Narayanpett",
+   "Telangana|Mahabubnagar",
+   "Telangana|Mancherial",
+   "Telangana|Medak",
+   "Telangana|Medchal-Malkajgiri",
+   "Telangana|Nalgonda",
+   "Telangana|Nirmal",
+   "Telangana|Nizamabad",
+   "Telangana|Peddapalli",
+   "Telangana|Rajanna Sircilla",
+   "Telangana|Rangareddy",
+   "Telangana|Sangareddy",
+   "Telangana|Siddipet",
+   "Telangana|Suryapet",
+   "Telangana|Vikarabad",
+   "Telangana|Yadadri Bhuvanagiri",
+   "Tripura|All districts except West Tripura",
+   "Tripura|West Tripura",
+   "Uttar Pradesh|Agra",
+   "Uttar Pradesh|Aligarh",
+   "Uttar Pradesh|Ambedkar Nagar",
+   "Uttar Pradesh|Amroha",
+   "Uttar Pradesh|Auraiya, Sambhal",
+   "Uttar Pradesh|Ayodhya",
+   "Uttar Pradesh|Azamgarh",
+   "Uttar Pradesh|Baghpat",
+   "Uttar Pradesh|Bahraich",
+   "Uttar Pradesh|Ballia",
+   "Uttar Pradesh|Banda",
+   "Uttar Pradesh|Bara Banki",
+   "Uttar Pradesh|Bareilly",
+   "Uttar Pradesh|Basti",
+   "Uttar Pradesh|Bijnor",
+   "Uttar Pradesh|Budaun",
+   "Uttar Pradesh|Bulandshahr",
+   "Uttar Pradesh|Chandauli",
+   "Uttar Pradesh|Deoria",
+   "Uttar Pradesh|Etah",
+   "Uttar Pradesh|Etawah",
+   "Uttar Pradesh|Farrukhabad",
+   "Uttar Pradesh|Fatehpur",
+   "Uttar Pradesh|Firozabad",
+   "Uttar Pradesh|Gautam Buddha Nagar",
+   "Uttar Pradesh|Ghaziabad",
+   "Uttar Pradesh|Ghazipur",
+   "Uttar Pradesh|Gonda",
+   "Uttar Pradesh|Gorakhpur",
+   "Uttar Pradesh|Hapur",
+   "Uttar Pradesh|Hardoi",
+   "Uttar Pradesh|Hathras",
+   "Uttar Pradesh|Jalaun",
+   "Uttar Pradesh|Jaunpur",
+   "Uttar Pradesh|Jhansi",
+   "Uttar Pradesh|Kannauj",
+   "Uttar Pradesh|Kanpur Dehat, Amethi",
+   "Uttar Pradesh|Kanpur Nagar",
+   "Uttar Pradesh|Kasganj",
+   "Uttar Pradesh|Kaushambi, Sultanpur, Shrawasti, Balrampur, Sant Kabir Nagar, Sant Ravidas Nagar (Bhadohi)",
+   "Uttar Pradesh|Kheri",
+   "Uttar Pradesh|Kushinagar",
+   "Uttar Pradesh|Lalitpur, Hamirpur, Mahoba, Chitrakoot",
+   "Uttar Pradesh|Lucknow",
+   "Uttar Pradesh|Maharajganj",
+   "Uttar Pradesh|Mainpuri",
+   "Uttar Pradesh|Mathura",
+   "Uttar Pradesh|Mau",
+   "Uttar Pradesh|Meerut",
+   "Uttar Pradesh|Mirzapur",
+   "Uttar Pradesh|Moradabad",
+   "Uttar Pradesh|Muzaffarnagar",
+   "Uttar Pradesh|Pilibhit",
+   "Uttar Pradesh|Pratapgarh",
+   "Uttar Pradesh|Prayagraj",
+   "Uttar Pradesh|Rae Bareli",
+   "Uttar Pradesh|Rampur",
+   "Uttar Pradesh|Saharanpur",
+   "Uttar Pradesh|Shahjahanpur",
+   "Uttar Pradesh|Shamli",
+   "Uttar Pradesh|Siddharthnagar",
+   "Uttar Pradesh|Sitapur",
+   "Uttar Pradesh|Sonbhadra",
+   "Uttar Pradesh|Unnao",
+   "Uttar Pradesh|Varanasi",
+   "Uttarakhand|Chamoli",
+   "Uttarakhand|Dehradun",
+   "Uttarakhand|Haridwar",
+   "Uttarakhand|Nainital",
+   "Uttarakhand|Pauri Garhwal",
+   "Uttarakhand|Pithoragarh",
+   "Uttarakhand|Tehri Garhwal",
+   "Uttarakhand|Udham Singh Nagar",
+   "Uttarakhand|Uttarkashi, Rudraprayag, Bageshwar, Almora, Champawat",
+   "West Bengal|Bankura, Jhargram",
+   "West Bengal|Birbhum",
+   "West Bengal|Cooch Behar, Alipurduar, Kalimpong",
+   "West Bengal|Dakshin Dinajpur",
+   "West Bengal|Darjeeling",
+   "West Bengal|Hooghly",
+   "West Bengal|Howrah",
+   "West Bengal|Jalpaiguri",
+   "West Bengal|Kolkata",
+   "West Bengal|Malda",
+   "West Bengal|Murshidabad",
+   "West Bengal|Nadia",
+   "West Bengal|North Twenty Four Parganas",
+   "West Bengal|Paschim Bardhaman",
+   "West Bengal|Paschim Medinipur",
+   "West Bengal|Purba Bardhaman",
+   "West Bengal|Purba Medinipur",
+   "West Bengal|Purulia",
+   "West Bengal|South Twenty Four Parganas",
+   "West Bengal|Uttar Dinajpur"
+  ],
+  "pooled_cells": 423,
+  "single_cells": 4791,
+  "pooled_distinct_cells": 47,
+  "pooled_examples": [
+   "Alluri Sitharama Raju, Anakapalli, Dr. BR Ambedkar Konaseema, Parvathipuram Manyam",
+   "Alluri Sitharama Raju, Anakapalli, Dr. BR Ambedkar Konaseema, Parvathipuram Manyam#",
+   "Auraiya, Sambhal",
+   "Auraiya, Sambhal#",
+   "Banka, Sheikhpura, Kaimur (Bhabua), Arwal",
+   "Banka, Sheikhpura, Kaimur (Bhabua), Arwal#",
+   "Bankura, Jhargram",
+   "Bankura, Jhargram#"
+  ],
+  "matched_app_frame_exact": 554,
+  "matched_app_frame_variant": 38,
+  "variant_examples": [
+   [
+    "Jhunjhunu",
+    "jhunjhunun"
+   ],
+   [
+    "Ferozepur",
+    "firozpur"
+   ],
+   [
+    "Dholpur",
+    "dhaulpur"
+   ],
+   [
+    "Ballari",
+    "bellary"
+   ],
+   [
+    "Jayashankar Bhupalpally",
+    "jayashankarbhupalapally"
+   ],
+   [
+    "Tumakuru",
+    "tumkur"
+   ],
+   [
+    "Jangaon",
+    "jalgaon"
+   ],
+   [
+    "Poonch",
+    "punch"
+   ],
+   [
+    "Chittorgarh",
+    "chittaurgarh"
+   ],
+   [
+    "Mysuru",
+    "mysore"
+   ],
+   [
+    "Jagtial",
+    "jagitial"
+   ],
+   [
+    "Budgam",
+    "badgam"
+   ]
+  ],
+  "unmatched_examples": [
+   "Alipurduar",
+   "All districts except Aizawl",
+   "All districts except East Khasi Hills",
+   "All districts except Kohima",
+   "All districts except Papum Pare",
+   "All districts except West Tripura",
+   "Alluri Sitharama Raju",
+   "Amroha",
+   "Anakapalli",
+   "Ananthapuramu",
+   "Annamayya",
+   "Anupgarh",
+   "Ayodhya",
+   "Balodabazar-Bhatapara",
+   "Balotra",
+   "Balrampur-Ramanujganj",
+   "Bapatla",
+   "Bapatlar",
+   "Beawar",
+   "Beed"
+  ],
+  "unmatched_count": 109
+ },
+ "pgid": {
+  "parsed_rows": 784,
+  "unique_names": 782,
+  "sample": [
+   "Annexure-1 Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Andamans",
+   "Andaman &                                            Prachesta-1 Nicobars",
+   "Islands          Middle And North Prachesta-2 Andamans",
+   "Visakhapatnam",
+   "Krishna"
+  ],
+  "rows": [
+   {
+    "name": "Annexure-1 Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Andamans",
+    "state_token": "",
+    "scores": [
+     "349",
+     "153",
+     "77",
+     "29",
+     "25",
+     "28",
+     "37"
+    ]
+   },
+   {
+    "name": "Andaman &                                            Prachesta-1 Nicobars",
+    "state_token": "Nicobar",
+    "scores": [
+     "320",
+     "139",
+     "79",
+     "31",
+     "26",
+     "22",
+     "23"
+    ]
+   },
+   {
+    "name": "Islands          Middle And North Prachesta-2 Andamans",
+    "state_token": "",
+    "scores": [
+     "299",
+     "104",
+     "78",
+     "30",
+     "26",
+     "22",
+     "39"
+    ]
+   },
+   {
+    "name": "Visakhapatnam",
+    "state_token": "",
+    "scores": [
+     "377",
+     "163",
+     "67",
+     "42",
+     "26",
+     "30",
+     "49"
+    ]
+   },
+   {
+    "name": "Krishna",
+    "state_token": "",
+    "scores": [
+     "374",
+     "154",
+     "68",
+     "44",
+     "26",
+     "24",
+     "58"
+    ]
+   },
+   {
+    "name": "Vizianagaram",
+    "state_token": "",
+    "scores": [
+     "366",
+     "157",
+     "67",
+     "42",
+     "24",
+     "23",
+     "53"
+    ]
+   },
+   {
+    "name": "Guntur",
+    "state_token": "",
+    "scores": [
+     "362",
+     "148",
+     "68",
+     "42",
+     "27",
+     "25",
+     "52"
+    ]
+   },
+   {
+    "name": "Anakapalli",
+    "state_token": "",
+    "scores": [
+     "361",
+     "145",
+     "68",
+     "44",
+     "27",
+     "24",
+     "53"
+    ]
+   },
+   {
+    "name": "Ntr",
+    "state_token": "",
+    "scores": [
+     "355",
+     "144",
+     "66",
+     "42",
+     "26",
+     "26",
+     "51"
+    ]
+   },
+   {
+    "name": "Bapatla",
+    "state_token": "",
+    "scores": [
+     "355",
+     "152",
+     "67",
+     "42",
+     "27",
+     "21",
+     "46"
+    ]
+   },
+   {
+    "name": "Palnadu",
+    "state_token": "",
+    "scores": [
+     "354",
+     "147",
+     "69",
+     "41",
+     "27",
+     "24",
+     "46"
+    ]
+   },
+   {
+    "name": "Kadapa",
+    "state_token": "",
+    "scores": [
+     "348",
+     "145",
+     "65",
+     "41",
+     "26",
+     "23",
+     "48"
+    ]
+   },
+   {
+    "name": "Nandyal",
+    "state_token": "",
+    "scores": [
+     "343",
+     "153",
+     "63",
+     "39",
+     "22",
+     "22",
+     "44"
+    ]
+   },
+   {
+    "name": "Manyam",
+    "state_token": "",
+    "scores": [
+     "342",
+     "151",
+     "65",
+     "40",
+     "25",
+     "18",
+     "43"
+    ]
+   },
+   {
+    "name": "East Godavari",
+    "state_token": "",
+    "scores": [
+     "342",
+     "140",
+     "67",
+     "42",
+     "23",
+     "25",
+     "45"
+    ]
+   },
+   {
+    "name": "Chittoor",
+    "state_token": "Andhra",
+    "scores": [
+     "340",
+     "142",
+     "68",
+     "41",
+     "24",
+     "21",
+     "44"
+    ]
+   },
+   {
+    "name": "Kakinada",
+    "state_token": "Pradesh",
+    "scores": [
+     "339",
+     "136",
+     "66",
+     "40",
+     "25",
+     "25",
+     "47"
+    ]
+   },
+   {
+    "name": "Tirupati",
+    "state_token": "",
+    "scores": [
+     "337",
+     "141",
+     "67",
+     "39",
+     "25",
+     "22",
+     "43"
+    ]
+   },
+   {
+    "name": "West Godavari",
+    "state_token": "",
+    "scores": [
+     "336",
+     "135",
+     "65",
+     "42",
+     "23",
+     "23",
+     "48"
+    ]
+   },
+   {
+    "name": "Sri Satyasai",
+    "state_token": "",
+    "scores": [
+     "336",
+     "143",
+     "65",
+     "41",
+     "24",
+     "20",
+     "43"
+    ]
+   },
+   {
+    "name": "Annamayya",
+    "state_token": "",
+    "scores": [
+     "336",
+     "143",
+     "66",
+     "41",
+     "23",
+     "21",
+     "42"
+    ]
+   },
+   {
+    "name": "Nellore",
+    "state_token": "",
+    "scores": [
+     "335",
+     "142",
+     "66",
+     "43",
+     "26",
+     "24",
+     "34"
+    ]
+   },
+   {
+    "name": "Prakasam",
+    "state_token": "",
+    "scores": [
+     "335",
+     "133",
+     "66",
+     "42",
+     "25",
+     "22",
+     "47"
+    ]
+   },
+   {
+    "name": "Srikakulam",
+    "state_token": "",
+    "scores": [
+     "331",
+     "139",
+     "66",
+     "42",
+     "23",
+     "19",
+     "42"
+    ]
+   },
+   {
+    "name": "Konaseema",
+    "state_token": "",
+    "scores": [
+     "331",
+     "140",
+     "65",
+     "41",
+     "24",
+     "21",
+     "40"
+    ]
+   },
+   {
+    "name": "Eluru",
+    "state_token": "",
+    "scores": [
+     "329",
+     "138",
+     "65",
+     "41",
+     "22",
+     "21",
+     "42"
+    ]
+   },
+   {
+    "name": "Kurnool",
+    "state_token": "",
+    "scores": [
+     "324",
+     "124",
+     "64",
+     "37",
+     "22",
+     "25",
+     "52"
+    ]
+   },
+   {
+    "name": "Anantapur",
+    "state_token": "",
+    "scores": [
+     "321",
+     "128",
+     "66",
+     "38",
+     "24",
+     "23",
+     "42"
+    ]
+   },
+   {
+    "name": "Asr",
+    "state_token": "",
+    "scores": [
+     "317",
+     "136",
+     "63",
+     "40",
+     "24",
+     "17",
+     "37"
+    ]
+   },
+   {
+    "name": "Lower Subansiri",
+    "state_token": "",
+    "scores": [
+     "291",
+     "134",
+     "50",
+     "19",
+     "16",
+     "22",
+     "50"
+    ]
+   },
+   {
+    "name": "Capital Complex Itanagar",
+    "state_token": "",
+    "scores": [
+     "285",
+     "129",
+     "42",
+     "19",
+     "13",
+     "22",
+     "60"
+    ]
+   },
+   {
+    "name": "East Siang",
+    "state_token": "",
+    "scores": [
+     "281",
+     "137",
+     "56",
+     "14",
+     "18",
+     "14",
+     "42"
+    ]
+   },
+   {
+    "name": "West Kameng",
+    "state_token": "Arunachal",
+    "scores": [
+     "276",
+     "129",
+     "50",
+     "19",
+     "13",
+     "21",
+     "44"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Changlang",
+    "state_token": "Pradesh",
+    "scores": [
+     "271",
+     "142",
+     "43",
+     "22",
+     "9",
+     "12",
+     "43"
+    ]
+   },
+   {
+    "name": "Tawang",
+    "state_token": "",
+    "scores": [
+     "267",
+     "132",
+     "43",
+     "22",
+     "9",
+     "17",
+     "44"
+    ]
+   },
+   {
+    "name": "Keyi Panyor",
+    "state_token": "",
+    "scores": [
+     "267",
+     "131",
+     "46",
+     "20",
+     "15",
+     "12",
+     "43"
+    ]
+   },
+   {
+    "name": "Dibang Valley",
+    "state_token": "",
+    "scores": [
+     "262",
+     "138",
+     "48",
+     "15",
+     "11",
+     "18",
+     "32"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Namsai",
+    "state_token": "",
+    "scores": [
+     "255",
+     "106",
+     "46",
+     "15",
+     "14",
+     "10",
+     "64"
+    ]
+   },
+   {
+    "name": "Lower Dibang Valley",
+    "state_token": "",
+    "scores": [
+     "254",
+     "114",
+     "48",
+     "20",
+     "12",
+     "16",
+     "44"
+    ]
+   },
+   {
+    "name": "Papum Pare",
+    "state_token": "",
+    "scores": [
+     "250",
+     "142",
+     "30",
+     "10",
+     "6",
+     "14",
+     "48"
+    ]
+   },
+   {
+    "name": "Lepa Rada",
+    "state_token": "",
+    "scores": [
+     "247",
+     "114",
+     "38",
+     "15",
+     "9",
+     "14",
+     "57"
+    ]
+   },
+   {
+    "name": "East Kameng",
+    "state_token": "",
+    "scores": [
+     "246",
+     "118",
+     "45",
+     "14",
+     "9",
+     "13",
+     "47"
+    ]
+   },
+   {
+    "name": "Lohit",
+    "state_token": "",
+    "scores": [
+     "246",
+     "138",
+     "52",
+     "10",
+     "7",
+     "11",
+     "28"
+    ]
+   },
+   {
+    "name": "Lower Siang",
+    "state_token": "",
+    "scores": [
+     "245",
+     "105",
+     "45",
+     "18",
+     "13",
+     "8",
+     "56"
+    ]
+   },
+   {
+    "name": "Tirap",
+    "state_token": "",
+    "scores": [
+     "244",
+     "126",
+     "41",
+     "14",
+     "8",
+     "13",
+     "42"
+    ]
+   },
+   {
+    "name": "Upper Siang",
+    "state_token": "",
+    "scores": [
+     "241",
+     "121",
+     "35",
+     "12",
+     "5",
+     "10",
+     "58"
+    ]
+   },
+   {
+    "name": "Bichom",
+    "state_token": "",
+    "scores": [
+     "237",
+     "124",
+     "51",
+     "8",
+     "13",
+     "15",
+     "26"
+    ]
+   },
+   {
+    "name": "Siang",
+    "state_token": "",
+    "scores": [
+     "235",
+     "123",
+     "34",
+     "13",
+     "10",
+     "12",
+     "43"
+    ]
+   },
+   {
+    "name": "Kra Daadi",
+    "state_token": "",
+    "scores": [
+     "231",
+     "106",
+     "38",
+     "19",
+     "6",
+     "4",
+     "58"
+    ]
+   },
+   {
+    "name": "Pakke Kessang",
+    "state_token": "",
+    "scores": [
+     "231",
+     "123",
+     "38",
+     "9",
+     "6",
+     "8",
+     "47"
+    ]
+   },
+   {
+    "name": "West Siang",
+    "state_token": "",
+    "scores": [
+     "230",
+     "115",
+     "34",
+     "12",
+     "6",
+     "11",
+     "52"
+    ]
+   },
+   {
+    "name": "Anjaw",
+    "state_token": "",
+    "scores": [
+     "225",
+     "114",
+     "41",
+     "19",
+     "5",
+     "8",
+     "38"
+    ]
+   },
+   {
+    "name": "Kurung Kumey",
+    "state_token": "",
+    "scores": [
+     "217",
+     "107",
+     "34",
+     "7",
+     "9",
+     "10",
+     "50"
+    ]
+   },
+   {
+    "name": "Kamle",
+    "state_token": "",
+    "scores": [
+     "216",
+     "123",
+     "23",
+     "3",
+     "3",
+     "7",
+     "57"
+    ]
+   },
+   {
+    "name": "Shi Yomi",
+    "state_token": "",
+    "scores": [
+     "206",
+     "104",
+     "30",
+     "13",
+     "8",
+     "7",
+     "44"
+    ]
+   },
+   {
+    "name": "Upper Subansiri",
+    "state_token": "",
+    "scores": [
+     "204",
+     "100",
+     "26",
+     "6",
+     "7",
+     "7",
+     "58"
+    ]
+   },
+   {
+    "name": "Longding",
+    "state_token": "",
+    "scores": [
+     "189",
+     "97",
+     "34",
+     "9",
+     "7",
+     "10",
+     "32"
+    ]
+   },
+   {
+    "name": "Sibsagar",
+    "state_token": "",
+    "scores": [
+     "386",
+     "158",
+     "75",
+     "43",
+     "21",
+     "20",
+     "69"
+    ]
+   },
+   {
+    "name": "Lakhimpur",
+    "state_token": "",
+    "scores": [
+     "376",
+     "152",
+     "71",
+     "42",
+     "24",
+     "17",
+     "70"
+    ]
+   },
+   {
+    "name": "Majuli",
+    "state_token": "",
+    "scores": [
+     "374",
+     "161",
+     "69",
+     "40",
+     "17",
+     "17",
+     "70"
+    ]
+   },
+   {
+    "name": "Kamrup-Rural",
+    "state_token": "",
+    "scores": [
+     "373",
+     "156",
+     "72",
+     "40",
+     "21",
+     "15",
+     "69"
+    ]
+   },
+   {
+    "name": "Uttam-3 Jorhat",
+    "state_token": "",
+    "scores": [
+     "371",
+     "148",
+     "71",
+     "44",
+     "20",
+     "19",
+     "69"
+    ]
+   },
+   {
+    "name": "Dhemaji",
+    "state_token": "",
+    "scores": [
+     "371",
+     "147",
+     "72",
+     "41",
+     "25",
+     "16",
+     "70"
+    ]
+   },
+   {
+    "name": "Dibrugarh",
+    "state_token": "",
+    "scores": [
+     "370",
+     "136",
+     "72",
+     "43",
+     "29",
+     "19",
+     "71"
+    ]
+   },
+   {
+    "name": "Bajali",
+    "state_token": "",
+    "scores": [
+     "367",
+     "153",
+     "70",
+     "42",
+     "17",
+     "15",
+     "70"
+    ]
+   },
+   {
+    "name": "Kamrup-Metro",
+    "state_token": "",
+    "scores": [
+     "360",
+     "150",
+     "64",
+     "40",
+     "16",
+     "21",
+     "69"
+    ]
+   },
+   {
+    "name": "Nalbari",
+    "state_token": "",
+    "scores": [
+     "360",
+     "148",
+     "68",
+     "42",
+     "18",
+     "15",
+     "69"
+    ]
+   },
+   {
+    "name": "Assam Charaideo",
+    "state_token": "",
+    "scores": [
+     "359",
+     "141",
+     "73",
+     "43",
+     "19",
+     "16",
+     "67"
+    ]
+   },
+   {
+    "name": "Baksa",
+    "state_token": "",
+    "scores": [
+     "358",
+     "143",
+     "70",
+     "40",
+     "18",
+     "14",
+     "73"
+    ]
+   },
+   {
+    "name": "Biswanath",
+    "state_token": "",
+    "scores": [
+     "356",
+     "134",
+     "72",
+     "41",
+     "25",
+     "17",
+     "67"
+    ]
+   },
+   {
+    "name": "Golaghat",
+    "state_token": "",
+    "scores": [
+     "351",
+     "128",
+     "72",
+     "42",
+     "21",
+     "21",
+     "67"
+    ]
+   },
+   {
+    "name": "Prachesta-1 Morigaon",
+    "state_token": "",
+    "scores": [
+     "350",
+     "139",
+     "66",
+     "42",
+     "16",
+     "17",
+     "70"
+    ]
+   },
+   {
+    "name": "Dima Hasao",
+    "state_token": "",
+    "scores": [
+     "346",
+     "131",
+     "67",
+     "40",
+     "21",
+     "13",
+     "74"
+    ]
+   },
+   {
+    "name": "Nagaon",
+    "state_token": "",
+    "scores": [
+     "342",
+     "132",
+     "68",
+     "40",
+     "19",
+     "15",
+     "68"
+    ]
+   },
+   {
+    "name": "Barpeta",
+    "state_token": "",
+    "scores": [
+     "341",
+     "139",
+     "67",
+     "40",
+     "18",
+     "15",
+     "62"
+    ]
+   },
+   {
+    "name": "Chirang",
+    "state_token": "",
+    "scores": [
+     "341",
+     "134",
+     "66",
+     "39",
+     "15",
+     "14",
+     "73"
+    ]
+   },
+   {
+    "name": "Tinsukia",
+    "state_token": "",
+    "scores": [
+     "340",
+     "120",
+     "71",
+     "42",
+     "22",
+     "18",
+     "67"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Hojai",
+    "state_token": "",
+    "scores": [
+     "337",
+     "120",
+     "71",
+     "40",
+     "19",
+     "17",
+     "70"
+    ]
+   },
+   {
+    "name": "Goalpara",
+    "state_token": "",
+    "scores": [
+     "335",
+     "121",
+     "69",
+     "41",
+     "22",
+     "15",
+     "67"
+    ]
+   },
+   {
+    "name": "Cachar",
+    "state_token": "",
+    "scores": [
+     "333",
+     "129",
+     "65",
+     "40",
+     "17",
+     "16",
+     "66"
+    ]
+   },
+   {
+    "name": "Bongaigaon",
+    "state_token": "",
+    "scores": [
+     "333",
+     "121",
+     "71",
+     "40",
+     "19",
+     "16",
+     "66"
+    ]
+   },
+   {
+    "name": "Darrang",
+    "state_token": "",
+    "scores": [
+     "333",
+     "129",
+     "69",
+     "36",
+     "19",
+     "15",
+     "65"
+    ]
+   },
+   {
+    "name": "West Karbi Anglong",
+    "state_token": "",
+    "scores": [
+     "331",
+     "122",
+     "65",
+     "39",
+     "18",
+     "13",
+     "74"
+    ]
+   },
+   {
+    "name": "Dhubri",
+    "state_token": "",
+    "scores": [
+     "331",
+     "126",
+     "67",
+     "39",
+     "18",
+     "14",
+     "67"
+    ]
+   },
+   {
+    "name": "Kokrajhar",
+    "state_token": "",
+    "scores": [
+     "329",
+     "119",
+     "67",
+     "39",
+     "16",
+     "12",
+     "76"
+    ]
+   },
+   {
+    "name": "Tamulpur",
+    "state_token": "",
+    "scores": [
+     "328",
+     "123",
+     "67",
+     "41",
+     "15",
+     "14",
+     "68"
+    ]
+   },
+   {
+    "name": "South Salmara- Mankachar",
+    "state_token": "",
+    "scores": [
+     "327",
+     "137",
+     "58",
+     "37",
+     "14",
+     "12",
+     "69"
+    ]
+   },
+   {
+    "name": "Karbi Anglong",
+    "state_token": "",
+    "scores": [
+     "326",
+     "116",
+     "67",
+     "40",
+     "17",
+     "14",
+     "72"
+    ]
+   },
+   {
+    "name": "Sribhumi",
+    "state_token": "",
+    "scores": [
+     "326",
+     "128",
+     "60",
+     "40",
+     "16",
+     "15",
+     "67"
+    ]
+   },
+   {
+    "name": "Hailakandi",
+    "state_token": "",
+    "scores": [
+     "319",
+     "133",
+     "59",
+     "37",
+     "11",
+     "13",
+     "66"
+    ]
+   },
+   {
+    "name": "Udalguri",
+    "state_token": "",
+    "scores": [
+     "317",
+     "112",
+     "63",
+     "40",
+     "16",
+     "14",
+     "72"
+    ]
+   },
+   {
+    "name": "Sonitpur",
+    "state_token": "",
+    "scores": [
+     "317",
+     "109",
+     "67",
+     "42",
+     "20",
+     "16",
+     "63"
+    ]
+   },
+   {
+    "name": "Nalanda",
+    "state_token": "",
+    "scores": [
+     "311",
+     "154",
+     "48",
+     "28",
+     "15",
+     "15",
+     "51"
+    ]
+   },
+   {
+    "name": "Prachesta-1 Sheikhpura",
+    "state_token": "",
+    "scores": [
+     "309",
+     "136",
+     "56",
+     "30",
+     "20",
+     "16",
+     "51"
+    ]
+   },
+   {
+    "name": "Kaimur (Bhabua)",
+    "state_token": "",
+    "scores": [
+     "289",
+     "135",
+     "48",
+     "27",
+     "14",
+     "15",
+     "50"
+    ]
+   },
+   {
+    "name": "Patna",
+    "state_token": "",
+    "scores": [
+     "288",
+     "154",
+     "35",
+     "25",
+     "13",
+     "12",
+     "49"
+    ]
+   },
+   {
+    "name": "Munger",
+    "state_token": "",
+    "scores": [
+     "288",
+     "146",
+     "46",
+     "25",
+     "15",
+     "11",
+     "45"
+    ]
+   },
+   {
+    "name": "Vaishali",
+    "state_token": "",
+    "scores": [
+     "285",
+     "138",
+     "51",
+     "27",
+     "16",
+     "12",
+     "41"
+    ]
+   },
+   {
+    "name": "Begusarai",
+    "state_token": "",
+    "scores": [
+     "284",
+     "144",
+     "44",
+     "26",
+     "13",
+     "13",
+     "44"
+    ]
+   },
+   {
+    "name": "Jehanabad",
+    "state_token": "",
+    "scores": [
+     "283",
+     "135",
+     "40",
+     "25",
+     "12",
+     "15",
+     "56"
+    ]
+   },
+   {
+    "name": "Arwal",
+    "state_token": "",
+    "scores": [
+     "282",
+     "144",
+     "42",
+     "24",
+     "13",
+     "15",
+     "44"
+    ]
+   },
+   {
+    "name": "Muzaffarpur",
+    "state_token": "",
+    "scores": [
+     "282",
+     "139",
+     "40",
+     "27",
+     "13",
+     "15",
+     "48"
+    ]
+   },
+   {
+    "name": "Bhojpur",
+    "state_token": "",
+    "scores": [
+     "280",
+     "139",
+     "41",
+     "26",
+     "12",
+     "15",
+     "47"
+    ]
+   },
+   {
+    "name": "Darbhanga",
+    "state_token": "",
+    "scores": [
+     "279",
+     "131",
+     "44",
+     "26",
+     "14",
+     "13",
+     "51"
+    ]
+   },
+   {
+    "name": "Nawada",
+    "state_token": "Bihar",
+    "scores": [
+     "279",
+     "154",
+     "31",
+     "21",
+     "10",
+     "8",
+     "55"
+    ]
+   },
+   {
+    "name": "Gaya",
+    "state_token": "",
+    "scores": [
+     "278",
+     "142",
+     "39",
+     "25",
+     "12",
+     "14",
+     "46"
+    ]
+   },
+   {
+    "name": "Jamui",
+    "state_token": "",
+    "scores": [
+     "277",
+     "126",
+     "56",
+     "28",
+     "16",
+     "10",
+     "41"
+    ]
+   },
+   {
+    "name": "Aurangabad (Bihar)",
+    "state_token": "",
+    "scores": [
+     "277",
+     "147",
+     "37",
+     "23",
+     "10",
+     "13",
+     "47"
+    ]
+   },
+   {
+    "name": "Bhagalpur",
+    "state_token": "",
+    "scores": [
+     "275",
+     "140",
+     "39",
+     "25",
+     "11",
+     "13",
+     "47"
+    ]
+   },
+   {
+    "name": "Pashchim Champaran",
+    "state_token": "",
+    "scores": [
+     "271",
+     "113",
+     "48",
+     "27",
+     "16",
+     "13",
+     "54"
+    ]
+   },
+   {
+    "name": "Samastipur",
+    "state_token": "",
+    "scores": [
+     "271",
+     "136",
+     "40",
+     "25",
+     "13",
+     "11",
+     "46"
+    ]
+   },
+   {
+    "name": "Lakhisarai",
+    "state_token": "",
+    "scores": [
+     "269",
+     "130",
+     "36",
+     "25",
+     "12",
+     "12",
+     "54"
+    ]
+   },
+   {
+    "name": "Siwan",
+    "state_token": "",
+    "scores": [
+     "269",
+     "125",
+     "48",
+     "25",
+     "16",
+     "14",
+     "41"
+    ]
+   },
+   {
+    "name": "Buxar",
+    "state_token": "",
+    "scores": [
+     "263",
+     "135",
+     "42",
+     "25",
+     "15",
+     "15",
+     "31"
+    ]
+   },
+   {
+    "name": "Rohtas",
+    "state_token": "",
+    "scores": [
+     "262",
+     "127",
+     "40",
+     "25",
+     "12",
+     "12",
+     "46"
+    ]
+   },
+   {
+    "name": "Khagaria",
+    "state_token": "",
+    "scores": [
+     "260",
+     "118",
+     "41",
+     "20",
+     "16",
+     "12",
+     "53"
+    ]
+   },
+   {
+    "name": "Saharsa",
+    "state_token": "",
+    "scores": [
+     "258",
+     "125",
+     "33",
+     "20",
+     "12",
+     "13",
+     "55"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Banka",
+    "state_token": "",
+    "scores": [
+     "258",
+     "120",
+     "48",
+     "25",
+     "16",
+     "11",
+     "38"
+    ]
+   },
+   {
+    "name": "Madhepura",
+    "state_token": "",
+    "scores": [
+     "257",
+     "126",
+     "35",
+     "25",
+     "12",
+     "12",
+     "47"
+    ]
+   },
+   {
+    "name": "Saran",
+    "state_token": "",
+    "scores": [
+     "252",
+     "134",
+     "34",
+     "19",
+     "10",
+     "9",
+     "46"
+    ]
+   },
+   {
+    "name": "Purba Champaran",
+    "state_token": "",
+    "scores": [
+     "250",
+     "128",
+     "35",
+     "21",
+     "14",
+     "11",
+     "41"
+    ]
+   },
+   {
+    "name": "Purnia",
+    "state_token": "",
+    "scores": [
+     "250",
+     "114",
+     "44",
+     "24",
+     "15",
+     "13",
+     "40"
+    ]
+   },
+   {
+    "name": "Supaul",
+    "state_token": "",
+    "scores": [
+     "248",
+     "107",
+     "45",
+     "26",
+     "15",
+     "13",
+     "42"
+    ]
+   },
+   {
+    "name": "Katihar",
+    "state_token": "",
+    "scores": [
+     "246",
+     "122",
+     "39",
+     "22",
+     "11",
+     "14",
+     "38"
+    ]
+   },
+   {
+    "name": "Sheohar",
+    "state_token": "",
+    "scores": [
+     "242",
+     "103",
+     "42",
+     "28",
+     "12",
+     "7",
+     "50"
+    ]
+   },
+   {
+    "name": "Gopalganj",
+    "state_token": "",
+    "scores": [
+     "231",
+     "122",
+     "33",
+     "21",
+     "10",
+     "12",
+     "33"
+    ]
+   },
+   {
+    "name": "Kishanganj",
+    "state_token": "",
+    "scores": [
+     "231",
+     "100",
+     "42",
+     "22",
+     "13",
+     "8",
+     "46"
+    ]
+   },
+   {
+    "name": "Madhubani",
+    "state_token": "",
+    "scores": [
+     "225",
+     "102",
+     "36",
+     "21",
+     "11",
+     "9",
+     "46"
+    ]
+   },
+   {
+    "name": "Sitamarhi",
+    "state_token": "",
+    "scores": [
+     "225",
+     "106",
+     "35",
+     "20",
+     "12",
+     "7",
+     "45"
+    ]
+   },
+   {
+    "name": "Araria",
+    "state_token": "",
+    "scores": [
+     "223",
+     "101",
+     "41",
+     "22",
+     "10",
+     "9",
+     "40"
+    ]
+   },
+   {
+    "name": "Chandigarh",
+    "state_token": "Chandigarh",
+    "scores": [
+     "437",
+     "184",
+     "77",
+     "39",
+     "27",
+     "39",
+     "71"
+    ]
+   },
+   {
+    "name": "Raigarh",
+    "state_token": "",
+    "scores": [
+     "329",
+     "164",
+     "61",
+     "38",
+     "22",
+     "12",
+     "32"
+    ]
+   },
+   {
+    "name": "Surguja",
+    "state_token": "",
+    "scores": [
+     "324",
+     "163",
+     "58",
+     "37",
+     "19",
+     "14",
+     "33"
+    ]
+   },
+   {
+    "name": "Bijapur",
+    "state_token": "",
+    "scores": [
+     "323",
+     "151",
+     "62",
+     "42",
+     "29",
+     "14",
+     "25"
+    ]
+   },
+   {
+    "name": "Durg",
+    "state_token": "",
+    "scores": [
+     "320",
+     "153",
+     "59",
+     "37",
+     "20",
+     "21",
+     "30"
+    ]
+   },
+   {
+    "name": "Jashpur",
+    "state_token": "",
+    "scores": [
+     "319",
+     "149",
+     "67",
+     "38",
+     "26",
+     "12",
+     "27"
+    ]
+   },
+   {
+    "name": "Mahasamund",
+    "state_token": "",
+    "scores": [
+     "316",
+     "139",
+     "67",
+     "40",
+     "27",
+     "19",
+     "24"
+    ]
+   },
+   {
+    "name": "Baster",
+    "state_token": "",
+    "scores": [
+     "315",
+     "151",
+     "58",
+     "40",
+     "21",
+     "11",
+     "34"
+    ]
+   },
+   {
+    "name": "Kanker",
+    "state_token": "",
+    "scores": [
+     "314",
+     "142",
+     "65",
+     "39",
+     "28",
+     "14",
+     "26"
+    ]
+   },
+   {
+    "name": "Bilaspur",
+    "state_token": "",
+    "scores": [
+     "314",
+     "135",
+     "63",
+     "36",
+     "21",
+     "19",
+     "40"
+    ]
+   },
+   {
+    "name": "Prachesta-1 Koriya",
+    "state_token": "",
+    "scores": [
+     "313",
+     "145",
+     "65",
+     "40",
+     "19",
+     "12",
+     "32"
+    ]
+   },
+   {
+    "name": "Kawardha",
+    "state_token": "",
+    "scores": [
+     "313",
+     "146",
+     "62",
+     "39",
+     "22",
+     "17",
+     "27"
+    ]
+   },
+   {
+    "name": "Balrampur",
+    "state_token": "",
+    "scores": [
+     "313",
+     "143",
+     "63",
+     "39",
+     "24",
+     "14",
+     "30"
+    ]
+   },
+   {
+    "name": "Balod",
+    "state_token": "",
+    "scores": [
+     "312",
+     "146",
+     "64",
+     "40",
+     "22",
+     "11",
+     "29"
+    ]
+   },
+   {
+    "name": "Chhattisgarh Dhamtari",
+    "state_token": "",
+    "scores": [
+     "309",
+     "143",
+     "65",
+     "38",
+     "24",
+     "18",
+     "21"
+    ]
+   },
+   {
+    "name": "Mohla-Manpur-Chowki",
+    "state_token": "",
+    "scores": [
+     "308",
+     "128",
+     "63",
+     "39",
+     "24",
+     "19",
+     "35"
+    ]
+   },
+   {
+    "name": "Raipur",
+    "state_token": "",
+    "scores": [
+     "305",
+     "132",
+     "66",
+     "36",
+     "19",
+     "24",
+     "28"
+    ]
+   },
+   {
+    "name": "Rajnandgaon",
+    "state_token": "",
+    "scores": [
+     "303",
+     "138",
+     "64",
+     "38",
+     "21",
+     "21",
+     "21"
+    ]
+   },
+   {
+    "name": "Sarangarh-Bilaigarh",
+    "state_token": "",
+    "scores": [
+     "301",
+     "141",
+     "58",
+     "36",
+     "21",
+     "11",
+     "34"
+    ]
+   },
+   {
+    "name": "Surajpur",
+    "state_token": "",
+    "scores": [
+     "300",
+     "138",
+     "63",
+     "40",
+     "22",
+     "10",
+     "27"
+    ]
+   },
+   {
+    "name": "Mungeli",
+    "state_token": "",
+    "scores": [
+     "300",
+     "130",
+     "66",
+     "35",
+     "21",
+     "21",
+     "27"
+    ]
+   },
+   {
+    "name": "Manendragarh-Chirmiri- Bharatpur",
+    "state_token": "",
+    "scores": [
+     "299",
+     "135",
+     "62",
+     "40",
+     "21",
+     "13",
+     "28"
+    ]
+   },
+   {
+    "name": "Bemetara",
+    "state_token": "",
+    "scores": [
+     "299",
+     "133",
+     "60",
+     "37",
+     "20",
+     "16",
+     "33"
+    ]
+   },
+   {
+    "name": "Balodabazar",
+    "state_token": "",
+    "scores": [
+     "293",
+     "138",
+     "61",
+     "36",
+     "19",
+     "16",
+     "23"
+    ]
+   },
+   {
+    "name": "Dantewada",
+    "state_token": "",
+    "scores": [
+     "292",
+     "128",
+     "59",
+     "43",
+     "19",
+     "16",
+     "27"
+    ]
+   },
+   {
+    "name": "Khairagarh-Chuikhadan- Gandai",
+    "state_token": "",
+    "scores": [
+     "292",
+     "115",
+     "64",
+     "38",
+     "25",
+     "15",
+     "35"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Sakti",
+    "state_token": "",
+    "scores": [
+     "291",
+     "123",
+     "62",
+     "32",
+     "27",
+     "16",
+     "31"
+    ]
+   },
+   {
+    "name": "Gariaband",
+    "state_token": "",
+    "scores": [
+     "289",
+     "125",
+     "62",
+     "36",
+     "22",
+     "16",
+     "28"
+    ]
+   },
+   {
+    "name": "Gourela Pendra Marvahi",
+    "state_token": "",
+    "scores": [
+     "289",
+     "125",
+     "66",
+     "38",
+     "26",
+     "14",
+     "20"
+    ]
+   },
+   {
+    "name": "Janjgir - Champa",
+    "state_token": "",
+    "scores": [
+     "288",
+     "117",
+     "64",
+     "37",
+     "26",
+     "18",
+     "26"
+    ]
+   },
+   {
+    "name": "Korba",
+    "state_token": "",
+    "scores": [
+     "287",
+     "129",
+     "61",
+     "37",
+     "19",
+     "13",
+     "28"
+    ]
+   },
+   {
+    "name": "Kondagaon",
+    "state_token": "",
+    "scores": [
+     "281",
+     "121",
+     "60",
+     "40",
+     "21",
+     "14",
+     "25"
+    ]
+   },
+   {
+    "name": "Narayanpur",
+    "state_token": "",
+    "scores": [
+     "264",
+     "114",
+     "56",
+     "38",
+     "17",
+     "7",
+     "32"
+    ]
+   },
+   {
+    "name": "Sukma",
+    "state_token": "",
+    "scores": [
+     "255",
+     "105",
+     "55",
+     "40",
+     "20",
+     "6",
+     "29"
+    ]
+   },
+   {
+    "name": "Diu",
+    "state_token": "Dadra &",
+    "scores": [
+     "471",
+     "232",
+     "81",
+     "31",
+     "30",
+     "38",
+     "59"
+    ]
+   },
+   {
+    "name": "Nagar Haveli Dadra And Nagar Haveli",
+    "state_token": "and Daman &",
+    "scores": [
+     "397",
+     "158",
+     "71",
+     "35",
+     "25",
+     "38",
+     "70"
+    ]
+   },
+   {
+    "name": "Uttam-3 Daman",
+    "state_token": "Diu",
+    "scores": [
+     "369",
+     "180",
+     "68",
+     "26",
+     "23",
+     "37",
+     "35"
+    ]
+   },
+   {
+    "name": "South West B-II",
+    "state_token": "",
+    "scores": [
+     "426",
+     "172",
+     "75",
+     "41",
+     "28",
+     "37",
+     "73"
+    ]
+   },
+   {
+    "name": "New Delhi",
+    "state_token": "",
+    "scores": [
+     "424",
+     "171",
+     "79",
+     "41",
+     "32",
+     "35",
+     "66"
+    ]
+   },
+   {
+    "name": "Uttam-2 North West B-II",
+    "state_token": "",
+    "scores": [
+     "421",
+     "160",
+     "76",
+     "44",
+     "34",
+     "36",
+     "71"
+    ]
+   },
+   {
+    "name": "South West B-I",
+    "state_token": "",
+    "scores": [
+     "421",
+     "167",
+     "74",
+     "40",
+     "31",
+     "36",
+     "73"
+    ]
+   },
+   {
+    "name": "South East",
+    "state_token": "",
+    "scores": [
+     "415",
+     "160",
+     "75",
+     "43",
+     "31",
+     "36",
+     "70"
+    ]
+   },
+   {
+    "name": "East",
+    "state_token": "",
+    "scores": [
+     "414",
+     "165",
+     "74",
+     "41",
+     "31",
+     "35",
+     "68"
+    ]
+   },
+   {
+    "name": "South",
+    "state_token": "",
+    "scores": [
+     "414",
+     "151",
+     "76",
+     "46",
+     "32",
+     "39",
+     "70"
+    ]
+   },
+   {
+    "name": "South West A",
+    "state_token": "",
+    "scores": [
+     "411",
+     "157",
+     "77",
+     "40",
+     "32",
+     "36",
+     "69"
+    ]
+   },
+   {
+    "name": "Delhi West A",
+    "state_token": "",
+    "scores": [
+     "409",
+     "157",
+     "77",
+     "40",
+     "33",
+     "35",
+     "67"
+    ]
+   },
+   {
+    "name": "North West B-I",
+    "state_token": "",
+    "scores": [
+     "408",
+     "154",
+     "77",
+     "44",
+     "33",
+     "34",
+     "66"
+    ]
+   },
+   {
+    "name": "Uttam-3 West B",
+    "state_token": "",
+    "scores": [
+     "408",
+     "156",
+     "74",
+     "40",
+     "32",
+     "36",
+     "70"
+    ]
+   },
+   {
+    "name": "North",
+    "state_token": "",
+    "scores": [
+     "406",
+     "164",
+     "75",
+     "41",
+     "30",
+     "32",
+     "64"
+    ]
+   },
+   {
+    "name": "North West A",
+    "state_token": "",
+    "scores": [
+     "405",
+     "151",
+     "77",
+     "44",
+     "33",
+     "33",
+     "67"
+    ]
+   },
+   {
+    "name": "North East II",
+    "state_token": "",
+    "scores": [
+     "385",
+     "143",
+     "74",
+     "40",
+     "32",
+     "31",
+     "65"
+    ]
+   },
+   {
+    "name": "Central",
+    "state_token": "",
+    "scores": [
+     "384",
+     "149",
+     "75",
+     "40",
+     "29",
+     "31",
+     "60"
+    ]
+   },
+   {
+    "name": "North East I",
+    "state_token": "",
+    "scores": [
+     "360",
+     "126",
+     "67",
+     "40",
+     "31",
+     "28",
+     "68"
+    ]
+   },
+   {
+    "name": "South Goa",
+    "state_token": "",
+    "scores": [
+     "351",
+     "157",
+     "68",
+     "38",
+     "18",
+     "27",
+     "43"
+    ]
+   },
+   {
+    "name": "Goa                                              Prachesta-1 North Goa",
+    "state_token": "",
+    "scores": [
+     "344",
+     "146",
+     "72",
+     "35",
+     "19",
+     "28",
+     "44"
+    ]
+   },
+   {
+    "name": "Mahisagar",
+    "state_token": "",
+    "scores": [
+     "340",
+     "121",
+     "71",
+     "35",
+     "22",
+     "29",
+     "62"
+    ]
+   },
+   {
+    "name": "Navsari",
+    "state_token": "",
+    "scores": [
+     "339",
+     "129",
+     "71",
+     "37",
+     "21",
+     "33",
+     "48"
+    ]
+   },
+   {
+    "name": "Gandhinagar",
+    "state_token": "",
+    "scores": [
+     "335",
+     "139",
+     "63",
+     "36",
+     "20",
+     "33",
+     "44"
+    ]
+   },
+   {
+    "name": "Mahesana",
+    "state_token": "",
+    "scores": [
+     "334",
+     "124",
+     "69",
+     "38",
+     "22",
+     "34",
+     "47"
+    ]
+   },
+   {
+    "name": "Junagadh",
+    "state_token": "",
+    "scores": [
+     "330",
+     "130",
+     "65",
+     "34",
+     "21",
+     "31",
+     "49"
+    ]
+   },
+   {
+    "name": "Anand",
+    "state_token": "Gujarat",
+    "scores": [
+     "329",
+     "121",
+     "69",
+     "38",
+     "22",
+     "33",
+     "46"
+    ]
+   },
+   {
+    "name": "Surat",
+    "state_token": "",
+    "scores": [
+     "329",
+     "133",
+     "62",
+     "33",
+     "21",
+     "33",
+     "47"
+    ]
+   },
+   {
+    "name": "Valsad",
+    "state_token": "",
+    "scores": [
+     "327",
+     "123",
+     "68",
+     "35",
+     "21",
+     "31",
+     "49"
+    ]
+   },
+   {
+    "name": "Vadodara",
+    "state_token": "",
+    "scores": [
+     "326",
+     "126",
+     "66",
+     "37",
+     "20",
+     "32",
+     "45"
+    ]
+   },
+   {
+    "name": "Surendranagar",
+    "state_token": "",
+    "scores": [
+     "325",
+     "117",
+     "70",
+     "35",
+     "23",
+     "35",
+     "45"
+    ]
+   },
+   {
+    "name": "Tapi",
+    "state_token": "",
+    "scores": [
+     "325",
+     "126",
+     "70",
+     "33",
+     "24",
+     "30",
+     "42"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Bhavnagar",
+    "state_token": "",
+    "scores": [
+     "324",
+     "125",
+     "67",
+     "32",
+     "22",
+     "35",
+     "43"
+    ]
+   },
+   {
+    "name": "Sabar Kantha",
+    "state_token": "",
+    "scores": [
+     "323",
+     "123",
+     "69",
+     "36",
+     "22",
+     "32",
+     "41"
+    ]
+   },
+   {
+    "name": "Panch Mahals",
+    "state_token": "",
+    "scores": [
+     "320",
+     "120",
+     "69",
+     "35",
+     "22",
+     "32",
+     "42"
+    ]
+   },
+   {
+    "name": "Devbhumi Dwarka",
+    "state_token": "",
+    "scores": [
+     "320",
+     "119",
+     "68",
+     "33",
+     "23",
+     "33",
+     "44"
+    ]
+   },
+   {
+    "name": "Botad",
+    "state_token": "",
+    "scores": [
+     "320",
+     "111",
+     "72",
+     "35",
+     "22",
+     "35",
+     "45"
+    ]
+   },
+   {
+    "name": "Rajkot",
+    "state_token": "",
+    "scores": [
+     "317",
+     "123",
+     "64",
+     "33",
+     "20",
+     "33",
+     "44"
+    ]
+   },
+   {
+    "name": "Narmada",
+    "state_token": "",
+    "scores": [
+     "317",
+     "114",
+     "72",
+     "35",
+     "24",
+     "30",
+     "42"
+    ]
+   },
+   {
+    "name": "Patan",
+    "state_token": "",
+    "scores": [
+     "317",
+     "113",
+     "70",
+     "37",
+     "23",
+     "33",
+     "41"
+    ]
+   },
+   {
+    "name": "Porbandar",
+    "state_token": "",
+    "scores": [
+     "316",
+     "112",
+     "69",
+     "34",
+     "21",
+     "33",
+     "47"
+    ]
+   },
+   {
+    "name": "Gir Somnath",
+    "state_token": "",
+    "scores": [
+     "316",
+     "110",
+     "69",
+     "34",
+     "23",
+     "33",
+     "47"
+    ]
+   },
+   {
+    "name": "Kheda",
+    "state_token": "",
+    "scores": [
+     "314",
+     "111",
+     "69",
+     "36",
+     "21",
+     "34",
+     "43"
+    ]
+   },
+   {
+    "name": "Arvalli",
+    "state_token": "",
+    "scores": [
+     "314",
+     "116",
+     "69",
+     "37",
+     "22",
+     "31",
+     "39"
+    ]
+   },
+   {
+    "name": "Morbi",
+    "state_token": "",
+    "scores": [
+     "312",
+     "112",
+     "69",
+     "35",
+     "19",
+     "33",
+     "44"
+    ]
+   },
+   {
+    "name": "Dangs",
+    "state_token": "",
+    "scores": [
+     "310",
+     "111",
+     "71",
+     "36",
+     "23",
+     "28",
+     "41"
+    ]
+   },
+   {
+    "name": "Bharuch",
+    "state_token": "",
+    "scores": [
+     "308",
+     "116",
+     "65",
+     "34",
+     "20",
+     "32",
+     "41"
+    ]
+   },
+   {
+    "name": "Banas Kantha",
+    "state_token": "",
+    "scores": [
+     "304",
+     "109",
+     "69",
+     "34",
+     "22",
+     "33",
+     "37"
+    ]
+   },
+   {
+    "name": "Ahmedabad",
+    "state_token": "",
+    "scores": [
+     "304",
+     "117",
+     "59",
+     "33",
+     "19",
+     "32",
+     "44"
+    ]
+   },
+   {
+    "name": "Amreli",
+    "state_token": "",
+    "scores": [
+     "304",
+     "110",
+     "69",
+     "34",
+     "22",
+     "34",
+     "35"
+    ]
+   },
+   {
+    "name": "Jamnagar",
+    "state_token": "",
+    "scores": [
+     "297",
+     "111",
+     "61",
+     "29",
+     "20",
+     "32",
+     "44"
+    ]
+   },
+   {
+    "name": "Kachchh",
+    "state_token": "",
+    "scores": [
+     "297",
+     "109",
+     "65",
+     "31",
+     "20",
+     "33",
+     "39"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Chhotaudepur",
+    "state_token": "",
+    "scores": [
+     "296",
+     "99",
+     "67",
+     "36",
+     "22",
+     "30",
+     "42"
+    ]
+   },
+   {
+    "name": "Dahod",
+    "state_token": "",
+    "scores": [
+     "294",
+     "107",
+     "64",
+     "30",
+     "22",
+     "30",
+     "41"
+    ]
+   },
+   {
+    "name": "Gurugram",
+    "state_token": "",
+    "scores": [
+     "383",
+     "175",
+     "69",
+     "34",
+     "20",
+     "31",
+     "54"
+    ]
+   },
+   {
+    "name": "Rewari",
+    "state_token": "",
+    "scores": [
+     "373",
+     "164",
+     "72",
+     "36",
+     "22",
+     "22",
+     "57"
+    ]
+   },
+   {
+    "name": "Panchkula",
+    "state_token": "",
+    "scores": [
+     "373",
+     "155",
+     "71",
+     "35",
+     "20",
+     "24",
+     "68"
+    ]
+   },
+   {
+    "name": "Karnal",
+    "state_token": "",
+    "scores": [
+     "370",
+     "153",
+     "72",
+     "36",
+     "21",
+     "23",
+     "65"
+    ]
+   },
+   {
+    "name": "Jind",
+    "state_token": "",
+    "scores": [
+     "369",
+     "150",
+     "75",
+     "36",
+     "21",
+     "22",
+     "65"
+    ]
+   },
+   {
+    "name": "Panipat",
+    "state_token": "",
+    "scores": [
+     "359",
+     "141",
+     "71",
+     "33",
+     "20",
+     "26",
+     "68"
+    ]
+   },
+   {
+    "name": "Kurukshetra",
+    "state_token": "",
+    "scores": [
+     "359",
+     "142",
+     "73",
+     "36",
+     "23",
+     "23",
+     "62"
+    ]
+   },
+   {
+    "name": "Faridabad",
+    "state_token": "",
+    "scores": [
+     "357",
+     "144",
+     "70",
+     "31",
+     "18",
+     "29",
+     "65"
+    ]
+   },
+   {
+    "name": "Jhajjar",
+    "state_token": "",
+    "scores": [
+     "356",
+     "154",
+     "68",
+     "34",
+     "18",
+     "26",
+     "56"
+    ]
+   },
+   {
+    "name": "Haryana Kaithal",
+    "state_token": "",
+    "scores": [
+     "356",
+     "131",
+     "72",
+     "36",
+     "22",
+     "25",
+     "70"
+    ]
+   },
+   {
+    "name": "Sonipat",
+    "state_token": "",
+    "scores": [
+     "353",
+     "149",
+     "69",
+     "33",
+     "21",
+     "24",
+     "57"
+    ]
+   },
+   {
+    "name": "Charkhi Dadri",
+    "state_token": "",
+    "scores": [
+     "352",
+     "141",
+     "72",
+     "34",
+     "22",
+     "22",
+     "61"
+    ]
+   },
+   {
+    "name": "Rohtak",
+    "state_token": "",
+    "scores": [
+     "347",
+     "138",
+     "69",
+     "35",
+     "20",
+     "26",
+     "59"
+    ]
+   },
+   {
+    "name": "Fatehabad",
+    "state_token": "",
+    "scores": [
+     "346",
+     "144",
+     "73",
+     "35",
+     "19",
+     "25",
+     "50"
+    ]
+   },
+   {
+    "name": "Sirsa",
+    "state_token": "",
+    "scores": [
+     "345",
+     "143",
+     "73",
+     "35",
+     "18",
+     "23",
+     "53"
+    ]
+   },
+   {
+    "name": "Ambala",
+    "state_token": "",
+    "scores": [
+     "343",
+     "141",
+     "71",
+     "34",
+     "17",
+     "22",
+     "58"
+    ]
+   },
+   {
+    "name": "Mahendragarh",
+    "state_token": "",
+    "scores": [
+     "342",
+     "153",
+     "67",
+     "33",
+     "17",
+     "20",
+     "52"
+    ]
+   },
+   {
+    "name": "Bhiwani",
+    "state_token": "",
+    "scores": [
+     "335",
+     "140",
+     "71",
+     "34",
+     "19",
+     "19",
+     "52"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Hisar",
+    "state_token": "",
+    "scores": [
+     "333",
+     "134",
+     "69",
+     "33",
+     "18",
+     "25",
+     "54"
+    ]
+   },
+   {
+    "name": "Yamunanagar",
+    "state_token": "",
+    "scores": [
+     "328",
+     "128",
+     "71",
+     "35",
+     "22",
+     "20",
+     "52"
+    ]
+   },
+   {
+    "name": "Palwal",
+    "state_token": "",
+    "scores": [
+     "323",
+     "139",
+     "67",
+     "32",
+     "19",
+     "20",
+     "46"
+    ]
+   },
+   {
+    "name": "Nuh",
+    "state_token": "",
+    "scores": [
+     "276",
+     "95",
+     "71",
+     "33",
+     "23",
+     "18",
+     "36"
+    ]
+   },
+   {
+    "name": "Hamirpur (H.P.)",
+    "state_token": "",
+    "scores": [
+     "422",
+     "191",
+     "71",
+     "38",
+     "24",
+     "27",
+     "71"
+    ]
+   },
+   {
+    "name": "Shimla",
+    "state_token": "",
+    "scores": [
+     "402",
+     "176",
+     "71",
+     "34",
+     "25",
+     "26",
+     "70"
+    ]
+   },
+   {
+    "name": "Kullu",
+    "state_token": "",
+    "scores": [
+     "393",
+     "169",
+     "71",
+     "38",
+     "23",
+     "24",
+     "68"
+    ]
+   },
+   {
+    "name": "Chamba",
+    "state_token": "",
+    "scores": [
+     "392",
+     "175",
+     "73",
+     "35",
+     "21",
+     "23",
+     "65"
+    ]
+   },
+   {
+    "name": "Una",
+    "state_token": "",
+    "scores": [
+     "391",
+     "174",
+     "73",
+     "33",
+     "23",
+     "25",
+     "63"
+    ]
+   },
+   {
+    "name": "Solan",
+    "state_token": "Himachal",
+    "scores": [
+     "390",
+     "174",
+     "69",
+     "36",
+     "21",
+     "26",
+     "64"
+    ]
+   },
+   {
+    "name": "Kangra",
+    "state_token": "Pradesh",
+    "scores": [
+     "389",
+     "175",
+     "67",
+     "39",
+     "18",
+     "23",
+     "67"
+    ]
+   },
+   {
+    "name": "Bilaspur (H.P.)",
+    "state_token": "",
+    "scores": [
+     "381",
+     "164",
+     "70",
+     "37",
+     "20",
+     "20",
+     "70"
+    ]
+   },
+   {
+    "name": "Sirmaur",
+    "state_token": "",
+    "scores": [
+     "378",
+     "180",
+     "67",
+     "35",
+     "18",
+     "18",
+     "60"
+    ]
+   },
+   {
+    "name": "Lahul & Spiti",
+    "state_token": "",
+    "scores": [
+     "376",
+     "188",
+     "69",
+     "19",
+     "20",
+     "19",
+     "61"
+    ]
+   },
+   {
+    "name": "Mandi",
+    "state_token": "",
+    "scores": [
+     "373",
+     "170",
+     "67",
+     "34",
+     "19",
+     "19",
+     "64"
+    ]
+   },
+   {
+    "name": "Kinnaur",
+    "state_token": "",
+    "scores": [
+     "360",
+     "152",
+     "71",
+     "26",
+     "19",
+     "32",
+     "60"
+    ]
+   },
+   {
+    "name": "Pulwama",
+    "state_token": "",
+    "scores": [
+     "339",
+     "154",
+     "71",
+     "19",
+     "18",
+     "14",
+     "63"
+    ]
+   },
+   {
+    "name": "Srinagar",
+    "state_token": "",
+    "scores": [
+     "338",
+     "155",
+     "66",
+     "17",
+     "15",
+     "22",
+     "63"
+    ]
+   },
+   {
+    "name": "Shopian",
+    "state_token": "",
+    "scores": [
+     "323",
+     "139",
+     "69",
+     "19",
+     "15",
+     "18",
+     "63"
+    ]
+   },
+   {
+    "name": "Ganderbal",
+    "state_token": "",
+    "scores": [
+     "320",
+     "145",
+     "68",
+     "19",
+     "13",
+     "14",
+     "61"
+    ]
+   },
+   {
+    "name": "Anantnag",
+    "state_token": "",
+    "scores": [
+     "320",
+     "145",
+     "70",
+     "19",
+     "13",
+     "14",
+     "59"
+    ]
+   },
+   {
+    "name": "Jammu",
+    "state_token": "",
+    "scores": [
+     "320",
+     "130",
+     "64",
+     "28",
+     "16",
+     "19",
+     "63"
+    ]
+   },
+   {
+    "name": "Budgam",
+    "state_token": "",
+    "scores": [
+     "315",
+     "143",
+     "68",
+     "18",
+     "13",
+     "14",
+     "59"
+    ]
+   },
+   {
+    "name": "Kulgam",
+    "state_token": "",
+    "scores": [
+     "303",
+     "132",
+     "66",
+     "19",
+     "11",
+     "14",
+     "61"
+    ]
+   },
+   {
+    "name": "Samba",
+    "state_token": "",
+    "scores": [
+     "303",
+     "114",
+     "64",
+     "32",
+     "14",
+     "18",
+     "61"
+    ]
+   },
+   {
+    "name": "Kishtwar",
+    "state_token": "Jammu &",
+    "scores": [
+     "297",
+     "130",
+     "65",
+     "13",
+     "14",
+     "10",
+     "65"
+    ]
+   },
+   {
+    "name": "Baramulla",
+    "state_token": "Kashmir",
+    "scores": [
+     "296",
+     "130",
+     "67",
+     "18",
+     "14",
+     "13",
+     "54"
+    ]
+   },
+   {
+    "name": "Kathua",
+    "state_token": "",
+    "scores": [
+     "290",
+     "120",
+     "61",
+     "28",
+     "10",
+     "12",
+     "59"
+    ]
+   },
+   {
+    "name": "Kupwara",
+    "state_token": "",
+    "scores": [
+     "286",
+     "123",
+     "66",
+     "18",
+     "12",
+     "12",
+     "55"
+    ]
+   },
+   {
+    "name": "Poonch",
+    "state_token": "",
+    "scores": [
+     "281",
+     "123",
+     "59",
+     "22",
+     "11",
+     "9",
+     "57"
+    ]
+   },
+   {
+    "name": "Doda",
+    "state_token": "",
+    "scores": [
+     "279",
+     "127",
+     "59",
+     "16",
+     "10",
+     "9",
+     "58"
+    ]
+   },
+   {
+    "name": "Bandipora",
+    "state_token": "",
+    "scores": [
+     "277",
+     "112",
+     "68",
+     "17",
+     "13",
+     "15",
+     "52"
+    ]
+   },
+   {
+    "name": "Udhampur",
+    "state_token": "",
+    "scores": [
+     "273",
+     "119",
+     "55",
+     "24",
+     "7",
+     "11",
+     "57"
+    ]
+   },
+   {
+    "name": "Rajouri",
+    "state_token": "",
+    "scores": [
+     "269",
+     "109",
+     "57",
+     "25",
+     "9",
+     "10",
+     "59"
+    ]
+   },
+   {
+    "name": "Ramban",
+    "state_token": "",
+    "scores": [
+     "261",
+     "116",
+     "62",
+     "13",
+     "15",
+     "9",
+     "46"
+    ]
+   },
+   {
+    "name": "Reasi",
+    "state_token": "",
+    "scores": [
+     "254",
+     "99",
+     "59",
+     "20",
+     "7",
+     "9",
+     "60"
+    ]
+   },
+   {
+    "name": "East Singhbhum",
+    "state_token": "",
+    "scores": [
+     "317",
+     "144",
+     "63",
+     "26",
+     "11",
+     "16",
+     "57"
+    ]
+   },
+   {
+    "name": "Bokaro",
+    "state_token": "",
+    "scores": [
+     "316",
+     "150",
+     "61",
+     "25",
+     "12",
+     "15",
+     "53"
+    ]
+   },
+   {
+    "name": "Jharkhand                                            Prachesta-1 Deoghar",
+    "state_token": "",
+    "scores": [
+     "302",
+     "142",
+     "64",
+     "26",
+     "14",
+     "12",
+     "44"
+    ]
+   },
+   {
+    "name": "Saraikela Kharsawan",
+    "state_token": "",
+    "scores": [
+     "301",
+     "138",
+     "60",
+     "25",
+     "14",
+     "12",
+     "52"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Ramgarh",
+    "state_token": "",
+    "scores": [
+     "300",
+     "134",
+     "60",
+     "26",
+     "14",
+     "17",
+     "49"
+    ]
+   },
+   {
+    "name": "Ranchi",
+    "state_token": "",
+    "scores": [
+     "300",
+     "143",
+     "55",
+     "23",
+     "11",
+     "14",
+     "54"
+    ]
+   },
+   {
+    "name": "Dhanbad",
+    "state_token": "",
+    "scores": [
+     "292",
+     "141",
+     "54",
+     "24",
+     "9",
+     "13",
+     "51"
+    ]
+   },
+   {
+    "name": "Koderma",
+    "state_token": "",
+    "scores": [
+     "292",
+     "132",
+     "57",
+     "23",
+     "16",
+     "14",
+     "50"
+    ]
+   },
+   {
+    "name": "Lohardaga",
+    "state_token": "",
+    "scores": [
+     "287",
+     "124",
+     "64",
+     "24",
+     "12",
+     "13",
+     "50"
+    ]
+   },
+   {
+    "name": "Hazaribagh",
+    "state_token": "",
+    "scores": [
+     "280",
+     "130",
+     "54",
+     "23",
+     "11",
+     "13",
+     "49"
+    ]
+   },
+   {
+    "name": "West Singhbhum",
+    "state_token": "",
+    "scores": [
+     "273",
+     "112",
+     "64",
+     "27",
+     "11",
+     "10",
+     "49"
+    ]
+   },
+   {
+    "name": "Jamtara",
+    "state_token": "",
+    "scores": [
+     "271",
+     "126",
+     "57",
+     "25",
+     "12",
+     "10",
+     "41"
+    ]
+   },
+   {
+    "name": "Simdega",
+    "state_token": "",
+    "scores": [
+     "267",
+     "111",
+     "63",
+     "21",
+     "12",
+     "10",
+     "50"
+    ]
+   },
+   {
+    "name": "Giridih",
+    "state_token": "",
+    "scores": [
+     "264",
+     "120",
+     "57",
+     "23",
+     "15",
+     "9",
+     "40"
+    ]
+   },
+   {
+    "name": "Dumka",
+    "state_token": "",
+    "scores": [
+     "263",
+     "128",
+     "52",
+     "21",
+     "9",
+     "8",
+     "45"
+    ]
+   },
+   {
+    "name": "Khunti",
+    "state_token": "",
+    "scores": [
+     "263",
+     "118",
+     "58",
+     "22",
+     "13",
+     "9",
+     "43"
+    ]
+   },
+   {
+    "name": "Pakur",
+    "state_token": "",
+    "scores": [
+     "259",
+     "108",
+     "58",
+     "26",
+     "14",
+     "10",
+     "43"
+    ]
+   },
+   {
+    "name": "Chatra",
+    "state_token": "",
+    "scores": [
+     "256",
+     "112",
+     "55",
+     "24",
+     "12",
+     "9",
+     "44"
+    ]
+   },
+   {
+    "name": "Godda",
+    "state_token": "",
+    "scores": [
+     "252",
+     "116",
+     "52",
+     "22",
+     "10",
+     "10",
+     "42"
+    ]
+   },
+   {
+    "name": "Latehar",
+    "state_token": "",
+    "scores": [
+     "251",
+     "109",
+     "57",
+     "24",
+     "12",
+     "9",
+     "40"
+    ]
+   },
+   {
+    "name": "Palamu",
+    "state_token": "",
+    "scores": [
+     "249",
+     "119",
+     "51",
+     "21",
+     "11",
+     "9",
+     "38"
+    ]
+   },
+   {
+    "name": "Gumla",
+    "state_token": "",
+    "scores": [
+     "243",
+     "113",
+     "52",
+     "23",
+     "10",
+     "9",
+     "36"
+    ]
+   },
+   {
+    "name": "Garhwa",
+    "state_token": "",
+    "scores": [
+     "243",
+     "116",
+     "44",
+     "24",
+     "8",
+     "10",
+     "41"
+    ]
+   },
+   {
+    "name": "Sahebganj",
+    "state_token": "",
+    "scores": [
+     "241",
+     "98",
+     "54",
+     "24",
+     "10",
+     "10",
+     "45"
+    ]
+   },
+   {
+    "name": "Dakshina Kannada",
+    "state_token": "",
+    "scores": [
+     "347",
+     "148",
+     "64",
+     "33",
+     "21",
+     "27",
+     "54"
+    ]
+   },
+   {
+    "name": "Mysuru",
+    "state_token": "",
+    "scores": [
+     "336",
+     "146",
+     "63",
+     "30",
+     "24",
+     "24",
+     "49"
+    ]
+   },
+   {
+    "name": "Udupi",
+    "state_token": "",
+    "scores": [
+     "333",
+     "151",
+     "63",
+     "30",
+     "21",
+     "24",
+     "44"
+    ]
+   },
+   {
+    "name": "Hassan",
+    "state_token": "",
+    "scores": [
+     "331",
+     "162",
+     "58",
+     "28",
+     "20",
+     "13",
+     "50"
+    ]
+   },
+   {
+    "name": "Uttara Kannada",
+    "state_token": "",
+    "scores": [
+     "330",
+     "168",
+     "54",
+     "30",
+     "16",
+     "14",
+     "48"
+    ]
+   },
+   {
+    "name": "Bengaluru U South",
+    "state_token": "",
+    "scores": [
+     "327",
+     "148",
+     "54",
+     "28",
+     "18",
+     "29",
+     "50"
+    ]
+   },
+   {
+    "name": "Bengaluru U North",
+    "state_token": "",
+    "scores": [
+     "326",
+     "145",
+     "58",
+     "28",
+     "20",
+     "29",
+     "46"
+    ]
+   },
+   {
+    "name": "Kodagu",
+    "state_token": "",
+    "scores": [
+     "323",
+     "144",
+     "60",
+     "30",
+     "20",
+     "20",
+     "49"
+    ]
+   },
+   {
+    "name": "Tumakuru Madhugiri",
+    "state_token": "",
+    "scores": [
+     "322",
+     "144",
+     "57",
+     "31",
+     "19",
+     "15",
+     "56"
+    ]
+   },
+   {
+    "name": "Uttara Kannada Sirsi",
+    "state_token": "",
+    "scores": [
+     "322",
+     "167",
+     "54",
+     "29",
+     "16",
+     "12",
+     "44"
+    ]
+   },
+   {
+    "name": "Karnataka                                            Prachesta-1 Belagavi Chikkodi",
+    "state_token": "",
+    "scores": [
+     "321",
+     "149",
+     "59",
+     "28",
+     "19",
+     "21",
+     "45"
+    ]
+   },
+   {
+    "name": "Bengaluru Rural",
+    "state_token": "",
+    "scores": [
+     "313",
+     "139",
+     "56",
+     "33",
+     "18",
+     "19",
+     "48"
+    ]
+   },
+   {
+    "name": "Chikkamangaluru",
+    "state_token": "",
+    "scores": [
+     "308",
+     "147",
+     "57",
+     "25",
+     "18",
+     "17",
+     "44"
+    ]
+   },
+   {
+    "name": "Mandya",
+    "state_token": "",
+    "scores": [
+     "307",
+     "129",
+     "61",
+     "31",
+     "22",
+     "17",
+     "47"
+    ]
+   },
+   {
+    "name": "Bagalkot",
+    "state_token": "",
+    "scores": [
+     "306",
+     "150",
+     "54",
+     "25",
+     "15",
+     "18",
+     "44"
+    ]
+   },
+   {
+    "name": "Belagavi",
+    "state_token": "",
+    "scores": [
+     "305",
+     "150",
+     "53",
+     "27",
+     "16",
+     "15",
+     "44"
+    ]
+   },
+   {
+    "name": "Chikkaballapura",
+    "state_token": "",
+    "scores": [
+     "304",
+     "137",
+     "54",
+     "30",
+     "21",
+     "14",
+     "48"
+    ]
+   },
+   {
+    "name": "Tumakuru",
+    "state_token": "",
+    "scores": [
+     "304",
+     "144",
+     "52",
+     "29",
+     "18",
+     "14",
+     "47"
+    ]
+   },
+   {
+    "name": "Shivamogga",
+    "state_token": "",
+    "scores": [
+     "302",
+     "134",
+     "56",
+     "29",
+     "19",
+     "17",
+     "47"
+    ]
+   },
+   {
+    "name": "Gadag",
+    "state_token": "",
+    "scores": [
+     "301",
+     "137",
+     "57",
+     "26",
+     "17",
+     "21",
+     "43"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Davanagere",
+    "state_token": "",
+    "scores": [
+     "301",
+     "139",
+     "57",
+     "26",
+     "17",
+     "16",
+     "46"
+    ]
+   },
+   {
+    "name": "Chitradurga",
+    "state_token": "",
+    "scores": [
+     "300",
+     "140",
+     "54",
+     "30",
+     "15",
+     "16",
+     "45"
+    ]
+   },
+   {
+    "name": "Ramanagara",
+    "state_token": "",
+    "scores": [
+     "293",
+     "122",
+     "55",
+     "31",
+     "20",
+     "17",
+     "48"
+    ]
+   },
+   {
+    "name": "Dharwad",
+    "state_token": "",
+    "scores": [
+     "292",
+     "134",
+     "54",
+     "26",
+     "16",
+     "18",
+     "44"
+    ]
+   },
+   {
+    "name": "Haveri",
+    "state_token": "",
+    "scores": [
+     "291",
+     "132",
+     "55",
+     "26",
+     "18",
+     "16",
+     "44"
+    ]
+   },
+   {
+    "name": "Chamarajanagara",
+    "state_token": "",
+    "scores": [
+     "290",
+     "127",
+     "54",
+     "30",
+     "17",
+     "16",
+     "46"
+    ]
+   },
+   {
+    "name": "Kolar",
+    "state_token": "",
+    "scores": [
+     "288",
+     "132",
+     "52",
+     "26",
+     "16",
+     "14",
+     "48"
+    ]
+   },
+   {
+    "name": "Vijayanagara",
+    "state_token": "",
+    "scores": [
+     "287",
+     "146",
+     "49",
+     "21",
+     "13",
+     "15",
+     "43"
+    ]
+   },
+   {
+    "name": "Ballari",
+    "state_token": "",
+    "scores": [
+     "279",
+     "124",
+     "52",
+     "24",
+     "17",
+     "19",
+     "43"
+    ]
+   },
+   {
+    "name": "Vijayapura",
+    "state_token": "",
+    "scores": [
+     "274",
+     "127",
+     "50",
+     "22",
+     "16",
+     "15",
+     "44"
+    ]
+   },
+   {
+    "name": "Koppal",
+    "state_token": "",
+    "scores": [
+     "273",
+     "129",
+     "52",
+     "21",
+     "14",
+     "16",
+     "41"
+    ]
+   },
+   {
+    "name": "Kalburgi",
+    "state_token": "",
+    "scores": [
+     "261",
+     "128",
+     "45",
+     "19",
+     "12",
+     "13",
+     "44"
+    ]
+   },
+   {
+    "name": "Yadagiri",
+    "state_token": "",
+    "scores": [
+     "258",
+     "124",
+     "47",
+     "19",
+     "12",
+     "13",
+     "43"
+    ]
+   },
+   {
+    "name": "Raichur",
+    "state_token": "",
+    "scores": [
+     "257",
+     "126",
+     "51",
+     "16",
+     "13",
+     "14",
+     "37"
+    ]
+   },
+   {
+    "name": "Bidar",
+    "state_token": "",
+    "scores": [
+     "250",
+     "115",
+     "44",
+     "19",
+     "11",
+     "11",
+     "50"
+    ]
+   },
+   {
+    "name": "Ernakulam",
+    "state_token": "",
+    "scores": [
+     "433",
+     "223",
+     "67",
+     "40",
+     "22",
+     "36",
+     "45"
+    ]
+   },
+   {
+    "name": "Kollam",
+    "state_token": "",
+    "scores": [
+     "429",
+     "208",
+     "72",
+     "42",
+     "28",
+     "35",
+     "44"
+    ]
+   },
+   {
+    "name": "Thiruvananthapuram",
+    "state_token": "",
+    "scores": [
+     "421",
+     "207",
+     "69",
+     "40",
+     "25",
+     "36",
+     "44"
+    ]
+   },
+   {
+    "name": "Thrissur",
+    "state_token": "",
+    "scores": [
+     "416",
+     "202",
+     "69",
+     "41",
+     "22",
+     "37",
+     "45"
+    ]
+   },
+   {
+    "name": "Kannur",
+    "state_token": "",
+    "scores": [
+     "408",
+     "191",
+     "68",
+     "34",
+     "25",
+     "34",
+     "56"
+    ]
+   },
+   {
+    "name": "Kozhikode",
+    "state_token": "",
+    "scores": [
+     "405",
+     "199",
+     "65",
+     "39",
+     "24",
+     "33",
+     "45"
+    ]
+   },
+   {
+    "name": "Alappuzha",
+    "state_token": "",
+    "scores": [
+     "402",
+     "194",
+     "69",
+     "38",
+     "24",
+     "34",
+     "43"
+    ]
+   },
+   {
+    "name": "Kerala Kottayam",
+    "state_token": "",
+    "scores": [
+     "397",
+     "185",
+     "68",
+     "40",
+     "23",
+     "34",
+     "47"
+    ]
+   },
+   {
+    "name": "Malappuram",
+    "state_token": "",
+    "scores": [
+     "390",
+     "179",
+     "70",
+     "39",
+     "24",
+     "35",
+     "43"
+    ]
+   },
+   {
+    "name": "Palakkad",
+    "state_token": "",
+    "scores": [
+     "385",
+     "183",
+     "66",
+     "40",
+     "22",
+     "34",
+     "40"
+    ]
+   },
+   {
+    "name": "Idukki",
+    "state_token": "",
+    "scores": [
+     "378",
+     "172",
+     "69",
+     "35",
+     "25",
+     "34",
+     "43"
+    ]
+   },
+   {
+    "name": "Wayanad",
+    "state_token": "",
+    "scores": [
+     "377",
+     "161",
+     "70",
+     "39",
+     "24",
+     "37",
+     "46"
+    ]
+   },
+   {
+    "name": "Kasaragod",
+    "state_token": "",
+    "scores": [
+     "376",
+     "173",
+     "68",
+     "40",
+     "22",
+     "33",
+     "40"
+    ]
+   },
+   {
+    "name": "Pathanamthitta",
+    "state_token": "",
+    "scores": [
+     "372",
+     "171",
+     "68",
+     "37",
+     "23",
+     "31",
+     "42"
+    ]
+   },
+   {
+    "name": "Leh Ladakh",
+    "state_token": "",
+    "scores": [
+     "337",
+     "153",
+     "66",
+     "26",
+     "13",
+     "25",
+     "54"
+    ]
+   },
+   {
+    "name": "Ladakh Kargil",
+    "state_token": "",
+    "scores": [
+     "275",
+     "126",
+     "57",
+     "22",
+     "9",
+     "16",
+     "45"
+    ]
+   },
+   {
+    "name": "Lakshadweep District",
+    "state_token": "Lakshadweep",
+    "scores": [
+     "396",
+     "126",
+     "83",
+     "41",
+     "35",
+     "41",
+     "70"
+    ]
+   },
+   {
+    "name": "Sidhi",
+    "state_token": "",
+    "scores": [
+     "333",
+     "194",
+     "48",
+     "23",
+     "12",
+     "10",
+     "46"
+    ]
+   },
+   {
+    "name": "Ujjain",
+    "state_token": "",
+    "scores": [
+     "323",
+     "174",
+     "50",
+     "23",
+     "12",
+     "14",
+     "50"
+    ]
+   },
+   {
+    "name": "Shajapur",
+    "state_token": "",
+    "scores": [
+     "318",
+     "171",
+     "50",
+     "24",
+     "13",
+     "14",
+     "46"
+    ]
+   },
+   {
+    "name": "Prachesta-1 Damoh",
+    "state_token": "Madhya",
+    "scores": [
+     "312",
+     "177",
+     "50",
+     "21",
+     "15",
+     "10",
+     "39"
+    ]
+   },
+   {
+    "name": "Narsimhapur",
+    "state_token": "Pradesh",
+    "scores": [
+     "307",
+     "159",
+     "51",
+     "24",
+     "13",
+     "14",
+     "46"
+    ]
+   },
+   {
+    "name": "Sagar",
+    "state_token": "",
+    "scores": [
+     "301",
+     "157",
+     "53",
+     "24",
+     "14",
+     "12",
+     "41"
+    ]
+   },
+   {
+    "name": "Neemuch",
+    "state_token": "",
+    "scores": [
+     "299",
+     "133",
+     "57",
+     "25",
+     "18",
+     "19",
+     "47"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Hoshangabad",
+    "state_token": "",
+    "scores": [
+     "296",
+     "150",
+     "50",
+     "25",
+     "12",
+     "14",
+     "45"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade   Overall 1.Outcome   2. ECT                      5. DL     6. GP Sehore",
+    "state_token": "",
+    "scores": [
+     "295",
+     "138",
+     "52",
+     "24",
+     "14",
+     "18",
+     "49"
+    ]
+   },
+   {
+    "name": "Pandhurna",
+    "state_token": "",
+    "scores": [
+     "294",
+     "142",
+     "53",
+     "24",
+     "13",
+     "13",
+     "49"
+    ]
+   },
+   {
+    "name": "Panna",
+    "state_token": "",
+    "scores": [
+     "291",
+     "158",
+     "47",
+     "23",
+     "12",
+     "8",
+     "43"
+    ]
+   },
+   {
+    "name": "Chhatarpur",
+    "state_token": "",
+    "scores": [
+     "288",
+     "158",
+     "50",
+     "21",
+     "12",
+     "11",
+     "36"
+    ]
+   },
+   {
+    "name": "Betul",
+    "state_token": "",
+    "scores": [
+     "286",
+     "132",
+     "56",
+     "24",
+     "17",
+     "13",
+     "44"
+    ]
+   },
+   {
+    "name": "Bhopal",
+    "state_token": "",
+    "scores": [
+     "285",
+     "135",
+     "47",
+     "21",
+     "13",
+     "20",
+     "49"
+    ]
+   },
+   {
+    "name": "Chhindwara",
+    "state_token": "",
+    "scores": [
+     "284",
+     "142",
+     "54",
+     "23",
+     "13",
+     "12",
+     "40"
+    ]
+   },
+   {
+    "name": "Indore",
+    "state_token": "",
+    "scores": [
+     "284",
+     "136",
+     "46",
+     "21",
+     "12",
+     "21",
+     "48"
+    ]
+   },
+   {
+    "name": "Ashoknagar",
+    "state_token": "",
+    "scores": [
+     "280",
+     "142",
+     "51",
+     "22",
+     "15",
+     "12",
+     "38"
+    ]
+   },
+   {
+    "name": "Dewas",
+    "state_token": "",
+    "scores": [
+     "280",
+     "135",
+     "48",
+     "23",
+     "11",
+     "18",
+     "45"
+    ]
+   },
+   {
+    "name": "Raisen",
+    "state_token": "",
+    "scores": [
+     "280",
+     "137",
+     "51",
+     "24",
+     "12",
+     "11",
+     "45"
+    ]
+   },
+   {
+    "name": "Khandwa",
+    "state_token": "",
+    "scores": [
+     "279",
+     "136",
+     "54",
+     "25",
+     "12",
+     "11",
+     "41"
+    ]
+   },
+   {
+    "name": "Balaghat",
+    "state_token": "",
+    "scores": [
+     "277",
+     "139",
+     "50",
+     "23",
+     "12",
+     "10",
+     "43"
+    ]
+   },
+   {
+    "name": "Gwalior",
+    "state_token": "",
+    "scores": [
+     "277",
+     "131",
+     "49",
+     "22",
+     "13",
+     "17",
+     "45"
+    ]
+   },
+   {
+    "name": "Seoni",
+    "state_token": "",
+    "scores": [
+     "277",
+     "130",
+     "52",
+     "23",
+     "13",
+     "15",
+     "44"
+    ]
+   },
+   {
+    "name": "Tikamgarh",
+    "state_token": "",
+    "scores": [
+     "276",
+     "156",
+     "45",
+     "18",
+     "10",
+     "8",
+     "39"
+    ]
+   },
+   {
+    "name": "Rajgarh",
+    "state_token": "",
+    "scores": [
+     "274",
+     "126",
+     "51",
+     "23",
+     "15",
+     "14",
+     "45"
+    ]
+   },
+   {
+    "name": "Bhind",
+    "state_token": "",
+    "scores": [
+     "274",
+     "143",
+     "48",
+     "19",
+     "12",
+     "10",
+     "42"
+    ]
+   },
+   {
+    "name": "Jabalpur",
+    "state_token": "",
+    "scores": [
+     "267",
+     "122",
+     "50",
+     "24",
+     "12",
+     "14",
+     "45"
+    ]
+   },
+   {
+    "name": "Harda",
+    "state_token": "",
+    "scores": [
+     "265",
+     "124",
+     "50",
+     "23",
+     "13",
+     "14",
+     "41"
+    ]
+   },
+   {
+    "name": "Shahdol",
+    "state_token": "",
+    "scores": [
+     "265",
+     "121",
+     "52",
+     "24",
+     "13",
+     "9",
+     "46"
+    ]
+   },
+   {
+    "name": "Vidisha",
+    "state_token": "",
+    "scores": [
+     "265",
+     "119",
+     "53",
+     "24",
+     "15",
+     "13",
+     "41"
+    ]
+   },
+   {
+    "name": "Singrauli",
+    "state_token": "",
+    "scores": [
+     "264",
+     "130",
+     "46",
+     "22",
+     "10",
+     "11",
+     "45"
+    ]
+   },
+   {
+    "name": "Mauganj",
+    "state_token": "",
+    "scores": [
+     "263",
+     "128",
+     "46",
+     "25",
+     "10",
+     "8",
+     "46"
+    ]
+   },
+   {
+    "name": "Dhar",
+    "state_token": "",
+    "scores": [
+     "262",
+     "122",
+     "50",
+     "24",
+     "14",
+     "10",
+     "42"
+    ]
+   },
+   {
+    "name": "Datia",
+    "state_token": "",
+    "scores": [
+     "262",
+     "129",
+     "49",
+     "20",
+     "13",
+     "9",
+     "42"
+    ]
+   },
+   {
+    "name": "Rewa",
+    "state_token": "",
+    "scores": [
+     "261",
+     "131",
+     "42",
+     "20",
+     "11",
+     "10",
+     "47"
+    ]
+   },
+   {
+    "name": "Umaria",
+    "state_token": "",
+    "scores": [
+     "261",
+     "124",
+     "50",
+     "22",
+     "11",
+     "11",
+     "43"
+    ]
+   },
+   {
+    "name": "Agar Malwa",
+    "state_token": "",
+    "scores": [
+     "259",
+     "120",
+     "48",
+     "22",
+     "12",
+     "10",
+     "47"
+    ]
+   },
+   {
+    "name": "Morena",
+    "state_token": "",
+    "scores": [
+     "259",
+     "131",
+     "46",
+     "21",
+     "11",
+     "8",
+     "42"
+    ]
+   },
+   {
+    "name": "Shivpuri",
+    "state_token": "",
+    "scores": [
+     "258",
+     "132",
+     "47",
+     "22",
+     "10",
+     "8",
+     "39"
+    ]
+   },
+   {
+    "name": "Guna",
+    "state_token": "",
+    "scores": [
+     "257",
+     "130",
+     "43",
+     "20",
+     "10",
+     "9",
+     "45"
+    ]
+   },
+   {
+    "name": "Dindori",
+    "state_token": "",
+    "scores": [
+     "257",
+     "119",
+     "47",
+     "26",
+     "10",
+     "10",
+     "45"
+    ]
+   },
+   {
+    "name": "Anuppur",
+    "state_token": "",
+    "scores": [
+     "257",
+     "121",
+     "49",
+     "23",
+     "10",
+     "9",
+     "45"
+    ]
+   },
+   {
+    "name": "Maihar",
+    "state_token": "",
+    "scores": [
+     "255",
+     "113",
+     "49",
+     "25",
+     "12",
+     "10",
+     "46"
+    ]
+   },
+   {
+    "name": "Satna",
+    "state_token": "",
+    "scores": [
+     "255",
+     "114",
+     "50",
+     "21",
+     "13",
+     "10",
+     "47"
+    ]
+   },
+   {
+    "name": "Katni",
+    "state_token": "",
+    "scores": [
+     "255",
+     "118",
+     "49",
+     "23",
+     "12",
+     "10",
+     "43"
+    ]
+   },
+   {
+    "name": "Mandsaur",
+    "state_token": "",
+    "scores": [
+     "252",
+     "118",
+     "52",
+     "21",
+     "12",
+     "13",
+     "36"
+    ]
+   },
+   {
+    "name": "Mandla",
+    "state_token": "",
+    "scores": [
+     "252",
+     "117",
+     "50",
+     "22",
+     "11",
+     "9",
+     "43"
+    ]
+   },
+   {
+    "name": "Sheopur",
+    "state_token": "",
+    "scores": [
+     "250",
+     "129",
+     "46",
+     "21",
+     "11",
+     "8",
+     "35"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Burhanpur",
+    "state_token": "",
+    "scores": [
+     "250",
+     "114",
+     "51",
+     "21",
+     "12",
+     "13",
+     "39"
+    ]
+   },
+   {
+    "name": "Ratlam",
+    "state_token": "",
+    "scores": [
+     "246",
+     "107",
+     "50",
+     "22",
+     "13",
+     "12",
+     "42"
+    ]
+   },
+   {
+    "name": "Niwari",
+    "state_token": "",
+    "scores": [
+     "245",
+     "129",
+     "43",
+     "19",
+     "9",
+     "6",
+     "39"
+    ]
+   },
+   {
+    "name": "Barwani",
+    "state_token": "",
+    "scores": [
+     "231",
+     "105",
+     "45",
+     "23",
+     "9",
+     "8",
+     "41"
+    ]
+   },
+   {
+    "name": "Khargone",
+    "state_token": "",
+    "scores": [
+     "229",
+     "91",
+     "49",
+     "22",
+     "11",
+     "10",
+     "46"
+    ]
+   },
+   {
+    "name": "Prachesta-3 Alirajpur",
+    "state_token": "",
+    "scores": [
+     "228",
+     "100",
+     "50",
+     "24",
+     "9",
+     "8",
+     "37"
+    ]
+   },
+   {
+    "name": "Jhabua",
+    "state_token": "",
+    "scores": [
+     "226",
+     "105",
+     "43",
+     "22",
+     "9",
+     "8",
+     "39"
+    ]
+   },
+   {
+    "name": "Kolhapur",
+    "state_token": "",
+    "scores": [
+     "461",
+     "222",
+     "68",
+     "45",
+     "26",
+     "35",
+     "65"
+    ]
+   },
+   {
+    "name": "Uttam-2 Satara",
+    "state_token": "",
+    "scores": [
+     "432",
+     "200",
+     "67",
+     "44",
+     "26",
+     "37",
+     "58"
+    ]
+   },
+   {
+    "name": "Sangli",
+    "state_token": "",
+    "scores": [
+     "388",
+     "177",
+     "65",
+     "42",
+     "27",
+     "35",
+     "42"
+    ]
+   },
+   {
+    "name": "Ratnagiri",
+    "state_token": "",
+    "scores": [
+     "386",
+     "187",
+     "58",
+     "43",
+     "21",
+     "29",
+     "48"
+    ]
+   },
+   {
+    "name": "Sindhudurg",
+    "state_token": "",
+    "scores": [
+     "383",
+     "194",
+     "63",
+     "42",
+     "17",
+     "27",
+     "40"
+    ]
+   },
+   {
+    "name": "Solapur",
+    "state_token": "",
+    "scores": [
+     "381",
+     "183",
+     "58",
+     "43",
+     "18",
+     "30",
+     "49"
+    ]
+   },
+   {
+    "name": "Pune",
+    "state_token": "",
+    "scores": [
+     "374",
+     "167",
+     "60",
+     "41",
+     "21",
+     "35",
+     "50"
+    ]
+   },
+   {
+    "name": "Jalgaon",
+    "state_token": "",
+    "scores": [
+     "373",
+     "160",
+     "62",
+     "43",
+     "20",
+     "32",
+     "56"
+    ]
+   },
+   {
+    "name": "Gadchiroli",
+    "state_token": "",
+    "scores": [
+     "372",
+     "145",
+     "68",
+     "45",
+     "30",
+     "25",
+     "59"
+    ]
+   },
+   {
+    "name": "Uttam-3 Yavatmal",
+    "state_token": "",
+    "scores": [
+     "369",
+     "159",
+     "64",
+     "41",
+     "22",
+     "28",
+     "55"
+    ]
+   },
+   {
+    "name": "Wardha",
+    "state_token": "",
+    "scores": [
+     "366",
+     "153",
+     "63",
+     "44",
+     "22",
+     "31",
+     "53"
+    ]
+   },
+   {
+    "name": "Dharashiv",
+    "state_token": "",
+    "scores": [
+     "365",
+     "171",
+     "61",
+     "40",
+     "18",
+     "30",
+     "45"
+    ]
+   },
+   {
+    "name": "Nashik",
+    "state_token": "",
+    "scores": [
+     "365",
+     "162",
+     "61",
+     "43",
+     "21",
+     "31",
+     "47"
+    ]
+   },
+   {
+    "name": "Ahilyanagar",
+    "state_token": "",
+    "scores": [
+     "364",
+     "167",
+     "58",
+     "42",
+     "18",
+     "33",
+     "46"
+    ]
+   },
+   {
+    "name": "Washim",
+    "state_token": "",
+    "scores": [
+     "361",
+     "156",
+     "61",
+     "42",
+     "23",
+     "30",
+     "49"
+    ]
+   },
+   {
+    "name": "Buldana",
+    "state_token": "",
+    "scores": [
+     "361",
+     "165",
+     "60",
+     "41",
+     "18",
+     "27",
+     "50"
+    ]
+   },
+   {
+    "name": "Chandrapur",
+    "state_token": "Maharashtra",
+    "scores": [
+     "357",
+     "163",
+     "57",
+     "37",
+     "22",
+     "29",
+     "49"
+    ]
+   },
+   {
+    "name": "Mumbai II",
+    "state_token": "",
+    "scores": [
+     "355",
+     "182",
+     "52",
+     "20",
+     "19",
+     "34",
+     "48"
+    ]
+   },
+   {
+    "name": "Amravati",
+    "state_token": "",
+    "scores": [
+     "353",
+     "155",
+     "61",
+     "39",
+     "19",
+     "29",
+     "50"
+    ]
+   },
+   {
+    "name": "Jalna",
+    "state_token": "",
+    "scores": [
+     "349",
+     "155",
+     "59",
+     "41",
+     "20",
+     "28",
+     "46"
+    ]
+   },
+   {
+    "name": "Nagpur",
+    "state_token": "",
+    "scores": [
+     "349",
+     "146",
+     "58",
+     "42",
+     "20",
+     "30",
+     "53"
+    ]
+   },
+   {
+    "name": "Bhandara",
+    "state_token": "",
+    "scores": [
+     "347",
+     "164",
+     "57",
+     "38",
+     "17",
+     "25",
+     "46"
+    ]
+   },
+   {
+    "name": "Bid",
+    "state_token": "",
+    "scores": [
+     "342",
+     "158",
+     "53",
+     "39",
+     "16",
+     "26",
+     "50"
+    ]
+   },
+   {
+    "name": "Thane",
+    "state_token": "",
+    "scores": [
+     "340",
+     "140",
+     "60",
+     "41",
+     "20",
+     "32",
+     "47"
+    ]
+   },
+   {
+    "name": "Nanded",
+    "state_token": "",
+    "scores": [
+     "339",
+     "155",
+     "51",
+     "38",
+     "16",
+     "25",
+     "54"
+    ]
+   },
+   {
+    "name": "Dhule",
+    "state_token": "",
+    "scores": [
+     "338",
+     "151",
+     "58",
+     "39",
+     "18",
+     "27",
+     "45"
+    ]
+   },
+   {
+    "name": "Gondiya",
+    "state_token": "",
+    "scores": [
+     "337",
+     "150",
+     "55",
+     "42",
+     "15",
+     "25",
+     "50"
+    ]
+   },
+   {
+    "name": "Raigarh (Maharashtra)",
+    "state_token": "",
+    "scores": [
+     "335",
+     "152",
+     "57",
+     "39",
+     "17",
+     "26",
+     "44"
+    ]
+   },
+   {
+    "name": "Nandurbar",
+    "state_token": "",
+    "scores": [
+     "329",
+     "153",
+     "55",
+     "38",
+     "16",
+     "23",
+     "44"
+    ]
+   },
+   {
+    "name": "Hingoli",
+    "state_token": "",
+    "scores": [
+     "329",
+     "147",
+     "53",
+     "39",
+     "20",
+     "26",
+     "44"
+    ]
+   },
+   {
+    "name": "Akola",
+    "state_token": "",
+    "scores": [
+     "327",
+     "144",
+     "52",
+     "39",
+     "15",
+     "27",
+     "50"
+    ]
+   },
+   {
+    "name": "Palghar",
+    "state_token": "",
+    "scores": [
+     "325",
+     "144",
+     "55",
+     "41",
+     "17",
+     "26",
+     "42"
+    ]
+   },
+   {
+    "name": "Chhatrapati Sambhajinagar",
+    "state_token": "",
+    "scores": [
+     "323",
+     "149",
+     "49",
+     "38",
+     "15",
+     "27",
+     "45"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Parbhani",
+    "state_token": "",
+    "scores": [
+     "317",
+     "138",
+     "51",
+     "39",
+     "16",
+     "26",
+     "47"
+    ]
+   },
+   {
+    "name": "Mumbai (Suburban)",
+    "state_token": "",
+    "scores": [
+     "315",
+     "105",
+     "65",
+     "38",
+     "22",
+     "34",
+     "51"
+    ]
+   },
+   {
+    "name": "Latur",
+    "state_token": "",
+    "scores": [
+     "315",
+     "137",
+     "48",
+     "40",
+     "16",
+     "25",
+     "49"
+    ]
+   },
+   {
+    "name": "Imphal West",
+    "state_token": "",
+    "scores": [
+     "314",
+     "153",
+     "55",
+     "31",
+     "14",
+     "17",
+     "44"
+    ]
+   },
+   {
+    "name": "Senapati",
+    "state_token": "",
+    "scores": [
+     "296",
+     "148",
+     "43",
+     "28",
+     "14",
+     "10",
+     "53"
+    ]
+   },
+   {
+    "name": "Kakching",
+    "state_token": "",
+    "scores": [
+     "290",
+     "123",
+     "53",
+     "34",
+     "17",
+     "17",
+     "46"
+    ]
+   },
+   {
+    "name": "Imphal East",
+    "state_token": "",
+    "scores": [
+     "289",
+     "137",
+     "47",
+     "35",
+     "11",
+     "14",
+     "45"
+    ]
+   },
+   {
+    "name": "Thoubal",
+    "state_token": "",
+    "scores": [
+     "274",
+     "127",
+     "46",
+     "26",
+     "12",
+     "16",
+     "47"
+    ]
+   },
+   {
+    "name": "Ukhrul",
+    "state_token": "",
+    "scores": [
+     "271",
+     "145",
+     "30",
+     "28",
+     "10",
+     "12",
+     "46"
+    ]
+   },
+   {
+    "name": "Chandel",
+    "state_token": "",
+    "scores": [
+     "271",
+     "132",
+     "40",
+     "35",
+     "15",
+     "5",
+     "44"
+    ]
+   },
+   {
+    "name": "Tamenglong",
+    "state_token": "",
+    "scores": [
+     "270",
+     "123",
+     "43",
+     "35",
+     "13",
+     "6",
+     "50"
+    ]
+   },
+   {
+    "name": "Manipur Bishnupur",
+    "state_token": "",
+    "scores": [
+     "270",
+     "131",
+     "49",
+     "24",
+     "11",
+     "13",
+     "42"
+    ]
+   },
+   {
+    "name": "Churachandpur",
+    "state_token": "",
+    "scores": [
+     "260",
+     "129",
+     "33",
+     "33",
+     "10",
+     "10",
+     "45"
+    ]
+   },
+   {
+    "name": "Kangpokpi",
+    "state_token": "",
+    "scores": [
+     "257",
+     "129",
+     "36",
+     "27",
+     "11",
+     "9",
+     "45"
+    ]
+   },
+   {
+    "name": "Kamjong",
+    "state_token": "",
+    "scores": [
+     "250",
+     "123",
+     "48",
+     "30",
+     "20",
+     "4",
+     "25"
+    ]
+   },
+   {
+    "name": "Tengnoupal",
+    "state_token": "",
+    "scores": [
+     "239",
+     "117",
+     "37",
+     "29",
+     "11",
+     "6",
+     "39"
+    ]
+   },
+   {
+    "name": "Noney",
+    "state_token": "",
+    "scores": [
+     "236",
+     "119",
+     "31",
+     "30",
+     "15",
+     "7",
+     "34"
+    ]
+   },
+   {
+    "name": "Prachesta-3 Pherzawl",
+    "state_token": "",
+    "scores": [
+     "227",
+     "123",
+     "30",
+     "27",
+     "8",
+     "4",
+     "35"
+    ]
+   },
+   {
+    "name": "Jiribam",
+    "state_token": "",
+    "scores": [
+     "223",
+     "106",
+     "34",
+     "30",
+     "10",
+     "10",
+     "33"
+    ]
+   },
+   {
+    "name": "East Khasi Hills",
+    "state_token": "",
+    "scores": [
+     "277",
+     "123",
+     "43",
+     "23",
+     "6",
+     "10",
+     "72"
+    ]
+   },
+   {
+    "name": "South West Khasi Hills",
+    "state_token": "",
+    "scores": [
+     "244",
+     "106",
+     "41",
+     "24",
+     "5",
+     "4",
+     "64"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Ri Bhoi",
+    "state_token": "",
+    "scores": [
+     "244",
+     "92",
+     "41",
+     "24",
+     "6",
+     "6",
+     "75"
+    ]
+   },
+   {
+    "name": "East Garo Hills",
+    "state_token": "",
+    "scores": [
+     "244",
+     "89",
+     "39",
+     "24",
+     "6",
+     "11",
+     "75"
+    ]
+   },
+   {
+    "name": "East Jaintia Hills",
+    "state_token": "",
+    "scores": [
+     "236",
+     "92",
+     "34",
+     "21",
+     "7",
+     "5",
+     "77"
+    ]
+   },
+   {
+    "name": "South Garo Hills",
+    "state_token": "",
+    "scores": [
+     "225",
+     "81",
+     "34",
+     "34",
+     "3",
+     "3",
+     "70"
+    ]
+   },
+   {
+    "name": "Meghalaya West Garo Hills",
+    "state_token": "",
+    "scores": [
+     "224",
+     "94",
+     "33",
+     "18",
+     "2",
+     "6",
+     "71"
+    ]
+   },
+   {
+    "name": "South West Garo Hills",
+    "state_token": "",
+    "scores": [
+     "217",
+     "86",
+     "26",
+     "21",
+     "3",
+     "4",
+     "77"
+    ]
+   },
+   {
+    "name": "Prachesta-3 West Jaintia Hills",
+    "state_token": "",
+    "scores": [
+     "208",
+     "91",
+     "38",
+     "14",
+     "4",
+     "4",
+     "57"
+    ]
+   },
+   {
+    "name": "North Garo Hills",
+    "state_token": "",
+    "scores": [
+     "207",
+     "71",
+     "35",
+     "23",
+     "4",
+     "4",
+     "70"
+    ]
+   },
+   {
+    "name": "Eastern West Khasi Hills",
+    "state_token": "",
+    "scores": [
+     "203",
+     "85",
+     "35",
+     "16",
+     "4",
+     "4",
+     "59"
+    ]
+   },
+   {
+    "name": "West Khasi Hills",
+    "state_token": "",
+    "scores": [
+     "201",
+     "81",
+     "36",
+     "18",
+     "3",
+     "4",
+     "59"
+    ]
+   },
+   {
+    "name": "Champhai",
+    "state_token": "",
+    "scores": [
+     "308",
+     "111",
+     "63",
+     "35",
+     "13",
+     "17",
+     "69"
+    ]
+   },
+   {
+    "name": "Serchhip",
+    "state_token": "",
+    "scores": [
+     "288",
+     "117",
+     "56",
+     "35",
+     "12",
+     "15",
+     "53"
+    ]
+   },
+   {
+    "name": "Aizawl",
+    "state_token": "",
+    "scores": [
+     "287",
+     "128",
+     "56",
+     "32",
+     "11",
+     "20",
+     "40"
+    ]
+   },
+   {
+    "name": "Mamit",
+    "state_token": "",
+    "scores": [
+     "285",
+     "107",
+     "62",
+     "33",
+     "14",
+     "15",
+     "54"
+    ]
+   },
+   {
+    "name": "Saitual",
+    "state_token": "Mizoram",
+    "scores": [
+     "270",
+     "111",
+     "56",
+     "30",
+     "10",
+     "16",
+     "47"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Lunglei",
+    "state_token": "",
+    "scores": [
+     "268",
+     "118",
+     "53",
+     "31",
+     "9",
+     "14",
+     "43"
+    ]
+   },
+   {
+    "name": "Siaha",
+    "state_token": "",
+    "scores": [
+     "267",
+     "105",
+     "52",
+     "34",
+     "11",
+     "11",
+     "54"
+    ]
+   },
+   {
+    "name": "Kolasib",
+    "state_token": "",
+    "scores": [
+     "266",
+     "106",
+     "61",
+     "35",
+     "11",
+     "19",
+     "34"
+    ]
+   },
+   {
+    "name": "Hnahthial",
+    "state_token": "",
+    "scores": [
+     "257",
+     "117",
+     "55",
+     "30",
+     "10",
+     "15",
+     "30"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Khawzawl",
+    "state_token": "",
+    "scores": [
+     "255",
+     "99",
+     "57",
+     "32",
+     "9",
+     "14",
+     "44"
+    ]
+   },
+   {
+    "name": "Lawngtlai",
+    "state_token": "",
+    "scores": [
+     "216",
+     "82",
+     "46",
+     "30",
+     "9",
+     "7",
+     "42"
+    ]
+   },
+   {
+    "name": "Mokokchung",
+    "state_token": "",
+    "scores": [
+     "325",
+     "147",
+     "62",
+     "31",
+     "10",
+     "23",
+     "52"
+    ]
+   },
+   {
+    "name": "Kohima",
+    "state_token": "",
+    "scores": [
+     "320",
+     "145",
+     "60",
+     "30",
+     "8",
+     "22",
+     "55"
+    ]
+   },
+   {
+    "name": "Prachesta-1 Dimapur",
+    "state_token": "",
+    "scores": [
+     "306",
+     "133",
+     "59",
+     "27",
+     "10",
+     "24",
+     "53"
+    ]
+   },
+   {
+    "name": "Phek",
+    "state_token": "",
+    "scores": [
+     "305",
+     "133",
+     "58",
+     "30",
+     "8",
+     "20",
+     "56"
+    ]
+   },
+   {
+    "name": "Peren",
+    "state_token": "",
+    "scores": [
+     "294",
+     "126",
+     "62",
+     "31",
+     "8",
+     "18",
+     "49"
+    ]
+   },
+   {
+    "name": "Wokha",
+    "state_token": "Nagaland",
+    "scores": [
+     "291",
+     "127",
+     "57",
+     "27",
+     "8",
+     "18",
+     "54"
+    ]
+   },
+   {
+    "name": "Zunheboto",
+    "state_token": "",
+    "scores": [
+     "283",
+     "132",
+     "45",
+     "28",
+     "7",
+     "16",
+     "55"
+    ]
+   },
+   {
+    "name": "Longleng",
+    "state_token": "",
+    "scores": [
+     "266",
+     "105",
+     "51",
+     "22",
+     "11",
+     "14",
+     "63"
+    ]
+   },
+   {
+    "name": "Tuensang",
+    "state_token": "",
+    "scores": [
+     "260",
+     "100",
+     "53",
+     "27",
+     "8",
+     "17",
+     "55"
+    ]
+   },
+   {
+    "name": "Mon",
+    "state_token": "",
+    "scores": [
+     "254",
+     "95",
+     "52",
+     "28",
+     "8",
+     "19",
+     "52"
+    ]
+   },
+   {
+    "name": "Kiphire",
+    "state_token": "",
+    "scores": [
+     "241",
+     "94",
+     "50",
+     "19",
+     "6",
+     "16",
+     "56"
+    ]
+   },
+   {
+    "name": "Jharsuguda",
+    "state_token": "",
+    "scores": [
+     "405",
+     "160",
+     "79",
+     "36",
+     "30",
+     "33",
+     "67"
+    ]
+   },
+   {
+    "name": "Jagatsinghapur",
+    "state_token": "",
+    "scores": [
+     "370",
+     "171",
+     "73",
+     "36",
+     "25",
+     "21",
+     "44"
+    ]
+   },
+   {
+    "name": "Sambalpur",
+    "state_token": "",
+    "scores": [
+     "368",
+     "169",
+     "73",
+     "34",
+     "27",
+     "26",
+     "39"
+    ]
+   },
+   {
+    "name": "Angul",
+    "state_token": "",
+    "scores": [
+     "367",
+     "175",
+     "72",
+     "35",
+     "24",
+     "20",
+     "41"
+    ]
+   },
+   {
+    "name": "Uttam-3 Cuttack",
+    "state_token": "",
+    "scores": [
+     "367",
+     "182",
+     "69",
+     "33",
+     "23",
+     "20",
+     "40"
+    ]
+   },
+   {
+    "name": "Sundargarh",
+    "state_token": "",
+    "scores": [
+     "362",
+     "162",
+     "73",
+     "37",
+     "29",
+     "21",
+     "40"
+    ]
+   },
+   {
+    "name": "Kalahandi",
+    "state_token": "",
+    "scores": [
+     "361",
+     "174",
+     "71",
+     "35",
+     "25",
+     "17",
+     "39"
+    ]
+   },
+   {
+    "name": "Dhenkanal",
+    "state_token": "",
+    "scores": [
+     "360",
+     "167",
+     "73",
+     "34",
+     "26",
+     "20",
+     "40"
+    ]
+   },
+   {
+    "name": "Khordha",
+    "state_token": "",
+    "scores": [
+     "359",
+     "168",
+     "66",
+     "35",
+     "23",
+     "23",
+     "44"
+    ]
+   },
+   {
+    "name": "Ganjam",
+    "state_token": "",
+    "scores": [
+     "352",
+     "163",
+     "74",
+     "35",
+     "26",
+     "21",
+     "33"
+    ]
+   },
+   {
+    "name": "Bhadrak",
+    "state_token": "",
+    "scores": [
+     "350",
+     "155",
+     "71",
+     "36",
+     "26",
+     "18",
+     "44"
+    ]
+   },
+   {
+    "name": "Keonjhar",
+    "state_token": "",
+    "scores": [
+     "350",
+     "143",
+     "77",
+     "35",
+     "26",
+     "20",
+     "49"
+    ]
+   },
+   {
+    "name": "Nayagarh",
+    "state_token": "",
+    "scores": [
+     "347",
+     "158",
+     "73",
+     "35",
+     "25",
+     "19",
+     "37"
+    ]
+   },
+   {
+    "name": "Puri",
+    "state_token": "Odisha",
+    "scores": [
+     "347",
+     "169",
+     "68",
+     "34",
+     "18",
+     "16",
+     "42"
+    ]
+   },
+   {
+    "name": "Koraput",
+    "state_token": "",
+    "scores": [
+     "342",
+     "130",
+     "75",
+     "37",
+     "27",
+     "18",
+     "55"
+    ]
+   },
+   {
+    "name": "Balangir",
+    "state_token": "",
+    "scores": [
+     "342",
+     "158",
+     "71",
+     "34",
+     "21",
+     "21",
+     "37"
+    ]
+   },
+   {
+    "name": "Boudh",
+    "state_token": "",
+    "scores": [
+     "341",
+     "137",
+     "76",
+     "33",
+     "26",
+     "18",
+     "51"
+    ]
+   },
+   {
+    "name": "Nuapada",
+    "state_token": "",
+    "scores": [
+     "341",
+     "142",
+     "75",
+     "35",
+     "27",
+     "20",
+     "42"
+    ]
+   },
+   {
+    "name": "Jajpur",
+    "state_token": "",
+    "scores": [
+     "339",
+     "160",
+     "67",
+     "35",
+     "20",
+     "18",
+     "39"
+    ]
+   },
+   {
+    "name": "Kendrapara",
+    "state_token": "",
+    "scores": [
+     "338",
+     "155",
+     "70",
+     "35",
+     "22",
+     "16",
+     "40"
+    ]
+   },
+   {
+    "name": "Sonepur",
+    "state_token": "",
+    "scores": [
+     "338",
+     "150",
+     "68",
+     "33",
+     "20",
+     "24",
+     "43"
+    ]
+   },
+   {
+    "name": "Balasore",
+    "state_token": "",
+    "scores": [
+     "338",
+     "160",
+     "69",
+     "33",
+     "22",
+     "17",
+     "37"
+    ]
+   },
+   {
+    "name": "Kandhamal",
+    "state_token": "",
+    "scores": [
+     "336",
+     "130",
+     "73",
+     "37",
+     "25",
+     "21",
+     "50"
+    ]
+   },
+   {
+    "name": "Bargarh",
+    "state_token": "",
+    "scores": [
+     "333",
+     "153",
+     "69",
+     "33",
+     "22",
+     "19",
+     "37"
+    ]
+   },
+   {
+    "name": "Deogarh",
+    "state_token": "",
+    "scores": [
+     "330",
+     "147",
+     "72",
+     "34",
+     "23",
+     "15",
+     "39"
+    ]
+   },
+   {
+    "name": "Rayagada",
+    "state_token": "",
+    "scores": [
+     "329",
+     "143",
+     "68",
+     "34",
+     "24",
+     "15",
+     "45"
+    ]
+   },
+   {
+    "name": "Mayurbhanj",
+    "state_token": "",
+    "scores": [
+     "329",
+     "142",
+     "75",
+     "34",
+     "28",
+     "17",
+     "33"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Gajapati",
+    "state_token": "",
+    "scores": [
+     "326",
+     "118",
+     "72",
+     "36",
+     "26",
+     "20",
+     "54"
+    ]
+   },
+   {
+    "name": "Nabarangpur",
+    "state_token": "",
+    "scores": [
+     "315",
+     "124",
+     "75",
+     "35",
+     "26",
+     "17",
+     "38"
+    ]
+   },
+   {
+    "name": "Malkangiri",
+    "state_token": "",
+    "scores": [
+     "306",
+     "114",
+     "75",
+     "37",
+     "26",
+     "17",
+     "37"
+    ]
+   },
+   {
+    "name": "Mahe",
+    "state_token": "",
+    "scores": [
+     "370",
+     "167",
+     "73",
+     "30",
+     "21",
+     "35",
+     "44"
+    ]
+   },
+   {
+    "name": "Pondicherry",
+    "state_token": "",
+    "scores": [
+     "326",
+     "124",
+     "71",
+     "30",
+     "23",
+     "34",
+     "44"
+    ]
+   },
+   {
+    "name": "Puducherry                                           Prachesta-1 Karaikal",
+    "state_token": "",
+    "scores": [
+     "314",
+     "122",
+     "70",
+     "25",
+     "22",
+     "34",
+     "41"
+    ]
+   },
+   {
+    "name": "Yanam",
+    "state_token": "",
+    "scores": [
+     "285",
+     "108",
+     "71",
+     "30",
+     "19",
+     "34",
+     "23"
+    ]
+   },
+   {
+    "name": "Barnala",
+    "state_token": "",
+    "scores": [
+     "462",
+     "224",
+     "74",
+     "38",
+     "20",
+     "36",
+     "70"
+    ]
+   },
+   {
+    "name": "Sri Muktsar Sahib",
+    "state_token": "",
+    "scores": [
+     "447",
+     "212",
+     "74",
+     "37",
+     "20",
+     "36",
+     "68"
+    ]
+   },
+   {
+    "name": "Shahid Bhagat Singh Nagar",
+    "state_token": "",
+    "scores": [
+     "445",
+     "199",
+     "76",
+     "40",
+     "25",
+     "38",
+     "67"
+    ]
+   },
+   {
+    "name": "Uttam-2 Hoshiarpur",
+    "state_token": "",
+    "scores": [
+     "438",
+     "222",
+     "73",
+     "39",
+     "20",
+     "36",
+     "48"
+    ]
+   },
+   {
+    "name": "Sangrur",
+    "state_token": "",
+    "scores": [
+     "435",
+     "230",
+     "71",
+     "36",
+     "19",
+     "35",
+     "44"
+    ]
+   },
+   {
+    "name": "Malerkotla",
+    "state_token": "",
+    "scores": [
+     "426",
+     "218",
+     "71",
+     "36",
+     "19",
+     "36",
+     "46"
+    ]
+   },
+   {
+    "name": "Tarn Taran",
+    "state_token": "",
+    "scores": [
+     "425",
+     "221",
+     "72",
+     "37",
+     "18",
+     "33",
+     "44"
+    ]
+   },
+   {
+    "name": "Gurdaspur",
+    "state_token": "",
+    "scores": [
+     "417",
+     "215",
+     "68",
+     "37",
+     "17",
+     "33",
+     "47"
+    ]
+   },
+   {
+    "name": "Mansa",
+    "state_token": "",
+    "scores": [
+     "415",
+     "209",
+     "73",
+     "36",
+     "19",
+     "36",
+     "42"
+    ]
+   },
+   {
+    "name": "Pathankot",
+    "state_token": "",
+    "scores": [
+     "414",
+     "183",
+     "72",
+     "37",
+     "20",
+     "37",
+     "65"
+    ]
+   },
+   {
+    "name": "Ferozepur",
+    "state_token": "",
+    "scores": [
+     "412",
+     "206",
+     "73",
+     "37",
+     "17",
+     "34",
+     "45"
+    ]
+   },
+   {
+    "name": "Punjab S.A.S Nagar",
+    "state_token": "",
+    "scores": [
+     "410",
+     "203",
+     "71",
+     "36",
+     "18",
+     "35",
+     "47"
+    ]
+   },
+   {
+    "name": "Bathinda",
+    "state_token": "",
+    "scores": [
+     "402",
+     "186",
+     "72",
+     "37",
+     "19",
+     "35",
+     "53"
+    ]
+   },
+   {
+    "name": "Faridkot",
+    "state_token": "",
+    "scores": [
+     "400",
+     "190",
+     "72",
+     "36",
+     "22",
+     "36",
+     "44"
+    ]
+   },
+   {
+    "name": "Ludhiana",
+    "state_token": "",
+    "scores": [
+     "399",
+     "167",
+     "70",
+     "36",
+     "23",
+     "36",
+     "67"
+    ]
+   },
+   {
+    "name": "Uttam-3 Rupnagar",
+    "state_token": "",
+    "scores": [
+     "396",
+     "192",
+     "70",
+     "36",
+     "17",
+     "36",
+     "45"
+    ]
+   },
+   {
+    "name": "Moga",
+    "state_token": "",
+    "scores": [
+     "392",
+     "170",
+     "75",
+     "38",
+     "21",
+     "37",
+     "51"
+    ]
+   },
+   {
+    "name": "Fatehgarh Sahib",
+    "state_token": "",
+    "scores": [
+     "389",
+     "176",
+     "73",
+     "39",
+     "20",
+     "35",
+     "46"
+    ]
+   },
+   {
+    "name": "Kapurthala",
+    "state_token": "",
+    "scores": [
+     "389",
+     "185",
+     "72",
+     "35",
+     "17",
+     "36",
+     "44"
+    ]
+   },
+   {
+    "name": "Amritsar",
+    "state_token": "",
+    "scores": [
+     "387",
+     "185",
+     "68",
+     "36",
+     "18",
+     "34",
+     "46"
+    ]
+   },
+   {
+    "name": "Fazilka",
+    "state_token": "",
+    "scores": [
+     "384",
+     "174",
+     "73",
+     "35",
+     "21",
+     "34",
+     "47"
+    ]
+   },
+   {
+    "name": "Patiala",
+    "state_token": "",
+    "scores": [
+     "382",
+     "183",
+     "68",
+     "34",
+     "17",
+     "35",
+     "45"
+    ]
+   },
+   {
+    "name": "Jalandhar",
+    "state_token": "",
+    "scores": [
+     "371",
+     "157",
+     "69",
+     "38",
+     "18",
+     "35",
+     "54"
+    ]
+   },
+   {
+    "name": "Didwana-Kuchaman",
+    "state_token": "",
+    "scores": [
+     "342",
+     "177",
+     "54",
+     "20",
+     "17",
+     "20",
+     "54"
+    ]
+   },
+   {
+    "name": "Jhunjhunu",
+    "state_token": "",
+    "scores": [
+     "341",
+     "171",
+     "54",
+     "21",
+     "18",
+     "20",
+     "57"
+    ]
+   },
+   {
+    "name": "Bharatpur",
+    "state_token": "",
+    "scores": [
+     "337",
+     "185",
+     "50",
+     "18",
+     "15",
+     "15",
+     "54"
+    ]
+   },
+   {
+    "name": "Dholpur",
+    "state_token": "",
+    "scores": [
+     "336",
+     "187",
+     "50",
+     "16",
+     "17",
+     "15",
+     "51"
+    ]
+   },
+   {
+    "name": "Kotputli-Behror",
+    "state_token": "",
+    "scores": [
+     "335",
+     "169",
+     "52",
+     "20",
+     "18",
+     "20",
+     "56"
+    ]
+   },
+   {
+    "name": "Rajasthan                                            Prachesta-1 Deeg",
+    "state_token": "",
+    "scores": [
+     "334",
+     "187",
+     "50",
+     "17",
+     "14",
+     "14",
+     "52"
+    ]
+   },
+   {
+    "name": "Nagaur",
+    "state_token": "",
+    "scores": [
+     "325",
+     "161",
+     "54",
+     "19",
+     "17",
+     "19",
+     "55"
+    ]
+   },
+   {
+    "name": "Ajmer",
+    "state_token": "",
+    "scores": [
+     "325",
+     "159",
+     "57",
+     "19",
+     "16",
+     "21",
+     "53"
+    ]
+   },
+   {
+    "name": "Ganganagar",
+    "state_token": "",
+    "scores": [
+     "323",
+     "153",
+     "56",
+     "22",
+     "17",
+     "20",
+     "55"
+    ]
+   },
+   {
+    "name": "Tonk",
+    "state_token": "",
+    "scores": [
+     "322",
+     "166",
+     "53",
+     "18",
+     "15",
+     "15",
+     "55"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Sikar",
+    "state_token": "",
+    "scores": [
+     "322",
+     "154",
+     "53",
+     "21",
+     "18",
+     "20",
+     "56"
+    ]
+   },
+   {
+    "name": "Bhilwara",
+    "state_token": "",
+    "scores": [
+     "321",
+     "156",
+     "57",
+     "20",
+     "19",
+     "17",
+     "52"
+    ]
+   },
+   {
+    "name": "Hanumangarh",
+    "state_token": "",
+    "scores": [
+     "320",
+     "150",
+     "56",
+     "21",
+     "17",
+     "23",
+     "53"
+    ]
+   },
+   {
+    "name": "Chittorgarh",
+    "state_token": "",
+    "scores": [
+     "319",
+     "157",
+     "57",
+     "19",
+     "18",
+     "18",
+     "50"
+    ]
+   },
+   {
+    "name": "Jaipur",
+    "state_token": "",
+    "scores": [
+     "318",
+     "154",
+     "51",
+     "20",
+     "16",
+     "22",
+     "55"
+    ]
+   },
+   {
+    "name": "Churu",
+    "state_token": "",
+    "scores": [
+     "317",
+     "148",
+     "56",
+     "20",
+     "18",
+     "21",
+     "54"
+    ]
+   },
+   {
+    "name": "Dungarpur",
+    "state_token": "",
+    "scores": [
+     "316",
+     "164",
+     "53",
+     "17",
+     "15",
+     "16",
+     "51"
+    ]
+   },
+   {
+    "name": "Kota",
+    "state_token": "",
+    "scores": [
+     "316",
+     "154",
+     "51",
+     "19",
+     "15",
+     "20",
+     "57"
+    ]
+   },
+   {
+    "name": "Jhalawar",
+    "state_token": "",
+    "scores": [
+     "315",
+     "152",
+     "56",
+     "21",
+     "17",
+     "15",
+     "54"
+    ]
+   },
+   {
+    "name": "Dausa",
+    "state_token": "",
+    "scores": [
+     "312",
+     "154",
+     "53",
+     "19",
+     "16",
+     "14",
+     "56"
+    ]
+   },
+   {
+    "name": "Beawar",
+    "state_token": "",
+    "scores": [
+     "311",
+     "145",
+     "57",
+     "20",
+     "18",
+     "19",
+     "52"
+    ]
+   },
+   {
+    "name": "Khairthal-Tijara",
+    "state_token": "",
+    "scores": [
+     "310",
+     "152",
+     "52",
+     "20",
+     "15",
+     "19",
+     "52"
+    ]
+   },
+   {
+    "name": "Pali",
+    "state_token": "",
+    "scores": [
+     "309",
+     "145",
+     "54",
+     "19",
+     "17",
+     "21",
+     "53"
+    ]
+   },
+   {
+    "name": "Rajsamand",
+    "state_token": "",
+    "scores": [
+     "307",
+     "141",
+     "58",
+     "19",
+     "19",
+     "19",
+     "51"
+    ]
+   },
+   {
+    "name": "Udaipur",
+    "state_token": "",
+    "scores": [
+     "304",
+     "151",
+     "52",
+     "19",
+     "15",
+     "16",
+     "51"
+    ]
+   },
+   {
+    "name": "Sawai Madhopur",
+    "state_token": "",
+    "scores": [
+     "301",
+     "150",
+     "49",
+     "17",
+     "13",
+     "15",
+     "57"
+    ]
+   },
+   {
+    "name": "Sirohi",
+    "state_token": "",
+    "scores": [
+     "300",
+     "144",
+     "55",
+     "18",
+     "15",
+     "18",
+     "50"
+    ]
+   },
+   {
+    "name": "Alwar",
+    "state_token": "",
+    "scores": [
+     "300",
+     "145",
+     "51",
+     "19",
+     "14",
+     "16",
+     "55"
+    ]
+   },
+   {
+    "name": "Karauli",
+    "state_token": "",
+    "scores": [
+     "299",
+     "147",
+     "50",
+     "18",
+     "14",
+     "14",
+     "56"
+    ]
+   },
+   {
+    "name": "Barmer",
+    "state_token": "",
+    "scores": [
+     "296",
+     "141",
+     "57",
+     "17",
+     "17",
+     "15",
+     "49"
+    ]
+   },
+   {
+    "name": "Balotra",
+    "state_token": "",
+    "scores": [
+     "296",
+     "136",
+     "57",
+     "18",
+     "17",
+     "16",
+     "52"
+    ]
+   },
+   {
+    "name": "Jodhpur",
+    "state_token": "",
+    "scores": [
+     "295",
+     "132",
+     "54",
+     "18",
+     "16",
+     "21",
+     "54"
+    ]
+   },
+   {
+    "name": "Bundi",
+    "state_token": "",
+    "scores": [
+     "293",
+     "135",
+     "55",
+     "20",
+     "15",
+     "16",
+     "52"
+    ]
+   },
+   {
+    "name": "Bikaner",
+    "state_token": "",
+    "scores": [
+     "293",
+     "134",
+     "53",
+     "18",
+     "15",
+     "20",
+     "53"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Jaisalmer",
+    "state_token": "",
+    "scores": [
+     "292",
+     "135",
+     "55",
+     "17",
+     "16",
+     "17",
+     "52"
+    ]
+   },
+   {
+    "name": "Pratapgarh",
+    "state_token": "",
+    "scores": [
+     "292",
+     "139",
+     "52",
+     "19",
+     "16",
+     "14",
+     "52"
+    ]
+   },
+   {
+    "name": "Phalodi",
+    "state_token": "",
+    "scores": [
+     "280",
+     "122",
+     "55",
+     "17",
+     "18",
+     "16",
+     "52"
+    ]
+   },
+   {
+    "name": "Baran",
+    "state_token": "",
+    "scores": [
+     "274",
+     "125",
+     "48",
+     "17",
+     "15",
+     "14",
+     "55"
+    ]
+   },
+   {
+    "name": "Jalore",
+    "state_token": "",
+    "scores": [
+     "271",
+     "111",
+     "53",
+     "18",
+     "18",
+     "18",
+     "53"
+    ]
+   },
+   {
+    "name": "Salumbar",
+    "state_token": "",
+    "scores": [
+     "268",
+     "121",
+     "50",
+     "17",
+     "15",
+     "15",
+     "50"
+    ]
+   },
+   {
+    "name": "Banswara",
+    "state_token": "",
+    "scores": [
+     "263",
+     "118",
+     "49",
+     "17",
+     "14",
+     "13",
+     "52"
+    ]
+   },
+   {
+    "name": "Gangtok",
+    "state_token": "",
+    "scores": [
+     "361",
+     "153",
+     "66",
+     "33",
+     "15",
+     "27",
+     "67"
+    ]
+   },
+   {
+    "name": "Soreng",
+    "state_token": "",
+    "scores": [
+     "354",
+     "138",
+     "71",
+     "34",
+     "20",
+     "26",
+     "65"
+    ]
+   },
+   {
+    "name": "Namchi",
+    "state_token": "",
+    "scores": [
+     "353",
+     "143",
+     "66",
+     "34",
+     "15",
+     "25",
+     "70"
+    ]
+   },
+   {
+    "name": "Sikkim Gyalshing",
+    "state_token": "",
+    "scores": [
+     "351",
+     "132",
+     "67",
+     "37",
+     "20",
+     "27",
+     "68"
+    ]
+   },
+   {
+    "name": "Pakyong",
+    "state_token": "",
+    "scores": [
+     "340",
+     "131",
+     "70",
+     "37",
+     "17",
+     "27",
+     "58"
+    ]
+   },
+   {
+    "name": "Mangan",
+    "state_token": "",
+    "scores": [
+     "338",
+     "131",
+     "71",
+     "34",
+     "13",
+     "25",
+     "64"
+    ]
+   },
+   {
+    "name": "Tiruchirappalli",
+    "state_token": "",
+    "scores": [
+     "353",
+     "133",
+     "70",
+     "36",
+     "31",
+     "35",
+     "48"
+    ]
+   },
+   {
+    "name": "Krishnagiri",
+    "state_token": "Tamil Nadu",
+    "scores": [
+     "349",
+     "138",
+     "70",
+     "42",
+     "25",
+     "35",
+     "39"
+    ]
+   },
+   {
+    "name": "Kanniyakumari",
+    "state_token": "",
+    "scores": [
+     "340",
+     "133",
+     "68",
+     "40",
+     "24",
+     "32",
+     "43"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Erode",
+    "state_token": "",
+    "scores": [
+     "336",
+     "129",
+     "67",
+     "41",
+     "23",
+     "34",
+     "42"
+    ]
+   },
+   {
+    "name": "Kallakurichi",
+    "state_token": "",
+    "scores": [
+     "326",
+     "135",
+     "65",
+     "40",
+     "23",
+     "33",
+     "30"
+    ]
+   },
+   {
+    "name": "Chengalpattu",
+    "state_token": "",
+    "scores": [
+     "325",
+     "130",
+     "66",
+     "39",
+     "24",
+     "35",
+     "31"
+    ]
+   },
+   {
+    "name": "Tenkasi",
+    "state_token": "",
+    "scores": [
+     "324",
+     "126",
+     "64",
+     "40",
+     "24",
+     "29",
+     "41"
+    ]
+   },
+   {
+    "name": "Dharmapuri",
+    "state_token": "",
+    "scores": [
+     "324",
+     "137",
+     "66",
+     "40",
+     "23",
+     "35",
+     "23"
+    ]
+   },
+   {
+    "name": "Coimbatore",
+    "state_token": "",
+    "scores": [
+     "323",
+     "132",
+     "66",
+     "40",
+     "22",
+     "35",
+     "28"
+    ]
+   },
+   {
+    "name": "Karur",
+    "state_token": "",
+    "scores": [
+     "320",
+     "123",
+     "64",
+     "41",
+     "22",
+     "34",
+     "36"
+    ]
+   },
+   {
+    "name": "Kancheepuram",
+    "state_token": "",
+    "scores": [
+     "320",
+     "132",
+     "67",
+     "40",
+     "23",
+     "35",
+     "23"
+    ]
+   },
+   {
+    "name": "The Nilgiris",
+    "state_token": "",
+    "scores": [
+     "319",
+     "134",
+     "64",
+     "41",
+     "22",
+     "31",
+     "27"
+    ]
+   },
+   {
+    "name": "Tirunelveli",
+    "state_token": "",
+    "scores": [
+     "318",
+     "130",
+     "61",
+     "41",
+     "21",
+     "29",
+     "36"
+    ]
+   },
+   {
+    "name": "Sivagangai",
+    "state_token": "",
+    "scores": [
+     "318",
+     "129",
+     "64",
+     "38",
+     "22",
+     "33",
+     "32"
+    ]
+   },
+   {
+    "name": "Nagapattinam",
+    "state_token": "",
+    "scores": [
+     "318",
+     "125",
+     "66",
+     "40",
+     "23",
+     "32",
+     "32"
+    ]
+   },
+   {
+    "name": "Madurai",
+    "state_token": "",
+    "scores": [
+     "316",
+     "130",
+     "65",
+     "40",
+     "21",
+     "33",
+     "27"
+    ]
+   },
+   {
+    "name": "Chennai (Ext. Gcc)",
+    "state_token": "",
+    "scores": [
+     "316",
+     "135",
+     "66",
+     "39",
+     "23",
+     "34",
+     "19"
+    ]
+   },
+   {
+    "name": "Namakkal",
+    "state_token": "",
+    "scores": [
+     "315",
+     "124",
+     "64",
+     "40",
+     "22",
+     "34",
+     "31"
+    ]
+   },
+   {
+    "name": "Ariyalur",
+    "state_token": "",
+    "scores": [
+     "314",
+     "123",
+     "66",
+     "42",
+     "23",
+     "33",
+     "27"
+    ]
+   },
+   {
+    "name": "Dindigul",
+    "state_token": "",
+    "scores": [
+     "314",
+     "127",
+     "63",
+     "42",
+     "21",
+     "33",
+     "28"
+    ]
+   },
+   {
+    "name": "Villupuram",
+    "state_token": "",
+    "scores": [
+     "313",
+     "125",
+     "65",
+     "41",
+     "22",
+     "33",
+     "27"
+    ]
+   },
+   {
+    "name": "Thanjavur",
+    "state_token": "",
+    "scores": [
+     "311",
+     "122",
+     "64",
+     "41",
+     "22",
+     "33",
+     "29"
+    ]
+   },
+   {
+    "name": "Mayiladuthurai",
+    "state_token": "",
+    "scores": [
+     "308",
+     "126",
+     "64",
+     "39",
+     "21",
+     "31",
+     "27"
+    ]
+   },
+   {
+    "name": "Virudhunagar",
+    "state_token": "",
+    "scores": [
+     "308",
+     "126",
+     "63",
+     "39",
+     "19",
+     "32",
+     "29"
+    ]
+   },
+   {
+    "name": "Salem",
+    "state_token": "",
+    "scores": [
+     "307",
+     "115",
+     "66",
+     "41",
+     "23",
+     "34",
+     "28"
+    ]
+   },
+   {
+    "name": "Tiruvarur",
+    "state_token": "",
+    "scores": [
+     "307",
+     "119",
+     "65",
+     "40",
+     "23",
+     "33",
+     "27"
+    ]
+   },
+   {
+    "name": "Tirupathur",
+    "state_token": "",
+    "scores": [
+     "307",
+     "117",
+     "63",
+     "37",
+     "21",
+     "33",
+     "36"
+    ]
+   },
+   {
+    "name": "Vellore",
+    "state_token": "",
+    "scores": [
+     "306",
+     "126",
+     "64",
+     "40",
+     "21",
+     "32",
+     "23"
+    ]
+   },
+   {
+    "name": "Perambalur",
+    "state_token": "",
+    "scores": [
+     "306",
+     "123",
+     "65",
+     "40",
+     "22",
+     "33",
+     "23"
+    ]
+   },
+   {
+    "name": "Ranipet",
+    "state_token": "",
+    "scores": [
+     "305",
+     "121",
+     "65",
+     "40",
+     "21",
+     "33",
+     "25"
+    ]
+   },
+   {
+    "name": "Tiruvallur",
+    "state_token": "",
+    "scores": [
+     "305",
+     "119",
+     "65",
+     "38",
+     "22",
+     "34",
+     "27"
+    ]
+   },
+   {
+    "name": "Thoothukkudi",
+    "state_token": "",
+    "scores": [
+     "305",
+     "130",
+     "62",
+     "40",
+     "22",
+     "27",
+     "24"
+    ]
+   },
+   {
+    "name": "Tiruppur",
+    "state_token": "",
+    "scores": [
+     "304",
+     "122",
+     "64",
+     "40",
+     "23",
+     "34",
+     "21"
+    ]
+   },
+   {
+    "name": "Tiruvannamalai",
+    "state_token": "",
+    "scores": [
+     "300",
+     "114",
+     "64",
+     "41",
+     "22",
+     "34",
+     "25"
+    ]
+   },
+   {
+    "name": "Pudukkottai",
+    "state_token": "",
+    "scores": [
+     "300",
+     "118",
+     "63",
+     "40",
+     "21",
+     "34",
+     "24"
+    ]
+   },
+   {
+    "name": "Cuddalore",
+    "state_token": "",
+    "scores": [
+     "298",
+     "115",
+     "64",
+     "40",
+     "22",
+     "33",
+     "24"
+    ]
+   },
+   {
+    "name": "Ramanathapuram",
+    "state_token": "",
+    "scores": [
+     "295",
+     "106",
+     "62",
+     "38",
+     "21",
+     "31",
+     "37"
+    ]
+   },
+   {
+    "name": "Theni",
+    "state_token": "",
+    "scores": [
+     "295",
+     "113",
+     "65",
+     "35",
+     "21",
+     "31",
+     "30"
+    ]
+   },
+   {
+    "name": "Jangaon",
+    "state_token": "",
+    "scores": [
+     "383",
+     "188",
+     "64",
+     "42",
+     "20",
+     "22",
+     "47"
+    ]
+   },
+   {
+    "name": "Uttam-3 Mancherial",
+    "state_token": "",
+    "scores": [
+     "360",
+     "151",
+     "65",
+     "44",
+     "29",
+     "26",
+     "45"
+    ]
+   },
+   {
+    "name": "Peddapalli",
+    "state_token": "Telangana",
+    "scores": [
+     "351",
+     "142",
+     "66",
+     "44",
+     "26",
+     "26",
+     "47"
+    ]
+   },
+   {
+    "name": "Siddipet",
+    "state_token": "",
+    "scores": [
+     "348",
+     "138",
+     "66",
+     "44",
+     "25",
+     "28",
+     "47"
+    ]
+   },
+   {
+    "name": "Khammam",
+    "state_token": "",
+    "scores": [
+     "347",
+     "159",
+     "57",
+     "40",
+     "20",
+     "24",
+     "47"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Nizamabad",
+    "state_token": "",
+    "scores": [
+     "344",
+     "136",
+     "64",
+     "42",
+     "27",
+     "28",
+     "47"
+    ]
+   },
+   {
+    "name": "Medchal Malkajgiri",
+    "state_token": "",
+    "scores": [
+     "340",
+     "159",
+     "51",
+     "36",
+     "18",
+     "29",
+     "47"
+    ]
+   },
+   {
+    "name": "Hanumakonda",
+    "state_token": "",
+    "scores": [
+     "334",
+     "149",
+     "58",
+     "39",
+     "18",
+     "23",
+     "47"
+    ]
+   },
+   {
+    "name": "Nagarkurnool",
+    "state_token": "",
+    "scores": [
+     "333",
+     "132",
+     "63",
+     "44",
+     "25",
+     "24",
+     "45"
+    ]
+   },
+   {
+    "name": "Nirmal",
+    "state_token": "",
+    "scores": [
+     "332",
+     "144",
+     "60",
+     "41",
+     "18",
+     "23",
+     "46"
+    ]
+   },
+   {
+    "name": "Jagitial",
+    "state_token": "",
+    "scores": [
+     "330",
+     "149",
+     "59",
+     "39",
+     "14",
+     "22",
+     "47"
+    ]
+   },
+   {
+    "name": "Kamareddy",
+    "state_token": "",
+    "scores": [
+     "330",
+     "133",
+     "64",
+     "40",
+     "27",
+     "20",
+     "46"
+    ]
+   },
+   {
+    "name": "Medak",
+    "state_token": "",
+    "scores": [
+     "329",
+     "128",
+     "65",
+     "40",
+     "28",
+     "25",
+     "43"
+    ]
+   },
+   {
+    "name": "Vikarabad",
+    "state_token": "",
+    "scores": [
+     "329",
+     "134",
+     "62",
+     "38",
+     "25",
+     "24",
+     "46"
+    ]
+   },
+   {
+    "name": "Karimnagar",
+    "state_token": "",
+    "scores": [
+     "326",
+     "136",
+     "60",
+     "41",
+     "18",
+     "24",
+     "47"
+    ]
+   },
+   {
+    "name": "Nalgonda",
+    "state_token": "",
+    "scores": [
+     "324",
+     "122",
+     "63",
+     "40",
+     "27",
+     "26",
+     "46"
+    ]
+   },
+   {
+    "name": "Suryapet",
+    "state_token": "",
+    "scores": [
+     "324",
+     "147",
+     "58",
+     "37",
+     "18",
+     "17",
+     "47"
+    ]
+   },
+   {
+    "name": "Ranga Reddy",
+    "state_token": "",
+    "scores": [
+     "324",
+     "143",
+     "57",
+     "35",
+     "17",
+     "26",
+     "46"
+    ]
+   },
+   {
+    "name": "Warangal",
+    "state_token": "",
+    "scores": [
+     "323",
+     "138",
+     "59",
+     "35",
+     "19",
+     "26",
+     "46"
+    ]
+   },
+   {
+    "name": "Sangareddy",
+    "state_token": "",
+    "scores": [
+     "322",
+     "140",
+     "57",
+     "37",
+     "17",
+     "24",
+     "47"
+    ]
+   },
+   {
+    "name": "Yadadri Bhuvanagiri",
+    "state_token": "",
+    "scores": [
+     "321",
+     "133",
+     "59",
+     "40",
+     "19",
+     "23",
+     "47"
+    ]
+   },
+   {
+    "name": "Jayashankar Bhupalapally",
+    "state_token": "",
+    "scores": [
+     "317",
+     "128",
+     "61",
+     "39",
+     "20",
+     "22",
+     "47"
+    ]
+   },
+   {
+    "name": "Rajanna Sircilla",
+    "state_token": "",
+    "scores": [
+     "315",
+     "137",
+     "57",
+     "38",
+     "16",
+     "19",
+     "48"
+    ]
+   },
+   {
+    "name": "Hyderabad",
+    "state_token": "",
+    "scores": [
+     "311",
+     "129",
+     "55",
+     "36",
+     "18",
+     "28",
+     "45"
+    ]
+   },
+   {
+    "name": "Narayanpet",
+    "state_token": "",
+    "scores": [
+     "310",
+     "129",
+     "58",
+     "39",
+     "17",
+     "21",
+     "46"
+    ]
+   },
+   {
+    "name": "Wanaparthy",
+    "state_token": "",
+    "scores": [
+     "309",
+     "123",
+     "60",
+     "40",
+     "16",
+     "23",
+     "47"
+    ]
+   },
+   {
+    "name": "Kumuram Bheem Asifabad",
+    "state_token": "",
+    "scores": [
+     "306",
+     "126",
+     "61",
+     "40",
+     "24",
+     "18",
+     "37"
+    ]
+   },
+   {
+    "name": "Jogulamba Gadwal",
+    "state_token": "",
+    "scores": [
+     "305",
+     "128",
+     "58",
+     "37",
+     "16",
+     "19",
+     "47"
+    ]
+   },
+   {
+    "name": "Mahabubnagar",
+    "state_token": "",
+    "scores": [
+     "294",
+     "121",
+     "56",
+     "38",
+     "14",
+     "19",
+     "46"
+    ]
+   },
+   {
+    "name": "Mahabubabad",
+    "state_token": "",
+    "scores": [
+     "287",
+     "127",
+     "54",
+     "34",
+     "13",
+     "15",
+     "44"
+    ]
+   },
+   {
+    "name": "Bhadradri Kothagudem",
+    "state_token": "",
+    "scores": [
+     "287",
+     "115",
+     "58",
+     "41",
+     "16",
+     "16",
+     "41"
+    ]
+   },
+   {
+    "name": "Mulugu",
+    "state_token": "",
+    "scores": [
+     "284",
+     "117",
+     "57",
+     "39",
+     "16",
+     "15",
+     "40"
+    ]
+   },
+   {
+    "name": "Adilabad",
+    "state_token": "",
+    "scores": [
+     "284",
+     "134",
+     "52",
+     "36",
+     "15",
+     "12",
+     "35"
+    ]
+   },
+   {
+    "name": "Khowai",
+    "state_token": "",
+    "scores": [
+     "324",
+     "144",
+     "62",
+     "33",
+     "20",
+     "14",
+     "51"
+    ]
+   },
+   {
+    "name": "West Tripura",
+    "state_token": "",
+    "scores": [
+     "297",
+     "138",
+     "62",
+     "30",
+     "15",
+     "18",
+     "34"
+    ]
+   },
+   {
+    "name": "Unakoti",
+    "state_token": "",
+    "scores": [
+     "282",
+     "133",
+     "60",
+     "27",
+     "14",
+     "13",
+     "35"
+    ]
+   },
+   {
+    "name": "North Tripura",
+    "state_token": "",
+    "scores": [
+     "280",
+     "128",
+     "58",
+     "31",
+     "17",
+     "13",
+     "33"
+    ]
+   },
+   {
+    "name": "Tripura Dhalai",
+    "state_token": "",
+    "scores": [
+     "279",
+     "119",
+     "57",
+     "31",
+     "18",
+     "14",
+     "40"
+    ]
+   },
+   {
+    "name": "South Tripura",
+    "state_token": "",
+    "scores": [
+     "276",
+     "131",
+     "57",
+     "29",
+     "15",
+     "11",
+     "33"
+    ]
+   },
+   {
+    "name": "Sepahijala",
+    "state_token": "",
+    "scores": [
+     "273",
+     "122",
+     "56",
+     "24",
+     "14",
+     "13",
+     "44"
+    ]
+   },
+   {
+    "name": "Gomati",
+    "state_token": "",
+    "scores": [
+     "265",
+     "131",
+     "49",
+     "28",
+     "14",
+     "11",
+     "32"
+    ]
+   },
+   {
+    "name": "Jhansi",
+    "state_token": "",
+    "scores": [
+     "318",
+     "131",
+     "67",
+     "33",
+     "26",
+     "18",
+     "43"
+    ]
+   },
+   {
+    "name": "Ghaziabad",
+    "state_token": "",
+    "scores": [
+     "310",
+     "148",
+     "48",
+     "27",
+     "15",
+     "25",
+     "47"
+    ]
+   },
+   {
+    "name": "Uttar Pradesh                                         Prachesta-1 Gautam Buddha Nagar",
+    "state_token": "",
+    "scores": [
+     "307",
+     "139",
+     "51",
+     "27",
+     "16",
+     "25",
+     "49"
+    ]
+   },
+   {
+    "name": "Baghpat",
+    "state_token": "",
+    "scores": [
+     "305",
+     "147",
+     "52",
+     "29",
+     "15",
+     "15",
+     "47"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Varanasi",
+    "state_token": "",
+    "scores": [
+     "305",
+     "157",
+     "49",
+     "26",
+     "14",
+     "20",
+     "39"
+    ]
+   },
+   {
+    "name": "Shamli",
+    "state_token": "",
+    "scores": [
+     "302",
+     "154",
+     "52",
+     "27",
+     "12",
+     "15",
+     "42"
+    ]
+   },
+   {
+    "name": "Mahoba",
+    "state_token": "",
+    "scores": [
+     "302",
+     "147",
+     "54",
+     "28",
+     "17",
+     "12",
+     "44"
+    ]
+   },
+   {
+    "name": "Kanpur Nagar",
+    "state_token": "",
+    "scores": [
+     "301",
+     "165",
+     "50",
+     "22",
+     "11",
+     "15",
+     "38"
+    ]
+   },
+   {
+    "name": "Gorakhpur",
+    "state_token": "",
+    "scores": [
+     "299",
+     "139",
+     "53",
+     "28",
+     "20",
+     "13",
+     "46"
+    ]
+   },
+   {
+    "name": "Prayagraj",
+    "state_token": "",
+    "scores": [
+     "299",
+     "150",
+     "48",
+     "27",
+     "13",
+     "13",
+     "48"
+    ]
+   },
+   {
+    "name": "Bulandshahr",
+    "state_token": "",
+    "scores": [
+     "296",
+     "139",
+     "53",
+     "28",
+     "13",
+     "17",
+     "46"
+    ]
+   },
+   {
+    "name": "Lucknow",
+    "state_token": "",
+    "scores": [
+     "295",
+     "141",
+     "48",
+     "27",
+     "13",
+     "19",
+     "47"
+    ]
+   },
+   {
+    "name": "Bhadohi",
+    "state_token": "",
+    "scores": [
+     "294",
+     "134",
+     "55",
+     "28",
+     "18",
+     "14",
+     "45"
+    ]
+   },
+   {
+    "name": "Hapur",
+    "state_token": "",
+    "scores": [
+     "291",
+     "146",
+     "44",
+     "25",
+     "11",
+     "14",
+     "51"
+    ]
+   },
+   {
+    "name": "Aligarh",
+    "state_token": "",
+    "scores": [
+     "291",
+     "152",
+     "46",
+     "25",
+     "10",
+     "10",
+     "48"
+    ]
+   },
+   {
+    "name": "Mainpuri",
+    "state_token": "",
+    "scores": [
+     "289",
+     "140",
+     "51",
+     "26",
+     "12",
+     "12",
+     "48"
+    ]
+   },
+   {
+    "name": "Ghazipur",
+    "state_token": "",
+    "scores": [
+     "287",
+     "132",
+     "52",
+     "28",
+     "17",
+     "13",
+     "45"
+    ]
+   },
+   {
+    "name": "Fatehpur",
+    "state_token": "",
+    "scores": [
+     "287",
+     "144",
+     "51",
+     "27",
+     "13",
+     "9",
+     "43"
+    ]
+   },
+   {
+    "name": "Sant Kabir Nagar",
+    "state_token": "",
+    "scores": [
+     "287",
+     "150",
+     "48",
+     "24",
+     "12",
+     "9",
+     "44"
+    ]
+   },
+   {
+    "name": "Jaunpur",
+    "state_token": "",
+    "scores": [
+     "286",
+     "148",
+     "46",
+     "26",
+     "12",
+     "11",
+     "43"
+    ]
+   },
+   {
+    "name": "Mirzapur",
+    "state_token": "",
+    "scores": [
+     "286",
+     "134",
+     "52",
+     "27",
+     "20",
+     "12",
+     "41"
+    ]
+   },
+   {
+    "name": "Ambedkar Nagar",
+    "state_token": "",
+    "scores": [
+     "286",
+     "140",
+     "49",
+     "27",
+     "14",
+     "10",
+     "46"
+    ]
+   },
+   {
+    "name": "Ayodhya",
+    "state_token": "",
+    "scores": [
+     "285",
+     "153",
+     "48",
+     "21",
+     "11",
+     "13",
+     "39"
+    ]
+   },
+   {
+    "name": "Etawah",
+    "state_token": "",
+    "scores": [
+     "285",
+     "142",
+     "48",
+     "26",
+     "13",
+     "10",
+     "46"
+    ]
+   },
+   {
+    "name": "Firozabad",
+    "state_token": "",
+    "scores": [
+     "284",
+     "136",
+     "50",
+     "27",
+     "16",
+     "14",
+     "41"
+    ]
+   },
+   {
+    "name": "Shrawasti",
+    "state_token": "",
+    "scores": [
+     "284",
+     "130",
+     "57",
+     "29",
+     "20",
+     "12",
+     "36"
+    ]
+   },
+   {
+    "name": "Prachesta-2 Kasganj",
+    "state_token": "",
+    "scores": [
+     "284",
+     "146",
+     "50",
+     "25",
+     "11",
+     "13",
+     "39"
+    ]
+   },
+   {
+    "name": "Chandauli",
+    "state_token": "",
+    "scores": [
+     "283",
+     "136",
+     "51",
+     "27",
+     "14",
+     "13",
+     "42"
+    ]
+   },
+   {
+    "name": "Bara Banki",
+    "state_token": "",
+    "scores": [
+     "283",
+     "130",
+     "53",
+     "30",
+     "14",
+     "15",
+     "41"
+    ]
+   },
+   {
+    "name": "Sonbhadra",
+    "state_token": "",
+    "scores": [
+     "283",
+     "132",
+     "51",
+     "30",
+     "14",
+     "11",
+     "45"
+    ]
+   },
+   {
+    "name": "Etah",
+    "state_token": "",
+    "scores": [
+     "282",
+     "141",
+     "45",
+     "24",
+     "11",
+     "10",
+     "51"
+    ]
+   },
+   {
+    "name": "Hamirpur",
+    "state_token": "",
+    "scores": [
+     "281",
+     "132",
+     "54",
+     "28",
+     "15",
+     "10",
+     "42"
+    ]
+   },
+   {
+    "name": "Chitrakoot",
+    "state_token": "",
+    "scores": [
+     "280",
+     "124",
+     "53",
+     "27",
+     "15",
+     "12",
+     "49"
+    ]
+   },
+   {
+    "name": "Bijnor",
+    "state_token": "",
+    "scores": [
+     "280",
+     "133",
+     "51",
+     "26",
+     "13",
+     "14",
+     "43"
+    ]
+   },
+   {
+    "name": "Sultanpur",
+    "state_token": "",
+    "scores": [
+     "280",
+     "129",
+     "52",
+     "29",
+     "14",
+     "10",
+     "46"
+    ]
+   },
+   {
+    "name": "Deoria",
+    "state_token": "",
+    "scores": [
+     "280",
+     "138",
+     "47",
+     "25",
+     "12",
+     "10",
+     "48"
+    ]
+   },
+   {
+    "name": "Hathras",
+    "state_token": "",
+    "scores": [
+     "279",
+     "133",
+     "50",
+     "28",
+     "12",
+     "11",
+     "45"
+    ]
+   },
+   {
+    "name": "Pratapgarh",
+    "state_token": "",
+    "scores": [
+     "279",
+     "143",
+     "47",
+     "25",
+     "11",
+     "7",
+     "46"
+    ]
+   },
+   {
+    "name": "Bareilly",
+    "state_token": "",
+    "scores": [
+     "278",
+     "130",
+     "50",
+     "27",
+     "12",
+     "17",
+     "42"
+    ]
+   },
+   {
+    "name": "Farrukhabad",
+    "state_token": "",
+    "scores": [
+     "278",
+     "133",
+     "50",
+     "24",
+     "12",
+     "14",
+     "45"
+    ]
+   },
+   {
+    "name": "Amethi",
+    "state_token": "",
+    "scores": [
+     "278",
+     "132",
+     "49",
+     "28",
+     "13",
+     "11",
+     "45"
+    ]
+   },
+   {
+    "name": "Meerut",
+    "state_token": "",
+    "scores": [
+     "276",
+     "131",
+     "46",
+     "25",
+     "12",
+     "17",
+     "45"
+    ]
+   },
+   {
+    "name": "Muzaffarnagar",
+    "state_token": "",
+    "scores": [
+     "276",
+     "130",
+     "50",
+     "26",
+     "14",
+     "12",
+     "44"
+    ]
+   },
+   {
+    "name": "Agra",
+    "state_token": "",
+    "scores": [
+     "276",
+     "121",
+     "53",
+     "26",
+     "14",
+     "16",
+     "46"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                     District                  Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Jalaun",
+    "state_token": "",
+    "scores": [
+     "276",
+     "137",
+     "47",
+     "25",
+     "10",
+     "10",
+     "47"
+    ]
+   },
+   {
+    "name": "Mathura",
+    "state_token": "",
+    "scores": [
+     "275",
+     "130",
+     "48",
+     "25",
+     "11",
+     "14",
+     "47"
+    ]
+   },
+   {
+    "name": "Hardoi",
+    "state_token": "",
+    "scores": [
+     "274",
+     "122",
+     "57",
+     "29",
+     "15",
+     "14",
+     "37"
+    ]
+   },
+   {
+    "name": "Kaushambi",
+    "state_token": "",
+    "scores": [
+     "274",
+     "127",
+     "50",
+     "26",
+     "11",
+     "11",
+     "49"
+    ]
+   },
+   {
+    "name": "Rae Bareli",
+    "state_token": "",
+    "scores": [
+     "273",
+     "133",
+     "49",
+     "27",
+     "13",
+     "10",
+     "41"
+    ]
+   },
+   {
+    "name": "Basti",
+    "state_token": "",
+    "scores": [
+     "272",
+     "132",
+     "48",
+     "26",
+     "13",
+     "8",
+     "45"
+    ]
+   },
+   {
+    "name": "Moradabad",
+    "state_token": "",
+    "scores": [
+     "272",
+     "129",
+     "49",
+     "23",
+     "13",
+     "14",
+     "44"
+    ]
+   },
+   {
+    "name": "Unnao",
+    "state_token": "",
+    "scores": [
+     "271",
+     "129",
+     "51",
+     "26",
+     "11",
+     "10",
+     "44"
+    ]
+   },
+   {
+    "name": "Ballia",
+    "state_token": "",
+    "scores": [
+     "271",
+     "136",
+     "44",
+     "25",
+     "10",
+     "9",
+     "47"
+    ]
+   },
+   {
+    "name": "Banda",
+    "state_token": "",
+    "scores": [
+     "270",
+     "122",
+     "53",
+     "28",
+     "15",
+     "11",
+     "41"
+    ]
+   },
+   {
+    "name": "Auraiya",
+    "state_token": "",
+    "scores": [
+     "270",
+     "144",
+     "46",
+     "23",
+     "11",
+     "10",
+     "36"
+    ]
+   },
+   {
+    "name": "Saharanpur",
+    "state_token": "",
+    "scores": [
+     "270",
+     "130",
+     "48",
+     "26",
+     "11",
+     "12",
+     "43"
+    ]
+   },
+   {
+    "name": "Kanpur Dehat",
+    "state_token": "",
+    "scores": [
+     "267",
+     "135",
+     "48",
+     "23",
+     "12",
+     "9",
+     "40"
+    ]
+   },
+   {
+    "name": "Lalitpur",
+    "state_token": "",
+    "scores": [
+     "266",
+     "124",
+     "48",
+     "28",
+     "15",
+     "12",
+     "39"
+    ]
+   },
+   {
+    "name": "Sambhal",
+    "state_token": "",
+    "scores": [
+     "265",
+     "124",
+     "49",
+     "26",
+     "11",
+     "11",
+     "44"
+    ]
+   },
+   {
+    "name": "Sitapur",
+    "state_token": "",
+    "scores": [
+     "265",
+     "122",
+     "53",
+     "27",
+     "13",
+     "10",
+     "40"
+    ]
+   },
+   {
+    "name": "Kushinagar",
+    "state_token": "",
+    "scores": [
+     "264",
+     "122",
+     "50",
+     "25",
+     "11",
+     "9",
+     "47"
+    ]
+   },
+   {
+    "name": "Balrampur",
+    "state_token": "",
+    "scores": [
+     "264",
+     "126",
+     "48",
+     "27",
+     "11",
+     "9",
+     "43"
+    ]
+   },
+   {
+    "name": "Azamgarh",
+    "state_token": "",
+    "scores": [
+     "263",
+     "126",
+     "46",
+     "24",
+     "12",
+     "12",
+     "43"
+    ]
+   },
+   {
+    "name": "Mau",
+    "state_token": "",
+    "scores": [
+     "263",
+     "132",
+     "43",
+     "23",
+     "11",
+     "11",
+     "43"
+    ]
+   },
+   {
+    "name": "Rampur",
+    "state_token": "",
+    "scores": [
+     "263",
+     "128",
+     "49",
+     "25",
+     "11",
+     "13",
+     "37"
+    ]
+   },
+   {
+    "name": "Kheri",
+    "state_token": "",
+    "scores": [
+     "262",
+     "116",
+     "53",
+     "29",
+     "15",
+     "12",
+     "37"
+    ]
+   },
+   {
+    "name": "Gonda",
+    "state_token": "",
+    "scores": [
+     "259",
+     "118",
+     "53",
+     "25",
+     "14",
+     "12",
+     "37"
+    ]
+   },
+   {
+    "name": "Amroha",
+    "state_token": "",
+    "scores": [
+     "259",
+     "127",
+     "48",
+     "24",
+     "11",
+     "10",
+     "39"
+    ]
+   },
+   {
+    "name": "Pilibhit",
+    "state_token": "",
+    "scores": [
+     "252",
+     "110",
+     "53",
+     "29",
+     "13",
+     "10",
+     "37"
+    ]
+   },
+   {
+    "name": "Mahrajganj",
+    "state_token": "",
+    "scores": [
+     "252",
+     "117",
+     "47",
+     "24",
+     "10",
+     "11",
+     "43"
+    ]
+   },
+   {
+    "name": "Shahjahanpur",
+    "state_token": "",
+    "scores": [
+     "247",
+     "117",
+     "49",
+     "24",
+     "11",
+     "9",
+     "37"
+    ]
+   },
+   {
+    "name": "Siddharthnagar",
+    "state_token": "",
+    "scores": [
+     "247",
+     "112",
+     "49",
+     "25",
+     "12",
+     "8",
+     "41"
+    ]
+   },
+   {
+    "name": "Bahraich",
+    "state_token": "",
+    "scores": [
+     "245",
+     "107",
+     "53",
+     "26",
+     "13",
+     "10",
+     "36"
+    ]
+   },
+   {
+    "name": "Budaun",
+    "state_token": "",
+    "scores": [
+     "244",
+     "110",
+     "51",
+     "27",
+     "13",
+     "12",
+     "31"
+    ]
+   },
+   {
+    "name": "Kannauj",
+    "state_token": "",
+    "scores": [
+     "244",
+     "112",
+     "48",
+     "24",
+     "11",
+     "9",
+     "40"
+    ]
+   },
+   {
+    "name": "Chamoli",
+    "state_token": "",
+    "scores": [
+     "352",
+     "128",
+     "65",
+     "35",
+     "29",
+     "24",
+     "71"
+    ]
+   },
+   {
+    "name": "Pithoragarh",
+    "state_token": "",
+    "scores": [
+     "344",
+     "137",
+     "56",
+     "33",
+     "23",
+     "21",
+     "74"
+    ]
+   },
+   {
+    "name": "Bageshwar",
+    "state_token": "",
+    "scores": [
+     "343",
+     "139",
+     "58",
+     "33",
+     "20",
+     "21",
+     "72"
+    ]
+   },
+   {
+    "name": "Dehradun",
+    "state_token": "",
+    "scores": [
+     "340",
+     "141",
+     "52",
+     "32",
+     "20",
+     "27",
+     "68"
+    ]
+   },
+   {
+    "name": "Pauri Garhwal",
+    "state_token": "Uttarakhand",
+    "scores": [
+     "335",
+     "140",
+     "56",
+     "30",
+     "17",
+     "20",
+     "72"
+    ]
+   },
+   {
+    "name": "Almora",
+    "state_token": "",
+    "scores": [
+     "327",
+     "131",
+     "57",
+     "28",
+     "19",
+     "22",
+     "70"
+    ]
+   },
+   {
+    "name": "Nainital",
+    "state_token": "",
+    "scores": [
+     "326",
+     "135",
+     "56",
+     "30",
+     "19",
+     "27",
+     "59"
+    ]
+   },
+   {
+    "name": "Champawat",
+    "state_token": "",
+    "scores": [
+     "324",
+     "123",
+     "60",
+     "30",
+     "20",
+     "22",
+     "69"
+    ]
+   },
+   {
+    "name": "Tehri Garhwal",
+    "state_token": "",
+    "scores": [
+     "322",
+     "127",
+     "57",
+     "30",
+     "18",
+     "21",
+     "69"
+    ]
+   },
+   {
+    "name": "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure, Facilities, Student Entitlements SS &CP: School Safety and Child Protection DL: Digital Learning GP: Governance Processes Categories State                      District                 Grade      Overall 1.Outcome   2. ECT                      5. DL     6. GP Uttarkashi",
+    "state_token": "",
+    "scores": [
+     "317",
+     "124",
+     "55",
+     "30",
+     "19",
+     "21",
+     "68"
+    ]
+   },
+   {
+    "name": "Rudraprayag",
+    "state_token": "",
+    "scores": [
+     "317",
+     "127",
+     "53",
+     "30",
+     "16",
+     "18",
+     "73"
+    ]
+   },
+   {
+    "name": "Udham Singh Nagar",
+    "state_token": "",
+    "scores": [
+     "313",
+     "119",
+     "52",
+     "31",
+     "16",
+     "26",
+     "69"
+    ]
+   },
+   {
+    "name": "Haridwar",
+    "state_token": "",
+    "scores": [
+     "310",
+     "124",
+     "49",
+     "30",
+     "14",
+     "23",
+     "70"
+    ]
+   },
+   {
+    "name": "Kolkata",
+    "state_token": "",
+    "scores": [
+     "299",
+     "161",
+     "59",
+     "25",
+     "7",
+     "15",
+     "32"
+    ]
+   },
+   {
+    "name": "Purba Medinipur",
+    "state_token": "",
+    "scores": [
+     "286",
+     "162",
+     "55",
+     "25",
+     "5",
+     "4",
+     "35"
+    ]
+   },
+   {
+    "name": "Hooghly",
+    "state_token": "",
+    "scores": [
+     "283",
+     "155",
+     "58",
+     "25",
+     "6",
+     "8",
+     "31"
+    ]
+   },
+   {
+    "name": "Howrah",
+    "state_token": "",
+    "scores": [
+     "278",
+     "154",
+     "57",
+     "22",
+     "5",
+     "8",
+     "32"
+    ]
+   },
+   {
+    "name": "Paschim Medinipur",
+    "state_token": "",
+    "scores": [
+     "277",
+     "149",
+     "61",
+     "27",
+     "6",
+     "4",
+     "30"
+    ]
+   },
+   {
+    "name": "North Twenty Four Parganas",
+    "state_token": "",
+    "scores": [
+     "277",
+     "150",
+     "59",
+     "24",
+     "6",
+     "9",
+     "29"
+    ]
+   },
+   {
+    "name": "Nadia",
+    "state_token": "",
+    "scores": [
+     "272",
+     "154",
+     "55",
+     "25",
+     "4",
+     "6",
+     "28"
+    ]
+   },
+   {
+    "name": "Bankura",
+    "state_token": "",
+    "scores": [
+     "272",
+     "150",
+     "58",
+     "23",
+     "5",
+     "5",
+     "31"
+    ]
+   },
+   {
+    "name": "Paschim Bardhaman",
+    "state_token": "",
+    "scores": [
+     "267",
+     "144",
+     "58",
+     "22",
+     "5",
+     "10",
+     "28"
+    ]
+   },
+   {
+    "name": "Purba Bardhaman",
+    "state_token": "",
+    "scores": [
+     "265",
+     "143",
+     "61",
+     "25",
+     "6",
+     "6",
+     "24"
+    ]
+   },
+   {
+    "name": "South Twenty Four                 Prachesta-2 Parganas",
+    "state_token": "",
+    "scores": [
+     "260",
+     "141",
+     "60",
+     "24",
+     "4",
+     "5",
+     "26"
+    ]
+   },
+   {
+    "name": "Siliguri",
+    "state_token": "West Bengal",
+    "scores": [
+     "260",
+     "134",
+     "53",
+     "27",
+     "6",
+     "10",
+     "30"
+    ]
+   },
+   {
+    "name": "Alipurduar",
+    "state_token": "",
+    "scores": [
+     "257",
+     "142",
+     "49",
+     "26",
+     "4",
+     "7",
+     "29"
+    ]
+   },
+   {
+    "name": "Puruliya",
+    "state_token": "",
+    "scores": [
+     "254",
+     "147",
+     "52",
+     "23",
+     "3",
+     "4",
+     "25"
+    ]
+   },
+   {
+    "name": "Kalimpong",
+    "state_token": "",
+    "scores": [
+     "254",
+     "139",
+     "46",
+     "21",
+     "5",
+     "6",
+     "37"
+    ]
+   },
+   {
+    "name": "Jhargram",
+    "state_token": "",
+    "scores": [
+     "250",
+     "133",
+     "58",
+     "25",
+     "5",
+     "3",
+     "26"
+    ]
+   },
+   {
+    "name": "Murshidabad",
+    "state_token": "",
+    "scores": [
+     "250",
+     "126",
+     "60",
+     "25",
+     "5",
+     "5",
+     "29"
+    ]
+   },
+   {
+    "name": "Jalpaiguri",
+    "state_token": "",
+    "scores": [
+     "249",
+     "134",
+     "51",
+     "23",
+     "5",
+     "7",
+     "29"
+    ]
+   },
+   {
+    "name": "Birbhum",
+    "state_token": "",
+    "scores": [
+     "248",
+     "139",
+     "55",
+     "21",
+     "6",
+     "5",
+     "22"
+    ]
+   },
+   {
+    "name": "Coochbehar",
+    "state_token": "",
+    "scores": [
+     "244",
+     "119",
+     "64",
+     "26",
+     "5",
+     "4",
+     "26"
+    ]
+   },
+   {
+    "name": "Dakshin Dinajpur",
+    "state_token": "",
+    "scores": [
+     "244",
+     "137",
+     "49",
+     "23",
+     "4",
+     "5",
+     "26"
+    ]
+   },
+   {
+    "name": "Darjiling",
+    "state_token": "",
+    "scores": [
+     "231",
+     "131",
+     "40",
+     "20",
+     "3",
+     "6",
+     "31"
+    ]
+   },
+   {
+    "name": "Maldah",
+    "state_token": "",
+    "scores": [
+     "215",
+     "113",
+     "46",
+     "23",
+     "3",
+     "6",
+     "24"
+    ]
+   },
+   {
+    "name": "Uttar Dinajpur",
+    "state_token": "",
+    "scores": [
+     "214",
+     "104",
+     "52",
+     "24",
+     "3",
+     "5",
+     "26"
+    ]
+   }
+  ],
+  "clean_unique": 730,
+  "matched_exact": 662,
+  "matched_fuzzy": 29,
+  "unmatched": [
+   "Ahilyanagar",
+   "Angul",
+   "Asr",
+   "Aurangabad (Bihar)",
+   "Balasore",
+   "Bengaluru U North",
+   "Bengaluru U South",
+   "Bichom",
+   "Capital Complex Itanagar",
+   "Chennai (Ext. Gcc)",
+   "Chhatrapati Sambhajinagar",
+   "Dahod",
+   "Dangs",
+   "Dharashiv",
+   "District",
+   "Facilities",
+   "Gourela Pendra Marvahi",
+   "Kadapa",
+   "Kamrup-Rural",
+   "Kawardha",
+   "Keonjhar",
+   "Keyi Panyor",
+   "Khandwa",
+   "Lahul & Spiti",
+   "Maihar",
+   "Mohla-Manpur-Chowki",
+   "Nagar Haveli Dadra And Nagar Haveli",
+   "Nellore",
+   "Note: ECT: Effective Classroom Transactions IF&SE: Infrastructure",
+   "Pandhurna",
+   "Raigarh (Maharashtra)",
+   "Siaha",
+   "Siliguri",
+   "South West B-II",
+   "Sribhumi",
+   "Tumakuru Madhugiri",
+   "Uttara Kannada Sirsi",
+   "West A",
+   "lpara"
+  ],
+  "fuzzy_examples": [
+   [
+    "Manyam",
+    "mansa"
+   ],
+   [
+    "Sri Satyasai",
+    "srisathyasai"
+   ],
+   [
+    "Sibsagar",
+    "sivasagar"
+   ],
+   [
+    "South Salmara- Mankachar",
+    "southsalmaramancachar"
+   ],
+   [
+    "Baster",
+    "bastar"
+   ],
+   [
+    "Manendragarh-Chirmiri- Bharatpur",
+    "manendragarhchirimiribharatpur"
+   ],
+   [
+    "Khairagarh-Chuikhadan- Gandai",
+    "khairgarhchhuikhadangandai"
+   ],
+   [
+    "Gariaband",
+    "gariyaband"
+   ],
+   [
+    "South West B-I",
+    "southwest"
+   ],
+   [
+    "South West A",
+    "southwest"
+   ],
+   [
+    "North West B-I",
+    "northwest"
+   ],
+   [
+    "North West A",
+    "northwest"
+   ]
+  ]
+ },
+ "water": {
+  "files": 63,
+  "rows": 174635,
+  "year_min": 2000,
+  "year_max": 2025,
+  "rows_2019_on": 30016,
+  "districts_with_samples": 584,
+  "exceedances_all": {
+   "Iron(mg/L)": 5917,
+   "Uranium(mg/L)": 1915,
+   "Arsenic (mg/L)": 57
+  },
+  "exceedances_2019_on": {
+   "Uranium(mg/L)": 1915,
+   "Iron(mg/L)": 80,
+   "Arsenic (mg/L)": 15
+  },
+  "per_district_recent": {
+   "602": 84,
+   "632": 66,
+   "505": 115,
+   "502": 303,
+   "511": 40,
+   "523": 78,
+   "520": 35,
+   "510": 87,
+   "517": 34,
+   "504": 46,
+   "515": 44,
+   "503": 46,
+   "519": 30,
+   "506": 114,
+   "521": 22,
+   "239": 5,
+   "229": 4,
+   "235": 1,
+   "234": 3,
+   "237": 1,
+   "301": 21,
+   "281": 4,
+   "291": 7,
+   "292": 38,
+   "282": 10,
+   "293": 4,
+   "285": 8,
+   "296": 10,
+   "287": 8,
+   "297": 24,
+   "616": 16,
+   "286": 7,
+   "283": 15,
+   "295": 8,
+   "284": 2,
+   "294": 5,
+   "289": 6,
+   "705": 3,
+   "618": 9,
+   "298": 2,
+   "302": 12,
+   "617": 1,
+   "290": 6,
+   "288": 2,
+   "280": 2,
+   "300": 2,
+   "212": 64,
+   "196": 17,
+   "199": 34,
+   "219": 10,
+   "198": 16,
+   "215": 18,
+   "214": 24,
+   "223": 33,
+   "209": 72,
+   "188": 4,
+   "204": 13,
+   "192": 8,
+   "208": 21,
+   "189": 25,
+   "191": 47,
+   "194": 50,
+   "203": 14,
+   "213": 31,
+   "217": 23,
+   "193": 64,
+   "224": 28,
+   "200": 10,
+   "197": 28,
+   "190": 7,
+   "201": 11,
+   "216": 6,
+   "206": 37,
+   "220": 8,
+   "211": 16,
+   "222": 24,
+   "205": 14,
+   "221": 20,
+   "195": 13,
+   "218": 39,
+   "202": 16,
+   "210": 38,
+   "207": 4,
+   "387": 322,
+   "389": 294,
+   "378": 410,
+   "375": 306,
+   "379": 250,
+   "734": 77,
+   "384": 161,
+   "380": 354,
+   "386": 516,
+   "383": 286,
+   "377": 147,
+   "388": 213,
+   "650": 12,
+   "385": 130,
+   "382": 58,
+   "374": 119,
+   "644": 11,
+   "376": 2,
+   "648": 13,
+   "649": 6,
+   "381": 47,
+   "645": 9,
+   "643": 3,
+   "44": 6,
+   "83": 8,
+   "82": 30,
+   "85": 6,
+   "78": 3,
+   "670": 1,
+   "79": 7,
+   "84": 6,
+   "465": 22,
+   "551": 88,
+   "552": 62,
+   "458": 72,
+   "453": 32,
+   "440": 23,
+   "456": 41,
+   "444": 21,
+   "450": 30,
+   "461": 63,
+   "459": 51,
+   "448": 78,
+   "452": 35,
+   "447": 64,
+   "441": 30,
+   "460": 34,
+   "439": 57,
+   "442": 72,
+   "451": 31,
+   "462": 24,
+   "449": 54,
+   "438": 17,
+   "457": 50,
+   "443": 37,
+   "445": 26,
+   "455": 7,
+   "454": 38,
+   "464": 2,
+   "674": 1,
+   "446": 3,
+   "24": 18,
+   "26": 79,
+   "25": 6,
+   "18": 83,
+   "17": 6,
+   "22": 13,
+   "20": 5,
+   "16": 3,
+   "70": 68,
+   "619": 73,
+   "63": 109,
+   "61": 40,
+   "75": 112,
+   "604": 48,
+   "65": 53,
+   "76": 53,
+   "58": 41,
+   "67": 93,
+   "71": 47,
+   "68": 45,
+   "59": 94,
+   "64": 34,
+   "72": 33,
+   "73": 47,
+   "66": 67,
+   "60": 26,
+   "62": 60,
+   "701": 26,
+   "74": 114,
+   "69": 31,
+   "339": 114,
+   "332": 49,
+   "331": 38,
+   "329": 28,
+   "341": 2,
+   "327": 27,
+   "325": 19,
+   "343": 36,
+   "322": 24,
+   "607": 9,
+   "336": 8,
+   "334": 6,
+   "338": 11,
+   "326": 20,
+   "340": 4,
+   "337": 8,
+   "606": 8,
+   "328": 2,
+   "324": 6,
+   "330": 6,
+   "323": 2,
+   "5": 232,
+   "12": 80,
+   "627": 16,
+   "13": 8,
+   "14": 43,
+   "3": 26,
+   "7": 110,
+   "8": 18,
+   "11": 4,
+   "1": 2,
+   "541": 134,
+   "539": 134,
+   "534": 169,
+   "536": 46,
+   "532": 171,
+   "530": 72,
+   "547": 188,
+   "527": 106,
+   "538": 88,
+   "549": 177,
+   "540": 40,
+   "545": 133,
+   "524": 30,
+   "550": 180,
+   "528": 43,
+   "546": 87,
+   "544": 103,
+   "542": 95,
+   "535": 58,
+   "526": 72,
+   "533": 36,
+   "548": 71,
+   "543": 36,
+   "525": 21,
+   "537": 21,
+   "529": 24,
+   "531": 8,
+   "559": 69,
+   "566": 57,
+   "556": 54,
+   "563": 73,
+   "555": 73,
+   "557": 50,
+   "554": 58,
+   "567": 55,
+   "562": 115,
+   "564": 53,
+   "558": 51,
+   "565": 82,
+   "561": 78,
+   "560": 43,
+   "469": 128,
+   "500": 182,
+   "499": 85,
+   "665": 65,
+   "492": 208,
+   "495": 184,
+   "498": 160,
+   "477": 91,
+   "478": 65,
+   "487": 152,
+   "473": 126,
+   "481": 83,
+   "474": 81,
+   "480": 101,
+   "496": 118,
+   "486": 58,
+   "490": 166,
+   "497": 80,
+   "479": 66,
+   "471": 84,
+   "470": 148,
+   "485": 112,
+   "472": 81,
+   "483": 70,
+   "476": 56,
+   "484": 196,
+   "468": 133,
+   "488": 77,
+   "493": 121,
+   "475": 75,
+   "494": 154,
+   "489": 61,
+   "491": 52,
+   "466": 6,
+   "273": 22,
+   "278": 8,
+   "274": 1,
+   "656": 3,
+   "279": 1,
+   "276": 4,
+   "407": 54,
+   "400": 51,
+   "432": 107,
+   "411": 122,
+   "667": 45,
+   "420": 76,
+   "406": 72,
+   "430": 44,
+   "402": 93,
+   "639": 45,
+   "423": 88,
+   "428": 143,
+   "392": 141,
+   "390": 71,
+   "426": 159,
+   "404": 44,
+   "399": 136,
+   "414": 76,
+   "436": 52,
+   "433": 104,
+   "424": 89,
+   "403": 59,
+   "429": 102,
+   "427": 69,
+   "396": 83,
+   "398": 99,
+   "437": 91,
+   "415": 110,
+   "395": 46,
+   "391": 62,
+   "394": 100,
+   "417": 46,
+   "409": 74,
+   "416": 75,
+   "418": 69,
+   "435": 101,
+   "413": 62,
+   "397": 50,
+   "422": 63,
+   "434": 54,
+   "393": 33,
+   "405": 98,
+   "412": 37,
+   "425": 117,
+   "638": 64,
+   "421": 91,
+   "419": 74,
+   "431": 69,
+   "401": 35,
+   "410": 85,
+   "408": 42,
+   "244": 2,
+   "350": 144,
+   "353": 77,
+   "348": 39,
+   "349": 79,
+   "345": 140,
+   "370": 33,
+   "361": 100,
+   "369": 115,
+   "373": 170,
+   "352": 92,
+   "365": 179,
+   "363": 105,
+   "359": 45,
+   "354": 188,
+   "371": 179,
+   "344": 119,
+   "356": 68,
+   "358": 67,
+   "366": 69,
+   "367": 71,
+   "372": 117,
+   "347": 130,
+   "360": 47,
+   "346": 64,
+   "362": 97,
+   "355": 19,
+   "364": 34,
+   "368": 40,
+   "357": 31,
+   "351": 14,
+   "28": 73,
+   "651": 28,
+   "34": 50,
+   "33": 55,
+   "42": 33,
+   "27": 18,
+   "41": 56,
+   "609": 20,
+   "30": 36,
+   "608": 33,
+   "32": 39,
+   "43": 35,
+   "40": 9,
+   "29": 53,
+   "38": 14,
+   "39": 33,
+   "662": 42,
+   "605": 7,
+   "36": 41,
+   "35": 17,
+   "37": 25,
+   "31": 13,
+   "600": 15,
+   "598": 2,
+   "100": 112,
+   "93": 89,
+   "107": 133,
+   "98": 32,
+   "86": 76,
+   "114": 33,
+   "105": 74,
+   "109": 40,
+   "87": 60,
+   "116": 43,
+   "102": 152,
+   "117": 96,
+   "92": 133,
+   "115": 40,
+   "89": 33,
+   "99": 38,
+   "90": 86,
+   "629": 14,
+   "88": 65,
+   "96": 79,
+   "103": 104,
+   "108": 45,
+   "112": 75,
+   "110": 54,
+   "94": 35,
+   "111": 51,
+   "113": 45,
+   "91": 65,
+   "97": 32,
+   "95": 57,
+   "101": 48,
+   "104": 31,
+   "106": 36,
+   "586": 26,
+   "570": 72,
+   "592": 143,
+   "574": 136,
+   "568": 35,
+   "589": 85,
+   "584": 132,
+   "579": 25,
+   "573": 109,
+   "595": 73,
+   "597": 53,
+   "596": 86,
+   "569": 72,
+   "581": 39,
+   "593": 43,
+   "578": 48,
+   "610": 34,
+   "588": 44,
+   "577": 59,
+   "571": 64,
+   "575": 57,
+   "582": 38,
+   "576": 14,
+   "634": 21,
+   "580": 60,
+   "572": 89,
+   "583": 35,
+   "591": 59,
+   "587": 19,
+   "594": 79,
+   "585": 16,
+   "590": 6,
+   "271": 37,
+   "270": 33,
+   "654": 16,
+   "269": 19,
+   "653": 10,
+   "655": 8,
+   "272": 10,
+   "652": 3,
+   "509": 49,
+   "512": 78,
+   "522": 54,
+   "518": 76,
+   "507": 24,
+   "513": 93,
+   "514": 94,
+   "508": 28,
+   "501": 32,
+   "516": 10,
+   "686": 4,
+   "56": 48,
+   "50": 45,
+   "49": 76,
+   "48": 6,
+   "45": 26,
+   "51": 25,
+   "57": 5,
+   "52": 2,
+   "153": 2,
+   "182": 3,
+   "130": 3,
+   "118": 4,
+   "161": 1,
+   "167": 1,
+   "185": 8,
+   "146": 2,
+   "132": 1,
+   "140": 2,
+   "127": 3,
+   "125": 2,
+   "186": 3,
+   "149": 2,
+   "151": 4,
+   "147": 1,
+   "170": 1,
+   "126": 3,
+   "135": 1,
+   "160": 2,
+   "179": 2,
+   "131": 1,
+   "137": 2,
+   "187": 2,
+   "139": 2,
+   "305": 82,
+   "304": 119,
+   "303": 66,
+   "306": 77,
+   "313": 41,
+   "321": 102,
+   "704": 70,
+   "318": 66,
+   "307": 95,
+   "312": 27,
+   "314": 10,
+   "310": 15,
+   "9999": 24,
+   "316": 13,
+   "319": 68,
+   "703": 20,
+   "320": 55,
+   "317": 15,
+   "311": 14,
+   "309": 11,
+   "308": 1
+  },
+  "per_district_all": {
+   "602": 463,
+   "632": 171,
+   "517": 614,
+   "520": 835,
+   "505": 844,
+   "515": 642,
+   "502": 3095,
+   "511": 481,
+   "510": 886,
+   "521": 510,
+   "523": 568,
+   "519": 527,
+   "504": 404,
+   "506": 950,
+   "503": 579,
+   "509": 730,
+   "232": 21,
+   "239": 33,
+   "234": 15,
+   "229": 33,
+   "235": 1,
+   "237": 1,
+   "301": 130,
+   "281": 63,
+   "287": 64,
+   "291": 222,
+   "284": 77,
+   "292": 190,
+   "297": 178,
+   "295": 101,
+   "282": 108,
+   "286": 64,
+   "293": 53,
+   "285": 67,
+   "296": 57,
+   "290": 63,
+   "283": 140,
+   "300": 57,
+   "616": 16,
+   "280": 23,
+   "294": 22,
+   "288": 31,
+   "302": 96,
+   "289": 18,
+   "705": 3,
+   "618": 9,
+   "298": 21,
+   "617": 1,
+   "200": 59,
+   "216": 70,
+   "212": 170,
+   "196": 84,
+   "192": 83,
+   "210": 84,
+   "215": 104,
+   "199": 95,
+   "190": 65,
+   "214": 104,
+   "219": 20,
+   "198": 72,
+   "218": 137,
+   "222": 97,
+   "223": 107,
+   "209": 162,
+   "188": 28,
+   "213": 122,
+   "204": 41,
+   "208": 126,
+   "189": 102,
+   "191": 123,
+   "211": 71,
+   "194": 86,
+   "203": 48,
+   "195": 56,
+   "221": 58,
+   "217": 62,
+   "193": 109,
+   "224": 76,
+   "197": 99,
+   "201": 109,
+   "207": 56,
+   "202": 68,
+   "206": 93,
+   "220": 11,
+   "205": 55,
+   "387": 1074,
+   "389": 993,
+   "378": 930,
+   "375": 846,
+   "379": 685,
+   "734": 233,
+   "384": 404,
+   "380": 865,
+   "386": 1217,
+   "383": 708,
+   "377": 420,
+   "388": 625,
+   "650": 12,
+   "374": 387,
+   "381": 196,
+   "385": 436,
+   "376": 77,
+   "382": 200,
+   "644": 11,
+   "648": 13,
+   "649": 6,
+   "645": 9,
+   "643": 3,
+   "44": 36,
+   "84": 239,
+   "78": 91,
+   "82": 434,
+   "83": 180,
+   "85": 93,
+   "79": 90,
+   "670": 1,
+   "81": 32,
+   "77": 9,
+   "465": 169,
+   "551": 375,
+   "552": 299,
+   "459": 530,
+   "458": 532,
+   "453": 236,
+   "440": 183,
+   "438": 216,
+   "449": 652,
+   "456": 328,
+   "460": 432,
+   "444": 305,
+   "448": 775,
+   "450": 210,
+   "461": 515,
+   "452": 216,
+   "447": 698,
+   "457": 687,
+   "445": 295,
+   "443": 499,
+   "441": 320,
+   "439": 614,
+   "442": 528,
+   "451": 256,
+   "462": 228,
+   "454": 366,
+   "455": 129,
+   "464": 23,
+   "674": 1,
+   "446": 33,
+   "24": 149,
+   "26": 366,
+   "25": 174,
+   "17": 43,
+   "22": 128,
+   "18": 319,
+   "20": 36,
+   "16": 3,
+   "70": 215,
+   "74": 620,
+   "619": 306,
+   "701": 164,
+   "63": 584,
+   "61": 222,
+   "75": 606,
+   "604": 289,
+   "65": 397,
+   "76": 312,
+   "58": 263,
+   "67": 498,
+   "59": 491,
+   "72": 209,
+   "64": 221,
+   "71": 298,
+   "68": 238,
+   "73": 277,
+   "66": 340,
+   "60": 100,
+   "62": 219,
+   "69": 164,
+   "343": 150,
+   "339": 285,
+   "337": 42,
+   "332": 114,
+   "331": 158,
+   "327": 94,
+   "324": 71,
+   "325": 81,
+   "329": 104,
+   "323": 38,
+   "341": 2,
+   "338": 109,
+   "330": 26,
+   "322": 89,
+   "340": 36,
+   "607": 9,
+   "336": 51,
+   "328": 13,
+   "334": 15,
+   "326": 137,
+   "606": 8,
+   "5": 1194,
+   "12": 450,
+   "627": 88,
+   "623": 4,
+   "13": 16,
+   "14": 263,
+   "3": 60,
+   "7": 729,
+   "1": 9,
+   "8": 59,
+   "11": 22,
+   "541": 563,
+   "527": 772,
+   "539": 752,
+   "534": 732,
+   "536": 269,
+   "533": 317,
+   "537": 239,
+   "538": 764,
+   "532": 692,
+   "531": 188,
+   "530": 628,
+   "547": 783,
+   "549": 540,
+   "543": 298,
+   "540": 288,
+   "548": 549,
+   "545": 570,
+   "524": 272,
+   "550": 814,
+   "529": 358,
+   "528": 258,
+   "546": 488,
+   "535": 340,
+   "544": 477,
+   "525": 182,
+   "542": 475,
+   "526": 399,
+   "559": 672,
+   "566": 816,
+   "558": 540,
+   "554": 623,
+   "556": 516,
+   "563": 823,
+   "564": 517,
+   "555": 827,
+   "557": 608,
+   "567": 501,
+   "565": 763,
+   "562": 965,
+   "560": 696,
+   "561": 606,
+   "469": 375,
+   "500": 919,
+   "492": 950,
+   "499": 372,
+   "665": 384,
+   "478": 391,
+   "495": 835,
+   "470": 484,
+   "498": 758,
+   "477": 267,
+   "487": 749,
+   "468": 985,
+   "471": 476,
+   "473": 829,
+   "483": 185,
+   "481": 414,
+   "491": 457,
+   "474": 435,
+   "496": 680,
+   "480": 677,
+   "486": 256,
+   "490": 753,
+   "493": 479,
+   "475": 727,
+   "497": 412,
+   "479": 384,
+   "489": 276,
+   "485": 525,
+   "472": 502,
+   "476": 434,
+   "484": 779,
+   "488": 305,
+   "494": 789,
+   "466": 6,
+   "278": 76,
+   "273": 71,
+   "274": 29,
+   "276": 22,
+   "656": 3,
+   "657": 24,
+   "279": 9,
+   "277": 1,
+   "639": 198,
+   "407": 318,
+   "400": 331,
+   "432": 596,
+   "411": 430,
+   "667": 206,
+   "396": 221,
+   "420": 351,
+   "436": 260,
+   "406": 348,
+   "430": 261,
+   "402": 531,
+   "423": 423,
+   "428": 697,
+   "392": 696,
+   "405": 398,
+   "390": 295,
+   "426": 738,
+   "404": 217,
+   "399": 677,
+   "395": 303,
+   "414": 358,
+   "417": 285,
+   "433": 482,
+   "424": 506,
+   "403": 333,
+   "429": 387,
+   "394": 470,
+   "427": 323,
+   "398": 578,
+   "437": 446,
+   "415": 507,
+   "391": 217,
+   "409": 372,
+   "416": 407,
+   "418": 349,
+   "435": 449,
+   "413": 313,
+   "397": 226,
+   "422": 323,
+   "434": 341,
+   "393": 163,
+   "412": 188,
+   "425": 644,
+   "638": 221,
+   "421": 454,
+   "419": 381,
+   "431": 364,
+   "401": 171,
+   "410": 275,
+   "408": 202,
+   "245": 5,
+   "244": 34,
+   "247": 1,
+   "250": 4,
+   "350": 747,
+   "353": 329,
+   "347": 886,
+   "348": 221,
+   "349": 518,
+   "345": 682,
+   "370": 234,
+   "361": 821,
+   "369": 727,
+   "373": 812,
+   "352": 569,
+   "365": 1030,
+   "363": 659,
+   "359": 179,
+   "354": 1274,
+   "356": 353,
+   "371": 864,
+   "344": 619,
+   "358": 572,
+   "366": 286,
+   "367": 397,
+   "372": 531,
+   "360": 201,
+   "346": 370,
+   "362": 550,
+   "355": 211,
+   "364": 239,
+   "357": 166,
+   "368": 255,
+   "351": 98,
+   "41": 363,
+   "28": 520,
+   "651": 290,
+   "39": 215,
+   "34": 238,
+   "33": 347,
+   "42": 294,
+   "27": 158,
+   "43": 239,
+   "37": 262,
+   "38": 108,
+   "609": 231,
+   "30": 193,
+   "608": 213,
+   "29": 224,
+   "605": 135,
+   "32": 347,
+   "36": 264,
+   "40": 109,
+   "662": 217,
+   "31": 68,
+   "35": 140,
+   "9999": 61,
+   "600": 60,
+   "598": 21,
+   "100": 467,
+   "93": 437,
+   "97": 239,
+   "115": 277,
+   "90": 679,
+   "107": 561,
+   "98": 226,
+   "86": 479,
+   "103": 610,
+   "114": 309,
+   "91": 500,
+   "105": 379,
+   "95": 331,
+   "109": 277,
+   "87": 455,
+   "116": 285,
+   "102": 598,
+   "104": 181,
+   "117": 633,
+   "110": 470,
+   "92": 547,
+   "88": 317,
+   "89": 249,
+   "99": 267,
+   "629": 90,
+   "96": 431,
+   "108": 283,
+   "106": 195,
+   "112": 413,
+   "94": 206,
+   "111": 384,
+   "113": 314,
+   "101": 261,
+   "586": 236,
+   "570": 265,
+   "592": 535,
+   "584": 353,
+   "574": 482,
+   "582": 311,
+   "568": 186,
+   "589": 237,
+   "579": 139,
+   "573": 520,
+   "578": 160,
+   "595": 362,
+   "597": 228,
+   "596": 329,
+   "590": 91,
+   "569": 318,
+   "581": 137,
+   "593": 202,
+   "577": 183,
+   "610": 101,
+   "588": 158,
+   "585": 206,
+   "571": 261,
+   "583": 367,
+   "575": 247,
+   "576": 142,
+   "572": 364,
+   "634": 195,
+   "580": 325,
+   "591": 284,
+   "587": 129,
+   "594": 366,
+   "269": 64,
+   "272": 118,
+   "271": 116,
+   "270": 105,
+   "654": 16,
+   "653": 10,
+   "655": 8,
+   "652": 3,
+   "501": 696,
+   "512": 541,
+   "514": 574,
+   "507": 170,
+   "522": 555,
+   "518": 619,
+   "513": 439,
+   "516": 325,
+   "508": 420,
+   "686": 18,
+   "56": 323,
+   "50": 149,
+   "49": 285,
+   "48": 28,
+   "45": 32,
+   "51": 79,
+   "57": 5,
+   "52": 2,
+   "120": 178,
+   "185": 225,
+   "118": 155,
+   "122": 84,
+   "170": 76,
+   "132": 86,
+   "171": 81,
+   "123": 175,
+   "175": 191,
+   "150": 199,
+   "151": 101,
+   "146": 150,
+   "186": 229,
+   "158": 64,
+   "156": 103,
+   "121": 75,
+   "119": 122,
+   "130": 138,
+   "133": 126,
+   "138": 149,
+   "128": 112,
+   "183": 177,
+   "140": 84,
+   "173": 47,
+   "142": 120,
+   "162": 121,
+   "168": 76,
+   "161": 90,
+   "135": 75,
+   "154": 45,
+   "187": 73,
+   "141": 61,
+   "134": 153,
+   "184": 88,
+   "157": 106,
+   "143": 91,
+   "169": 82,
+   "159": 138,
+   "174": 123,
+   "153": 111,
+   "179": 49,
+   "176": 56,
+   "129": 186,
+   "147": 125,
+   "126": 168,
+   "182": 97,
+   "152": 140,
+   "178": 52,
+   "177": 65,
+   "124": 33,
+   "172": 82,
+   "139": 77,
+   "131": 91,
+   "125": 87,
+   "137": 145,
+   "166": 156,
+   "127": 91,
+   "180": 103,
+   "148": 138,
+   "167": 54,
+   "165": 51,
+   "160": 113,
+   "149": 100,
+   "163": 73,
+   "136": 74,
+   "181": 23,
+   "144": 36,
+   "164": 101,
+   "155": 67,
+   "145": 16,
+   "307": 809,
+   "308": 266,
+   "303": 328,
+   "316": 359,
+   "321": 555,
+   "319": 505,
+   "305": 728,
+   "306": 451,
+   "317": 146,
+   "304": 642,
+   "314": 416,
+   "311": 200,
+   "309": 205,
+   "313": 237,
+   "704": 352,
+   "318": 360,
+   "312": 284,
+   "320": 458,
+   "703": 76,
+   "310": 134
+  },
+  "app_frame_buckets_2019_on": {
+   "none": 180,
+   "one_to_nine": 105,
+   "ten_plus": 421
+  },
+  "app_frame_without_lgd_code": 3,
+  "app_frame_districts": 709
+ }
+}

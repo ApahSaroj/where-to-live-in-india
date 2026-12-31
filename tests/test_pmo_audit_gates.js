@@ -1,0 +1,303 @@
+#!/usr/bin/env node
+/**
+ * PMO audit gates, run against the CURRENT build. Read-only.
+ *
+ * These tests are written to fail where the app falls short. Nothing in this file
+ * changes the app: it loads src/appRuntime.ts through tests/harness.js and asserts
+ * on what the current code actually does.
+ *
+ * Gate A  No secret ranking inside indistinguishable intervals.
+ * Gate B  Hard floors are non-compensatory, including for unmeasured dimensions.
+ * Gate C  Provenance completeness and label correctness on every source row.
+ * Gate D  LGD join integrity and how post-2011 split districts inherit 2011 figures.
+ *
+ * Run: node tests/test_pmo_audit_gates.js
+ */
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const { loadApp, ROOT } = require('./harness.js');
+
+const results = [];
+function test(gate, name, fn) {
+  let out;
+  try { out = fn(); } catch (e) { out = { pass: false, detail: 'threw: ' + (e && e.message || e) }; }
+  results.push({ gate, name, pass: !!out.pass, detail: out.detail || '' });
+  const tag = out.pass ? 'PASS' : 'FAIL';
+  console.log(`${tag}  ${gate}  ${name}\n        ${out.detail || ''}`);
+}
+const pass = (detail) => ({ pass: true, detail });
+const fail = (detail) => ({ pass: false, detail });
+
+const app = loadApp();
+const DATA = app.DATA;
+
+function renderWith(opts) {
+  app.setFloor('', 0);
+  app.setCov(false);
+  app.setState('');
+  app.setKids(false);
+  app.setPrio('balanced');
+  if (opts) {
+    if (opts.floor) app.setFloor(opts.floor[0], opts.floor[1]);
+    if (opts.cov) app.setCov(true);
+  }
+  app.render();
+  return app.__ctx.window.__rows || [];
+}
+
+function overlaps(a, b) { return a.lo <= b.hi && a.hi >= b.lo; }
+
+// ---------------------------------------------------------------- GATE A
+console.log('\n=== GATE A: no secret ranking ===');
+const rowsA = renderWith();
+const top = rowsA.slice(0, 60).map(x => ({ x, b: app.bootstrap(x.r) }));
+
+test('A', 'A1 the list prints no ordinal rank number', () => {
+  const html = app.rowHtml(rowsA[0], 0);
+  const m = html.match(/class="rk[^"]*">([^<]*)</);
+  if (!m) return pass('no rank cell in row markup');
+  if (/^\s*\d+\s*$/.test(m[1])) return fail(`row markup prints ordinal rank "${m[1].trim()}" at rowHtml() -> <span class="rk num"> (appRuntime.ts:647)`);
+  return pass(`rank cell reads "${m[1]}"`);
+});
+
+test('A', 'A2 adjacent rows whose intervals overlap are not ordered by score', () => {
+  let violations = 0, examples = [];
+  for (let i = 0; i < top.length - 1; i++) {
+    if (!overlaps(top[i].b, top[i + 1].b)) continue;
+    if (top[i].x.score > top[i + 1].x.score) {
+      violations++;
+      if (examples.length < 3) examples.push(`${top[i].x.r.district} (${top[i].x.score.toFixed(2)}, ${top[i].b.lo.toFixed(1)}-${top[i].b.hi.toFixed(1)}) above ${top[i + 1].x.r.district} (${top[i + 1].x.score.toFixed(2)}, ${top[i + 1].b.lo.toFixed(1)}-${top[i + 1].b.hi.toFixed(1)})`);
+    }
+  }
+  if (violations) return fail(`${violations} of ${top.length - 1} adjacent pairs have overlapping intervals but are ordered by decimal score; sort at appRuntime.ts:601 (b.p-a.p)||(b.score-a.score). e.g. ${examples.join('; ')}`);
+  return pass('no adjacent overlapping pair ordered by score');
+});
+
+test('A', 'A3 the single answer is not chosen by score inside the indistinguishable band', () => {
+  const scored = rowsA.map(x => ({ x, score: x.score })).filter(o => o.score !== null).sort((a, b) => b.score - a.score);
+  const iv = scored.slice(0, 40).map(o => { const b = app.bootstrap(o.x.r, 0, app.W); return { o, lo: b.lo === null ? o.score : b.lo, hi: b.hi === null ? o.score : b.hi }; });
+  const lead = iv[0];
+  const band = iv.filter(o => o.lo <= lead.hi && o.hi >= lead.lo);
+  const chosen = app.answerUnder(rowsA.map(x => ({ r: x.r })), app.W);
+  const maxInBand = band.slice().sort((a, b) => b.o.score - a.o.score)[0];
+  const alphaFirst = band.slice().sort((a, b) => a.o.x.r.district.localeCompare(b.o.x.r.district))[0];
+  if (!chosen) return fail('answerUnder returned null');
+  if (chosen.district === maxInBand.o.x.r.district && maxInBand.o.x.r.district !== alphaFirst.o.x.r.district) {
+    return fail(`answerUnder picks ${chosen.district}, which is the highest decimal score in a ${band.length}-district band; appRuntime.ts:305 sorts the band by (cov, score)`);
+  }
+  return pass(`picks ${chosen.district} from a ${band.length}-district band, not the score leader`);
+});
+
+// ---------------------------------------------------------------- GATE B
+console.log('\n=== GATE B: floors are non-compensatory ===');
+const noAir = DATA.districts.filter(r => !r.air || r.air.pm25 === null || r.air.pm25 === undefined);
+const noWater = DATA.districts.filter(r => !r.water || (r.water.stage == null && r.water.safety == null && r.water.tap == null));
+
+test('B', 'B0 how many districts carry no air measurement at all', () => {
+  return pass(`${noAir.length} of ${DATA.districts.length} districts have air === null; ${DATA.counts.air} carry a figure`);
+});
+
+test('B', 'B1 an air floor does not admit districts with no air measurement', () => {
+  const rows = renderWith({ floor: ['air', 50] });
+  const leaks = rows.filter(x => !x.r.air || x.r.air.pm25 === null || x.r.air.pm25 === undefined);
+  if (leaks.length) return fail(`${leaks.length} districts with no air measurement survive an air floor of 50, e.g. ${leaks.slice(0, 5).map(x => x.r.district).join(', ')}; appRuntime.ts:586 and :593 skip the floor when dimScore() returns null`);
+  return pass('no unmeasured district survives the air floor');
+});
+
+test('B', 'B2 a water floor does not admit districts with no water measurement', () => {
+  const rows = renderWith({ floor: ['water', 50] });
+  const leaks = rows.filter(x => !x.r.water || (x.r.water.stage == null && x.r.water.safety == null && x.r.water.tap == null));
+  if (leaks.length) return fail(`${leaks.length} districts with no water measurement survive a water floor of 50, e.g. ${leaks.slice(0, 5).map(x => x.r.district).join(', ')}; same null-skip at appRuntime.ts:586`);
+  return pass('no unmeasured district survives the water floor');
+});
+
+test('B', 'B3 a district with no air is flagged as unverified rather than shown as clean', () => {
+  const rows = renderWith({ floor: ['air', 50] });
+  const one = rows.find(x => !x.r.air || x.r.air.pm25 === null || x.r.air.pm25 === undefined);
+  if (!one) return pass('no unmeasured district is in the pool to check');
+  const html = app.rowHtml(one, 0) + app.rowHtml(one, 0);
+  if (/unverified|no monitor|not measured/i.test(html)) return pass(`${one.r.district} is flagged in its row`);
+  return fail(`${one.r.district} has no air figure but its row shows a score of ${one.score.toFixed(1)} and no unverified flag; the chip reads "no figure" only inside the expanded detail (appRuntime.ts:641-644)`);
+});
+
+test('B', 'B4 a missing dimension renormalises the score instead of lowering it', () => {
+  const one = DATA.districts.find(r => (!r.air || r.air.pm25 == null) && r.health && r.shelter);
+  if (!one) return pass('no district to test');
+  const c = app.composite(one, app.W);
+  const withAirWeight = app.W.air;
+  if (c.score === null) return pass('score is null when a dimension is missing');
+  return fail(`${one.district} scores ${c.score.toFixed(1)} on ${c.cov} of 8 dimensions; appRuntime.ts:219 drops the missing dimension and renormalises by the weight left (${(1 - withAirWeight).toFixed(2)}), so missing air raises the score relative to a district with measured air`);
+});
+
+// ---------------------------------------------------------------- GATE C
+console.log('\n=== GATE C: provenance and labels ===');
+const MAN = app.MANIFEST;
+const need = {
+  publisher: e => e.publisher,
+  table_id: e => e.table_id || e.series_id || e.table,
+  reference_period: e => e.reference_period || e.period,
+  spatial_grain_and_join: e => e.grain || e.lgd_join || e.join_rule,
+  access_date_iso: e => e.retrieved,
+  raw_sha256: e => e.sha256
+};
+
+test('C', 'C1 every manifest entry carries the six provenance fields', () => {
+  const missing = {};
+  MAN.entries.forEach(e => {
+    Object.keys(need).forEach(k => { if (!need[k](e)) { missing[k] = (missing[k] || 0) + 1; } });
+  });
+  const bad = Object.keys(missing);
+  if (bad.length) return fail(`${MAN.entries.length} manifest entries; missing ${bad.map(k => `${k} on ${missing[k]}`).join(', ')}. Present: publisher, retrieved, bytes, sha256, note (appRuntime.ts:7-110)`);
+  return pass('all six fields present on every entry');
+});
+
+test('C', 'C2 sha256 and access date are well formed', () => {
+  const badHash = MAN.entries.filter(e => !/^[0-9a-f]{64}$/.test(e.sha256 || ''));
+  const badDate = MAN.entries.filter(e => !/^\d{4}-\d{2}-\d{2}$/.test(e.retrieved || ''));
+  if (badHash.length || badDate.length) return fail(`${badHash.length} entries with a malformed hash, ${badDate.length} with a non-ISO date: ${badHash.concat(badDate).map(e => e.file).join(', ')}`);
+  return pass(`${MAN.entries.length} entries, all hashes 64 hex, all dates ISO`);
+});
+
+test('C', 'C3 the air series has a manifest entry with a raw file hash', () => {
+  const air = MAN.entries.filter(e => /air|pm2|cpcb|cse/i.test(e.file + ' ' + e.publisher));
+  if (!air.length) return fail('no manifest entry covers the air series, so the PM2.5 figures have no raw file and no hash; the manifest lists ' + MAN.entries.map(e => e.file).join(', '));
+  return pass(`${air.length} entries cover air`);
+});
+
+test('C', 'C4 the district chip does not label CSE-compiled air as CPCB', () => {
+  const years = {};
+  DATA.districts.forEach(r => { if (r.air) years[r.air.year] = (years[r.air.year] || 0) + 1; });
+  const cseRows = DATA.districts.filter(r => r.air && String(r.air.year) === '2021');
+  if (!cseRows.length) return pass('no 2021 air rows; years present: ' + JSON.stringify(years));
+  const basis = app.basis('air', cseRows[0]);
+  if (/cpcb/i.test(basis[0])) return fail(`${cseRows.length} districts carry 2021 air from the CSE compilation, but basis() labels every air row "${basis[0]}" (appRuntime.ts:244), and the chip prints it as the source; the sources table at base_v35.html:365 correctly names Centre for Science and Environment`);
+  return pass('basis labels match the source');
+});
+
+const base = fs.readFileSync(path.join(ROOT, 'src/base_v35.html'), 'utf8');
+const trs = base.split('<tr>').map(s => s.split('</tr>')[0].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim());
+
+test('C', 'C5 the Jal Jeevan row says the coverage is rural only', () => {
+  const rows = trs.filter(t => /Jal Jeevan/i.test(t));
+  if (!rows.length) return fail('no Jal Jeevan row found in the sources table');
+  const rural = rows.filter(t => /rural/i.test(t));
+  if (rural.length === rows.length) return pass(`${rows.length} Jal Jeevan rows, all name rural`);
+  return fail(`${rows.length} rows mention Jal Jeevan and ${rows.length - rural.length} do not say rural. First: "${rows[0].slice(0, 240)}"; JJM covers rural households only, so a district tap figure read as all households is overstated`);
+});
+
+test('C', 'C6 the power rows say tariff, and never claim outage hours', () => {
+  const rows = trs.filter(t => /tariff|electricity|CEA|supply mix/i.test(t));
+  if (!rows.length) return fail('no power rows found');
+  const saysTariff = rows.filter(t => /tariff/i.test(t)).length;
+  const claimsOutage = rows.filter(t => /outage|SAIDI|SAIFI|reliab/i.test(t)).length;
+  if (claimsOutage) return fail(`${claimsOutage} power rows claim outage or reliability data`);
+  if (!saysTariff) return fail('power rows do not say tariff');
+  return pass(`${saysTariff} rows name tariff, none claim outage hours`);
+});
+
+test('C', 'C7 the water rows name the BIS limit class they use', () => {
+  const rows = trs.filter(t => /10500|BIS|water quality/i.test(t));
+  const txt = rows.join(' ');
+  const acc = /acceptable/i.test(txt), perm = /permissible/i.test(txt);
+  if (!rows.length) return fail('no water-quality row found');
+  if (!acc && !perm) return fail(`${rows.length} water rows, none names a BIS limit class: "${rows[0].slice(0, 240)}"`);
+  if (!acc && perm) return fail(`the water rows say "permissible" but never "acceptable"; BIS IS 10500 sets both classes and the exceedance share depends on which is applied`);
+  return pass('both classes named');
+});
+
+test('C', 'C8 the water row prints the sample-year range the data actually has', () => {
+  const st = path.join(ROOT, 'scratch/staging.json');
+  if (!fs.existsSync(st)) return fail('scratch/staging.json missing; run scratch/staging_datasets.py');
+  const w = JSON.parse(fs.readFileSync(st, 'utf8')).water;
+  const row = trs.find(t => /Ground Water Quality/i.test(t));
+  if (!row) return fail('no ground water quality row found');
+  const m = row.match(/(\d{4})\s*to\s*(\d{4})/);
+  if (!m) return pass('row prints no year range');
+  if (Number(m[1]) !== w.year_min || Number(m[2]) !== w.year_max) {
+    return fail(`the row prints "${m[1]} to ${m[2]}"; the cached ${w.rows.toLocaleString()} samples run ${w.year_min} to ${w.year_max} (base_v35.html, ground water quality row)`);
+  }
+  return pass(`row prints ${m[1]} to ${m[2]}, matching the cache`);
+});
+
+// ---------------------------------------------------------------- GATE D
+console.log('\n=== GATE D: LGD join and split districts ===');
+const fixturePath = path.join(ROOT, 'scratch/lgd_fixture.json');
+const fx = fs.existsSync(fixturePath) ? JSON.parse(fs.readFileSync(fixturePath, 'utf8')) : null;
+const codes = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/lgd_codes.json'), 'utf8'));
+
+test('D', 'D1 every district in the data carries an LGD code that exists in the boundary file', () => {
+  if (!fx) return fail('scratch/lgd_fixture.json missing; run scratch/make_lgd_fixture.py');
+  const lgdSet = new Set(fx.rows.filter(r => r.lgd).map(r => String(r.lgd)));
+  const noCode = DATA.districts.filter(r => r.lgd === null || r.lgd === undefined);
+  const notInFile = DATA.districts.filter(r => r.lgd != null && !lgdSet.has(String(r.lgd)));
+  if (noCode.length || notInFile.length) return fail(`${noCode.length} districts have no LGD code (${noCode.slice(0, 8).map(r => r.district).join(', ')}), ${notInFile.length} carry a code absent from the boundary file`);
+  return pass(`${DATA.districts.length} districts, all codes present in the ${fx.count}-row boundary file`);
+});
+
+test('D', 'D2 matched LGD codes stay inside the district\'s own state', () => {
+  if (!fx) return fail('fixture missing');
+  const byCode = new Map(fx.rows.filter(r => r.lgd).map(r => [String(r.lgd), r]));
+  const words = s => String(s).toLowerCase().replace(/&/g, ' and ').split(/[^a-z]+/).filter(w => w && w !== 'and' && w !== 'the');
+  const nameDiff = [];
+  const stateJump = [];
+  DATA.districts.forEach(r => {
+    if (r.lgd == null) return;
+    const f = byCode.get(String(r.lgd));
+    if (!f) return;
+    const a = words(f.state), b = words(r.state);
+    if (!a.some(w => b.includes(w))) stateJump.push(`${r.district}: ${r.state} -> ${f.state}`);
+    const norm = s => String(s).toLowerCase().replace(/[^a-z]/g, '');
+    if (norm(f.name) !== norm(r.district)) nameDiff.push(`${r.district} -> ${f.name}`);
+  });
+  if (stateJump.length) return fail(`${stateJump.length} codes point at a district in another state, e.g. ${stateJump.slice(0, 5).join('; ')}`);
+  return pass(`no code crosses a state line; ${nameDiff.length} districts carry a different spelling or a post-2011 rename in the register, e.g. ${nameDiff.slice(0, 6).join(', ')}`);
+});
+
+test('D', 'D3 post-2011 districts carrying Census 2011 figures', () => {
+  if (!fx) return fail('fixture missing');
+  const post2011 = new Set(fx.rows.filter(r => r.lgd && r.year_stat && !/^2011_c$/.test(r.year_stat) && !/^2011$/.test(r.year_stat)).map(r => String(r.lgd)));
+  const affected = DATA.districts.filter(r => r.lgd != null && post2011.has(String(r.lgd)));
+  const byState = {};
+  affected.forEach(r => { byState[r.state] = (byState[r.state] || 0) + 1; });
+  const carryCensus = affected.filter(r => r.shelter || r.livelihood).length;
+  return pass(`${affected.length} districts have a boundary whose year_stat is later than 2011, and ${carryCensus} of them carry Census 2011 housing or work figures; by state: ${Object.entries(byState).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([s, n]) => `${s} ${n}`).join(', ')}`);
+});
+
+test('D', 'D4 split districts inherit by duplication, not by re-derivation', () => {
+  const key = r => [r.shelter && JSON.stringify(r.shelter), r.livelihood && JSON.stringify(r.livelihood)].join('|');
+  const groups = {};
+  DATA.districts.forEach(r => {
+    if (!r.shelter && !r.livelihood) return;
+    const k = r.state + '::' + key(r);
+    (groups[k] = groups[k] || []).push(r.district);
+  });
+  const dups = Object.entries(groups).filter(([, v]) => v.length > 1);
+  const states = {};
+  dups.forEach(([k, v]) => { const s = k.split('::')[0]; states[s] = (states[s] || 0) + v.length; });
+  const focus = ['Telangana', 'Andhra Pradesh', 'Assam', 'Rajasthan'].map(s => `${s} ${states[s] || 0}`).join(', ');
+  if (dups.length) return fail(`${dups.length} groups of districts share byte-identical Census 2011 housing and work figures, which is what a split looks like when both halves inherit the parent's row rather than being re-derived: ${focus}. e.g. ${dups.slice(0, 3).map(([, v]) => v.join(' = ')).join('; ')}`);
+  return pass('no duplicated Census rows');
+});
+
+test('D', 'D5 no two boundary polygons collide on one map key', () => {
+  if (!fx) return fail('fixture missing');
+  const keys = Object.keys(app.MAP_PATHS.paths);
+  const codes = fx.rows.map(r => String(r.lgd));
+  const dupes = codes.filter((c, i) => codes.indexOf(c) !== i);
+  const zero = fx.rows.filter(r => !r.lgd || r.lgd === 0);
+  if (dupes.length || keys.length !== fx.rows.length) {
+    return fail(`${fx.rows.length} boundary rows produce ${keys.length} map paths; ${zero.length} rows carry dist_lgd 0 (${zero.map(r => r.name).join(', ')}) so they share one key and only the last survives, which removes one claimed polygon from the national outline (make_map.py: shapes[int(l)] = geom)`);
+  }
+  return pass(`${fx.rows.length} rows, ${keys.length} distinct paths`);
+});
+
+// ---------------------------------------------------------------- summary
+const byGate = {};
+results.forEach(r => { byGate[r.gate] = byGate[r.gate] || { pass: 0, fail: 0 }; byGate[r.gate][r.pass ? 'pass' : 'fail']++; });
+console.log('\n=== SUMMARY ===');
+Object.keys(byGate).sort().forEach(g => console.log(`Gate ${g}: ${byGate[g].pass} pass, ${byGate[g].fail} fail`));
+const totalFail = results.filter(r => !r.pass).length;
+console.log(`${results.length - totalFail} of ${results.length} checks pass, ${totalFail} fail`);
+fs.writeFileSync(path.join(ROOT, 'scratch/gate_results.json'), JSON.stringify({ generated: new Date().toISOString(), results }, null, 1));
+process.exit(totalFail ? 1 : 0);

@@ -1,0 +1,57 @@
+
+=== GATE A: no secret ranking ===
+FAIL  A  A1 the list prints no ordinal rank number
+        row markup prints ordinal rank "1" at rowHtml() -> <span class="rk num"> (appRuntime.ts:647)
+FAIL  A  A2 adjacent rows whose intervals overlap are not ordered by score
+        52 of 59 adjacent pairs have overlapping intervals but are ordered by decimal score; sort at appRuntime.ts:601 (b.p-a.p)||(b.score-a.score). e.g. Siang (80.98, 77.7-83.8) above Kanniyakumari (78.14, 75.5-79.8); Kanniyakumari (78.14, 75.5-79.8) above Thiruvananthapuram (77.45, 75.0-79.1); Thiruvananthapuram (77.45, 75.0-79.1) above Ernakulam (76.89, 74.8-79.0)
+FAIL  A  A3 the single answer is not chosen by score inside the indistinguishable band
+        answerUnder picks Siang, which is the highest decimal score in a 7-district band; appRuntime.ts:305 sorts the band by (cov, score)
+
+=== GATE B: floors are non-compensatory ===
+PASS  B  B0 how many districts carry no air measurement at all
+        629 of 709 districts have air === null; 80 carry a figure
+FAIL  B  B1 an air floor does not admit districts with no air measurement
+        629 districts with no air measurement survive an air floor of 50, e.g. Siang, Kanniyakumari, Aizawl, Alappuzha, South Goa; appRuntime.ts:586 and :593 skip the floor when dimScore() returns null
+FAIL  B  B2 a water floor does not admit districts with no water measurement
+        44 districts with no water measurement survive a water floor of 50, e.g. Siang, Yanam, Imphal West, Ramanagara, Mahe; same null-skip at appRuntime.ts:586
+FAIL  B  B3 a district with no air is flagged as unverified rather than shown as clean
+        Siang has no air figure but its row shows a score of 81.0 and no unverified flag; the chip reads "no figure" only inside the expanded detail (appRuntime.ts:641-644)
+FAIL  B  B4 a missing dimension renormalises the score instead of lowering it
+        Nicobar scores 71.1 on 7 of 8 dimensions; appRuntime.ts:219 drops the missing dimension and renormalises by the weight left (0.89), so missing air raises the score relative to a district with measured air
+
+=== GATE C: provenance and labels ===
+FAIL  C  C1 every manifest entry carries the six provenance fields
+        11 manifest entries; missing table_id on 11, reference_period on 11, spatial_grain_and_join on 11. Present: publisher, retrieved, bytes, sha256, note (appRuntime.ts:7-110)
+PASS  C  C2 sha256 and access date are well formed
+        11 entries, all hashes 64 hex, all dates ISO
+FAIL  C  C3 the air series has a manifest entry with a raw file hash
+        no manifest entry covers the air series, so the PM2.5 figures have no raw file and no hash; the manifest lists cgwb2025.pdf, gw_quality_by_code.csv, LGD_Districts.parquet, FHTC state reports (34 files), where-to-live-d65cb912.html, src/water.json, src/water_quality.json, src/jjm_tap.json, src/lgd_codes.json, src/lgd_neighbours.json, src/map_paths.json
+FAIL  C  C4 the district chip does not label CSE-compiled air as CPCB
+        76 districts carry 2021 air from the CSE compilation, but basis() labels every air row "CPCB" (appRuntime.ts:244), and the chip prints it as the source; the sources table at base_v35.html:365 correctly names Centre for Science and Environment
+FAIL  C  C5 the Jal Jeevan row says the coverage is rural only
+        4 rows mention Jal Jeevan and 4 do not say rural. First: "Water How hard the aquifer is being drawn, how often the water sampled there exceeds a safety limit, and whether installed taps work Central Ground Water Board, 2025 assessment; CGWB sample results through the National Water Data Portal; Ja"; JJM covers rural households only, so a district tap figure read as all households is overstated
+PASS  C  C6 the power rows say tariff, and never claim outage hours
+        5 rows name tariff, none claim outage hours
+FAIL  C  C7 the water rows name the BIS limit class they use
+        4 water rows, none names a BIS limit class: "National Water Data Portal, CGWB water quality collection CKAN API and CSV download, 62 state files 174,635 station samples, each carrying a district code and 26 chemical parameters. Samples are counted per district; the share exceeding the"
+FAIL  C  C8 the water row prints the sample-year range the data actually has
+        the row prints "1961 to 2025"; the cached 174,635 samples run 2000 to 2025 (base_v35.html, ground water quality row)
+
+=== GATE D: LGD join and split districts ===
+FAIL  D  D1 every district in the data carries an LGD code that exists in the boundary file
+        3 districts have no LGD code (Jaintia Hills, Warangal Rural, Warangal Urban), 0 carry a code absent from the boundary file
+PASS  D  D2 matched LGD codes stay inside the district's own state
+        no code crosses a state line; 96 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon
+PASS  D  D3 post-2011 districts carrying Census 2011 figures
+        73 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 30, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3
+PASS  D  D4 split districts inherit by duplication, not by re-derivation
+        no duplicated Census rows
+FAIL  D  D5 no two boundary polygons collide on one map key
+        785 boundary rows produce 784 map paths; 2 rows carry dist_lgd 0 (Muzaffarabad, Mirpur) so they share one key and only the last survives, which removes one claimed polygon from the national outline (make_map.py: shapes[int(l)] = geom)
+
+=== SUMMARY ===
+Gate A: 0 pass, 3 fail
+Gate B: 1 pass, 4 fail
+Gate C: 2 pass, 6 fail
+Gate D: 3 pass, 2 fail
+6 of 21 checks pass, 15 fail
