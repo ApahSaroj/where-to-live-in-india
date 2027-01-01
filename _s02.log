@@ -1,0 +1,16 @@
+[PATCHED] rebuild_data.py: load 20 J&K NFHS-5 districts from src/nfhs_districts.json
+[PATCHED] rebuild_data.py: fix empty water dicts and preserve tap-only rows
+[PATCHED] rebuild_data.py: include water in dedup merge loops
+[PATCHED] rebuild_data.py: separate undivided parents and apply LGD-keyed climate normals
+[PATCHED] rebuild_data.py: recompute all latent PCA weights on clean merged frame
+[PATCHED] rebuild_data.py: raise national rankable threshold to cov >= 6
+[PATCHED] rebuild_data.py: update rankable count to cov >= 6
+[PATCHED] rebuild_data.py: fix homonym overwrite in sensitivity and migration + enforce cov >= 6
+[PATCHED] rebuild_data.py: store undivided parent outlines in out['parents']
+[PATCHED] reproduce.py: seal src/power.json in data_manifest.json
+[PATCHED] reproduce.py: regenerate data/districts_709.csv deterministically inside reproduce.py
+[PATCHED] make_source.py: fail closed on missing manifest inputs in make_source.py
+[PATCHED] render_patch.js: enforce cov >= 6 for national bands in render_patch.js
+[PATCHED] render_patch.js: label <6 dim partial-coverage districts transparently
+PATCH FAILED in src/editorial.py (independent Gaussian draws for water subcomponents): expected 1 match(es), found 0 for:
+" if(k==='water'){ const w=r.water; if(!w) return null; const parts=[];\\n   if(w.stage!==null&&w.stage!==undefined) parts.push([scale(w.stage"

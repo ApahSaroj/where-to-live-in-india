@@ -160,7 +160,7 @@ def rebuild(DATA, report=False):
         idxs=sorted(idxs, key=lambda i: -sum(1 for k in DIMS if D[i].get(k)))
         base=json.loads(json.dumps(D[idxs[0]]))
         for i in idxs[1:]:
-            for f in ['health','edu','shelter','livelihood','air','climate','mig','pop','change']:
+            for f in ['health','edu','shelter','livelihood','air','climate','water','mig','pop','change']:
                 if base.get(f) is None and D[i].get(f) is not None:
                     base[f]=json.loads(json.dumps(D[i][f]))
         base['smooth']=None; base['smooth_shift']=None; base['n_neigh']=None
@@ -194,6 +194,48 @@ def rebuild(DATA, report=False):
     if report:
         print('nfhs fix applied:', fixed)
 
+    # ---- load missing NFHS-5 districts (including all 20 J&K districts) from src/nfhs_districts.json
+    nfhs_path = os.path.join(ROOT, 'src', 'nfhs_districts.json')
+    if os.path.exists(nfhs_path):
+        nfhs_raw = json.load(open(nfhs_path, encoding='utf-8'))
+        nfhs_items = nfhs_raw.get('districts', nfhs_raw) if isinstance(nfhs_raw, dict) else nfhs_raw
+        nfhs_by_key = {}
+        if isinstance(nfhs_items, dict):
+            for kk, vv in nfhs_items.items():
+                if isinstance(vv, dict) and vv.get('state') and vv.get('district'):
+                    nfhs_by_key[(canon_state(vv['state']), norm(vv['district']))] = vv
+                elif '|' in str(kk) and isinstance(vv, dict):
+                    s0, d0 = str(kk).split('|', 1)
+                    nfhs_by_key[(canon_state(s0), norm(d0))] = vv
+        elif isinstance(nfhs_items, list):
+            for vv in nfhs_items:
+                if isinstance(vv, dict) and vv.get('state') and vv.get('district'):
+                    nfhs_by_key[(canon_state(vv['state']), norm(vv['district']))] = vv
+        jk_loaded = 0
+        for r in merged:
+            if r.get('health') is not None:
+                continue
+            cand = nfhs_by_key.get((canon_state(r['state']), norm(r['district'])))
+            if not cand:
+                continue
+            # Extract the 4 indicators if all present
+            vals = {}
+            for k_out, aliases in (
+                ('stunt', ('stunt', 'stunting', '73')),
+                ('underw', ('underw', 'underweight', '76')),
+                ('anaemia', ('anaemia', 'anemia', '84')),
+                ('inst', ('inst', 'inst_births', 'institutional_births', '42')),
+            ):
+                for ak in aliases:
+                    if cand.get(ak) is not None:
+                        vals[k_out] = float(cand[ak])
+                        break
+            if len(vals) == 4:
+                r['health'] = vals
+                jk_loaded += 1
+        if report:
+            print('nfhs missing rows populated from src/nfhs_districts.json:', jk_loaded)
+
     # ---- water: the Central Ground Water Board's district assessment, 2025
     WATER = json.load(open(os.path.join(ROOT,'src','water.json'), encoding='utf-8'))
     wmap = {(canon_state(x['state']), norm(x['district'])): x['stage'] for x in WATER if x.get('stage') is not None}
@@ -206,17 +248,26 @@ def rebuild(DATA, report=False):
         st = wmap.get((canon_state(r['state']), norm(r['district'])))
         _c = r.get('lgd') or _code.get((canon_state(r['state']), norm(r['district'])))
         q = WQ['districts'].get(str(_c)) if _c is not None else None
-        if st is None and q is None:
+        safety_val = (
+            round(100 * (1 - q['share']), 1)
+            if (q and q['assayed'] >= 30 and q['share'] is not None)
+            else None
+        )
+        tap_val = TAP.get(str(_c)) if _c is not None else None
+        if st is None and safety_val is None and tap_val is None:
             r['water'] = None
         else:
-            # safety needs 30 samples that were actually assayed for at least one
-            # of iron, arsenic or uranium; a sample with no assay is not evidence
-            r['water'] = {'stage': (round(float(st), 2) if st is not None else None),
-                          'safety': (round(100*(1-q['share']), 1) if (q and q['assayed'] >= 30 and q['share'] is not None) else None),
-                          'n': (q['assayed'] if q else None),
-                          'assayed': (q['set'] if q else []),
-                          'tap': (TAP.get(str(_c)) if _c is not None else None),
-                          'src': 'cgwb'}; wsrc += 1
+            # Only populate r['water'] when at least one of pressure, safety (>=30 assays),
+            # or JJM rural tap functionality is actually measured (zero empty water dicts).
+            r['water'] = {
+                'stage': (round(float(st), 2) if st is not None else None),
+                'safety': safety_val,
+                'n': (q['assayed'] if q else None),
+                'assayed': (q['set'] if q else []),
+                'tap': tap_val,
+                'src': 'cgwb' if (st is not None or safety_val is not None) else 'jjm',
+            }
+            wsrc += 1
 
     # ---- LGD codes: join on the official district code rather than the spelling
     LGD = json.load(open(os.path.join(ROOT,'src','lgd_codes.json'), encoding='utf-8'))
@@ -264,7 +315,7 @@ def rebuild(DATA, report=False):
                                              -sum(1 for k in DIMS if x.get(k))))
         base = json.loads(json.dumps(group[0]))
         for o in group[1:]:
-            for f in ['health','edu','shelter','livelihood','air','climate','mig','pop','change']:
+            for f in ['health','edu','shelter','livelihood','air','climate','water','mig','pop','change']:
                 if base.get(f) is None and o.get(f) is not None:
                     base[f] = json.loads(json.dumps(o[f]))
         base['smooth']=None; base['smooth_shift']=None; base['n_neigh']=None
@@ -319,6 +370,25 @@ def rebuild(DATA, report=False):
     for r in merged:
         r['state'] = canon_state(r['state'])
 
+    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
+    # They remain available in DATA['parents'] for dashed map reference overlays, but are
+    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
+    parent_rows = [r for r in merged if r.get('parent_of')]
+    for pr in parent_rows:
+        pr['lgd'] = None
+        pr['score'] = None
+        pr['rank'] = None
+    merged = [r for r in merged if not r.get('parent_of')]
+
+    # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
+    clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
+    if os.path.exists(clim_path):
+        clim_map = json.load(open(clim_path, encoding='utf-8')).get('districts', {})
+        for r in merged:
+            c_rec = clim_map.get(str(r.get('lgd')))
+            if c_rec:
+                r['climate'] = dict(c_rec)
+
     # ---- power: the company that bills the district, and the state's own supply mix
     st_by_code = POWER['states']
     code_by_name = {}
@@ -358,18 +428,34 @@ def rebuild(DATA, report=False):
             r['power'] = {'rate': round(rate, 2), 'nonfossil': round(nonf, 4), 'src': src}
             power_src[src] += 1
 
-    # the two indicators inside power, weighted by their loading on its first factor
+    # Recompute PCA factor loadings for all multi-indicator dimensions on the clean merged frame
     import numpy as np
-    pv = [[r['power']['rate'], r['power']['nonfossil']] for r in merged if r.get('power')]
-    if len(pv) > 2:
-        A = np.array(pv, dtype=float)
-        Z = (A - A.mean(0)) / A.std(0, ddof=0)
-        C = np.corrcoef(Z, rowvar=False)
-        ev, evec = np.linalg.eigh(C)
-        o = np.argsort(ev)[::-1]; ev = ev[o]; evec = evec[:, o]
-        v0 = np.abs(evec[:, 0]); w0 = v0 / v0.sum()
-        DATA['latent']['power'] = {'weights': {'rate': round(float(w0[0]), 3), 'nonfossil': round(float(w0[1]), 3)},
-                                   'pc1_share': round(float(ev[0] / ev.sum() * 100), 1), 'n': int(A.shape[0])}
+    for dim_k, keys in (
+        ('health', ['stunt', 'underw', 'anaemia', 'inst']),
+        ('shelter', ['latrine', 'tap', 'water_in', 'elec']),
+        ('livelihood', ['wpr', 'nonagri']),
+        ('power', ['rate', 'nonfossil']),
+    ):
+        rows_v = []
+        for r in merged:
+            g = r.get(dim_k)
+            if not g or any(g.get(ik) is None for ik in keys):
+                continue
+            rows_v.append([scale(g[ik], *IND_SCALE[ik]) for ik in keys])
+        if len(rows_v) > 2:
+            A = np.array(rows_v, dtype=float)
+            Z = (A - A.mean(0)) / A.std(0, ddof=0)
+            C = np.corrcoef(Z, rowvar=False)
+            ev, evec = np.linalg.eigh(C)
+            o = np.argsort(ev)[::-1]; ev = ev[o]; evec = evec[:, o]
+            v0 = np.abs(evec[:, 0]); w0 = v0 / v0.sum()
+            DATA['latent'][dim_k] = {
+                'weights': {ik: round(float(w0[idx]), 3) for idx, ik in enumerate(keys)},
+                'pc1_share': round(float(ev[0] / ev.sum() * 100), 1),
+                'n': int(A.shape[0]),
+            }
+    dim_score, composite, set_bounds = make_scorers(DATA['latent'], merged)
+    _BOUNDS = set_bounds(merged)
 
     # ---- re-derive the per-district numbers
     for r in merged:
@@ -377,11 +463,12 @@ def rebuild(DATA, report=False):
         s,c = composite(r, BASE)
         r['score'] = None if s is None else round(s,1)
         r['cov'] = c
-    rankable=[r for r in merged if r['cov']>=3]
+    MIN_COV = 6
+    rankable=[r for r in merged if r['cov']>=MIN_COV]
     rankable.sort(key=lambda r:-r['score'])
     for i,r in enumerate(rankable): r['rank']=i+1
     for r in merged:
-        if r['cov']<3: r['rank']=None
+        if r['cov']<MIN_COV: r['rank']=None
         if r.get('smooth') is None:
             r.pop('smooth',None); r.pop('smooth_shift',None); r.pop('n_neigh',None)
 
@@ -419,7 +506,8 @@ def rebuild(DATA, report=False):
     for k in ['health','shelter','edu','air','climate','livelihood','power','water']:
         c[k]=sum(1 for r in merged if r.get(k))
     c['mig']=sum(1 for r in merged if r.get('mig'))
-    c['rankable']=sum(1 for r in merged if r['cov']>=3)
+    c['rankable']=sum(1 for r in merged if r['cov']>=6)
+    c['partial_under6']=sum(1 for r in merged if r['cov']<6)
     c['all_dims']=sum(1 for r in merged if r['cov']==len(DIMS))
     c['six']=sum(1 for r in merged if r['cov']==6)
     c['five']=sum(1 for r in merged if r['cov']==5)
@@ -435,10 +523,12 @@ def rebuild(DATA, report=False):
                   'source':PGID['meta']['source']}
 
     # ---- seven weightings
+    def dkey(r):
+        return (r['state'], r['district'])
     def rankmap(w):
-        out=[(composite(r,w)[0], r['district']) for r in merged if composite(r,w)[1]>=3]
+        out=[(composite(r,w)[0], dkey(r), r['district']) for r in merged if composite(r,w)[1]>=6]
         out.sort(key=lambda t:-t[0])
-        return {n:i+1 for i,(s,n) in enumerate(out)}, [n for s,n in out[:5]], out
+        return {k:i+1 for i,(s,k,n) in enumerate(out)}, [n for s,k,n in out[:5]], out
     bmap, btop, border = rankmap(BASE)
     sens=[]; tops=[]
     for key,label in SENS:
@@ -451,14 +541,14 @@ def rebuild(DATA, report=False):
     stable=[n for n in btop if all(n in t for t in tops)]
     # the page defines it over the top TEN, not the top five
     def top10(w):
-        out=[(composite(r,w)[0], r['district']) for r in merged if composite(r,w)[1]>=3]
-        out.sort(key=lambda t:-t[0]); return {n for s,n in out[:10]}
+        out=[(composite(r,w)[0], dkey(r)) for r in merged if composite(r,w)[1]>=6]
+        out.sort(key=lambda t:-t[0]); return {k for s,k in out[:10]}
     t10=[top10(PRESETS[k]) for k,_ in SENS]
-    stable10=[r['district'] for s,r in sorted([(composite(r,BASE)[0], r) for r in merged if composite(r,BASE)[1]>=3], key=lambda t:-t[0])[:10] if all(r['district'] in s for s in t10)]
+    stable10=[r['district'] for s,r in sorted([(composite(r,BASE)[0], r) for r in merged if composite(r,BASE)[1]>=6], key=lambda t:-t[0])[:10] if all(dkey(r) in s for s in t10)]
 
-    # ---- migration
+    # ---- migration (keyed by (state, district) so homonyms never collide)
     mig={}
-    joined=[(r['mig']['rate'], bmap[r['district']], r) for r in merged if r.get('mig') and r['district'] in bmap]
+    joined=[(r['mig']['rate'], bmap[dkey(r)], r) for r in merged if r.get('mig') and dkey(r) in bmap]
     rates=[j[0] for j in joined]
     q1=round(hinge(rates,0.25),1); q3=round(hinge(rates,0.75),1)
     rho=spearman([composite(r,BASE)[0] for _,_,r in joined], [x for x,_,_ in joined])
@@ -510,6 +600,7 @@ def rebuild(DATA, report=False):
     out['missBounds']={k:[round(v[0],4),round(v[1],4)] for k,v in _BOUNDS.items()}
     out['checks']=checks
     out['districts']=merged
+    out['parents']=parent_rows
     out['counts']=c
     out['sensitivity']=sens
     out['stable_top']=stable10

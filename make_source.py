@@ -21,10 +21,14 @@ def _sha(path):
 _man=_json.load(open(ROOT + '/src/manifest.json'))
 _bad=[]
 for _e in _man['entries']:
-    _p=_e.get('path','')
-    if _p and os.path.exists(_p) and _e['file'].startswith('FHTC'): continue
-    if _p and os.path.exists(_p):
-        if _sha(_p)!=_e['sha256']: _bad.append(_e['file'])
+    _p=_paths.resolve(_e)
+    if _e['file'].startswith('FHTC'):
+        if not os.path.isdir(_p): _bad.append(_e['file']+' (missing dir)')
+        continue
+    if not os.path.exists(_p):
+        _bad.append(_e['file']+' (missing)')
+    elif _sha(_p)!=_e['sha256']:
+        _bad.append(_e['file']+' (hash mismatch)')
 if _bad:
     raise SystemExit('manifest mismatch, refusing to build: '+', '.join(_bad))
 print('manifest verified:', len(_man['entries']), 'inputs')

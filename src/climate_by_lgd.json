@@ -1,0 +1,7841 @@
+{
+ "districts": {
+  "1": {
+   "cold": -3.1,
+   "cold_month": 0,
+   "hot": 28.0,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1200.5,
+   "sid": "42044",
+   "station": "QAZIGUND"
+  },
+  "10": {
+   "cold": -7.7,
+   "cold_month": 0,
+   "hot": 21.1,
+   "hot_month": 6,
+   "km": 53,
+   "rain": 1449.2,
+   "sid": "42026",
+   "station": "GULMARG"
+  },
+  "100": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 90,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "101": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 107,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "102": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 600.3,
+   "sid": "42348",
+   "station": "JAIPUR"
+  },
+  "103": {
+   "cold": 9.3,
+   "cold_month": 0,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 236.9,
+   "sid": "42328",
+   "station": "JAISALMER"
+  },
+  "104": {
+   "cold": 2.9,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 4,
+   "km": 68,
+   "rain": 1389.3,
+   "sid": "42540",
+   "station": "MOUNT_ABU"
+  },
+  "105": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 55,
+   "rain": 421.0,
+   "sid": "42557",
+   "station": "RAJGARH"
+  },
+  "106": {
+   "cold": 5.5,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 456.0,
+   "sid": "42174",
+   "station": "PILANI"
+  },
+  "107": {
+   "cold": 9.6,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 370.2,
+   "sid": "42339",
+   "station": "JODHPUR"
+  },
+  "108": {
+   "cold": 8.1,
+   "cold_month": 0,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 69,
+   "rain": 667.1,
+   "sid": "42258",
+   "station": "BHARATPUR"
+  },
+  "109": {
+   "cold": 11.2,
+   "cold_month": 0,
+   "hot": 42.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 816.2,
+   "sid": "42452",
+   "station": "KOTA"
+  },
+  "11": {
+   "cold": -3.1,
+   "cold_month": 0,
+   "hot": 28.0,
+   "hot_month": 6,
+   "km": 27,
+   "rain": 1200.5,
+   "sid": "42044",
+   "station": "QAZIGUND"
+  },
+  "110": {
+   "cold": 9.6,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 100,
+   "rain": 370.2,
+   "sid": "42339",
+   "station": "JODHPUR"
+  },
+  "111": {
+   "cold": 6.8,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 505.3,
+   "sid": "42441",
+   "station": "JAWAIBANDH"
+  },
+  "112": {
+   "cold": 6.8,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 505.3,
+   "sid": "42441",
+   "station": "JAWAIBANDH"
+  },
+  "113": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 42.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 793.3,
+   "sid": "42453",
+   "station": "SAWAI_MADHOPUR"
+  },
+  "114": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 311.6,
+   "sid": "42249",
+   "station": "SIKAR"
+  },
+  "115": {
+   "cold": 2.9,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1389.3,
+   "sid": "42540",
+   "station": "MOUNT_ABU"
+  },
+  "116": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 42.3,
+   "hot_month": 4,
+   "km": 60,
+   "rain": 793.3,
+   "sid": "42453",
+   "station": "SAWAI_MADHOPUR"
+  },
+  "117": {
+   "cold": 2.9,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 4,
+   "km": 71,
+   "rain": 1389.3,
+   "sid": "42540",
+   "station": "MOUNT_ABU"
+  },
+  "118": {
+   "cold": 7.4,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 693.6,
+   "sid": "42259",
+   "station": "AGRA"
+  },
+  "119": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 712.8,
+   "sid": "42262",
+   "station": "ALIGARH"
+  },
+  "12": {
+   "cold": 0.0,
+   "cold_month": 0,
+   "hot": 28.7,
+   "hot_month": 6,
+   "km": 76,
+   "rain": 1364.8,
+   "sid": "42045",
+   "station": "BANIHAL"
+  },
+  "120": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 41.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 915.4,
+   "sid": "42474",
+   "station": "PRAYAGRAJ_ALLAHABAD"
+  },
+  "121": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 40,
+   "rain": 1006.7,
+   "sid": "42377",
+   "station": "SULTANPUR"
+  },
+  "122": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 62,
+   "rain": 513.6,
+   "sid": "42468",
+   "station": "ORAI"
+  },
+  "123": {
+   "cold": 8.9,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 60,
+   "rain": 976.8,
+   "sid": "42479",
+   "station": "VARANASI_BABATPUR_AIRPORT"
+  },
+  "124": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 41,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "125": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1198.6,
+   "sid": "42273",
+   "station": "BAHRAICH"
+  },
+  "126": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 889.5,
+   "sid": "42384",
+   "station": "BALLIA_MIRDHA"
+  },
+  "127": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 69,
+   "rain": null,
+   "sid": "42279",
+   "station": "BASTI"
+  },
+  "128": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 43.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 856.5,
+   "sid": "42473",
+   "station": "BANDA"
+  },
+  "129": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 48,
+   "rain": 861.4,
+   "sid": "42369",
+   "station": "LUCKNOW"
+  },
+  "13": {
+   "cold": -1.9,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 697.5,
+   "sid": "42027",
+   "station": "SRINAGAR"
+  },
+  "130": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1186.5,
+   "sid": "42189",
+   "station": "BAREILLY"
+  },
+  "131": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": null,
+   "sid": "42279",
+   "station": "BASTI"
+  },
+  "132": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 926.6,
+   "sid": "42143",
+   "station": "NAJIBABAD"
+  },
+  "133": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 1186.5,
+   "sid": "42189",
+   "station": "BAREILLY"
+  },
+  "134": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 712.8,
+   "sid": "42262",
+   "station": "ALIGARH"
+  },
+  "135": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 41,
+   "rain": 985.9,
+   "sid": "42483",
+   "station": "VARANASI"
+  },
+  "136": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 778.6,
+   "sid": "42471",
+   "station": "FATEHPUR"
+  },
+  "137": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 48,
+   "rain": 1240.9,
+   "sid": "42379",
+   "station": "GORAKHPUR"
+  },
+  "138": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 58,
+   "rain": 712.8,
+   "sid": "42262",
+   "station": "ALIGARH"
+  },
+  "139": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 57,
+   "rain": 643.0,
+   "sid": "42364",
+   "station": "ETAWAH"
+  },
+  "14": {
+   "cold": 2.1,
+   "cold_month": 0,
+   "hot": 27.9,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1529.0,
+   "sid": "42043",
+   "station": "BATOTE"
+  },
+  "140": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 46,
+   "rain": 1006.7,
+   "sid": "42377",
+   "station": "SULTANPUR"
+  },
+  "141": {
+   "cold": 7.0,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 631.2,
+   "sid": "42267",
+   "station": "FATEHGARH_FARRUKHABAD"
+  },
+  "142": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 877.0,
+   "sid": "42372",
+   "station": "FURSATGANJ"
+  },
+  "143": {
+   "cold": 7.4,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 58,
+   "rain": 693.6,
+   "sid": "42259",
+   "station": "AGRA"
+  },
+  "144": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "145": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 26,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "146": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 983.7,
+   "sid": "42482",
+   "station": "GAZIPUR"
+  },
+  "147": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 68,
+   "rain": null,
+   "sid": "42279",
+   "station": "BASTI"
+  },
+  "148": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1240.9,
+   "sid": "42379",
+   "station": "GORAKHPUR"
+  },
+  "149": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 43.2,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1090.3,
+   "sid": "42567",
+   "station": "KHAJURAHO"
+  },
+  "15": {
+   "cold": 3.1,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 36,
+   "rain": 1132.8,
+   "sid": "42077",
+   "station": "UNA"
+  },
+  "150": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 848.2,
+   "sid": "42271",
+   "station": "HARDOI"
+  },
+  "151": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 513.6,
+   "sid": "42468",
+   "station": "ORAI"
+  },
+  "152": {
+   "cold": 8.9,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 976.8,
+   "sid": "42479",
+   "station": "VARANASI_BABATPUR_AIRPORT"
+  },
+  "153": {
+   "cold": 8.6,
+   "cold_month": 0,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 831.2,
+   "sid": "42463",
+   "station": "JHANSI"
+  },
+  "154": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 38.9,
+   "hot_month": 4,
+   "km": 46,
+   "rain": 1043.6,
+   "sid": "42187",
+   "station": "MORADABAD"
+  },
+  "155": {
+   "cold": 7.0,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 631.2,
+   "sid": "42267",
+   "station": "FATEHGARH_FARRUKHABAD"
+  },
+  "156": {
+   "cold": 8.0,
+   "cold_month": 0,
+   "hot": 40.3,
+   "hot_month": 4,
+   "km": 41,
+   "rain": 815.9,
+   "sid": "42366",
+   "station": "KANPUR"
+  },
+  "157": {
+   "cold": 8.0,
+   "cold_month": 0,
+   "hot": 40.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 815.9,
+   "sid": "42366",
+   "station": "KANPUR"
+  },
+  "158": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 49,
+   "rain": 778.6,
+   "sid": "42471",
+   "station": "FATEHPUR"
+  },
+  "159": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 819.3,
+   "sid": "42270",
+   "station": "LAKHIMPUR_KHERI"
+  },
+  "16": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 34.7,
+   "hot_month": 5,
+   "km": 70,
+   "rain": 2267.4,
+   "sid": "42076",
+   "station": "KANGRA_AIRPORT"
+  },
+  "160": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 55,
+   "rain": 1240.9,
+   "sid": "42379",
+   "station": "GORAKHPUR"
+  },
+  "161": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 726.3,
+   "sid": "42562",
+   "station": "TIKAMGARH"
+  },
+  "162": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 861.4,
+   "sid": "42369",
+   "station": "LUCKNOW"
+  },
+  "163": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 34,
+   "rain": 712.8,
+   "sid": "42262",
+   "station": "ALIGARH"
+  },
+  "164": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 1240.9,
+   "sid": "42379",
+   "station": "GORAKHPUR"
+  },
+  "165": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 43.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1090.3,
+   "sid": "42567",
+   "station": "KHAJURAHO"
+  },
+  "166": {
+   "cold": 7.0,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 49,
+   "rain": 631.2,
+   "sid": "42267",
+   "station": "FATEHGARH_FARRUKHABAD"
+  },
+  "167": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": null,
+   "sid": "42257",
+   "station": "MATHURA"
+  },
+  "168": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 48,
+   "rain": 983.7,
+   "sid": "42482",
+   "station": "GAZIPUR"
+  },
+  "169": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 788.9,
+   "sid": "42139",
+   "station": "MEERUT"
+  },
+  "17": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 30,
+   "rain": 1008.5,
+   "sid": "42559",
+   "station": "GUNA"
+  },
+  "170": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 58,
+   "rain": 985.9,
+   "sid": "42483",
+   "station": "VARANASI"
+  },
+  "171": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 38.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1043.6,
+   "sid": "42187",
+   "station": "MORADABAD"
+  },
+  "172": {
+   "cold": 5.8,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 872.5,
+   "sid": "42138",
+   "station": "MUZAFFARNAGAR"
+  },
+  "173": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 69,
+   "rain": 819.3,
+   "sid": "42270",
+   "station": "LAKHIMPUR_KHERI"
+  },
+  "174": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 1006.7,
+   "sid": "42377",
+   "station": "SULTANPUR"
+  },
+  "175": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 877.0,
+   "sid": "42372",
+   "station": "FURSATGANJ"
+  },
+  "176": {
+   "cold": 5.5,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 37,
+   "rain": 1443.9,
+   "sid": "42148",
+   "station": "PANTNAGAR"
+  },
+  "177": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 49,
+   "rain": 979.7,
+   "sid": "42140",
+   "station": "ROORKEE"
+  },
+  "178": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 34,
+   "rain": 1240.9,
+   "sid": "42379",
+   "station": "GORAKHPUR"
+  },
+  "179": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 44,
+   "rain": 985.9,
+   "sid": "42483",
+   "station": "VARANASI"
+  },
+  "18": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 34.7,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 2267.4,
+   "sid": "42076",
+   "station": "KANGRA_AIRPORT"
+  },
+  "180": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 38.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 959.7,
+   "sid": "42266",
+   "station": "SHAHJAHANPUR"
+  },
+  "181": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 41,
+   "rain": 1198.6,
+   "sid": "42273",
+   "station": "BAHRAICH"
+  },
+  "182": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 57,
+   "rain": null,
+   "sid": "42279",
+   "station": "BASTI"
+  },
+  "183": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 69,
+   "rain": 1198.6,
+   "sid": "42273",
+   "station": "BAHRAICH"
+  },
+  "184": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1113.7,
+   "sid": "42589",
+   "station": "CHURK"
+  },
+  "185": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1006.7,
+   "sid": "42377",
+   "station": "SULTANPUR"
+  },
+  "186": {
+   "cold": 8.0,
+   "cold_month": 0,
+   "hot": 40.3,
+   "hot_month": 4,
+   "km": 38,
+   "rain": 815.9,
+   "sid": "42366",
+   "station": "KANPUR"
+  },
+  "187": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 985.9,
+   "sid": "42483",
+   "station": "VARANASI"
+  },
+  "188": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 34.0,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1573.2,
+   "sid": "42395",
+   "station": "FORBESGANJ"
+  },
+  "189": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 42,
+   "rain": 1070.1,
+   "sid": "42588",
+   "station": "DEHRI"
+  },
+  "19": {
+   "cold": -3.8,
+   "cold_month": 0,
+   "hot": 22.8,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 761.1,
+   "sid": "42066",
+   "station": "KALPA"
+  },
+  "190": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 37.4,
+   "hot_month": 3,
+   "km": 60,
+   "rain": 1161.6,
+   "sid": "42498",
+   "station": "BHAGALPUR"
+  },
+  "191": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 3,
+   "km": 64,
+   "rain": null,
+   "sid": "42393",
+   "station": "SUPAUL"
+  },
+  "192": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 37.4,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1161.6,
+   "sid": "42498",
+   "station": "BHAGALPUR"
+  },
+  "193": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 63,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "194": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 41,
+   "rain": 889.5,
+   "sid": "42384",
+   "station": "BALLIA_MIRDHA"
+  },
+  "195": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1026.5,
+   "sid": "42391",
+   "station": "DARBHANGA"
+  },
+  "196": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1025.5,
+   "sid": "42591",
+   "station": "GAYA"
+  },
+  "197": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 66,
+   "rain": 889.5,
+   "sid": "42384",
+   "station": "BALLIA_MIRDHA"
+  },
+  "198": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 37.4,
+   "hot_month": 3,
+   "km": 102,
+   "rain": 1161.6,
+   "sid": "42498",
+   "station": "BHAGALPUR"
+  },
+  "199": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 40,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "2": {
+   "cold": -1.9,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 6,
+   "km": 28,
+   "rain": 697.5,
+   "sid": "42027",
+   "station": "SRINAGAR"
+  },
+  "20": {
+   "cold": 1.5,
+   "cold_month": 11,
+   "hot": 32.9,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 926.9,
+   "sid": "42081",
+   "station": "BHUNTAR"
+  },
+  "200": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 1070.1,
+   "sid": "42588",
+   "station": "DEHRI"
+  },
+  "201": {
+   "cold": 7.9,
+   "cold_month": 0,
+   "hot": 36.3,
+   "hot_month": 4,
+   "km": 34,
+   "rain": 1206.6,
+   "sid": "42499",
+   "station": "SABOUR"
+  },
+  "202": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 3,
+   "km": 39,
+   "rain": null,
+   "sid": "42393",
+   "station": "SUPAUL"
+  },
+  "203": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 34.0,
+   "hot_month": 3,
+   "km": 58,
+   "rain": 1573.2,
+   "sid": "42395",
+   "station": "FORBESGANJ"
+  },
+  "204": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 3,
+   "km": 87,
+   "rain": null,
+   "sid": "42393",
+   "station": "SUPAUL"
+  },
+  "205": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 3,
+   "km": 33,
+   "rain": null,
+   "sid": "42393",
+   "station": "SUPAUL"
+  },
+  "206": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 36,
+   "rain": 1026.5,
+   "sid": "42391",
+   "station": "DARBHANGA"
+  },
+  "207": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 37.4,
+   "hot_month": 3,
+   "km": 62,
+   "rain": 1161.6,
+   "sid": "42498",
+   "station": "BHAGALPUR"
+  },
+  "208": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 35.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1089.2,
+   "sid": "42387",
+   "station": "MUZAFFARPUR"
+  },
+  "209": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 38,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "21": {
+   "cold": -1.1,
+   "cold_month": 0,
+   "hot": 26.4,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1239.3,
+   "sid": "42065",
+   "station": "MANALI"
+  },
+  "210": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1025.5,
+   "sid": "42591",
+   "station": "GAYA"
+  },
+  "211": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 105,
+   "rain": 1240.9,
+   "sid": "42379",
+   "station": "GORAKHPUR"
+  },
+  "212": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "213": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 35.8,
+   "hot_month": 3,
+   "km": 70,
+   "rain": 1089.2,
+   "sid": "42387",
+   "station": "MUZAFFARPUR"
+  },
+  "214": {
+   "cold": 7.9,
+   "cold_month": 0,
+   "hot": 36.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1206.6,
+   "sid": "42499",
+   "station": "SABOUR"
+  },
+  "215": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1070.1,
+   "sid": "42588",
+   "station": "DEHRI"
+  },
+  "216": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 3,
+   "km": 0,
+   "rain": null,
+   "sid": "42393",
+   "station": "SUPAUL"
+  },
+  "217": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 38,
+   "rain": 1026.5,
+   "sid": "42391",
+   "station": "DARBHANGA"
+  },
+  "218": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 35.8,
+   "hot_month": 3,
+   "km": 61,
+   "rain": 1089.2,
+   "sid": "42387",
+   "station": "MUZAFFARPUR"
+  },
+  "219": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 73,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "22": {
+   "cold": 1.5,
+   "cold_month": 11,
+   "hot": 32.9,
+   "hot_month": 5,
+   "km": 49,
+   "rain": 926.9,
+   "sid": "42081",
+   "station": "BHUNTAR"
+  },
+  "220": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 35.8,
+   "hot_month": 3,
+   "km": 39,
+   "rain": 1089.2,
+   "sid": "42387",
+   "station": "MUZAFFARPUR"
+  },
+  "221": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 35.8,
+   "hot_month": 3,
+   "km": 54,
+   "rain": 1089.2,
+   "sid": "42387",
+   "station": "MUZAFFARPUR"
+  },
+  "222": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 889.5,
+   "sid": "42384",
+   "station": "BALLIA_MIRDHA"
+  },
+  "223": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 3,
+   "km": 53,
+   "rain": null,
+   "sid": "42393",
+   "station": "SUPAUL"
+  },
+  "224": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 37,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "225": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 17,
+   "rain": 671.0,
+   "sid": "42180",
+   "station": "NEW_DELHI_AYANAGAR"
+  },
+  "226": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 671.0,
+   "sid": "42180",
+   "station": "NEW_DELHI_AYANAGAR"
+  },
+  "227": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 671.0,
+   "sid": "42180",
+   "station": "NEW_DELHI_AYANAGAR"
+  },
+  "228": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 24,
+   "rain": 671.0,
+   "sid": "42180",
+   "station": "NEW_DELHI_AYANAGAR"
+  },
+  "229": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 6,
+   "km": 85,
+   "rain": 2344.5,
+   "sid": "42529",
+   "station": "DEOMALI"
+  },
+  "23": {
+   "cold": -3.8,
+   "cold_month": 0,
+   "hot": 22.8,
+   "hot_month": 5,
+   "km": 70,
+   "rain": 761.1,
+   "sid": "42066",
+   "station": "KALPA"
+  },
+  "230": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 103,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "231": {
+   "cold": 10.0,
+   "cold_month": 0,
+   "hot": 32.4,
+   "hot_month": 6,
+   "km": 59,
+   "rain": 2116.5,
+   "sid": "42413",
+   "station": "MAZBAT"
+  },
+  "232": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "233": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 90,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "234": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 79,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "235": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 50,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "236": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 38,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "237": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "238": {
+   "cold": 10.0,
+   "cold_month": 0,
+   "hot": 32.4,
+   "hot_month": 6,
+   "km": 65,
+   "rain": 2116.5,
+   "sid": "42413",
+   "station": "MAZBAT"
+  },
+  "239": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 6,
+   "km": 25,
+   "rain": 2344.5,
+   "sid": "42529",
+   "station": "DEOMALI"
+  },
+  "24": {
+   "cold": 2.3,
+   "cold_month": 0,
+   "hot": 31.5,
+   "hot_month": 4,
+   "km": 44,
+   "rain": 1003.5,
+   "sid": "42106",
+   "station": "SOLAN_NAUNI"
+  },
+  "240": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 84,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "241": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 116,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "242": {
+   "cold": 10.0,
+   "cold_month": 0,
+   "hot": 32.4,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 2116.5,
+   "sid": "42413",
+   "station": "MAZBAT"
+  },
+  "243": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 83,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "244": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 42,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "245": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "246": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 31,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "247": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 6,
+   "km": 40,
+   "rain": 2344.5,
+   "sid": "42529",
+   "station": "DEOMALI"
+  },
+  "248": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 29,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "249": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 67,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "25": {
+   "cold": 3.0,
+   "cold_month": 0,
+   "hot": 25.1,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1487.3,
+   "sid": "42083",
+   "station": "SHIMLA"
+  },
+  "250": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 46,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "251": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 52,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "252": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 31,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "253": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 72,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "254": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 61,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "255": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 16,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "256": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "257": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 37,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "258": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 44,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "259": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 24,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "26": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1008.5,
+   "sid": "42559",
+   "station": "GUNA"
+  },
+  "260": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 60,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "261": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "262": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 83,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "263": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 40,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "264": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 32.3,
+   "hot_month": 3,
+   "km": 157,
+   "rain": 2290.9,
+   "sid": "42726",
+   "station": "LENGPUI"
+  },
+  "265": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 32.3,
+   "hot_month": 3,
+   "km": 91,
+   "rain": 2290.9,
+   "sid": "42726",
+   "station": "LENGPUI"
+  },
+  "266": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 32.3,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2290.9,
+   "sid": "42726",
+   "station": "LENGPUI"
+  },
+  "267": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 32.3,
+   "hot_month": 3,
+   "km": 173,
+   "rain": 2290.9,
+   "sid": "42726",
+   "station": "LENGPUI"
+  },
+  "268": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 63,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "269": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 7,
+   "km": 43,
+   "rain": 2662.0,
+   "sid": "42618",
+   "station": "KAILASHAHAR"
+  },
+  "27": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 38.3,
+   "hot_month": 5,
+   "km": 94,
+   "rain": 1401.9,
+   "sid": "42056",
+   "station": "JAMMU"
+  },
+  "270": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 7,
+   "km": 24,
+   "rain": 2662.0,
+   "sid": "42618",
+   "station": "KAILASHAHAR"
+  },
+  "271": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.3,
+   "hot_month": 3,
+   "km": 86,
+   "rain": 2108.0,
+   "sid": "42724",
+   "station": "AGARTALA"
+  },
+  "272": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.3,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2108.0,
+   "sid": "42724",
+   "station": "AGARTALA"
+  },
+  "273": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 83,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "274": {
+   "cold": 6.6,
+   "cold_month": 0,
+   "hot": 24.0,
+   "hot_month": 9,
+   "km": 0,
+   "rain": 11175.8,
+   "sid": "42515",
+   "station": "CHERRAPUNJEE"
+  },
+  "275": {
+   "cold": 6.6,
+   "cold_month": 0,
+   "hot": 24.0,
+   "hot_month": 9,
+   "km": 47,
+   "rain": 11175.8,
+   "sid": "42515",
+   "station": "CHERRAPUNJEE"
+  },
+  "276": {
+   "cold": 4.5,
+   "cold_month": 0,
+   "hot": 29.1,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 2173.1,
+   "sid": "42512",
+   "station": "BARAPANI"
+  },
+  "277": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 109,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "278": {
+   "cold": 12.5,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 7,
+   "km": 67,
+   "rain": 2309.6,
+   "sid": "42404",
+   "station": "DHUBRI"
+  },
+  "279": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 64,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "28": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 90,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "280": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 29,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "281": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 62,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "282": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 3039.7,
+   "sid": "42619",
+   "station": "SILCHAR"
+  },
+  "283": {
+   "cold": 11.2,
+   "cold_month": 0,
+   "hot": 31.0,
+   "hot_month": 7,
+   "km": 30,
+   "rain": 1825.0,
+   "sid": "42409",
+   "station": "TANGLA"
+  },
+  "284": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 32.0,
+   "hot_month": 7,
+   "km": 35,
+   "rain": 2518.3,
+   "sid": "42314",
+   "station": "MOHANBARI"
+  },
+  "285": {
+   "cold": 12.5,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 2309.6,
+   "sid": "42404",
+   "station": "DHUBRI"
+  },
+  "286": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 32.0,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 2518.3,
+   "sid": "42314",
+   "station": "MOHANBARI"
+  },
+  "287": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 63,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "288": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 47,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "289": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 38,
+   "rain": 3039.7,
+   "sid": "42619",
+   "station": "SILCHAR"
+  },
+  "29": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 72,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "290": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "291": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "292": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 34.2,
+   "hot_month": 8,
+   "km": 75,
+   "rain": 1590.4,
+   "sid": "42414",
+   "station": "CHAPARMUKH"
+  },
+  "293": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 7,
+   "km": 54,
+   "rain": 2662.0,
+   "sid": "42618",
+   "station": "KAILASHAHAR"
+  },
+  "294": {
+   "cold": 12.5,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 7,
+   "km": 48,
+   "rain": 2309.6,
+   "sid": "42404",
+   "station": "DHUBRI"
+  },
+  "295": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 3205.3,
+   "sid": "42309",
+   "station": "NORTH_LAKHIMPUR"
+  },
+  "296": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 34.2,
+   "hot_month": 8,
+   "km": 46,
+   "rain": 1590.4,
+   "sid": "42414",
+   "station": "CHAPARMUKH"
+  },
+  "297": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 34.2,
+   "hot_month": 8,
+   "km": 0,
+   "rain": 1590.4,
+   "sid": "42414",
+   "station": "CHAPARMUKH"
+  },
+  "298": {
+   "cold": 12.8,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1757.1,
+   "sid": "42408",
+   "station": "RANGIA"
+  },
+  "299": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 74,
+   "rain": 3039.7,
+   "sid": "42619",
+   "station": "SILCHAR"
+  },
+  "3": {
+   "cold": -7.7,
+   "cold_month": 0,
+   "hot": 21.1,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1449.2,
+   "sid": "42026",
+   "station": "GULMARG"
+  },
+  "30": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 1038.4,
+   "sid": "42105",
+   "station": "CHANDIGARH"
+  },
+  "300": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 47,
+   "rain": 3205.3,
+   "sid": "42309",
+   "station": "NORTH_LAKHIMPUR"
+  },
+  "301": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 32.3,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 1749.0,
+   "sid": "42415",
+   "station": "TEZPUR"
+  },
+  "302": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 55,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "303": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 36.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1711.5,
+   "sid": "42809",
+   "station": "KOLKATA_DUMDUM"
+  },
+  "304": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 35.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1869.0,
+   "sid": "42812",
+   "station": "CANNING"
+  },
+  "305": {
+   "cold": 11.7,
+   "cold_month": 0,
+   "hot": 37.7,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1625.8,
+   "sid": "42706",
+   "station": "BANKURA"
+  },
+  "306": {
+   "cold": 11.9,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1362.4,
+   "sid": "42709",
+   "station": "BURDWAN"
+  },
+  "307": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1452.7,
+   "sid": "42708",
+   "station": "SRINIKETAN"
+  },
+  "308": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 3327.4,
+   "sid": "42403",
+   "station": "COOCH_BEHAR"
+  },
+  "309": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 19.9,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 2373.3,
+   "sid": "42295",
+   "station": "DARJEELING"
+  },
+  "31": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 80,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "310": {
+   "cold": 11.4,
+   "cold_month": 0,
+   "hot": 34.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1443.4,
+   "sid": "42506",
+   "station": "BALURGHAT"
+  },
+  "311": {
+   "cold": 7.9,
+   "cold_month": 0,
+   "hot": 36.3,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 1206.6,
+   "sid": "42499",
+   "station": "SABOUR"
+  },
+  "312": {
+   "cold": 11.9,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 53,
+   "rain": 1362.4,
+   "sid": "42709",
+   "station": "BURDWAN"
+  },
+  "313": {
+   "cold": 14.3,
+   "cold_month": 0,
+   "hot": 35.5,
+   "hot_month": 4,
+   "km": 34,
+   "rain": 1813.3,
+   "sid": "42807",
+   "station": "KOLKATA_ALIPORE"
+  },
+  "314": {
+   "cold": 10.7,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 3356.9,
+   "sid": "42399",
+   "station": "JALPAIGURI"
+  },
+  "315": {
+   "cold": 14.3,
+   "cold_month": 0,
+   "hot": 35.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1813.3,
+   "sid": "42807",
+   "station": "KOLKATA_ALIPORE"
+  },
+  "316": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 35.3,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1514.9,
+   "sid": "42503",
+   "station": "MALDAH"
+  },
+  "317": {
+   "cold": 12.6,
+   "cold_month": 0,
+   "hot": 36.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1768.6,
+   "sid": "42900",
+   "station": "CONTAI"
+  },
+  "318": {
+   "cold": 13.5,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1608.5,
+   "sid": "42803",
+   "station": "MEDNAPUR"
+  },
+  "319": {
+   "cold": 11.8,
+   "cold_month": 0,
+   "hot": 36.5,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1369.8,
+   "sid": "42603",
+   "station": "BERHAMPORE"
+  },
+  "32": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 38.3,
+   "hot_month": 5,
+   "km": 75,
+   "rain": 1401.9,
+   "sid": "42056",
+   "station": "JAMMU"
+  },
+  "320": {
+   "cold": 11.4,
+   "cold_month": 0,
+   "hot": 36.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1130.0,
+   "sid": "42711",
+   "station": "KRISHNAGAR"
+  },
+  "321": {
+   "cold": 11.8,
+   "cold_month": 0,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1437.5,
+   "sid": "42705",
+   "station": "PURULIA"
+  },
+  "322": {
+   "cold": 11.8,
+   "cold_month": 0,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 1437.5,
+   "sid": "42705",
+   "station": "PURULIA"
+  },
+  "323": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 66,
+   "rain": 1025.5,
+   "sid": "42591",
+   "station": "GAYA"
+  },
+  "324": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 104,
+   "rain": 1452.7,
+   "sid": "42708",
+   "station": "SRINIKETAN"
+  },
+  "325": {
+   "cold": 11.8,
+   "cold_month": 0,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 73,
+   "rain": 1437.5,
+   "sid": "42705",
+   "station": "PURULIA"
+  },
+  "326": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 1452.7,
+   "sid": "42708",
+   "station": "SRINIKETAN"
+  },
+  "327": {
+   "cold": 11.8,
+   "cold_month": 0,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 66,
+   "rain": 1437.5,
+   "sid": "42705",
+   "station": "PURULIA"
+  },
+  "328": {
+   "cold": 9.1,
+   "cold_month": 0,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 1086.0,
+   "sid": "42587",
+   "station": "DALTONGANJ"
+  },
+  "329": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 122,
+   "rain": 1025.5,
+   "sid": "42591",
+   "station": "GAYA"
+  },
+  "33": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 37,
+   "rain": 1008.5,
+   "sid": "42559",
+   "station": "GUNA"
+  },
+  "330": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 35.1,
+   "hot_month": 3,
+   "km": 44,
+   "rain": 1555.2,
+   "sid": "42500",
+   "station": "PURNEA"
+  },
+  "331": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 1417.5,
+   "sid": "42792",
+   "station": "SUNDERGARH"
+  },
+  "332": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 82,
+   "rain": 1025.5,
+   "sid": "42591",
+   "station": "GAYA"
+  },
+  "333": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 79,
+   "rain": 1452.7,
+   "sid": "42708",
+   "station": "SRINIKETAN"
+  },
+  "334": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 71,
+   "rain": 1025.5,
+   "sid": "42591",
+   "station": "GAYA"
+  },
+  "335": {
+   "cold": 9.1,
+   "cold_month": 0,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 68,
+   "rain": 1086.0,
+   "sid": "42587",
+   "station": "DALTONGANJ"
+  },
+  "336": {
+   "cold": 9.4,
+   "cold_month": 0,
+   "hot": 36.9,
+   "hot_month": 4,
+   "km": 72,
+   "rain": 1404.8,
+   "sid": "42701",
+   "station": "RANCHI"
+  },
+  "337": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1452.7,
+   "sid": "42708",
+   "station": "SRINIKETAN"
+  },
+  "338": {
+   "cold": 9.1,
+   "cold_month": 0,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1086.0,
+   "sid": "42587",
+   "station": "DALTONGANJ"
+  },
+  "339": {
+   "cold": 9.4,
+   "cold_month": 0,
+   "hot": 36.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1404.8,
+   "sid": "42701",
+   "station": "RANCHI"
+  },
+  "34": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 61,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "340": {
+   "cold": 9.0,
+   "cold_month": 0,
+   "hot": 35.1,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1555.2,
+   "sid": "42500",
+   "station": "PURNEA"
+  },
+  "341": {
+   "cold": 11.8,
+   "cold_month": 0,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 1437.5,
+   "sid": "42705",
+   "station": "PURULIA"
+  },
+  "342": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1417.5,
+   "sid": "42792",
+   "station": "SUNDERGARH"
+  },
+  "343": {
+   "cold": 9.4,
+   "cold_month": 0,
+   "hot": 36.9,
+   "hot_month": 4,
+   "km": 98,
+   "rain": 1404.8,
+   "sid": "42701",
+   "station": "RANCHI"
+  },
+  "344": {
+   "cold": 13.6,
+   "cold_month": 11,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1272.6,
+   "sid": "42969",
+   "station": "ANGUL"
+  },
+  "345": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 41.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1457.1,
+   "sid": "42963",
+   "station": "BOLANGIR"
+  },
+  "346": {
+   "cold": 11.4,
+   "cold_month": 0,
+   "hot": 37.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1419.4,
+   "sid": "42891",
+   "station": "KEONJHAR"
+  },
+  "347": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1462.0,
+   "sid": "42881",
+   "station": "HIRAKUD"
+  },
+  "348": {
+   "cold": 14.8,
+   "cold_month": 0,
+   "hot": 37.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1628.7,
+   "sid": "42973",
+   "station": "CHANDABALI"
+  },
+  "349": {
+   "cold": 8.6,
+   "cold_month": 11,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 57,
+   "rain": 1390.8,
+   "sid": "42966",
+   "station": "PHULBANI"
+  },
+  "35": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 83,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "350": {
+   "cold": 15.4,
+   "cold_month": 11,
+   "hot": 37.7,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1657.8,
+   "sid": "42971",
+   "station": "BHUBANESWAR"
+  },
+  "351": {
+   "cold": 13.6,
+   "cold_month": 11,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 1272.6,
+   "sid": "42969",
+   "station": "ANGUL"
+  },
+  "352": {
+   "cold": 15.4,
+   "cold_month": 11,
+   "hot": 37.7,
+   "hot_month": 3,
+   "km": 54,
+   "rain": 1657.8,
+   "sid": "42971",
+   "station": "BHUBANESWAR"
+  },
+  "353": {
+   "cold": 17.4,
+   "cold_month": 0,
+   "hot": 33.8,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 1116.5,
+   "sid": "43105",
+   "station": "KALINGAPATNAM"
+  },
+  "354": {
+   "cold": 16.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1146.2,
+   "sid": "43049",
+   "station": "GOPALPUR"
+  },
+  "355": {
+   "cold": 16.6,
+   "cold_month": 0,
+   "hot": 32.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1731.4,
+   "sid": "42976",
+   "station": "PARADEEP"
+  },
+  "356": {
+   "cold": 14.3,
+   "cold_month": 0,
+   "hot": 37.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1598.0,
+   "sid": "42970",
+   "station": "CUTTACK"
+  },
+  "357": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1475.6,
+   "sid": "42886",
+   "station": "JHARSUGUDA"
+  },
+  "358": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1262.7,
+   "sid": "43042",
+   "station": "BHAWANIPATNA"
+  },
+  "359": {
+   "cold": 8.6,
+   "cold_month": 11,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1390.8,
+   "sid": "42966",
+   "station": "PHULBANI"
+  },
+  "36": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "360": {
+   "cold": 16.6,
+   "cold_month": 0,
+   "hot": 32.9,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 1731.4,
+   "sid": "42976",
+   "station": "PARADEEP"
+  },
+  "361": {
+   "cold": 12.6,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 3,
+   "km": 84,
+   "rain": 1716.5,
+   "sid": "42894",
+   "station": "BARIPADA"
+  },
+  "362": {
+   "cold": 17.5,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 4,
+   "km": 31,
+   "rain": 1565.7,
+   "sid": "43053",
+   "station": "PURI"
+  },
+  "363": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 94,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "364": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 95,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "365": {
+   "cold": 12.6,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1716.5,
+   "sid": "42894",
+   "station": "BARIPADA"
+  },
+  "366": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 74,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "367": {
+   "cold": 15.4,
+   "cold_month": 11,
+   "hot": 37.7,
+   "hot_month": 3,
+   "km": 46,
+   "rain": 1657.8,
+   "sid": "42971",
+   "station": "BHUBANESWAR"
+  },
+  "368": {
+   "cold": 12.8,
+   "cold_month": 11,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1373.6,
+   "sid": "42961",
+   "station": "TITLAGARH"
+  },
+  "369": {
+   "cold": 17.5,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1565.7,
+   "sid": "43053",
+   "station": "PURI"
+  },
+  "37": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 78,
+   "rain": 494.0,
+   "sid": "42131",
+   "station": "HISSAR"
+  },
+  "370": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 71,
+   "rain": 1262.7,
+   "sid": "43042",
+   "station": "BHAWANIPATNA"
+  },
+  "371": {
+   "cold": 11.5,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1516.9,
+   "sid": "42883",
+   "station": "SAMBALPUR"
+  },
+  "372": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 52,
+   "rain": 1462.0,
+   "sid": "42881",
+   "station": "HIRAKUD"
+  },
+  "373": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 30,
+   "rain": 1475.6,
+   "sid": "42886",
+   "station": "JHARSUGUDA"
+  },
+  "374": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "375": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 47,
+   "rain": 1208.1,
+   "sid": "42782",
+   "station": "BILASPUR"
+  },
+  "376": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 55,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "377": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 81,
+   "rain": null,
+   "sid": "42876",
+   "station": "DURG"
+  },
+  "378": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": null,
+   "sid": "42876",
+   "station": "DURG"
+  },
+  "379": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1208.1,
+   "sid": "42782",
+   "station": "BILASPUR"
+  },
+  "38": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "380": {
+   "cold": 9.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 62,
+   "rain": 1417.5,
+   "sid": "42792",
+   "station": "SUNDERGARH"
+  },
+  "381": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 106,
+   "rain": 952.9,
+   "sid": "42948",
+   "station": "RAJNANDGAON"
+  },
+  "382": {
+   "cold": 7.8,
+   "cold_month": 11,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 93,
+   "rain": 1200.6,
+   "sid": "42776",
+   "station": "MANDLA"
+  },
+  "383": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 60,
+   "rain": 1208.1,
+   "sid": "42782",
+   "station": "BILASPUR"
+  },
+  "384": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 39.4,
+   "hot_month": 4,
+   "km": 89,
+   "rain": 1297.2,
+   "sid": "42779",
+   "station": "PENDRA_ROAD"
+  },
+  "385": {
+   "cold": 13.3,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 70,
+   "rain": 1248.8,
+   "sid": "42872",
+   "station": "RAIPUR_MANA"
+  },
+  "386": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 81,
+   "rain": 1379.2,
+   "sid": "42693",
+   "station": "AMBIKAPUR"
+  },
+  "387": {
+   "cold": 13.3,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1248.8,
+   "sid": "42872",
+   "station": "RAIPUR_MANA"
+  },
+  "388": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 952.9,
+   "sid": "42948",
+   "station": "RAJNANDGAON"
+  },
+  "389": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1379.2,
+   "sid": "42693",
+   "station": "AMBIKAPUR"
+  },
+  "39": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "390": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 39.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1297.2,
+   "sid": "42779",
+   "station": "PENDRA_ROAD"
+  },
+  "391": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 84,
+   "rain": 789.5,
+   "sid": "42459",
+   "station": "SHIVPURI"
+  },
+  "392": {
+   "cold": 8.4,
+   "cold_month": 11,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1292.3,
+   "sid": "42715",
+   "station": "MALANJKHAND"
+  },
+  "393": {
+   "cold": 10.2,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 81,
+   "rain": 593.8,
+   "sid": "42925",
+   "station": "MALEGAON"
+  },
+  "394": {
+   "cold": 10.0,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1220.1,
+   "sid": "42860",
+   "station": "BETUL"
+  },
+  "395": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 643.0,
+   "sid": "42364",
+   "station": "ETAWAH"
+  },
+  "396": {
+   "cold": 10.6,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1101.0,
+   "sid": "42667",
+   "station": "BHOPAL"
+  },
+  "397": {
+   "cold": 10.9,
+   "cold_month": 0,
+   "hot": 41.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 911.3,
+   "sid": "42855",
+   "station": "KHANDWA"
+  },
+  "398": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 43.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1020.0,
+   "sid": "42467",
+   "station": "NOWGONG"
+  },
+  "399": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 986.6,
+   "sid": "42768",
+   "station": "CHHINDWARA"
+  },
+  "4": {
+   "cold": -0.4,
+   "cold_month": 0,
+   "hot": 30.4,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1227.9,
+   "sid": "42048",
+   "station": "BHADERWAH"
+  },
+  "40": {
+   "cold": 3.1,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 35,
+   "rain": 1132.8,
+   "sid": "42077",
+   "station": "UNA"
+  },
+  "400": {
+   "cold": 8.1,
+   "cold_month": 0,
+   "hot": 42.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1184.4,
+   "sid": "42674",
+   "station": "DAMOH"
+  },
+  "401": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 43.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 803.4,
+   "sid": "42460",
+   "station": "DATIA"
+  },
+  "402": {
+   "cold": 10.3,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 955.1,
+   "sid": "42754",
+   "station": "INDORE"
+  },
+  "403": {
+   "cold": 10.3,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 61,
+   "rain": 955.1,
+   "sid": "42754",
+   "station": "INDORE"
+  },
+  "404": {
+   "cold": 7.8,
+   "cold_month": 11,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 40,
+   "rain": 1200.6,
+   "sid": "42776",
+   "station": "MANDLA"
+  },
+  "405": {
+   "cold": 10.9,
+   "cold_month": 0,
+   "hot": 41.7,
+   "hot_month": 4,
+   "km": 74,
+   "rain": 911.3,
+   "sid": "42855",
+   "station": "KHANDWA"
+  },
+  "406": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 86,
+   "rain": 421.0,
+   "sid": "42557",
+   "station": "RAJGARH"
+  },
+  "407": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 790.4,
+   "sid": "42361",
+   "station": "GWALIOR"
+  },
+  "408": {
+   "cold": 10.0,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 88,
+   "rain": 1220.1,
+   "sid": "42860",
+   "station": "BETUL"
+  },
+  "409": {
+   "cold": 12.0,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1314.5,
+   "sid": "42763",
+   "station": "HOSHANGABAD"
+  },
+  "41": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 39.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 875.6,
+   "sid": "42101",
+   "station": "PATIALA"
+  },
+  "410": {
+   "cold": 10.3,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 955.1,
+   "sid": "42754",
+   "station": "INDORE"
+  },
+  "411": {
+   "cold": 10.7,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1367.8,
+   "sid": "42675",
+   "station": "JABALPUR"
+  },
+  "412": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 72,
+   "rain": 925.2,
+   "sid": "42661",
+   "station": "RATLAM"
+  },
+  "413": {
+   "cold": 10.7,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 62,
+   "rain": 1367.8,
+   "sid": "42675",
+   "station": "JABALPUR"
+  },
+  "414": {
+   "cold": 8.9,
+   "cold_month": 0,
+   "hot": 42.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 391.5,
+   "sid": "42849",
+   "station": "KHARGONE"
+  },
+  "415": {
+   "cold": 7.8,
+   "cold_month": 11,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1200.6,
+   "sid": "42776",
+   "station": "MANDLA"
+  },
+  "416": {
+   "cold": 7.6,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 85,
+   "rain": 674.2,
+   "sid": "42542",
+   "station": "UDAIPUR_DABOK_AIRPORT"
+  },
+  "417": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 49,
+   "rain": 790.4,
+   "sid": "42361",
+   "station": "GWALIOR"
+  },
+  "418": {
+   "cold": 9.0,
+   "cold_month": 11,
+   "hot": 42.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1057.9,
+   "sid": "42770",
+   "station": "NARSINGHPUR"
+  },
+  "419": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 72,
+   "rain": 822.1,
+   "sid": "42546",
+   "station": "CHITTORGARH"
+  },
+  "42": {
+   "cold": 3.1,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1132.8,
+   "sid": "42077",
+   "station": "UNA"
+  },
+  "420": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 43.0,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 1020.0,
+   "sid": "42467",
+   "station": "NOWGONG"
+  },
+  "421": {
+   "cold": 7.5,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": null,
+   "sid": "42672",
+   "station": "RAISEN"
+  },
+  "422": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 421.0,
+   "sid": "42557",
+   "station": "RAJGARH"
+  },
+  "423": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 925.2,
+   "sid": "42661",
+   "station": "RATLAM"
+  },
+  "424": {
+   "cold": 7.9,
+   "cold_month": 0,
+   "hot": 41.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1037.7,
+   "sid": "42574",
+   "station": "REWA"
+  },
+  "425": {
+   "cold": 11.2,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1192.1,
+   "sid": "42671",
+   "station": "SAGAR"
+  },
+  "426": {
+   "cold": 9.1,
+   "cold_month": 0,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1095.2,
+   "sid": "42571",
+   "station": "SATNA"
+  },
+  "427": {
+   "cold": 10.6,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1101.0,
+   "sid": "42667",
+   "station": "BHOPAL"
+  },
+  "428": {
+   "cold": 13.7,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1177.7,
+   "sid": "42771",
+   "station": "SEONI"
+  },
+  "429": {
+   "cold": 6.2,
+   "cold_month": 11,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 50,
+   "rain": 1178.6,
+   "sid": "42679",
+   "station": "UMARIA"
+  },
+  "43": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 39.3,
+   "hot_month": 4,
+   "km": 48,
+   "rain": 875.6,
+   "sid": "42101",
+   "station": "PATIALA"
+  },
+  "430": {
+   "cold": 8.6,
+   "cold_month": 0,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 793.8,
+   "sid": "42665",
+   "station": "SHAJAPUR"
+  },
+  "431": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 42.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 712.6,
+   "sid": "42456",
+   "station": "SHEOPUR"
+  },
+  "432": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 789.5,
+   "sid": "42459",
+   "station": "SHIVPURI"
+  },
+  "433": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1157.8,
+   "sid": "42577",
+   "station": "SIDHI"
+  },
+  "434": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 726.3,
+   "sid": "42562",
+   "station": "TIKAMGARH"
+  },
+  "435": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 928.9,
+   "sid": "42662",
+   "station": "UJJAIN"
+  },
+  "436": {
+   "cold": 6.2,
+   "cold_month": 11,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1178.6,
+   "sid": "42679",
+   "station": "UMARIA"
+  },
+  "437": {
+   "cold": 10.6,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 61,
+   "rain": 1101.0,
+   "sid": "42667",
+   "station": "BHOPAL"
+  },
+  "438": {
+   "cold": 12.8,
+   "cold_month": 0,
+   "hot": 39.6,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 833.3,
+   "sid": "42744",
+   "station": "VALLABH_VIDYANAGAR"
+  },
+  "439": {
+   "cold": 11.7,
+   "cold_month": 0,
+   "hot": 41.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 615.0,
+   "sid": "42834",
+   "station": "AMRELI"
+  },
+  "44": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1038.4,
+   "sid": "42105",
+   "station": "CHANDIGARH"
+  },
+  "440": {
+   "cold": 12.8,
+   "cold_month": 0,
+   "hot": 39.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 833.3,
+   "sid": "42744",
+   "station": "VALLABH_VIDYANAGAR"
+  },
+  "441": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 670.7,
+   "sid": "42539",
+   "station": "DEESA"
+  },
+  "442": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 1007.1,
+   "sid": "42748",
+   "station": "VADODARA_AIRPORT"
+  },
+  "443": {
+   "cold": 14.0,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 718.0,
+   "sid": "42838",
+   "station": "BHAVNAGAR"
+  },
+  "444": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 3,
+   "km": 75,
+   "rain": 845.9,
+   "sid": "42921",
+   "station": "NASHIK"
+  },
+  "445": {
+   "cold": 9.5,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 74,
+   "rain": 558.5,
+   "sid": "42753",
+   "station": "ALIRAJPUR"
+  },
+  "446": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 773.6,
+   "sid": "42654",
+   "station": "GANDHINAGAR"
+  },
+  "447": {
+   "cold": 16.3,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 5,
+   "km": 73,
+   "rain": 490.8,
+   "sid": "42731",
+   "station": "DWARKA"
+  },
+  "448": {
+   "cold": 12.0,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 884.1,
+   "sid": "42832",
+   "station": "KESHOD"
+  },
+  "449": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 39.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 370.2,
+   "sid": "42634",
+   "station": "BHUJ"
+  },
+  "45": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 24.2,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 1286.0,
+   "sid": "42147",
+   "station": "MUKTESHWAR"
+  },
+  "450": {
+   "cold": 12.4,
+   "cold_month": 0,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 783.6,
+   "sid": "42647",
+   "station": "AHMEDABAD"
+  },
+  "451": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 38,
+   "rain": 773.6,
+   "sid": "42654",
+   "station": "GANDHINAGAR"
+  },
+  "452": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 72,
+   "rain": 1007.1,
+   "sid": "42748",
+   "station": "VADODARA_AIRPORT"
+  },
+  "453": {
+   "cold": 15.2,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 41,
+   "rain": 1243.4,
+   "sid": "42840",
+   "station": "SURAT"
+  },
+  "454": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 52,
+   "rain": 1007.1,
+   "sid": "42748",
+   "station": "VADODARA_AIRPORT"
+  },
+  "455": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 74,
+   "rain": 670.7,
+   "sid": "42539",
+   "station": "DEESA"
+  },
+  "456": {
+   "cold": 14.0,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 9,
+   "km": 0,
+   "rain": 707.4,
+   "sid": "42830",
+   "station": "PORBANDAR_AIRPORT"
+  },
+  "457": {
+   "cold": 12.7,
+   "cold_month": 0,
+   "hot": 41.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 776.3,
+   "sid": "42737",
+   "station": "RAJKOT"
+  },
+  "458": {
+   "cold": 13.8,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 791.9,
+   "sid": "42651",
+   "station": "IDAR"
+  },
+  "459": {
+   "cold": 15.2,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1243.4,
+   "sid": "42840",
+   "station": "SURAT"
+  },
+  "46": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 24.2,
+   "hot_month": 4,
+   "km": 94,
+   "rain": 1286.0,
+   "sid": "42147",
+   "station": "MUKTESHWAR"
+  },
+  "460": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 594.7,
+   "sid": "42740",
+   "station": "SURENDRANAGAR"
+  },
+  "461": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1007.1,
+   "sid": "42748",
+   "station": "VADODARA_AIRPORT"
+  },
+  "462": {
+   "cold": 13.7,
+   "cold_month": 0,
+   "hot": 35.2,
+   "hot_month": 3,
+   "km": 32,
+   "rain": 1751.4,
+   "sid": "42915",
+   "station": "VALSAD"
+  },
+  "463": {
+   "cold": 13.7,
+   "cold_month": 0,
+   "hot": 35.2,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1751.4,
+   "sid": "42915",
+   "station": "VALSAD"
+  },
+  "464": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 33.9,
+   "hot_month": 9,
+   "km": 0,
+   "rain": 848.1,
+   "sid": "42914",
+   "station": "DIU"
+  },
+  "465": {
+   "cold": 13.7,
+   "cold_month": 0,
+   "hot": 35.2,
+   "hot_month": 3,
+   "km": 30,
+   "rain": 1751.4,
+   "sid": "42915",
+   "station": "VALSAD"
+  },
+  "466": {
+   "cold": 11.0,
+   "cold_month": 11,
+   "hot": 38.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 608.1,
+   "sid": "43009",
+   "station": "AHMEDNAGAR"
+  },
+  "467": {
+   "cold": 13.5,
+   "cold_month": 11,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 783.4,
+   "sid": "42933",
+   "station": "AKOLA"
+  },
+  "468": {
+   "cold": 14.1,
+   "cold_month": 11,
+   "hot": 41.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 763.1,
+   "sid": "42937",
+   "station": "AMARAVATI"
+  },
+  "469": {
+   "cold": 12.4,
+   "cold_month": 0,
+   "hot": 39.6,
+   "hot_month": 4,
+   "km": 76,
+   "rain": 811.7,
+   "sid": "43014",
+   "station": "AURANGABAD_CHIKALTHANA"
+  },
+  "47": {
+   "cold": 3.5,
+   "cold_month": 0,
+   "hot": 28.2,
+   "hot_month": 5,
+   "km": 109,
+   "rain": 1074.0,
+   "sid": "42114",
+   "station": "TEHRI"
+  },
+  "470": {
+   "cold": 12.4,
+   "cold_month": 11,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 705.0,
+   "sid": "43011",
+   "station": "BEED"
+  },
+  "471": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 42.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1299.4,
+   "sid": "42946",
+   "station": "BRAHMAPURI"
+  },
+  "472": {
+   "cold": 14.6,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 877.2,
+   "sid": "42931",
+   "station": "BULDHANA"
+  },
+  "473": {
+   "cold": 13.7,
+   "cold_month": 11,
+   "hot": 43.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1255.8,
+   "sid": "43029",
+   "station": "CHANDRAPUR"
+  },
+  "474": {
+   "cold": 10.2,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 593.8,
+   "sid": "42925",
+   "station": "MALEGAON"
+  },
+  "475": {
+   "cold": 13.7,
+   "cold_month": 11,
+   "hot": 43.1,
+   "hot_month": 4,
+   "km": 79,
+   "rain": 1255.8,
+   "sid": "43029",
+   "station": "CHANDRAPUR"
+  },
+  "476": {
+   "cold": 12.3,
+   "cold_month": 11,
+   "hot": 42.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1253.9,
+   "sid": "42871",
+   "station": "GONDIA"
+  },
+  "477": {
+   "cold": 13.1,
+   "cold_month": 11,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 66,
+   "rain": 823.5,
+   "sid": "43021",
+   "station": "NANDED"
+  },
+  "478": {
+   "cold": 11.2,
+   "cold_month": 11,
+   "hot": 42.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 759.0,
+   "sid": "42851",
+   "station": "JALGAON"
+  },
+  "479": {
+   "cold": 12.4,
+   "cold_month": 0,
+   "hot": 39.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 811.7,
+   "sid": "43014",
+   "station": "AURANGABAD_CHIKALTHANA"
+  },
+  "48": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 24.2,
+   "hot_month": 4,
+   "km": 67,
+   "rain": 1286.0,
+   "sid": "42147",
+   "station": "MUKTESHWAR"
+  },
+  "480": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 39.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 647.4,
+   "sid": "43161",
+   "station": "BIJAPUR"
+  },
+  "481": {
+   "cold": 13.9,
+   "cold_month": 11,
+   "hot": 39.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 829.2,
+   "sid": "43075",
+   "station": "OSMANABAD"
+  },
+  "482": {
+   "cold": 19.4,
+   "cold_month": 0,
+   "hot": 34.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 2213.4,
+   "sid": "43057",
+   "station": "MUMBAI_COLABA"
+  },
+  "483": {
+   "cold": 16.9,
+   "cold_month": 0,
+   "hot": 34.1,
+   "hot_month": 10,
+   "km": 0,
+   "rain": 2502.3,
+   "sid": "43003",
+   "station": "MUMBAI_SANTACRUZ"
+  },
+  "484": {
+   "cold": 12.8,
+   "cold_month": 11,
+   "hot": 43.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1151.2,
+   "sid": "42867",
+   "station": "NAGPUR"
+  },
+  "485": {
+   "cold": 13.1,
+   "cold_month": 11,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 823.5,
+   "sid": "43021",
+   "station": "NANDED"
+  },
+  "486": {
+   "cold": 10.2,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 43,
+   "rain": 593.8,
+   "sid": "42925",
+   "station": "MALEGAON"
+  },
+  "487": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 845.9,
+   "sid": "42921",
+   "station": "NASHIK"
+  },
+  "488": {
+   "cold": 13.9,
+   "cold_month": 11,
+   "hot": 39.3,
+   "hot_month": 4,
+   "km": 70,
+   "rain": 829.2,
+   "sid": "43075",
+   "station": "OSMANABAD"
+  },
+  "489": {
+   "cold": 13.2,
+   "cold_month": 11,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 890.6,
+   "sid": "43017",
+   "station": "PARBHANI"
+  },
+  "49": {
+   "cold": 6.6,
+   "cold_month": 0,
+   "hot": 35.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 2161.5,
+   "sid": "42111",
+   "station": "DEHRADUN"
+  },
+  "490": {
+   "cold": 11.2,
+   "cold_month": 0,
+   "hot": 37.9,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 841.2,
+   "sid": "43063",
+   "station": "PUNE"
+  },
+  "491": {
+   "cold": 19.4,
+   "cold_month": 0,
+   "hot": 34.0,
+   "hot_month": 4,
+   "km": 63,
+   "rain": 2213.4,
+   "sid": "43057",
+   "station": "MUMBAI_COLABA"
+  },
+  "492": {
+   "cold": 18.4,
+   "cold_month": 0,
+   "hot": 34.0,
+   "hot_month": 10,
+   "km": 0,
+   "rain": 3245.0,
+   "sid": "43110",
+   "station": "RATNAGIRI"
+  },
+  "493": {
+   "cold": 14.8,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 701.8,
+   "sid": "43158",
+   "station": "SANGLI"
+  },
+  "494": {
+   "cold": 12.4,
+   "cold_month": 0,
+   "hot": 38.1,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 935.2,
+   "sid": "43113",
+   "station": "SATARA"
+  },
+  "495": {
+   "cold": 16.6,
+   "cold_month": 0,
+   "hot": 33.6,
+   "hot_month": 10,
+   "km": 0,
+   "rain": 3039.2,
+   "sid": "43193",
+   "station": "VENGURLA"
+  },
+  "496": {
+   "cold": 15.6,
+   "cold_month": 11,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 706.7,
+   "sid": "43117",
+   "station": "SOLAPUR"
+  },
+  "497": {
+   "cold": 20.0,
+   "cold_month": 0,
+   "hot": 36.1,
+   "hot_month": 3,
+   "km": 0,
+   "rain": null,
+   "sid": "43005",
+   "station": "TBIA"
+  },
+  "498": {
+   "cold": 13.1,
+   "cold_month": 0,
+   "hot": 43.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 975.0,
+   "sid": "42939",
+   "station": "WARDHA"
+  },
+  "499": {
+   "cold": 14.0,
+   "cold_month": 0,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": null,
+   "sid": "42935",
+   "station": "WASHIM"
+  },
+  "5": {
+   "cold": 6.8,
+   "cold_month": 0,
+   "hot": 35.1,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 2151.1,
+   "sid": "42054",
+   "station": "KATRA"
+  },
+  "50": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 38.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 979.7,
+   "sid": "42140",
+   "station": "ROORKEE"
+  },
+  "500": {
+   "cold": 14.5,
+   "cold_month": 11,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 977.2,
+   "sid": "42943",
+   "station": "YAVATMAL"
+  },
+  "501": {
+   "cold": 12.7,
+   "cold_month": 11,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 976.9,
+   "sid": "43025",
+   "station": "ADILABAD"
+  },
+  "502": {
+   "cold": 17.2,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 601.9,
+   "sid": "43237",
+   "station": "ANANTAPUR"
+  },
+  "503": {
+   "cold": 14.8,
+   "cold_month": 0,
+   "hot": 36.5,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 816.6,
+   "sid": "43271",
+   "station": "AROGYAVARAM"
+  },
+  "504": {
+   "cold": 18.5,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 758.7,
+   "sid": "43241",
+   "station": "KADAPPA"
+  },
+  "505": {
+   "cold": 20.0,
+   "cold_month": 0,
+   "hot": 36.4,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 1169.0,
+   "sid": "43187",
+   "station": "NARSAPUR"
+  },
+  "506": {
+   "cold": 16.7,
+   "cold_month": 11,
+   "hot": 41.0,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 955.0,
+   "sid": "43182",
+   "station": "NANDIGAMA"
+  },
+  "507": {
+   "cold": 15.3,
+   "cold_month": 11,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 859.6,
+   "sid": "43128",
+   "station": "HYDERABAD"
+  },
+  "508": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 33,
+   "rain": 1047.5,
+   "sid": "43086",
+   "station": "RAMAGUNDAM"
+  },
+  "509": {
+   "cold": 17.2,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 899.7,
+   "sid": "43137",
+   "station": "KHAMMAM"
+  },
+  "51": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 24.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1286.0,
+   "sid": "42147",
+   "station": "MUKTESHWAR"
+  },
+  "510": {
+   "cold": 18.5,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1032.0,
+   "sid": "43181",
+   "station": "GANNAVARAM"
+  },
+  "511": {
+   "cold": 18.1,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 733.7,
+   "sid": "43213",
+   "station": "KURNOOL"
+  },
+  "512": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 774.6,
+   "sid": "43168",
+   "station": "MAHBOOBNAGAR"
+  },
+  "513": {
+   "cold": 13.4,
+   "cold_month": 11,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1006.1,
+   "sid": "43083",
+   "station": "MEDAK"
+  },
+  "514": {
+   "cold": 17.6,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 806.5,
+   "sid": "43133",
+   "station": "NALGONDA"
+  },
+  "515": {
+   "cold": 20.3,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 107,
+   "rain": 923.5,
+   "sid": "43221",
+   "station": "ONGOLE"
+  },
+  "516": {
+   "cold": 15.0,
+   "cold_month": 11,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 958.3,
+   "sid": "43081",
+   "station": "NIZAMABAD"
+  },
+  "517": {
+   "cold": 20.3,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 923.5,
+   "sid": "43221",
+   "station": "ONGOLE"
+  },
+  "518": {
+   "cold": 15.3,
+   "cold_month": 11,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 29,
+   "rain": 859.6,
+   "sid": "43128",
+   "station": "HYDERABAD"
+  },
+  "519": {
+   "cold": 17.4,
+   "cold_month": 0,
+   "hot": 33.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1116.5,
+   "sid": "43105",
+   "station": "KALINGAPATNAM"
+  },
+  "52": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 54,
+   "rain": 926.6,
+   "sid": "42143",
+   "station": "NAJIBABAD"
+  },
+  "520": {
+   "cold": 19.3,
+   "cold_month": 0,
+   "hot": 37.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1134.1,
+   "sid": "43147",
+   "station": "TUNI"
+  },
+  "521": {
+   "cold": 18.3,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1054.5,
+   "sid": "43149",
+   "station": "VISAKHAPATNAM_AIRPORT"
+  },
+  "522": {
+   "cold": 15.8,
+   "cold_month": 11,
+   "hot": 41.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 518.5,
+   "sid": "43087",
+   "station": "HANAMKONDA"
+  },
+  "523": {
+   "cold": 20.0,
+   "cold_month": 0,
+   "hot": 36.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1169.0,
+   "sid": "43187",
+   "station": "NARSAPUR"
+  },
+  "524": {
+   "cold": 14.5,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 553.3,
+   "sid": "43160",
+   "station": "BAGALKOT"
+  },
+  "525": {
+   "cold": 16.1,
+   "cold_month": 0,
+   "hot": 34.1,
+   "hot_month": 3,
+   "km": 36,
+   "rain": 1077.6,
+   "sid": "43295",
+   "station": "BENGALURU"
+  },
+  "526": {
+   "cold": 16.1,
+   "cold_month": 0,
+   "hot": 34.1,
+   "hot_month": 3,
+   "km": 51,
+   "rain": 1077.6,
+   "sid": "43295",
+   "station": "BENGALURU"
+  },
+  "527": {
+   "cold": 14.5,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 75,
+   "rain": 553.3,
+   "sid": "43160",
+   "station": "BAGALKOT"
+  },
+  "528": {
+   "cold": 16.4,
+   "cold_month": 11,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 79,
+   "rain": 716.6,
+   "sid": "43169",
+   "station": "RAICHUR"
+  },
+  "529": {
+   "cold": 13.7,
+   "cold_month": 11,
+   "hot": 39.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 954.1,
+   "sid": "43076",
+   "station": "UDGIR"
+  },
+  "53": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 24.2,
+   "hot_month": 4,
+   "km": 138,
+   "rain": 1286.0,
+   "sid": "42147",
+   "station": "MUKTESHWAR"
+  },
+  "530": {
+   "cold": 14.5,
+   "cold_month": 0,
+   "hot": 37.6,
+   "hot_month": 4,
+   "km": 67,
+   "rain": 553.3,
+   "sid": "43160",
+   "station": "BAGALKOT"
+  },
+  "531": {
+   "cold": 20.4,
+   "cold_month": 0,
+   "hot": 38.1,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 606.5,
+   "sid": "43338",
+   "station": "ERODE"
+  },
+  "532": {
+   "cold": 14.8,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 3,
+   "km": 79,
+   "rain": 936.9,
+   "sid": "43260",
+   "station": "CHICKMAGALUR"
+  },
+  "533": {
+   "cold": 16.5,
+   "cold_month": 11,
+   "hot": 36.2,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 710.8,
+   "sid": "43233",
+   "station": "CHITRADURGA"
+  },
+  "534": {
+   "cold": 14.8,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 936.9,
+   "sid": "43260",
+   "station": "CHICKMAGALUR"
+  },
+  "535": {
+   "cold": 13.3,
+   "cold_month": 0,
+   "hot": 36.5,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 753.7,
+   "sid": "43230",
+   "station": "DAVANGERE"
+  },
+  "536": {
+   "cold": 13.9,
+   "cold_month": 0,
+   "hot": 36.4,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 883.9,
+   "sid": "43200",
+   "station": "DHARWAD"
+  },
+  "537": {
+   "cold": 16.5,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 681.1,
+   "sid": "43228",
+   "station": "KOPPAL"
+  },
+  "538": {
+   "cold": 16.0,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 76,
+   "rain": 757.4,
+   "sid": "43121",
+   "station": "GULBARGA"
+  },
+  "539": {
+   "cold": 15.5,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 3,
+   "km": 74,
+   "rain": 732.8,
+   "sid": "43289",
+   "station": "MANDYA"
+  },
+  "54": {
+   "cold": 3.5,
+   "cold_month": 0,
+   "hot": 28.2,
+   "hot_month": 5,
+   "km": 53,
+   "rain": 1074.0,
+   "sid": "42114",
+   "station": "TEHRI"
+  },
+  "540": {
+   "cold": 14.6,
+   "cold_month": 0,
+   "hot": 36.2,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 822.1,
+   "sid": "43227",
+   "station": "HAVERI"
+  },
+  "541": {
+   "cold": 13.9,
+   "cold_month": 0,
+   "hot": 33.3,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 887.7,
+   "sid": "43263",
+   "station": "HASSAN"
+  },
+  "542": {
+   "cold": 14.4,
+   "cold_month": 0,
+   "hot": 35.2,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 810.7,
+   "sid": "43272",
+   "station": "CHINTAMANI"
+  },
+  "543": {
+   "cold": 16.5,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 3,
+   "km": 70,
+   "rain": 681.1,
+   "sid": "43228",
+   "station": "KOPPAL"
+  },
+  "544": {
+   "cold": 15.5,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 732.8,
+   "sid": "43289",
+   "station": "MANDYA"
+  },
+  "545": {
+   "cold": 15.5,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 3,
+   "km": 50,
+   "rain": 732.8,
+   "sid": "43289",
+   "station": "MANDYA"
+  },
+  "546": {
+   "cold": 16.4,
+   "cold_month": 11,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 716.6,
+   "sid": "43169",
+   "station": "RAICHUR"
+  },
+  "547": {
+   "cold": 15.6,
+   "cold_month": 0,
+   "hot": 36.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 882.3,
+   "sid": "43258",
+   "station": "SHIMOGA"
+  },
+  "548": {
+   "cold": 15.5,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 3,
+   "km": 89,
+   "rain": 732.8,
+   "sid": "43289",
+   "station": "MANDYA"
+  },
+  "549": {
+   "cold": 14.0,
+   "cold_month": 0,
+   "hot": 32.4,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 2633.4,
+   "sid": "43259",
+   "station": "BALEHONNUR"
+  },
+  "55": {
+   "cold": 3.5,
+   "cold_month": 0,
+   "hot": 28.2,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1074.0,
+   "sid": "42114",
+   "station": "TEHRI"
+  },
+  "550": {
+   "cold": 15.8,
+   "cold_month": 11,
+   "hot": 37.1,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 673.8,
+   "sid": "43201",
+   "station": "GADAG"
+  },
+  "551": {
+   "cold": 20.0,
+   "cold_month": 0,
+   "hot": 33.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 2984.1,
+   "sid": "43192",
+   "station": "PANJIM"
+  },
+  "552": {
+   "cold": 21.7,
+   "cold_month": 0,
+   "hot": 33.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 2799.5,
+   "sid": "43196",
+   "station": "MORMUGAO"
+  },
+  "553": {
+   "cold": 25.7,
+   "cold_month": 7,
+   "hot": 33.2,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1572.9,
+   "sid": "43266",
+   "station": "AGATTI"
+  },
+  "554": {
+   "cold": 22.5,
+   "cold_month": 0,
+   "hot": 33.7,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2832.4,
+   "sid": "43352",
+   "station": "ALAPPUZHA"
+  },
+  "555": {
+   "cold": 20.6,
+   "cold_month": 0,
+   "hot": 34.8,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 2953.5,
+   "sid": "43336",
+   "station": "KOCHI_CIAL"
+  },
+  "556": {
+   "cold": 10.2,
+   "cold_month": 0,
+   "hot": 29.0,
+   "hot_month": 1,
+   "km": 0,
+   "rain": 3537.9,
+   "sid": "43341",
+   "station": "VALPARAI"
+  },
+  "557": {
+   "cold": 21.9,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 3,
+   "km": 32,
+   "rain": 3364.9,
+   "sid": "43315",
+   "station": "KANNUR"
+  },
+  "558": {
+   "cold": 21.0,
+   "cold_month": 0,
+   "hot": 34.3,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 3747.6,
+   "sid": "43284",
+   "station": "MANGALORE_BAJPE_AIRPORT"
+  },
+  "559": {
+   "cold": 20.6,
+   "cold_month": 0,
+   "hot": 36.3,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 2765.6,
+   "sid": "43354",
+   "station": "PUNALUR"
+  },
+  "56": {
+   "cold": 5.5,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1443.9,
+   "sid": "42148",
+   "station": "PANTNAGAR"
+  },
+  "560": {
+   "cold": 21.7,
+   "cold_month": 0,
+   "hot": 34.7,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 2893.8,
+   "sid": "43355",
+   "station": "KOTTAYAM"
+  },
+  "561": {
+   "cold": 16.2,
+   "cold_month": 0,
+   "hot": 34.3,
+   "hot_month": 3,
+   "km": 38,
+   "rain": 831.5,
+   "sid": "43291",
+   "station": "MYSORE"
+  },
+  "562": {
+   "cold": 22.5,
+   "cold_month": 0,
+   "hot": 37.0,
+   "hot_month": 2,
+   "km": 53,
+   "rain": 1951.0,
+   "sid": "43335",
+   "station": "PALAKKAD"
+  },
+  "563": {
+   "cold": 22.5,
+   "cold_month": 0,
+   "hot": 37.0,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 1951.0,
+   "sid": "43335",
+   "station": "PALAKKAD"
+  },
+  "564": {
+   "cold": 20.6,
+   "cold_month": 0,
+   "hot": 36.3,
+   "hot_month": 2,
+   "km": 37,
+   "rain": 2765.6,
+   "sid": "43354",
+   "station": "PUNALUR"
+  },
+  "565": {
+   "cold": 22.4,
+   "cold_month": 0,
+   "hot": 33.9,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 1835.3,
+   "sid": "43371",
+   "station": "THIRUVANANTHAPURAM"
+  },
+  "566": {
+   "cold": 22.2,
+   "cold_month": 0,
+   "hot": 35.7,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 2732.9,
+   "sid": "43357",
+   "station": "THRISSUR_VELLANIKKARA"
+  },
+  "567": {
+   "cold": 16.2,
+   "cold_month": 0,
+   "hot": 34.3,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 831.5,
+   "sid": "43291",
+   "station": "MYSORE"
+  },
+  "568": {
+   "cold": 21.5,
+   "cold_month": 0,
+   "hot": 37.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1376.8,
+   "sid": "43278",
+   "station": "CHENNAI_NUNGAMBAKKAM"
+  },
+  "569": {
+   "cold": 19.2,
+   "cold_month": 0,
+   "hot": 36.4,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 618.5,
+   "sid": "43321",
+   "station": "COIMBATORE_AIRPORT"
+  },
+  "57": {
+   "cold": 3.5,
+   "cold_month": 0,
+   "hot": 28.2,
+   "hot_month": 5,
+   "km": 57,
+   "rain": 1074.0,
+   "sid": "42114",
+   "station": "TEHRI"
+  },
+  "570": {
+   "cold": 21.4,
+   "cold_month": 0,
+   "hot": 38.7,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 708.2,
+   "sid": "43324",
+   "station": "ARIYALUR"
+  },
+  "571": {
+   "cold": 17.7,
+   "cold_month": 0,
+   "hot": 36.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 942.0,
+   "sid": "43301",
+   "station": "DHARMAPURI"
+  },
+  "572": {
+   "cold": 19.3,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 814.8,
+   "sid": "15217",
+   "station": "KAMACHIPURAM"
+  },
+  "573": {
+   "cold": 20.4,
+   "cold_month": 0,
+   "hot": 38.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 606.5,
+   "sid": "43338",
+   "station": "ERODE"
+  },
+  "574": {
+   "cold": 17.8,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1109.1,
+   "sid": "43277",
+   "station": "TIRUTTANI"
+  },
+  "575": {
+   "cold": 23.5,
+   "cold_month": 0,
+   "hot": 33.1,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 780.6,
+   "sid": "43377",
+   "station": "KANYAKUMARI"
+  },
+  "576": {
+   "cold": 18.7,
+   "cold_month": 0,
+   "hot": 37.0,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 625.4,
+   "sid": "43342",
+   "station": "KARUR_PARAMATHI"
+  },
+  "577": {
+   "cold": 15.0,
+   "cold_month": 0,
+   "hot": 33.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 953.4,
+   "sid": "43296",
+   "station": "BENGALURU_HAL"
+  },
+  "578": {
+   "cold": 20.0,
+   "cold_month": 1,
+   "hot": 38.2,
+   "hot_month": 5,
+   "km": 52,
+   "rain": null,
+   "sid": "43358",
+   "station": "KOVILANKULAM"
+  },
+  "579": {
+   "cold": 22.3,
+   "cold_month": 0,
+   "hot": 36.8,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1349.1,
+   "sid": "43347",
+   "station": "NAGAPATTINAM"
+  },
+  "58": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 920.5,
+   "sid": "42103",
+   "station": "AMBALA"
+  },
+  "580": {
+   "cold": 19.3,
+   "cold_month": 0,
+   "hot": 37.8,
+   "hot_month": 3,
+   "km": 39,
+   "rain": 992.5,
+   "sid": "43325",
+   "station": "SALEM"
+  },
+  "581": {
+   "cold": 21.4,
+   "cold_month": 0,
+   "hot": 38.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 708.2,
+   "sid": "43324",
+   "station": "ARIYALUR"
+  },
+  "582": {
+   "cold": 20.7,
+   "cold_month": 0,
+   "hot": 34.6,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1131.2,
+   "sid": "43348",
+   "station": "ADIRAMAPATTINAM"
+  },
+  "583": {
+   "cold": 21.7,
+   "cold_month": 0,
+   "hot": 34.5,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 917.1,
+   "sid": "43361",
+   "station": "TONDI"
+  },
+  "584": {
+   "cold": 19.3,
+   "cold_month": 0,
+   "hot": 37.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 992.5,
+   "sid": "43325",
+   "station": "SALEM"
+  },
+  "585": {
+   "cold": 20.7,
+   "cold_month": 0,
+   "hot": 34.6,
+   "hot_month": 5,
+   "km": 38,
+   "rain": 1131.2,
+   "sid": "43348",
+   "station": "ADIRAMAPATTINAM"
+  },
+  "586": {
+   "cold": 20.7,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 860.3,
+   "sid": "43344",
+   "station": "TIRUCHIRAPALLI_AIRPORT"
+  },
+  "587": {
+   "cold": 6.5,
+   "cold_month": 0,
+   "hot": 23.3,
+   "hot_month": 2,
+   "km": 0,
+   "rain": 1157.4,
+   "sid": "43317",
+   "station": "UDAGAMANDALAM"
+  },
+  "588": {
+   "cold": 8.8,
+   "cold_month": 0,
+   "hot": 21.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1578.7,
+   "sid": "43339",
+   "station": "KODAIKANAL"
+  },
+  "589": {
+   "cold": 21.5,
+   "cold_month": 0,
+   "hot": 37.3,
+   "hot_month": 4,
+   "km": 25,
+   "rain": 1376.8,
+   "sid": "43278",
+   "station": "CHENNAI_NUNGAMBAKKAM"
+  },
+  "59": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 57,
+   "rain": 494.0,
+   "sid": "42131",
+   "station": "HISSAR"
+  },
+  "590": {
+   "cold": 22.3,
+   "cold_month": 0,
+   "hot": 36.8,
+   "hot_month": 5,
+   "km": 29,
+   "rain": 1349.1,
+   "sid": "43347",
+   "station": "NAGAPATTINAM"
+  },
+  "591": {
+   "cold": 20.7,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 860.3,
+   "sid": "43344",
+   "station": "TIRUCHIRAPALLI_AIRPORT"
+  },
+  "592": {
+   "cold": 22.5,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 762.0,
+   "sid": "43376",
+   "station": "PALAYAMKOTTAI"
+  },
+  "593": {
+   "cold": 18.0,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1050.1,
+   "sid": "43303",
+   "station": "VELLORE"
+  },
+  "594": {
+   "cold": 21.0,
+   "cold_month": 0,
+   "hot": 38.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1022.0,
+   "sid": "15212",
+   "station": "KORADACHERI"
+  },
+  "595": {
+   "cold": 18.0,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1050.1,
+   "sid": "43303",
+   "station": "VELLORE"
+  },
+  "596": {
+   "cold": 20.8,
+   "cold_month": 0,
+   "hot": 37.0,
+   "hot_month": 5,
+   "km": 31,
+   "rain": 1369.6,
+   "sid": "43329",
+   "station": "CUDDALORE"
+  },
+  "597": {
+   "cold": 20.0,
+   "cold_month": 1,
+   "hot": 38.2,
+   "hot_month": 5,
+   "km": 0,
+   "rain": null,
+   "sid": "43358",
+   "station": "KOVILANKULAM"
+  },
+  "598": {
+   "cold": 20.6,
+   "cold_month": 0,
+   "hot": 37.1,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1398.1,
+   "sid": "43331",
+   "station": "PUDUCHERRY"
+  },
+  "599": {
+   "cold": 21.9,
+   "cold_month": 0,
+   "hot": 35.0,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 3364.9,
+   "sid": "43315",
+   "station": "KANNUR"
+  },
+  "6": {
+   "cold": -6.1,
+   "cold_month": 0,
+   "hot": 25.5,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1273.5,
+   "sid": "42028",
+   "station": "PAHALGAM"
+  },
+  "60": {
+   "cold": 7.5,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 30,
+   "rain": 758.9,
+   "sid": "42182",
+   "station": "NEW_DELHI_SAFDARJUNG"
+  },
+  "600": {
+   "cold": 20.8,
+   "cold_month": 0,
+   "hot": 37.0,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1369.6,
+   "sid": "43329",
+   "station": "CUDDALORE"
+  },
+  "601": {
+   "cold": 20.3,
+   "cold_month": 0,
+   "hot": 37.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1126.8,
+   "sid": "43189",
+   "station": "KAKINADA"
+  },
+  "602": {
+   "cold": 21.9,
+   "cold_month": 1,
+   "hot": 33.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2660.8,
+   "sid": "43364",
+   "station": "HUTBAY"
+  },
+  "603": {
+   "cold": 24.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2411.7,
+   "sid": "43382",
+   "station": "NANCOWRY"
+  },
+  "604": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 43,
+   "rain": 648.6,
+   "sid": "42178",
+   "station": "GURGAON"
+  },
+  "605": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "606": {
+   "cold": 9.4,
+   "cold_month": 0,
+   "hot": 36.9,
+   "hot_month": 4,
+   "km": 42,
+   "rain": 1404.8,
+   "sid": "42701",
+   "station": "RANCHI"
+  },
+  "607": {
+   "cold": 9.4,
+   "cold_month": 0,
+   "hot": 36.9,
+   "hot_month": 4,
+   "km": 46,
+   "rain": 1404.8,
+   "sid": "42701",
+   "station": "RANCHI"
+  },
+  "608": {
+   "cold": 7.2,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 10,
+   "rain": 1038.4,
+   "sid": "42105",
+   "station": "CHANDIGARH"
+  },
+  "609": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 111,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "61": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 40,
+   "rain": 494.0,
+   "sid": "42131",
+   "station": "HISSAR"
+  },
+  "610": {
+   "cold": 21.4,
+   "cold_month": 0,
+   "hot": 38.7,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 708.2,
+   "sid": "43324",
+   "station": "ARIYALUR"
+  },
+  "611": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 63,
+   "rain": 1077.6,
+   "sid": "42492",
+   "station": "PATNA"
+  },
+  "612": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 81,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "613": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 59,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "614": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 76,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "615": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 54,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "616": {
+   "cold": 12.8,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 6,
+   "km": 36,
+   "rain": 1757.1,
+   "sid": "42408",
+   "station": "RANGIA"
+  },
+  "617": {
+   "cold": 11.2,
+   "cold_month": 0,
+   "hot": 31.0,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 1825.0,
+   "sid": "42409",
+   "station": "TANGLA"
+  },
+  "618": {
+   "cold": 4.5,
+   "cold_month": 0,
+   "hot": 29.1,
+   "hot_month": 7,
+   "km": 28,
+   "rain": 2173.1,
+   "sid": "42512",
+   "station": "BARAPANI"
+  },
+  "619": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 648.6,
+   "sid": "42178",
+   "station": "GURGAON"
+  },
+  "62": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 648.6,
+   "sid": "42178",
+   "station": "GURGAON"
+  },
+  "620": {
+   "cold": -3.2,
+   "cold_month": 0,
+   "hot": 27.6,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1028.0,
+   "sid": "42046",
+   "station": "KUKERNAG"
+  },
+  "621": {
+   "cold": 0.0,
+   "cold_month": 0,
+   "hot": 28.7,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1364.8,
+   "sid": "42045",
+   "station": "BANIHAL"
+  },
+  "622": {
+   "cold": -1.9,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 6,
+   "km": 53,
+   "rain": 697.5,
+   "sid": "42027",
+   "station": "SRINAGAR"
+  },
+  "623": {
+   "cold": -1.9,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 6,
+   "km": 49,
+   "rain": 697.5,
+   "sid": "42027",
+   "station": "SRINAGAR"
+  },
+  "624": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 38.3,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 1401.9,
+   "sid": "42056",
+   "station": "JAMMU"
+  },
+  "625": {
+   "cold": -1.9,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 6,
+   "km": 44,
+   "rain": 697.5,
+   "sid": "42027",
+   "station": "SRINAGAR"
+  },
+  "626": {
+   "cold": -1.9,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 6,
+   "km": 22,
+   "rain": 697.5,
+   "sid": "42027",
+   "station": "SRINAGAR"
+  },
+  "627": {
+   "cold": 0.0,
+   "cold_month": 0,
+   "hot": 28.7,
+   "hot_month": 6,
+   "km": 31,
+   "rain": 1364.8,
+   "sid": "42045",
+   "station": "BANIHAL"
+  },
+  "628": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 143,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "629": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 67,
+   "rain": 925.2,
+   "sid": "42661",
+   "station": "RATLAM"
+  },
+  "63": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 494.0,
+   "sid": "42131",
+   "station": "HISSAR"
+  },
+  "630": {
+   "cold": 14.7,
+   "cold_month": 0,
+   "hot": 34.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": null,
+   "sid": "43293",
+   "station": "BENGALURU_KIA"
+  },
+  "631": {
+   "cold": 16.1,
+   "cold_month": 0,
+   "hot": 34.1,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 1077.6,
+   "sid": "43295",
+   "station": "BENGALURU"
+  },
+  "632": {
+   "cold": 22.0,
+   "cold_month": 1,
+   "hot": 33.6,
+   "hot_month": 3,
+   "km": 0,
+   "rain": 2604.6,
+   "sid": "43310",
+   "station": "LONG_ISLAND"
+  },
+  "633": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 68,
+   "rain": 712.8,
+   "sid": "42262",
+   "station": "ALIGARH"
+  },
+  "634": {
+   "cold": 19.2,
+   "cold_month": 0,
+   "hot": 36.4,
+   "hot_month": 3,
+   "km": 50,
+   "rain": 618.5,
+   "sid": "43321",
+   "station": "COIMBATORE_AIRPORT"
+  },
+  "635": {
+   "cold": 16.0,
+   "cold_month": 11,
+   "hot": 40.8,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 757.4,
+   "sid": "43121",
+   "station": "GULBARGA"
+  },
+  "636": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 119,
+   "rain": 1129.3,
+   "sid": "43136",
+   "station": "BHADRACHALAM_KOTHAGUDAM"
+  },
+  "637": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 90,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "638": {
+   "cold": 8.5,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 69,
+   "rain": 1157.8,
+   "sid": "42577",
+   "station": "SIDHI"
+  },
+  "639": {
+   "cold": 9.5,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 558.5,
+   "sid": "42753",
+   "station": "ALIRAJPUR"
+  },
+  "64": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 32,
+   "rain": 692.0,
+   "sid": "42181",
+   "station": "NEW_DELHI_PALAM"
+  },
+  "640": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 43,
+   "rain": 877.0,
+   "sid": "42372",
+   "station": "FURSATGANJ"
+  },
+  "641": {
+   "cold": 15.2,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 62,
+   "rain": 1243.4,
+   "sid": "42840",
+   "station": "SURAT"
+  },
+  "642": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 101,
+   "rain": 1129.3,
+   "sid": "43136",
+   "station": "BHADRACHALAM_KOTHAGUDAM"
+  },
+  "643": {
+   "cold": 11.3,
+   "cold_month": 11,
+   "hot": 37.9,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 1508.0,
+   "sid": "43041",
+   "station": "JAGDALPUR"
+  },
+  "644": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1208.1,
+   "sid": "42782",
+   "station": "BILASPUR"
+  },
+  "645": {
+   "cold": 12.8,
+   "cold_month": 11,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 31,
+   "rain": 1373.6,
+   "sid": "42961",
+   "station": "TITLAGARH"
+  },
+  "646": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 52,
+   "rain": 952.9,
+   "sid": "42948",
+   "station": "RAJNANDGAON"
+  },
+  "647": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 39.4,
+   "hot_month": 4,
+   "km": 88,
+   "rain": 1297.2,
+   "sid": "42779",
+   "station": "PENDRA_ROAD"
+  },
+  "648": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 50,
+   "rain": 1379.2,
+   "sid": "42693",
+   "station": "AMBIKAPUR"
+  },
+  "649": {
+   "cold": 8.9,
+   "cold_month": 11,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 82,
+   "rain": 1379.2,
+   "sid": "42693",
+   "station": "AMBIKAPUR"
+  },
+  "65": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 47,
+   "rain": 494.0,
+   "sid": "42131",
+   "station": "HISSAR"
+  },
+  "650": {
+   "cold": 12.2,
+   "cold_month": 0,
+   "hot": 42.0,
+   "hot_month": 4,
+   "km": 53,
+   "rain": null,
+   "sid": "42876",
+   "station": "DURG"
+  },
+  "651": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 311.9,
+   "sid": "42123",
+   "station": "SRIGANGANAGAR"
+  },
+  "652": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.3,
+   "hot_month": 3,
+   "km": 26,
+   "rain": 2108.0,
+   "sid": "42724",
+   "station": "AGARTALA"
+  },
+  "653": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.3,
+   "hot_month": 3,
+   "km": 44,
+   "rain": 2108.0,
+   "sid": "42724",
+   "station": "AGARTALA"
+  },
+  "654": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.3,
+   "hot_month": 3,
+   "km": 59,
+   "rain": 2108.0,
+   "sid": "42724",
+   "station": "AGARTALA"
+  },
+  "655": {
+   "cold": 11.1,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 7,
+   "km": 0,
+   "rain": 2662.0,
+   "sid": "42618",
+   "station": "KAILASHAHAR"
+  },
+  "656": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 33.2,
+   "hot_month": 7,
+   "km": 61,
+   "rain": 1695.3,
+   "sid": "42410",
+   "station": "GUWAHATI"
+  },
+  "657": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 68,
+   "rain": 3039.7,
+   "sid": "42619",
+   "station": "SILCHAR"
+  },
+  "658": {
+   "cold": 6.6,
+   "cold_month": 0,
+   "hot": 24.0,
+   "hot_month": 9,
+   "km": 52,
+   "rain": 11175.8,
+   "sid": "42515",
+   "station": "CHERRAPUNJEE"
+  },
+  "659": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 38.9,
+   "hot_month": 4,
+   "km": 56,
+   "rain": 1043.6,
+   "sid": "42187",
+   "station": "MORADABAD"
+  },
+  "66": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 39.3,
+   "hot_month": 4,
+   "km": 41,
+   "rain": 875.6,
+   "sid": "42101",
+   "station": "PATIALA"
+  },
+  "660": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 44,
+   "rain": 695.4,
+   "sid": "42137",
+   "station": "KARNAL"
+  },
+  "661": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 34,
+   "rain": 788.9,
+   "sid": "42139",
+   "station": "MEERUT"
+  },
+  "662": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 38.3,
+   "hot_month": 5,
+   "km": 59,
+   "rain": 1401.9,
+   "sid": "42056",
+   "station": "JAMMU"
+  },
+  "663": {
+   "cold": 12.5,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 7,
+   "km": 78,
+   "rain": 2309.6,
+   "sid": "42404",
+   "station": "DHUBRI"
+  },
+  "664": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 7,
+   "km": 42,
+   "rain": 3327.4,
+   "sid": "42403",
+   "station": "COOCH_BEHAR"
+  },
+  "665": {
+   "cold": 17.1,
+   "cold_month": 0,
+   "hot": 34.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 2134.6,
+   "sid": "43001",
+   "station": "DAHANU"
+  },
+  "666": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 2344.5,
+   "sid": "42529",
+   "station": "DEOMALI"
+  },
+  "667": {
+   "cold": 7.6,
+   "cold_month": 0,
+   "hot": 40.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 674.2,
+   "sid": "42542",
+   "station": "UDAIPUR_DABOK_AIRPORT"
+  },
+  "668": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 50,
+   "rain": 1007.1,
+   "sid": "42748",
+   "station": "VADODARA_AIRPORT"
+  },
+  "669": {
+   "cold": 12.4,
+   "cold_month": 0,
+   "hot": 41.8,
+   "hot_month": 4,
+   "km": 78,
+   "rain": 783.6,
+   "sid": "42647",
+   "station": "AHMEDABAD"
+  },
+  "67": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 695.4,
+   "sid": "42137",
+   "station": "KARNAL"
+  },
+  "670": {
+   "cold": 7.5,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 15,
+   "rain": 758.9,
+   "sid": "42182",
+   "station": "NEW_DELHI_SAFDARJUNG"
+  },
+  "671": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 8,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "672": {
+   "cold": 13.8,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 58,
+   "rain": 791.9,
+   "sid": "42651",
+   "station": "IDAR"
+  },
+  "673": {
+   "cold": 13.2,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 81,
+   "rain": 594.7,
+   "sid": "42740",
+   "station": "SURENDRANAGAR"
+  },
+  "674": {
+   "cold": 16.3,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 5,
+   "km": 0,
+   "rain": 490.8,
+   "sid": "42731",
+   "station": "DWARKA"
+  },
+  "675": {
+   "cold": 15.4,
+   "cold_month": 0,
+   "hot": 34.1,
+   "hot_month": 9,
+   "km": 0,
+   "rain": 877.1,
+   "sid": "42909",
+   "station": "VERAVAL"
+  },
+  "676": {
+   "cold": 14.0,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 718.0,
+   "sid": "42838",
+   "station": "BHAVNAGAR"
+  },
+  "677": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 77,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "678": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 72,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "679": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 72,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "68": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 36,
+   "rain": 920.5,
+   "sid": "42103",
+   "station": "AMBALA"
+  },
+  "680": {
+   "cold": 15.0,
+   "cold_month": 11,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 46,
+   "rain": 958.3,
+   "sid": "43081",
+   "station": "NIZAMABAD"
+  },
+  "681": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 63,
+   "rain": 1047.5,
+   "sid": "43086",
+   "station": "RAMAGUNDAM"
+  },
+  "682": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1047.5,
+   "sid": "43086",
+   "station": "RAMAGUNDAM"
+  },
+  "683": {
+   "cold": 15.0,
+   "cold_month": 11,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 69,
+   "rain": 958.3,
+   "sid": "43081",
+   "station": "NIZAMABAD"
+  },
+  "684": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 1047.5,
+   "sid": "43086",
+   "station": "RAMAGUNDAM"
+  },
+  "685": {
+   "cold": 13.4,
+   "cold_month": 11,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 1006.1,
+   "sid": "43083",
+   "station": "MEDAK"
+  },
+  "686": {
+   "cold": 15.8,
+   "cold_month": 11,
+   "hot": 41.6,
+   "hot_month": 4,
+   "km": 42,
+   "rain": 518.5,
+   "sid": "43087",
+   "station": "HANAMKONDA"
+  },
+  "687": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 51,
+   "rain": 1047.5,
+   "sid": "43086",
+   "station": "RAMAGUNDAM"
+  },
+  "688": {
+   "cold": 15.8,
+   "cold_month": 11,
+   "hot": 41.6,
+   "hot_month": 4,
+   "km": 32,
+   "rain": 518.5,
+   "sid": "43087",
+   "station": "HANAMKONDA"
+  },
+  "689": {
+   "cold": 15.8,
+   "cold_month": 11,
+   "hot": 41.6,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 518.5,
+   "sid": "43087",
+   "station": "HANAMKONDA"
+  },
+  "69": {
+   "cold": 5.3,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 491.0,
+   "sid": "42177",
+   "station": "NARNAUL"
+  },
+  "690": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1129.3,
+   "sid": "43136",
+   "station": "BHADRACHALAM_KOTHAGUDAM"
+  },
+  "691": {
+   "cold": 13.4,
+   "cold_month": 11,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 1006.1,
+   "sid": "43083",
+   "station": "MEDAK"
+  },
+  "692": {
+   "cold": 13.4,
+   "cold_month": 11,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 74,
+   "rain": 1006.1,
+   "sid": "43083",
+   "station": "MEDAK"
+  },
+  "693": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 45,
+   "rain": 774.6,
+   "sid": "43168",
+   "station": "MAHBOOBNAGAR"
+  },
+  "694": {
+   "cold": 17.0,
+   "cold_month": 0,
+   "hot": 41.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 557.5,
+   "sid": "43177",
+   "station": "RENTACHINTALA"
+  },
+  "695": {
+   "cold": 18.1,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 733.7,
+   "sid": "43213",
+   "station": "KURNOOL"
+  },
+  "696": {
+   "cold": 17.2,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 66,
+   "rain": 899.7,
+   "sid": "43137",
+   "station": "KHAMMAM"
+  },
+  "697": {
+   "cold": 17.6,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 806.5,
+   "sid": "43133",
+   "station": "NALGONDA"
+  },
+  "698": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 774.6,
+   "sid": "43168",
+   "station": "MAHBOOBNAGAR"
+  },
+  "699": {
+   "cold": 14.6,
+   "cold_month": 11,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 79,
+   "rain": 1047.5,
+   "sid": "43086",
+   "station": "RAMAGUNDAM"
+  },
+  "7": {
+   "cold": 2.1,
+   "cold_month": 0,
+   "hot": 27.9,
+   "hot_month": 5,
+   "km": 45,
+   "rain": 1529.0,
+   "sid": "42043",
+   "station": "BATOTE"
+  },
+  "70": {
+   "cold": 2.3,
+   "cold_month": 0,
+   "hot": 31.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 1003.5,
+   "sid": "42106",
+   "station": "SOLAN_NAUNI"
+  },
+  "700": {
+   "cold": 15.3,
+   "cold_month": 11,
+   "hot": 39.7,
+   "hot_month": 4,
+   "km": 17,
+   "rain": 859.6,
+   "sid": "43128",
+   "station": "HYDERABAD"
+  },
+  "701": {
+   "cold": 5.3,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 52,
+   "rain": 491.0,
+   "sid": "42177",
+   "station": "NARNAUL"
+  },
+  "702": {
+   "cold": 1.7,
+   "cold_month": 0,
+   "hot": 19.9,
+   "hot_month": 7,
+   "km": 40,
+   "rain": 2373.3,
+   "sid": "42295",
+   "station": "DARJEELING"
+  },
+  "703": {
+   "cold": 13.5,
+   "cold_month": 0,
+   "hot": 36.6,
+   "hot_month": 3,
+   "km": 43,
+   "rain": 1608.5,
+   "sid": "42803",
+   "station": "MEDNAPUR"
+  },
+  "704": {
+   "cold": 11.7,
+   "cold_month": 0,
+   "hot": 37.7,
+   "hot_month": 3,
+   "km": 53,
+   "rain": 1625.8,
+   "sid": "42706",
+   "station": "BANKURA"
+  },
+  "705": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 32.3,
+   "hot_month": 7,
+   "km": 65,
+   "rain": 1749.0,
+   "sid": "42415",
+   "station": "TEZPUR"
+  },
+  "706": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 24,
+   "rain": 3205.3,
+   "sid": "42309",
+   "station": "NORTH_LAKHIMPUR"
+  },
+  "707": {
+   "cold": 12.5,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 7,
+   "km": 41,
+   "rain": 2309.6,
+   "sid": "42404",
+   "station": "DHUBRI"
+  },
+  "708": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 6,
+   "km": 33,
+   "rain": 2344.5,
+   "sid": "42529",
+   "station": "DEOMALI"
+  },
+  "709": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 34.2,
+   "hot_month": 8,
+   "km": 47,
+   "rain": 1590.4,
+   "sid": "42414",
+   "station": "CHAPARMUKH"
+  },
+  "71": {
+   "cold": 6.4,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 40,
+   "rain": 695.4,
+   "sid": "42137",
+   "station": "KARNAL"
+  },
+  "710": {
+   "cold": 8.2,
+   "cold_month": 0,
+   "hot": 34.2,
+   "hot_month": 8,
+   "km": 56,
+   "rain": 1590.4,
+   "sid": "42414",
+   "station": "CHAPARMUKH"
+  },
+  "711": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 45,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "712": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 31,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "713": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 24,
+   "rain": 3039.7,
+   "sid": "42619",
+   "station": "SILCHAR"
+  },
+  "714": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 40,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "715": {
+   "cold": 12.3,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 57,
+   "rain": 3039.7,
+   "sid": "42619",
+   "station": "SILCHAR"
+  },
+  "716": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 61,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "717": {
+   "cold": 5.2,
+   "cold_month": 0,
+   "hot": 30.0,
+   "hot_month": 7,
+   "km": 54,
+   "rain": 1381.0,
+   "sid": "42623",
+   "station": "IMPHAL"
+  },
+  "718": {
+   "cold": 9.2,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 63,
+   "rain": 3205.3,
+   "sid": "42309",
+   "station": "NORTH_LAKHIMPUR"
+  },
+  "719": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 32.0,
+   "hot_month": 7,
+   "km": 62,
+   "rain": 2518.3,
+   "sid": "42314",
+   "station": "MOHANBARI"
+  },
+  "72": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 648.6,
+   "sid": "42178",
+   "station": "GURGAON"
+  },
+  "720": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 71,
+   "rain": 1129.3,
+   "sid": "43136",
+   "station": "BHADRACHALAM_KOTHAGUDAM"
+  },
+  "721": {
+   "cold": 17.0,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 36,
+   "rain": 774.6,
+   "sid": "43168",
+   "station": "MAHBOOBNAGAR"
+  },
+  "722": {
+   "cold": 8.6,
+   "cold_month": 0,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 24,
+   "rain": 831.2,
+   "sid": "42463",
+   "station": "JHANSI"
+  },
+  "723": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 56,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "724": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 32.0,
+   "hot_month": 7,
+   "km": 64,
+   "rain": 2518.3,
+   "sid": "42314",
+   "station": "MOHANBARI"
+  },
+  "725": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 31.4,
+   "hot_month": 7,
+   "km": 132,
+   "rain": 4165.1,
+   "sid": "42220",
+   "station": "PASSIGHAT"
+  },
+  "726": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 102,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "727": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 29,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "728": {
+   "cold": 11.3,
+   "cold_month": 0,
+   "hot": 28.8,
+   "hot_month": 3,
+   "km": 48,
+   "rain": 2100.5,
+   "sid": "42727",
+   "station": "AIZAWL"
+  },
+  "729": {
+   "cold": 21.4,
+   "cold_month": 0,
+   "hot": 38.7,
+   "hot_month": 4,
+   "km": 57,
+   "rain": 708.2,
+   "sid": "43324",
+   "station": "ARIYALUR"
+  },
+  "73": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 613.5,
+   "sid": "42176",
+   "station": "ROHTAK"
+  },
+  "730": {
+   "cold": 17.8,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 36,
+   "rain": 1109.1,
+   "sid": "43277",
+   "station": "TIRUTTANI"
+  },
+  "731": {
+   "cold": 18.0,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 38,
+   "rain": 1050.1,
+   "sid": "43303",
+   "station": "VELLORE"
+  },
+  "732": {
+   "cold": 18.0,
+   "cold_month": 0,
+   "hot": 39.2,
+   "hot_month": 4,
+   "km": 59,
+   "rain": 1050.1,
+   "sid": "43303",
+   "station": "VELLORE"
+  },
+  "733": {
+   "cold": 22.5,
+   "cold_month": 0,
+   "hot": 37.5,
+   "hot_month": 4,
+   "km": 61,
+   "rain": 762.0,
+   "sid": "43376",
+   "station": "PALAYAMKOTTAI"
+  },
+  "734": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 39.4,
+   "hot_month": 4,
+   "km": 31,
+   "rain": 1297.2,
+   "sid": "42779",
+   "station": "PENDRA_ROAD"
+  },
+  "735": {
+   "cold": 20.6,
+   "cold_month": 0,
+   "hot": 37.1,
+   "hot_month": 5,
+   "km": 33,
+   "rain": 1398.1,
+   "sid": "43331",
+   "station": "PUDUCHERRY"
+  },
+  "736": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 6,
+   "km": 89,
+   "rain": 2344.5,
+   "sid": "42529",
+   "station": "DEOMALI"
+  },
+  "737": {
+   "cold": 6.1,
+   "cold_month": 0,
+   "hot": 39.0,
+   "hot_month": 4,
+   "km": 29,
+   "rain": 791.1,
+   "sid": "42099",
+   "station": "LUDHIANA"
+  },
+  "738": {
+   "cold": 16.5,
+   "cold_month": 0,
+   "hot": 38.2,
+   "hot_month": 3,
+   "km": 65,
+   "rain": 681.1,
+   "sid": "43228",
+   "station": "KOPPAL"
+  },
+  "739": {
+   "cold": 12.8,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 6,
+   "km": 32,
+   "rain": 1757.1,
+   "sid": "42408",
+   "station": "RANGIA"
+  },
+  "74": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 98,
+   "rain": 494.0,
+   "sid": "42131",
+   "station": "HISSAR"
+  },
+  "740": {
+   "cold": 6.6,
+   "cold_month": 0,
+   "hot": 24.0,
+   "hot_month": 9,
+   "km": 35,
+   "rain": 11175.8,
+   "sid": "42515",
+   "station": "CHERRAPUNJEE"
+  },
+  "741": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 31,
+   "rain": 671.0,
+   "sid": "42180",
+   "station": "NEW_DELHI_AYANAGAR"
+  },
+  "742": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 23,
+   "rain": 671.0,
+   "sid": "42180",
+   "station": "NEW_DELHI_AYANAGAR"
+  },
+  "743": {
+   "cold": 18.3,
+   "cold_month": 0,
+   "hot": 36.7,
+   "hot_month": 4,
+   "km": 54,
+   "rain": 1054.5,
+   "sid": "43149",
+   "station": "VISAKHAPATNAM_AIRPORT"
+  },
+  "744": {
+   "cold": 19.3,
+   "cold_month": 0,
+   "hot": 37.8,
+   "hot_month": 4,
+   "km": 58,
+   "rain": 1134.1,
+   "sid": "43147",
+   "station": "TUNI"
+  },
+  "745": {
+   "cold": 19.3,
+   "cold_month": 0,
+   "hot": 37.8,
+   "hot_month": 4,
+   "km": 114,
+   "rain": 1134.1,
+   "sid": "43147",
+   "station": "TUNI"
+  },
+  "746": {
+   "cold": 20.3,
+   "cold_month": 0,
+   "hot": 37.7,
+   "hot_month": 4,
+   "km": 43,
+   "rain": 1126.8,
+   "sid": "43189",
+   "station": "KAKINADA"
+  },
+  "747": {
+   "cold": 20.3,
+   "cold_month": 0,
+   "hot": 37.7,
+   "hot_month": 4,
+   "km": 17,
+   "rain": 1126.8,
+   "sid": "43189",
+   "station": "KAKINADA"
+  },
+  "748": {
+   "cold": 17.2,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 75,
+   "rain": 899.7,
+   "sid": "43137",
+   "station": "KHAMMAM"
+  },
+  "749": {
+   "cold": 17.2,
+   "cold_month": 11,
+   "hot": 40.1,
+   "hot_month": 4,
+   "km": 43,
+   "rain": 899.7,
+   "sid": "43137",
+   "station": "KHAMMAM"
+  },
+  "75": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 40.4,
+   "hot_month": 4,
+   "km": 37,
+   "rain": 613.5,
+   "sid": "42176",
+   "station": "ROHTAK"
+  },
+  "750": {
+   "cold": 16.7,
+   "cold_month": 11,
+   "hot": 41.0,
+   "hot_month": 4,
+   "km": 44,
+   "rain": 955.0,
+   "sid": "43182",
+   "station": "NANDIGAMA"
+  },
+  "751": {
+   "cold": 20.3,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 77,
+   "rain": 923.5,
+   "sid": "43221",
+   "station": "ONGOLE"
+  },
+  "752": {
+   "cold": 21.5,
+   "cold_month": 0,
+   "hot": 37.3,
+   "hot_month": 4,
+   "km": 86,
+   "rain": 1376.8,
+   "sid": "43278",
+   "station": "CHENNAI_NUNGAMBAKKAM"
+  },
+  "753": {
+   "cold": 14.8,
+   "cold_month": 0,
+   "hot": 36.5,
+   "hot_month": 3,
+   "km": 86,
+   "rain": 816.6,
+   "sid": "43271",
+   "station": "AROGYAVARAM"
+  },
+  "754": {
+   "cold": 14.7,
+   "cold_month": 0,
+   "hot": 34.6,
+   "hot_month": 3,
+   "km": 67,
+   "rain": null,
+   "sid": "43293",
+   "station": "BENGALURU_KIA"
+  },
+  "755": {
+   "cold": 18.1,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 92,
+   "rain": 733.7,
+   "sid": "43213",
+   "station": "KURNOOL"
+  },
+  "756": {
+   "cold": 12.8,
+   "cold_month": 0,
+   "hot": 31.9,
+   "hot_month": 6,
+   "km": 39,
+   "rain": 1757.1,
+   "sid": "42408",
+   "station": "RANGIA"
+  },
+  "757": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 25,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "758": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 32,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "759": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 54,
+   "rain": 952.9,
+   "sid": "42948",
+   "station": "RAJNANDGAON"
+  },
+  "76": {
+   "cold": 6.7,
+   "cold_month": 0,
+   "hot": 38.4,
+   "hot_month": 4,
+   "km": 39,
+   "rain": 920.5,
+   "sid": "42103",
+   "station": "AMBALA"
+  },
+  "760": {
+   "cold": 10.8,
+   "cold_month": 0,
+   "hot": 39.4,
+   "hot_month": 4,
+   "km": 61,
+   "rain": 1297.2,
+   "sid": "42779",
+   "station": "PENDRA_ROAD"
+  },
+  "761": {
+   "cold": 12.9,
+   "cold_month": 0,
+   "hot": 38.6,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 952.9,
+   "sid": "42948",
+   "station": "RAJNANDGAON"
+  },
+  "762": {
+   "cold": 11.6,
+   "cold_month": 0,
+   "hot": 42.4,
+   "hot_month": 4,
+   "km": 43,
+   "rain": 1208.1,
+   "sid": "42782",
+   "station": "BILASPUR"
+  },
+  "763": {
+   "cold": 13.0,
+   "cold_month": 0,
+   "hot": 40.5,
+   "hot_month": 4,
+   "km": 57,
+   "rain": 1462.0,
+   "sid": "42881",
+   "station": "HIRAKUD"
+  },
+  "764": {
+   "cold": 5.1,
+   "cold_month": 0,
+   "hot": 26.2,
+   "hot_month": 7,
+   "km": 23,
+   "rain": 1727.6,
+   "sid": "42527",
+   "station": "KOHIMA"
+  },
+  "765": {
+   "cold": 9.9,
+   "cold_month": 0,
+   "hot": 33.0,
+   "hot_month": 7,
+   "km": 88,
+   "rain": 1921.7,
+   "sid": "42423",
+   "station": "JORHAT"
+  },
+  "766": {
+   "cold": 10.5,
+   "cold_month": 0,
+   "hot": 32.5,
+   "hot_month": 7,
+   "km": 20,
+   "rain": 3146.2,
+   "sid": "42308",
+   "station": "ITANAGAR"
+  },
+  "767": {
+   "cold": 5.9,
+   "cold_month": 0,
+   "hot": 42.1,
+   "hot_month": 4,
+   "km": 39,
+   "rain": null,
+   "sid": "42257",
+   "station": "MATHURA"
+  },
+  "768": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 40.3,
+   "hot_month": 4,
+   "km": 63,
+   "rain": 571.4,
+   "sid": "42343",
+   "station": "AJMER"
+  },
+  "769": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 46,
+   "rain": 600.3,
+   "sid": "42348",
+   "station": "JAIPUR"
+  },
+  "77": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "770": {
+   "cold": 5.3,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 491.0,
+   "sid": "42177",
+   "station": "NARNAUL"
+  },
+  "771": {
+   "cold": 7.8,
+   "cold_month": 0,
+   "hot": 42.3,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 793.3,
+   "sid": "42453",
+   "station": "SAWAI_MADHOPUR"
+  },
+  "772": {
+   "cold": 9.6,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 95,
+   "rain": 370.2,
+   "sid": "42339",
+   "station": "JODHPUR"
+  },
+  "773": {
+   "cold": 5.5,
+   "cold_month": 0,
+   "hot": 40.9,
+   "hot_month": 4,
+   "km": 58,
+   "rain": 456.0,
+   "sid": "42174",
+   "station": "PILANI"
+  },
+  "774": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 64,
+   "rain": 564.5,
+   "sid": "42447",
+   "station": "BHILWARA"
+  },
+  "775": {
+   "cold": 9.6,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 98,
+   "rain": 370.2,
+   "sid": "42339",
+   "station": "JODHPUR"
+  },
+  "776": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 102,
+   "rain": 285.9,
+   "sid": "42165",
+   "station": "BIKANER"
+  },
+  "777": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 80,
+   "rain": 822.1,
+   "sid": "42546",
+   "station": "CHITTORGARH"
+  },
+  "778": {
+   "cold": 9.6,
+   "cold_month": 0,
+   "hot": 41.2,
+   "hot_month": 4,
+   "km": 63,
+   "rain": 370.2,
+   "sid": "42339",
+   "station": "JODHPUR"
+  },
+  "779": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 89,
+   "rain": 670.7,
+   "sid": "42539",
+   "station": "DEESA"
+  },
+  "78": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 11,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "780": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 65,
+   "rain": 564.5,
+   "sid": "42447",
+   "station": "BHILWARA"
+  },
+  "781": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 40.3,
+   "hot_month": 4,
+   "km": 66,
+   "rain": 571.4,
+   "sid": "42343",
+   "station": "AJMER"
+  },
+  "782": {
+   "cold": 5.3,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 47,
+   "rain": 491.0,
+   "sid": "42177",
+   "station": "NARNAUL"
+  },
+  "783": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 35,
+   "rain": 600.3,
+   "sid": "42348",
+   "station": "JAIPUR"
+  },
+  "79": {
+   "cold": 7.5,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 758.9,
+   "sid": "42182",
+   "station": "NEW_DELHI_SAFDARJUNG"
+  },
+  "8": {
+   "cold": -2.6,
+   "cold_month": 0,
+   "hot": 30.8,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 1046.5,
+   "sid": "42031",
+   "station": "KUPWARA"
+  },
+  "80": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 16,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "81": {
+   "cold": 8.7,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 7,
+   "rain": 699.0,
+   "sid": "42184",
+   "station": "NEW_DELHI_RIDGE"
+  },
+  "82": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 17,
+   "rain": 692.0,
+   "sid": "42181",
+   "station": "NEW_DELHI_PALAM"
+  },
+  "83": {
+   "cold": 7.5,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 11,
+   "rain": 758.9,
+   "sid": "42182",
+   "station": "NEW_DELHI_SAFDARJUNG"
+  },
+  "84": {
+   "cold": 7.3,
+   "cold_month": 0,
+   "hot": 40.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 692.0,
+   "sid": "42181",
+   "station": "NEW_DELHI_PALAM"
+  },
+  "85": {
+   "cold": 7.5,
+   "cold_month": 0,
+   "hot": 39.9,
+   "hot_month": 4,
+   "km": 10,
+   "rain": 758.9,
+   "sid": "42182",
+   "station": "NEW_DELHI_SAFDARJUNG"
+  },
+  "86": {
+   "cold": 10.1,
+   "cold_month": 0,
+   "hot": 40.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 571.4,
+   "sid": "42343",
+   "station": "AJMER"
+  },
+  "87": {
+   "cold": 8.1,
+   "cold_month": 0,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 80,
+   "rain": 667.1,
+   "sid": "42258",
+   "station": "BHARATPUR"
+  },
+  "88": {
+   "cold": 10.4,
+   "cold_month": 0,
+   "hot": 39.8,
+   "hot_month": 4,
+   "km": 62,
+   "rain": 925.2,
+   "sid": "42661",
+   "station": "RATLAM"
+  },
+  "89": {
+   "cold": 11.2,
+   "cold_month": 0,
+   "hot": 42.6,
+   "hot_month": 4,
+   "km": 75,
+   "rain": 816.2,
+   "sid": "42452",
+   "station": "KOTA"
+  },
+  "9": {
+   "cold": -13.1,
+   "cold_month": 0,
+   "hot": 28.5,
+   "hot_month": 6,
+   "km": 0,
+   "rain": 34.8,
+   "sid": "42034",
+   "station": "LEH"
+  },
+  "90": {
+   "cold": 10.2,
+   "cold_month": 0,
+   "hot": 42.3,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 304.4,
+   "sid": "42435",
+   "station": "BARMER"
+  },
+  "91": {
+   "cold": 8.1,
+   "cold_month": 0,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 667.1,
+   "sid": "42258",
+   "station": "BHARATPUR"
+  },
+  "92": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 41.5,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 564.5,
+   "sid": "42447",
+   "station": "BHILWARA"
+  },
+  "93": {
+   "cold": 7.7,
+   "cold_month": 0,
+   "hot": 42.2,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 285.9,
+   "sid": "42165",
+   "station": "BIKANER"
+  },
+  "94": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 43.7,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 736.8,
+   "sid": "42450",
+   "station": "BUNDI"
+  },
+  "95": {
+   "cold": 6.9,
+   "cold_month": 0,
+   "hot": 41.4,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 822.1,
+   "sid": "42546",
+   "station": "CHITTORGARH"
+  },
+  "96": {
+   "cold": 5.6,
+   "cold_month": 0,
+   "hot": 42.6,
+   "hot_month": 4,
+   "km": 0,
+   "rain": 426.2,
+   "sid": "42170",
+   "station": "CHURU"
+  },
+  "97": {
+   "cold": 8.4,
+   "cold_month": 0,
+   "hot": 41.1,
+   "hot_month": 4,
+   "km": 75,
+   "rain": 600.3,
+   "sid": "42348",
+   "station": "JAIPUR"
+  },
+  "98": {
+   "cold": 8.1,
+   "cold_month": 0,
+   "hot": 42.5,
+   "hot_month": 4,
+   "km": 53,
+   "rain": 667.1,
+   "sid": "42258",
+   "station": "BHARATPUR"
+  },
+  "99": {
+   "cold": 13.8,
+   "cold_month": 0,
+   "hot": 41.3,
+   "hot_month": 4,
+   "km": 85,
+   "rain": 791.9,
+   "sid": "42651",
+   "station": "IDAR"
+  }
+ },
+ "meta": {
+  "districts_matched": 783,
+  "join_rule": "nearest IMD observatory to LGD district polygon representative_point() within 200 km; keyed strictly by LGD code (zero name-only matching)",
+  "max_distance_km": 200.0,
+  "source": "IMD Climatological Tables 1991-2020 (src/wmo.json) matched to LGD_Districts.parquet representative centroids",
+  "stations_pool": 321
+ }
+}

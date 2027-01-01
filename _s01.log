@@ -1,0 +1,19 @@
+[WATER] raw=174635 dedup_2019_2020=7618 kept=167017 empty_csvs=32
+[WATER] districts=584 assayed>=30=338 quarantined={'above_ceiling': 259, 'negative': 8, 'malformed': 1}
+[CLIMATE] src/wmo.json had only 0 geocoded stations; deriving station locations from non-homonym districts + wmo.json
+[CLIMATE] stations=321 matched_lgd=783 max_km=200.0
+[CLIMATE] homonym fixes:
+  Himachal Pradesh   Bilaspur     (LGD 15): BILASPUR -> UNA (hot=38.4, cold=3.1, 36 km)
+  Himachal Pradesh   Hamirpur     (LGD 17): HAMIRPUR -> GUNA (hot=42.0, cold=9.0, 30 km)
+  Uttar Pradesh      Balrampur    (LGD 127): None -> BASTI (hot=40.8, cold=8.9, 69 km)
+  Uttar Pradesh      Hamirpur     (LGD 149): HAMIRPUR -> KHAJURAHO (hot=43.2, cold=8.4, 53 km)
+  Uttar Pradesh      Pratapgarh   (LGD 174): None -> SULTANPUR (hot=39.7, cold=7.7, 59 km)
+  Bihar              Aurangabad   (LGD 189): AURANGABAD_CHIKALTHANA -> DEHRI (hot=40.5, cold=8.5, 42 km)
+  Chhattisgarh       Raigarh      (LGD 386): SUNDERGARH -> AMBIKAPUR (hot=39.8, cold=8.9, 81 km)
+  Maharashtra        Raigarh      (LGD 491): SUNDERGARH -> MUMBAI_COLABA (hot=34.0, cold=19.4, 63 km)
+  Karnataka          Bijapur      (LGD 530): RAMAGUNDAM -> BAGALKOT (hot=37.6, cold=14.5, 67 km)
+  Rajasthan          Pratapgarh   (LGD 629): None -> RATLAM (hot=39.8, cold=10.4, 67 km)
+  Chhattisgarh       Bijapur      (LGD 636): RAMAGUNDAM -> BHADRACHALAM_KOTHAGUDAM (hot=41.1, cold=17.0, 119 km)
+  Chhattisgarh       Balrampur    (LGD 649): None -> AMBIKAPUR (hot=39.8, cold=8.9, 82 km)
+[MANIFEST] updated /downloads/wtl-app/src/manifest.json (19 entries)
+DONE: 01_fix_water_and_climate.py succeeded.

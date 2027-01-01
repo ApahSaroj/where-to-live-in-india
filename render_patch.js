@@ -17,8 +17,8 @@ function render(){
     if(FLOOR_DIM){ const s = dimScore(x.r, FLOOR_DIM); if(s!==null && s < FLOOR_VAL){ removedFloor++; return false; } }
     return true;
   });
-  const thin = rows.filter(x=>x.cov<3);
-  const ranked = rows.filter(x=>x.cov>=3);
+  const thin = rows.filter(x=>x.cov<6);
+  const ranked = rows.filter(x=>x.cov>=6);
   rows.length = 0; ranked.forEach(x=>rows.push(x));
   const post = posteriorTop(rows);
   rows.forEach((x,i)=>{ x.p = post[i]; });
@@ -36,8 +36,8 @@ function render(){
   const tail = document.getElementById('rows-tail');
   if(tail) tail.innerHTML =
     '<p class="lede" style="margin:10px 0 0;font-size:12.5px">† Work describes the shape of work, not its pay. No Indian district series measures wages or vacancies, so a high work score means the district has work outside farming that people take up, not that it pays well.</p>' +
-    (thin.length ? '<p class="lede" style="margin:14px 0 0">Not ranked, fewer than three of the '+DATA.counts.ndims+' dimensions measured: <b>' +
-      thin.map(x=>x.r.district+' ('+x.cov+')').join(', ') + '</b>. A district with one or two dimensions cannot be placed against one with four.</p>' : '');
+    (thin.length ? '<p class="lede" style="margin:14px 0 0">Not banded nationally (partial coverage, fewer than 6 of '+DATA.counts.ndims+' dimensions measured, mostly post-2011 split districts missing Census 2011 housing and work): <b>' +
+      thin.map(x=>x.r.district+', '+x.r.state+' ('+x.cov+'/8, '+x.score.toFixed(1)+')').join('; ') + '</b>.</p>' : '');
 
   window.__stateRows = STATE ? all.filter(keep) : rows;
   stateTable(window.__stateRows);

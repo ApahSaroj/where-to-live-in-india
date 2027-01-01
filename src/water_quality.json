@@ -1,6159 +1,6747 @@
 {
+ "districts": {
+  "1": {
+   "assayed": 6,
+   "dedup_2020": 1,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 8,
+   "set": [
+    "iron"
+   ],
+   "share": 0.5
+  },
+  "100": {
+   "assayed": 348,
+   "dedup_2020": 33,
+   "exceed": 70,
+   "quarantined": 0,
+   "samples": 434,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2011
+  },
+  "101": {
+   "assayed": 206,
+   "dedup_2020": 14,
+   "exceed": 58,
+   "quarantined": 0,
+   "samples": 247,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2816
+  },
+  "102": {
+   "assayed": 429,
+   "dedup_2020": 31,
+   "exceed": 126,
+   "quarantined": 0,
+   "samples": 567,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2937
+  },
+  "103": {
+   "assayed": 472,
+   "dedup_2020": 30,
+   "exceed": 44,
+   "quarantined": 0,
+   "samples": 580,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0932
+  },
+  "104": {
+   "assayed": 117,
+   "dedup_2020": 9,
+   "exceed": 24,
+   "quarantined": 0,
+   "samples": 172,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2051
+  },
+  "105": {
+   "assayed": 297,
+   "dedup_2020": 19,
+   "exceed": 68,
+   "quarantined": 0,
+   "samples": 360,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.229
+  },
+  "106": {
+   "assayed": 140,
+   "dedup_2020": 6,
+   "exceed": 22,
+   "quarantined": 0,
+   "samples": 189,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1571
+  },
+  "107": {
+   "assayed": 370,
+   "dedup_2020": 33,
+   "exceed": 28,
+   "quarantined": 0,
+   "samples": 528,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0757
+  },
+  "108": {
+   "assayed": 237,
+   "dedup_2020": 12,
+   "exceed": 49,
+   "quarantined": 0,
+   "samples": 271,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2068
+  },
+  "109": {
+   "assayed": 226,
+   "dedup_2020": 12,
+   "exceed": 51,
+   "quarantined": 0,
+   "samples": 265,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2257
+  },
+  "11": {
+   "assayed": 16,
+   "dedup_2020": 1,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 21,
+   "set": [
+    "iron"
+   ],
+   "share": 0.5625
+  },
+  "110": {
+   "assayed": 293,
+   "dedup_2020": 17,
+   "exceed": 22,
+   "quarantined": 0,
+   "samples": 453,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0751
+  },
+  "111": {
+   "assayed": 306,
+   "dedup_2020": 15,
+   "exceed": 41,
+   "quarantined": 0,
+   "samples": 369,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.134
+  },
+  "112": {
+   "assayed": 318,
+   "dedup_2020": 22,
+   "exceed": 78,
+   "quarantined": 0,
+   "samples": 391,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2453
+  },
+  "113": {
+   "assayed": 253,
+   "dedup_2020": 11,
+   "exceed": 52,
+   "quarantined": 0,
+   "samples": 303,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2055
+  },
+  "114": {
+   "assayed": 249,
+   "dedup_2020": 0,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 309,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1084
+  },
+  "115": {
+   "assayed": 213,
+   "dedup_2020": 11,
+   "exceed": 49,
+   "quarantined": 0,
+   "samples": 266,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.23
+  },
+  "116": {
+   "assayed": 220,
+   "dedup_2020": 12,
+   "exceed": 34,
+   "quarantined": 0,
+   "samples": 273,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1545
+  },
+  "117": {
+   "assayed": 527,
+   "dedup_2020": 26,
+   "exceed": 133,
+   "quarantined": 0,
+   "samples": 607,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2524
+  },
+  "118": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 155,
+   "set": [],
+   "share": null
+  },
+  "119": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 122,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "12": {
+   "assayed": 174,
+   "dedup_2020": 23,
+   "exceed": 30,
+   "quarantined": 0,
+   "samples": 427,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1724
+  },
+  "120": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 178,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "121": {
+   "assayed": 3,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 75,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "122": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 84,
+   "set": [],
+   "share": null
+  },
+  "123": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 175,
+   "set": [],
+   "share": null
+  },
+  "124": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 33,
+   "set": [],
+   "share": null
+  },
+  "125": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 87,
+   "set": [],
+   "share": null
+  },
+  "126": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 167,
+   "set": [],
+   "share": null
+  },
+  "127": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 91,
+   "set": [],
+   "share": null
+  },
+  "128": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 112,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "129": {
+   "assayed": 15,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 186,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "13": {
+   "assayed": 5,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 13,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "130": {
+   "assayed": 1,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 137,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "131": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 91,
+   "set": [],
+   "share": null
+  },
+  "132": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 86,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "133": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 126,
+   "set": [],
+   "share": null
+  },
+  "134": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 153,
+   "set": [],
+   "share": null
+  },
+  "135": {
+   "assayed": 13,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 75,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "136": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 74,
+   "set": [],
+   "share": null
+  },
+  "137": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 144,
+   "set": [],
+   "share": null
+  },
+  "138": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 149,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "139": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 76,
+   "set": [],
+   "share": null
+  },
+  "14": {
+   "assayed": 134,
+   "dedup_2020": 11,
+   "exceed": 21,
+   "quarantined": 0,
+   "samples": 252,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1567
+  },
+  "140": {
+   "assayed": 3,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 83,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "141": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 61,
+   "set": [],
+   "share": null
+  },
+  "142": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 120,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "143": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 91,
+   "set": [],
+   "share": null
+  },
+  "144": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 36,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "145": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 16,
+   "set": [],
+   "share": null
+  },
+  "146": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 149,
+   "set": [],
+   "share": null
+  },
+  "147": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 125,
+   "set": [],
+   "share": null
+  },
+  "148": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 138,
+   "set": [],
+   "share": null
+  },
+  "149": {
+   "assayed": 1,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 99,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "150": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 199,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "151": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 100,
+   "set": [],
+   "share": null
+  },
+  "152": {
+   "assayed": 14,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 140,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "153": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 110,
+   "set": [],
+   "share": null
+  },
+  "154": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 45,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "155": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 67,
+   "set": [],
+   "share": null
+  },
+  "156": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 103,
+   "set": [],
+   "share": null
+  },
+  "157": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 106,
+   "set": [],
+   "share": null
+  },
+  "158": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 64,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "159": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 138,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "16": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 2,
+   "set": [],
+   "share": null
+  },
+  "160": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 112,
+   "set": [],
+   "share": null
+  },
+  "161": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 90,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "162": {
+   "assayed": 8,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 121,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "163": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 73,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "164": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 101,
+   "set": [],
+   "share": null
+  },
+  "165": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 51,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "166": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 156,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "167": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 54,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "168": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 76,
+   "set": [],
+   "share": null
+  },
+  "169": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 82,
+   "set": [],
+   "share": null
+  },
+  "17": {
+   "assayed": 3,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 41,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "170": {
+   "assayed": 10,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 76,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "171": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 81,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "172": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 82,
+   "set": [],
+   "share": null
+  },
+  "173": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 47,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "174": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 123,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "175": {
+   "assayed": 10,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 191,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "176": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 56,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "177": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 65,
+   "set": [],
+   "share": null
+  },
+  "178": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 52,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "179": {
+   "assayed": 5,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 48,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "18": {
+   "assayed": 21,
+   "dedup_2020": 19,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 300,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "180": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 103,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "181": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 23,
+   "set": [],
+   "share": null
+  },
+  "182": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 97,
+   "set": [],
+   "share": null
+  },
+  "183": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 177,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "184": {
+   "assayed": 6,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 88,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "185": {
+   "assayed": 13,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 222,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "186": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 228,
+   "set": [],
+   "share": null
+  },
+  "187": {
+   "assayed": 14,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 72,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "188": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 26,
+   "set": [],
+   "share": null
+  },
+  "189": {
+   "assayed": 0,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 93,
+   "set": [],
+   "share": null
+  },
+  "190": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 62,
+   "set": [],
+   "share": null
+  },
+  "191": {
+   "assayed": 0,
+   "dedup_2020": 21,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 102,
+   "set": [],
+   "share": null
+  },
+  "192": {
+   "assayed": 0,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 79,
+   "set": [],
+   "share": null
+  },
+  "193": {
+   "assayed": 0,
+   "dedup_2020": 19,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 90,
+   "set": [],
+   "share": null
+  },
+  "194": {
+   "assayed": 0,
+   "dedup_2020": 17,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 69,
+   "set": [],
+   "share": null
+  },
+  "195": {
+   "assayed": 0,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 52,
+   "set": [],
+   "share": null
+  },
+  "196": {
+   "assayed": 0,
+   "dedup_2020": 6,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 78,
+   "set": [],
+   "share": null
+  },
+  "197": {
+   "assayed": 0,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 86,
+   "set": [],
+   "share": null
+  },
+  "198": {
+   "assayed": 0,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 64,
+   "set": [],
+   "share": null
+  },
+  "199": {
+   "assayed": 0,
+   "dedup_2020": 12,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 83,
+   "set": [],
+   "share": null
+  },
+  "20": {
+   "assayed": 2,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 34,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "200": {
+   "assayed": 0,
+   "dedup_2020": 5,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 54,
+   "set": [],
+   "share": null
+  },
+  "201": {
+   "assayed": 0,
+   "dedup_2020": 5,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 104,
+   "set": [],
+   "share": null
+  },
+  "202": {
+   "assayed": 0,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 61,
+   "set": [],
+   "share": null
+  },
+  "203": {
+   "assayed": 0,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 41,
+   "set": [],
+   "share": null
+  },
+  "204": {
+   "assayed": 0,
+   "dedup_2020": 6,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 35,
+   "set": [],
+   "share": null
+  },
+  "205": {
+   "assayed": 0,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 48,
+   "set": [],
+   "share": null
+  },
+  "206": {
+   "assayed": 0,
+   "dedup_2020": 18,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 75,
+   "set": [],
+   "share": null
+  },
+  "207": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 54,
+   "set": [],
+   "share": null
+  },
+  "208": {
+   "assayed": 0,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 118,
+   "set": [],
+   "share": null
+  },
+  "209": {
+   "assayed": 0,
+   "dedup_2020": 25,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 137,
+   "set": [],
+   "share": null
+  },
+  "210": {
+   "assayed": 0,
+   "dedup_2020": 14,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 70,
+   "set": [],
+   "share": null
+  },
+  "211": {
+   "assayed": 0,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 63,
+   "set": [],
+   "share": null
+  },
+  "212": {
+   "assayed": 0,
+   "dedup_2020": 19,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 151,
+   "set": [],
+   "share": null
+  },
+  "213": {
+   "assayed": 0,
+   "dedup_2020": 15,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 107,
+   "set": [],
+   "share": null
+  },
+  "214": {
+   "assayed": 0,
+   "dedup_2020": 12,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 92,
+   "set": [],
+   "share": null
+  },
+  "215": {
+   "assayed": 0,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 95,
+   "set": [],
+   "share": null
+  },
+  "216": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 67,
+   "set": [],
+   "share": null
+  },
+  "217": {
+   "assayed": 0,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 53,
+   "set": [],
+   "share": null
+  },
+  "218": {
+   "assayed": 0,
+   "dedup_2020": 16,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 121,
+   "set": [],
+   "share": null
+  },
+  "219": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 17,
+   "set": [],
+   "share": null
+  },
+  "22": {
+   "assayed": 8,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 124,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "220": {
+   "assayed": 0,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 7,
+   "set": [],
+   "share": null
+  },
+  "221": {
+   "assayed": 0,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 49,
+   "set": [],
+   "share": null
+  },
+  "222": {
+   "assayed": 0,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 87,
+   "set": [],
+   "share": null
+  },
+  "223": {
+   "assayed": 0,
+   "dedup_2020": 16,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 91,
+   "set": [],
+   "share": null
+  },
+  "224": {
+   "assayed": 0,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 69,
+   "set": [],
+   "share": null
+  },
+  "229": {
+   "assayed": 27,
+   "dedup_2020": 1,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 32,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0741
+  },
+  "232": {
+   "assayed": 20,
+   "dedup_2020": 0,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 21,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1
+  },
+  "234": {
+   "assayed": 10,
+   "dedup_2020": 1,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 14,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.4
+  },
+  "235": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [],
+   "share": null
+  },
+  "237": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [],
+   "share": null
+  },
+  "239": {
+   "assayed": 27,
+   "dedup_2020": 1,
+   "exceed": 8,
+   "quarantined": 2,
+   "samples": 32,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2963
+  },
+  "24": {
+   "assayed": 11,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 141,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "244": {
+   "assayed": 32,
+   "dedup_2020": 1,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 33,
+   "set": [
+    "iron"
+   ],
+   "share": 0.25
+  },
+  "245": {
+   "assayed": 4,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 5,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "247": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "25": {
+   "assayed": 10,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 172,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "250": {
+   "assayed": 4,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 4,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "26": {
+   "assayed": 25,
+   "dedup_2020": 16,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 350,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "269": {
+   "assayed": 42,
+   "dedup_2020": 6,
+   "exceed": 14,
+   "quarantined": 1,
+   "samples": 58,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3333
+  },
+  "27": {
+   "assayed": 40,
+   "dedup_2020": 1,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 157,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2
+  },
+  "270": {
+   "assayed": 64,
+   "dedup_2020": 11,
+   "exceed": 16,
+   "quarantined": 4,
+   "samples": 94,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.25
+  },
+  "271": {
+   "assayed": 77,
+   "dedup_2020": 13,
+   "exceed": 15,
+   "quarantined": 5,
+   "samples": 103,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1948
+  },
+  "272": {
+   "assayed": 103,
+   "dedup_2020": 3,
+   "exceed": 41,
+   "quarantined": 5,
+   "samples": 115,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3981
+  },
+  "273": {
+   "assayed": 45,
+   "dedup_2020": 7,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 64,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1333
+  },
+  "274": {
+   "assayed": 25,
+   "dedup_2020": 0,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 29,
+   "set": [
+    "iron"
+   ],
+   "share": 0.08
+  },
+  "276": {
+   "assayed": 15,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 1,
+   "samples": 22,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "277": {
+   "assayed": 1,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "278": {
+   "assayed": 58,
+   "dedup_2020": 0,
+   "exceed": 5,
+   "quarantined": 1,
+   "samples": 76,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0862
+  },
+  "279": {
+   "assayed": 7,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 9,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "28": {
+   "assayed": 112,
+   "dedup_2020": 7,
+   "exceed": 32,
+   "quarantined": 0,
+   "samples": 513,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2857
+  },
+  "280": {
+   "assayed": 17,
+   "dedup_2020": 0,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 23,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2941
+  },
+  "281": {
+   "assayed": 51,
+   "dedup_2020": 0,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 63,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1765
+  },
+  "282": {
+   "assayed": 87,
+   "dedup_2020": 0,
+   "exceed": 38,
+   "quarantined": 2,
+   "samples": 108,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.4368
+  },
+  "283": {
+   "assayed": 113,
+   "dedup_2020": 5,
+   "exceed": 43,
+   "quarantined": 0,
+   "samples": 135,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3805
+  },
+  "284": {
+   "assayed": 61,
+   "dedup_2020": 0,
+   "exceed": 21,
+   "quarantined": 0,
+   "samples": 77,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3443
+  },
+  "285": {
+   "assayed": 41,
+   "dedup_2020": 3,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 64,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3171
+  },
+  "286": {
+   "assayed": 48,
+   "dedup_2020": 3,
+   "exceed": 14,
+   "quarantined": 3,
+   "samples": 61,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2917
+  },
+  "287": {
+   "assayed": 51,
+   "dedup_2020": 2,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 62,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1569
+  },
+  "288": {
+   "assayed": 22,
+   "dedup_2020": 1,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 30,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3636
+  },
+  "289": {
+   "assayed": 10,
+   "dedup_2020": 2,
+   "exceed": 6,
+   "quarantined": 2,
+   "samples": 16,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.6
+  },
+  "29": {
+   "assayed": 72,
+   "dedup_2020": 3,
+   "exceed": 14,
+   "quarantined": 7,
+   "samples": 221,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1944
+  },
+  "290": {
+   "assayed": 44,
+   "dedup_2020": 3,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 60,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2955
+  },
+  "291": {
+   "assayed": 177,
+   "dedup_2020": 0,
+   "exceed": 50,
+   "quarantined": 0,
+   "samples": 222,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2825
+  },
+  "292": {
+   "assayed": 141,
+   "dedup_2020": 7,
+   "exceed": 50,
+   "quarantined": 0,
+   "samples": 183,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3546
+  },
+  "293": {
+   "assayed": 45,
+   "dedup_2020": 0,
+   "exceed": 19,
+   "quarantined": 0,
+   "samples": 53,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.4222
+  },
+  "294": {
+   "assayed": 16,
+   "dedup_2020": 0,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 22,
+   "set": [
+    "iron"
+   ],
+   "share": 0.4375
+  },
+  "295": {
+   "assayed": 83,
+   "dedup_2020": 0,
+   "exceed": 33,
+   "quarantined": 0,
+   "samples": 101,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3976
+  },
+  "296": {
+   "assayed": 44,
+   "dedup_2020": 3,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 54,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2727
+  },
+  "297": {
+   "assayed": 148,
+   "dedup_2020": 4,
+   "exceed": 38,
+   "quarantined": 0,
+   "samples": 174,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2568
+  },
+  "298": {
+   "assayed": 16,
+   "dedup_2020": 0,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 21,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.375
+  },
+  "3": {
+   "assayed": 32,
+   "dedup_2020": 9,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 51,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0625
+  },
+  "30": {
+   "assayed": 43,
+   "dedup_2020": 5,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 188,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2093
+  },
+  "300": {
+   "assayed": 50,
+   "dedup_2020": 1,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 56,
+   "set": [
+    "iron"
+   ],
+   "share": 0.26
+  },
+  "301": {
+   "assayed": 105,
+   "dedup_2020": 8,
+   "exceed": 40,
+   "quarantined": 0,
+   "samples": 122,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.381
+  },
+  "302": {
+   "assayed": 75,
+   "dedup_2020": 3,
+   "exceed": 23,
+   "quarantined": 4,
+   "samples": 93,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3067
+  },
+  "303": {
+   "assayed": 71,
+   "dedup_2020": 27,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 301,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3803
+  },
+  "304": {
+   "assayed": 234,
+   "dedup_2020": 32,
+   "exceed": 75,
+   "quarantined": 0,
+   "samples": 610,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3205
+  },
+  "305": {
+   "assayed": 305,
+   "dedup_2020": 28,
+   "exceed": 115,
+   "quarantined": 0,
+   "samples": 700,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.377
+  },
+  "306": {
+   "assayed": 158,
+   "dedup_2020": 28,
+   "exceed": 44,
+   "quarantined": 0,
+   "samples": 423,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2785
+  },
+  "307": {
+   "assayed": 207,
+   "dedup_2020": 42,
+   "exceed": 61,
+   "quarantined": 0,
+   "samples": 767,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2947
+  },
+  "308": {
+   "assayed": 148,
+   "dedup_2020": 0,
+   "exceed": 25,
+   "quarantined": 0,
+   "samples": 266,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1689
+  },
+  "309": {
+   "assayed": 128,
+   "dedup_2020": 0,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 205,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0859
+  },
+  "31": {
+   "assayed": 16,
+   "dedup_2020": 1,
+   "exceed": 3,
+   "quarantined": 1,
+   "samples": 67,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1875
+  },
+  "310": {
+   "assayed": 59,
+   "dedup_2020": 4,
+   "exceed": 14,
+   "quarantined": 0,
+   "samples": 130,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2373
+  },
+  "311": {
+   "assayed": 87,
+   "dedup_2020": 6,
+   "exceed": 31,
+   "quarantined": 0,
+   "samples": 194,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3563
+  },
+  "312": {
+   "assayed": 120,
+   "dedup_2020": 12,
+   "exceed": 39,
+   "quarantined": 0,
+   "samples": 272,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.325
+  },
+  "313": {
+   "assayed": 110,
+   "dedup_2020": 15,
+   "exceed": 33,
+   "quarantined": 0,
+   "samples": 222,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3
+  },
+  "314": {
+   "assayed": 245,
+   "dedup_2020": 0,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 416,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1102
+  },
+  "316": {
+   "assayed": 102,
+   "dedup_2020": 4,
+   "exceed": 31,
+   "quarantined": 0,
+   "samples": 355,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3039
+  },
+  "317": {
+   "assayed": 36,
+   "dedup_2020": 7,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 139,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3333
+  },
+  "318": {
+   "assayed": 120,
+   "dedup_2020": 30,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 330,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.225
+  },
+  "319": {
+   "assayed": 144,
+   "dedup_2020": 27,
+   "exceed": 32,
+   "quarantined": 0,
+   "samples": 478,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2222
+  },
+  "32": {
+   "assayed": 80,
+   "dedup_2020": 3,
+   "exceed": 21,
+   "quarantined": 0,
+   "samples": 344,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2625
+  },
+  "320": {
+   "assayed": 119,
+   "dedup_2020": 22,
+   "exceed": 47,
+   "quarantined": 0,
+   "samples": 436,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.395
+  },
+  "321": {
+   "assayed": 146,
+   "dedup_2020": 38,
+   "exceed": 44,
+   "quarantined": 0,
+   "samples": 517,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3014
+  },
+  "322": {
+   "assayed": 0,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 80,
+   "set": [],
+   "share": null
+  },
+  "323": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 37,
+   "set": [],
+   "share": null
+  },
+  "324": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 68,
+   "set": [],
+   "share": null
+  },
+  "325": {
+   "assayed": 0,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 72,
+   "set": [],
+   "share": null
+  },
+  "326": {
+   "assayed": 0,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 127,
+   "set": [],
+   "share": null
+  },
+  "327": {
+   "assayed": 0,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 81,
+   "set": [],
+   "share": null
+  },
+  "328": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 12,
+   "set": [],
+   "share": null
+  },
+  "329": {
+   "assayed": 0,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 91,
+   "set": [],
+   "share": null
+  },
+  "33": {
+   "assayed": 88,
+   "dedup_2020": 3,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 344,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.125
+  },
+  "330": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 23,
+   "set": [],
+   "share": null
+  },
+  "331": {
+   "assayed": 0,
+   "dedup_2020": 15,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 143,
+   "set": [],
+   "share": null
+  },
+  "332": {
+   "assayed": 0,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 101,
+   "set": [],
+   "share": null
+  },
+  "334": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 12,
+   "set": [],
+   "share": null
+  },
+  "336": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 48,
+   "set": [],
+   "share": null
+  },
+  "337": {
+   "assayed": 0,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 38,
+   "set": [],
+   "share": null
+  },
+  "338": {
+   "assayed": 0,
+   "dedup_2020": 5,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 104,
+   "set": [],
+   "share": null
+  },
+  "339": {
+   "assayed": 0,
+   "dedup_2020": 43,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 242,
+   "set": [],
+   "share": null
+  },
+  "34": {
+   "assayed": 74,
+   "dedup_2020": 5,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 233,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0811
+  },
+  "340": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 34,
+   "set": [],
+   "share": null
+  },
+  "341": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [],
+   "share": null
+  },
+  "343": {
+   "assayed": 2,
+   "dedup_2020": 17,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 133,
+   "set": [
+    "uranium"
+   ],
+   "share": 0.5
+  },
+  "344": {
+   "assayed": 195,
+   "dedup_2020": 40,
+   "exceed": 45,
+   "quarantined": 1,
+   "samples": 579,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2308
+  },
+  "345": {
+   "assayed": 194,
+   "dedup_2020": 50,
+   "exceed": 44,
+   "quarantined": 0,
+   "samples": 632,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2268
+  },
+  "346": {
+   "assayed": 134,
+   "dedup_2020": 17,
+   "exceed": 40,
+   "quarantined": 1,
+   "samples": 353,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2985
+  },
+  "347": {
+   "assayed": 294,
+   "dedup_2020": 51,
+   "exceed": 51,
+   "quarantined": 1,
+   "samples": 835,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1735
+  },
+  "348": {
+   "assayed": 62,
+   "dedup_2020": 13,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 208,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1935
+  },
+  "349": {
+   "assayed": 152,
+   "dedup_2020": 30,
+   "exceed": 32,
+   "quarantined": 0,
+   "samples": 488,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2105
+  },
+  "35": {
+   "assayed": 37,
+   "dedup_2020": 1,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 139,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2162
+  },
+  "350": {
+   "assayed": 253,
+   "dedup_2020": 51,
+   "exceed": 68,
+   "quarantined": 0,
+   "samples": 696,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2688
+  },
+  "351": {
+   "assayed": 33,
+   "dedup_2020": 4,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 94,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3333
+  },
+  "352": {
+   "assayed": 176,
+   "dedup_2020": 31,
+   "exceed": 39,
+   "quarantined": 0,
+   "samples": 538,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2216
+  },
+  "353": {
+   "assayed": 128,
+   "dedup_2020": 26,
+   "exceed": 33,
+   "quarantined": 1,
+   "samples": 303,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2578
+  },
+  "354": {
+   "assayed": 311,
+   "dedup_2020": 67,
+   "exceed": 66,
+   "quarantined": 0,
+   "samples": 1207,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2122
+  },
+  "355": {
+   "assayed": 64,
+   "dedup_2020": 7,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 204,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.4219
+  },
+  "356": {
+   "assayed": 98,
+   "dedup_2020": 24,
+   "exceed": 33,
+   "quarantined": 0,
+   "samples": 329,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3367
+  },
+  "357": {
+   "assayed": 54,
+   "dedup_2020": 11,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 155,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2037
+  },
+  "358": {
+   "assayed": 206,
+   "dedup_2020": 33,
+   "exceed": 30,
+   "quarantined": 0,
+   "samples": 539,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1456
+  },
+  "359": {
+   "assayed": 60,
+   "dedup_2020": 16,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 163,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1833
+  },
+  "36": {
+   "assayed": 59,
+   "dedup_2020": 4,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 260,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0847
+  },
+  "360": {
+   "assayed": 59,
+   "dedup_2020": 17,
+   "exceed": 14,
+   "quarantined": 0,
+   "samples": 184,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2373
+  },
+  "361": {
+   "assayed": 299,
+   "dedup_2020": 50,
+   "exceed": 60,
+   "quarantined": 0,
+   "samples": 771,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2007
+  },
+  "362": {
+   "assayed": 219,
+   "dedup_2020": 48,
+   "exceed": 42,
+   "quarantined": 0,
+   "samples": 502,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1918
+  },
+  "363": {
+   "assayed": 233,
+   "dedup_2020": 52,
+   "exceed": 21,
+   "quarantined": 0,
+   "samples": 607,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0901
+  },
+  "364": {
+   "assayed": 87,
+   "dedup_2020": 17,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 222,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.092
+  },
+  "365": {
+   "assayed": 349,
+   "dedup_2020": 68,
+   "exceed": 58,
+   "quarantined": 1,
+   "samples": 962,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1662
+  },
+  "366": {
+   "assayed": 85,
+   "dedup_2020": 24,
+   "exceed": 17,
+   "quarantined": 0,
+   "samples": 262,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2
+  },
+  "367": {
+   "assayed": 142,
+   "dedup_2020": 33,
+   "exceed": 36,
+   "quarantined": 0,
+   "samples": 364,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2535
+  },
+  "368": {
+   "assayed": 87,
+   "dedup_2020": 19,
+   "exceed": 18,
+   "quarantined": 0,
+   "samples": 236,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2069
+  },
+  "369": {
+   "assayed": 253,
+   "dedup_2020": 56,
+   "exceed": 74,
+   "quarantined": 1,
+   "samples": 671,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2925
+  },
+  "37": {
+   "assayed": 44,
+   "dedup_2020": 2,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 260,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.25
+  },
+  "370": {
+   "assayed": 80,
+   "dedup_2020": 16,
+   "exceed": 18,
+   "quarantined": 0,
+   "samples": 218,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.225
+  },
+  "371": {
+   "assayed": 272,
+   "dedup_2020": 62,
+   "exceed": 45,
+   "quarantined": 0,
+   "samples": 802,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1654
+  },
+  "372": {
+   "assayed": 164,
+   "dedup_2020": 43,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 488,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1646
+  },
+  "373": {
+   "assayed": 285,
+   "dedup_2020": 54,
+   "exceed": 45,
+   "quarantined": 1,
+   "samples": 758,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1579
+  },
+  "374": {
+   "assayed": 125,
+   "dedup_2020": 3,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 384,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.096
+  },
+  "375": {
+   "assayed": 362,
+   "dedup_2020": 8,
+   "exceed": 142,
+   "quarantined": 15,
+   "samples": 838,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3923
+  },
+  "376": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 77,
+   "set": [
+    "iron"
+   ],
+   "share": 0.5
+  },
+  "377": {
+   "assayed": 170,
+   "dedup_2020": 6,
+   "exceed": 25,
+   "quarantined": 0,
+   "samples": 414,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1471
+  },
+  "378": {
+   "assayed": 461,
+   "dedup_2020": 6,
+   "exceed": 30,
+   "quarantined": 2,
+   "samples": 924,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0651
+  },
+  "379": {
+   "assayed": 297,
+   "dedup_2020": 9,
+   "exceed": 116,
+   "quarantined": 2,
+   "samples": 676,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3906
+  },
+  "38": {
+   "assayed": 37,
+   "dedup_2020": 0,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 108,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1892
+  },
+  "380": {
+   "assayed": 379,
+   "dedup_2020": 15,
+   "exceed": 104,
+   "quarantined": 8,
+   "samples": 850,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2744
+  },
+  "381": {
+   "assayed": 46,
+   "dedup_2020": 2,
+   "exceed": 5,
+   "quarantined": 2,
+   "samples": 194,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1087
+  },
+  "382": {
+   "assayed": 78,
+   "dedup_2020": 0,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 200,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0385
+  },
+  "383": {
+   "assayed": 339,
+   "dedup_2020": 10,
+   "exceed": 134,
+   "quarantined": 3,
+   "samples": 698,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3953
+  },
+  "384": {
+   "assayed": 184,
+   "dedup_2020": 1,
+   "exceed": 21,
+   "quarantined": 0,
+   "samples": 403,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1141
+  },
+  "385": {
+   "assayed": 158,
+   "dedup_2020": 4,
+   "exceed": 16,
+   "quarantined": 0,
+   "samples": 432,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1013
+  },
+  "386": {
+   "assayed": 589,
+   "dedup_2020": 10,
+   "exceed": 139,
+   "quarantined": 20,
+   "samples": 1207,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.236
+  },
+  "387": {
+   "assayed": 411,
+   "dedup_2020": 1,
+   "exceed": 48,
+   "quarantined": 0,
+   "samples": 1073,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1168
+  },
+  "388": {
+   "assayed": 241,
+   "dedup_2020": 7,
+   "exceed": 16,
+   "quarantined": 0,
+   "samples": 618,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0664
+  },
+  "389": {
+   "assayed": 389,
+   "dedup_2020": 7,
+   "exceed": 81,
+   "quarantined": 0,
+   "samples": 986,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2082
+  },
+  "39": {
+   "assayed": 41,
+   "dedup_2020": 5,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 210,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.122
+  },
+  "390": {
+   "assayed": 31,
+   "dedup_2020": 17,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 278,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0323
+  },
+  "391": {
+   "assayed": 22,
+   "dedup_2020": 15,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 202,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "392": {
+   "assayed": 73,
+   "dedup_2020": 35,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 661,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0685
+  },
+  "393": {
+   "assayed": 16,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 155,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "394": {
+   "assayed": 42,
+   "dedup_2020": 24,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 446,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0476
+  },
+  "395": {
+   "assayed": 20,
+   "dedup_2020": 11,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 292,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.05
+  },
+  "396": {
+   "assayed": 38,
+   "dedup_2020": 19,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 202,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0789
+  },
+  "397": {
+   "assayed": 24,
+   "dedup_2020": 11,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 215,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "398": {
+   "assayed": 54,
+   "dedup_2020": 22,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 556,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0741
+  },
+  "399": {
+   "assayed": 54,
+   "dedup_2020": 34,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 643,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.037
+  },
+  "40": {
+   "assayed": 22,
+   "dedup_2020": 1,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 108,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1364
+  },
+  "400": {
+   "assayed": 35,
+   "dedup_2020": 11,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 320,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0571
+  },
+  "401": {
+   "assayed": 23,
+   "dedup_2020": 8,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 163,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0435
+  },
+  "402": {
+   "assayed": 45,
+   "dedup_2020": 23,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 508,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "403": {
+   "assayed": 22,
+   "dedup_2020": 14,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 319,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "404": {
+   "assayed": 22,
+   "dedup_2020": 10,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 207,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0455
+  },
+  "405": {
+   "assayed": 35,
+   "dedup_2020": 24,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 374,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0286
+  },
+  "406": {
+   "assayed": 33,
+   "dedup_2020": 17,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 331,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "407": {
+   "assayed": 29,
+   "dedup_2020": 13,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 305,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1379
+  },
+  "408": {
+   "assayed": 19,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 192,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "409": {
+   "assayed": 31,
+   "dedup_2020": 18,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 354,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "41": {
+   "assayed": 76,
+   "dedup_2020": 8,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 355,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1579
+  },
+  "410": {
+   "assayed": 27,
+   "dedup_2020": 22,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 253,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.037
+  },
+  "411": {
+   "assayed": 42,
+   "dedup_2020": 30,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 400,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0476
+  },
+  "412": {
+   "assayed": 12,
+   "dedup_2020": 9,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 179,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0833
+  },
+  "413": {
+   "assayed": 26,
+   "dedup_2020": 15,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 298,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1538
+  },
+  "414": {
+   "assayed": 30,
+   "dedup_2020": 19,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 339,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "415": {
+   "assayed": 39,
+   "dedup_2020": 28,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 479,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0256
+  },
+  "416": {
+   "assayed": 34,
+   "dedup_2020": 21,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 386,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0588
+  },
+  "417": {
+   "assayed": 20,
+   "dedup_2020": 11,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 274,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "418": {
+   "assayed": 38,
+   "dedup_2020": 17,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 332,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0526
+  },
+  "419": {
+   "assayed": 30,
+   "dedup_2020": 21,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 360,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "42": {
+   "assayed": 55,
+   "dedup_2020": 4,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 290,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2182
+  },
+  "420": {
+   "assayed": 39,
+   "dedup_2020": 18,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 333,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "421": {
+   "assayed": 48,
+   "dedup_2020": 21,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 433,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0833
+  },
+  "422": {
+   "assayed": 26,
+   "dedup_2020": 14,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 309,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "423": {
+   "assayed": 33,
+   "dedup_2020": 22,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 401,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0303
+  },
+  "424": {
+   "assayed": 54,
+   "dedup_2020": 24,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 482,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0926
+  },
+  "425": {
+   "assayed": 53,
+   "dedup_2020": 26,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 618,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0566
+  },
+  "426": {
+   "assayed": 67,
+   "dedup_2020": 41,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 697,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0597
+  },
+  "427": {
+   "assayed": 32,
+   "dedup_2020": 17,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 306,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0938
+  },
+  "428": {
+   "assayed": 73,
+   "dedup_2020": 33,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 664,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0274
+  },
+  "429": {
+   "assayed": 28,
+   "dedup_2020": 25,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 362,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0357
+  },
+  "43": {
+   "assayed": 58,
+   "dedup_2020": 2,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 237,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2241
+  },
+  "430": {
+   "assayed": 21,
+   "dedup_2020": 10,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 251,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0476
+  },
+  "431": {
+   "assayed": 24,
+   "dedup_2020": 16,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 348,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0417
+  },
+  "432": {
+   "assayed": 38,
+   "dedup_2020": 26,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 570,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0263
+  },
+  "433": {
+   "assayed": 47,
+   "dedup_2020": 28,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 454,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0426
+  },
+  "434": {
+   "assayed": 36,
+   "dedup_2020": 10,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 331,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0556
+  },
+  "435": {
+   "assayed": 36,
+   "dedup_2020": 27,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 422,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "436": {
+   "assayed": 24,
+   "dedup_2020": 12,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 248,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.125
+  },
+  "437": {
+   "assayed": 37,
+   "dedup_2020": 21,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 425,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "438": {
+   "assayed": 76,
+   "dedup_2020": 4,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 212,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0921
+  },
+  "439": {
+   "assayed": 215,
+   "dedup_2020": 18,
+   "exceed": 14,
+   "quarantined": 0,
+   "samples": 596,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0651
+  },
+  "44": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 34,
+   "set": [],
+   "share": null
+  },
+  "440": {
+   "assayed": 77,
+   "dedup_2020": 7,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 176,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1429
+  },
+  "441": {
+   "assayed": 106,
+   "dedup_2020": 13,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 307,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1132
+  },
+  "442": {
+   "assayed": 241,
+   "dedup_2020": 25,
+   "exceed": 42,
+   "quarantined": 0,
+   "samples": 503,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1743
+  },
+  "443": {
+   "assayed": 133,
+   "dedup_2020": 10,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 489,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0677
+  },
+  "444": {
+   "assayed": 106,
+   "dedup_2020": 4,
+   "exceed": 15,
+   "quarantined": 0,
+   "samples": 301,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1415
+  },
+  "445": {
+   "assayed": 106,
+   "dedup_2020": 9,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 286,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1038
+  },
+  "446": {
+   "assayed": 19,
+   "dedup_2020": 1,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 32,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1579
+  },
+  "447": {
+   "assayed": 245,
+   "dedup_2020": 16,
+   "exceed": 20,
+   "quarantined": 0,
+   "samples": 682,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0816
+  },
+  "448": {
+   "assayed": 227,
+   "dedup_2020": 20,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 755,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0396
+  },
+  "449": {
+   "assayed": 279,
+   "dedup_2020": 17,
+   "exceed": 33,
+   "quarantined": 0,
+   "samples": 635,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1183
+  },
+  "45": {
+   "assayed": 0,
+   "dedup_2020": 6,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 26,
+   "set": [],
+   "share": null
+  },
+  "450": {
+   "assayed": 68,
+   "dedup_2020": 8,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 202,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0147
+  },
+  "451": {
+   "assayed": 105,
+   "dedup_2020": 13,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 243,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0286
+  },
+  "452": {
+   "assayed": 91,
+   "dedup_2020": 13,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 203,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0879
+  },
+  "453": {
+   "assayed": 82,
+   "dedup_2020": 7,
+   "exceed": 10,
+   "quarantined": 0,
+   "samples": 229,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.122
+  },
+  "454": {
+   "assayed": 136,
+   "dedup_2020": 12,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 354,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0515
+  },
+  "455": {
+   "assayed": 61,
+   "dedup_2020": 2,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 127,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1311
+  },
+  "456": {
+   "assayed": 100,
+   "dedup_2020": 12,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 316,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.07
+  },
+  "457": {
+   "assayed": 311,
+   "dedup_2020": 16,
+   "exceed": 18,
+   "quarantined": 0,
+   "samples": 671,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0579
+  },
+  "458": {
+   "assayed": 234,
+   "dedup_2020": 23,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 509,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0556
+  },
+  "459": {
+   "assayed": 214,
+   "dedup_2020": 15,
+   "exceed": 15,
+   "quarantined": 0,
+   "samples": 515,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0701
+  },
+  "460": {
+   "assayed": 163,
+   "dedup_2020": 8,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 424,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0368
+  },
+  "461": {
+   "assayed": 178,
+   "dedup_2020": 24,
+   "exceed": 14,
+   "quarantined": 0,
+   "samples": 491,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0787
+  },
+  "462": {
+   "assayed": 85,
+   "dedup_2020": 6,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 222,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0824
+  },
+  "464": {
+   "assayed": 13,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 22,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "465": {
+   "assayed": 25,
+   "dedup_2020": 11,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 158,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "466": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 3,
+   "set": [],
+   "share": null
+  },
+  "468": {
+   "assayed": 141,
+   "dedup_2020": 41,
+   "exceed": 39,
+   "quarantined": 3,
+   "samples": 944,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2766
+  },
+  "469": {
+   "assayed": 105,
+   "dedup_2020": 14,
+   "exceed": 57,
+   "quarantined": 1,
+   "samples": 361,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.5429
+  },
+  "470": {
+   "assayed": 98,
+   "dedup_2020": 31,
+   "exceed": 23,
+   "quarantined": 1,
+   "samples": 453,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2347
+  },
+  "471": {
+   "assayed": 51,
+   "dedup_2020": 17,
+   "exceed": 13,
+   "quarantined": 10,
+   "samples": 459,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2549
+  },
+  "472": {
+   "assayed": 85,
+   "dedup_2020": 20,
+   "exceed": 40,
+   "quarantined": 0,
+   "samples": 482,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4706
+  },
+  "473": {
+   "assayed": 98,
+   "dedup_2020": 39,
+   "exceed": 34,
+   "quarantined": 16,
+   "samples": 790,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3469
+  },
+  "474": {
+   "assayed": 64,
+   "dedup_2020": 21,
+   "exceed": 18,
+   "quarantined": 0,
+   "samples": 414,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2812
+  },
+  "475": {
+   "assayed": 72,
+   "dedup_2020": 20,
+   "exceed": 25,
+   "quarantined": 10,
+   "samples": 707,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3472
+  },
+  "476": {
+   "assayed": 34,
+   "dedup_2020": 11,
+   "exceed": 9,
+   "quarantined": 7,
+   "samples": 423,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2647
+  },
+  "477": {
+   "assayed": 48,
+   "dedup_2020": 19,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 248,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.5625
+  },
+  "478": {
+   "assayed": 57,
+   "dedup_2020": 18,
+   "exceed": 27,
+   "quarantined": 1,
+   "samples": 373,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4737
+  },
+  "479": {
+   "assayed": 70,
+   "dedup_2020": 16,
+   "exceed": 31,
+   "quarantined": 3,
+   "samples": 368,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4429
+  },
+  "48": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 27,
+   "set": [],
+   "share": null
+  },
+  "480": {
+   "assayed": 75,
+   "dedup_2020": 33,
+   "exceed": 25,
+   "quarantined": 0,
+   "samples": 644,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3333
+  },
+  "481": {
+   "assayed": 66,
+   "dedup_2020": 20,
+   "exceed": 21,
+   "quarantined": 1,
+   "samples": 394,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3182
+  },
+  "483": {
+   "assayed": 37,
+   "dedup_2020": 18,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 167,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3243
+  },
+  "484": {
+   "assayed": 114,
+   "dedup_2020": 44,
+   "exceed": 42,
+   "quarantined": 5,
+   "samples": 735,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3684
+  },
+  "485": {
+   "assayed": 79,
+   "dedup_2020": 34,
+   "exceed": 39,
+   "quarantined": 4,
+   "samples": 491,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4937
+  },
+  "486": {
+   "assayed": 35,
+   "dedup_2020": 11,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 245,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3714
+  },
+  "487": {
+   "assayed": 123,
+   "dedup_2020": 43,
+   "exceed": 56,
+   "quarantined": 5,
+   "samples": 706,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4553
+  },
+  "488": {
+   "assayed": 53,
+   "dedup_2020": 19,
+   "exceed": 15,
+   "quarantined": 1,
+   "samples": 286,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.283
+  },
+  "489": {
+   "assayed": 49,
+   "dedup_2020": 12,
+   "exceed": 26,
+   "quarantined": 3,
+   "samples": 264,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.5306
+  },
+  "49": {
+   "assayed": 19,
+   "dedup_2020": 17,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 268,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.4211
+  },
+  "490": {
+   "assayed": 81,
+   "dedup_2020": 30,
+   "exceed": 32,
+   "quarantined": 1,
+   "samples": 723,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3951
+  },
+  "491": {
+   "assayed": 63,
+   "dedup_2020": 3,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 454,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.127
+  },
+  "492": {
+   "assayed": 128,
+   "dedup_2020": 52,
+   "exceed": 25,
+   "quarantined": 0,
+   "samples": 898,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1953
+  },
+  "493": {
+   "assayed": 69,
+   "dedup_2020": 28,
+   "exceed": 32,
+   "quarantined": 1,
+   "samples": 451,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4638
+  },
+  "494": {
+   "assayed": 100,
+   "dedup_2020": 28,
+   "exceed": 42,
+   "quarantined": 2,
+   "samples": 761,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.42
+  },
+  "495": {
+   "assayed": 106,
+   "dedup_2020": 46,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 789,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1038
+  },
+  "496": {
+   "assayed": 69,
+   "dedup_2020": 26,
+   "exceed": 21,
+   "quarantined": 4,
+   "samples": 654,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3043
+  },
+  "497": {
+   "assayed": 57,
+   "dedup_2020": 19,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 393,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2105
+  },
+  "498": {
+   "assayed": 111,
+   "dedup_2020": 31,
+   "exceed": 51,
+   "quarantined": 1,
+   "samples": 727,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4595
+  },
+  "499": {
+   "assayed": 48,
+   "dedup_2020": 12,
+   "exceed": 21,
+   "quarantined": 0,
+   "samples": 360,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.4375
+  },
+  "5": {
+   "assayed": 565,
+   "dedup_2020": 72,
+   "exceed": 118,
+   "quarantined": 0,
+   "samples": 1122,
+   "set": [
+    "iron"
+   ],
+   "share": 0.2088
+  },
+  "50": {
+   "assayed": 0,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 139,
+   "set": [],
+   "share": null
+  },
+  "500": {
+   "assayed": 124,
+   "dedup_2020": 35,
+   "exceed": 64,
+   "quarantined": 0,
+   "samples": 884,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.5161
+  },
+  "501": {
+   "assayed": 69,
+   "dedup_2020": 16,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 680,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "502": {
+   "assayed": 462,
+   "dedup_2020": 125,
+   "exceed": 58,
+   "quarantined": 2,
+   "samples": 2970,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1255
+  },
+  "503": {
+   "assayed": 59,
+   "dedup_2020": 23,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 556,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0169
+  },
+  "504": {
+   "assayed": 47,
+   "dedup_2020": 23,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 381,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0426
+  },
+  "505": {
+   "assayed": 69,
+   "dedup_2020": 57,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 787,
+   "set": [
+    "iron"
+   ],
+   "share": 0.029
+  },
+  "506": {
+   "assayed": 157,
+   "dedup_2020": 57,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 893,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0064
+  },
+  "507": {
+   "assayed": 26,
+   "dedup_2020": 8,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 162,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1538
+  },
+  "508": {
+   "assayed": 36,
+   "dedup_2020": 14,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 406,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "509": {
+   "assayed": 82,
+   "dedup_2020": 24,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 706,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0732
+  },
+  "51": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 77,
+   "set": [],
+   "share": null
+  },
+  "510": {
+   "assayed": 111,
+   "dedup_2020": 43,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 843,
+   "set": [
+    "iron"
+   ],
+   "share": 0.027
+  },
+  "511": {
+   "assayed": 75,
+   "dedup_2020": 20,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 461,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0267
+  },
+  "512": {
+   "assayed": 93,
+   "dedup_2020": 39,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 502,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0323
+  },
+  "513": {
+   "assayed": 82,
+   "dedup_2020": 33,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 406,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0976
+  },
+  "514": {
+   "assayed": 142,
+   "dedup_2020": 47,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 527,
+   "set": [
+    "iron"
+   ],
+   "share": 0.007
+  },
+  "515": {
+   "assayed": 60,
+   "dedup_2020": 22,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 620,
+   "set": [
+    "iron"
+   ],
+   "share": 0.05
+  },
+  "516": {
+   "assayed": 52,
+   "dedup_2020": 5,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 320,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0769
+  },
+  "517": {
+   "assayed": 67,
+   "dedup_2020": 17,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 597,
+   "set": [
+    "iron"
+   ],
+   "share": 0.194
+  },
+  "518": {
+   "assayed": 106,
+   "dedup_2020": 26,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 593,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1038
+  },
+  "519": {
+   "assayed": 85,
+   "dedup_2020": 15,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 512,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0471
+  },
+  "52": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 2,
+   "set": [],
+   "share": null
+  },
+  "520": {
+   "assayed": 130,
+   "dedup_2020": 10,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 825,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0231
+  },
+  "521": {
+   "assayed": 89,
+   "dedup_2020": 11,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 499,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0225
+  },
+  "522": {
+   "assayed": 51,
+   "dedup_2020": 27,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 528,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "523": {
+   "assayed": 55,
+   "dedup_2020": 39,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 529,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0545
+  },
+  "524": {
+   "assayed": 37,
+   "dedup_2020": 14,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 258,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1622
+  },
+  "525": {
+   "assayed": 21,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 172,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "526": {
+   "assayed": 64,
+   "dedup_2020": 18,
+   "exceed": 20,
+   "quarantined": 11,
+   "samples": 381,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3125
+  },
+  "527": {
+   "assayed": 102,
+   "dedup_2020": 53,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 719,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0588
+  },
+  "528": {
+   "assayed": 25,
+   "dedup_2020": 15,
+   "exceed": 6,
+   "quarantined": 8,
+   "samples": 243,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.24
+  },
+  "529": {
+   "assayed": 42,
+   "dedup_2020": 12,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 346,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "530": {
+   "assayed": 74,
+   "dedup_2020": 36,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 592,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.027
+  },
+  "531": {
+   "assayed": 16,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 184,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "532": {
+   "assayed": 176,
+   "dedup_2020": 31,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 661,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0227
+  },
+  "533": {
+   "assayed": 41,
+   "dedup_2020": 7,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 310,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0732
+  },
+  "534": {
+   "assayed": 79,
+   "dedup_2020": 80,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 652,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0886
+  },
+  "535": {
+   "assayed": 43,
+   "dedup_2020": 29,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 311,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1628
+  },
+  "536": {
+   "assayed": 57,
+   "dedup_2020": 5,
+   "exceed": 11,
+   "quarantined": 7,
+   "samples": 264,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.193
+  },
+  "537": {
+   "assayed": 28,
+   "dedup_2020": 5,
+   "exceed": 4,
+   "quarantined": 7,
+   "samples": 234,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1429
+  },
+  "538": {
+   "assayed": 69,
+   "dedup_2020": 44,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 720,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "539": {
+   "assayed": 137,
+   "dedup_2020": 39,
+   "exceed": 44,
+   "quarantined": 3,
+   "samples": 713,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3212
+  },
+  "540": {
+   "assayed": 52,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 280,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "541": {
+   "assayed": 136,
+   "dedup_2020": 32,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 531,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0074
+  },
+  "542": {
+   "assayed": 78,
+   "dedup_2020": 22,
+   "exceed": 19,
+   "quarantined": 0,
+   "samples": 453,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2436
+  },
+  "543": {
+   "assayed": 37,
+   "dedup_2020": 10,
+   "exceed": 9,
+   "quarantined": 7,
+   "samples": 288,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2432
+  },
+  "544": {
+   "assayed": 93,
+   "dedup_2020": 31,
+   "exceed": 25,
+   "quarantined": 15,
+   "samples": 446,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2688
+  },
+  "545": {
+   "assayed": 130,
+   "dedup_2020": 29,
+   "exceed": 22,
+   "quarantined": 6,
+   "samples": 541,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1692
+  },
+  "546": {
+   "assayed": 67,
+   "dedup_2020": 23,
+   "exceed": 25,
+   "quarantined": 21,
+   "samples": 465,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.3731
+  },
+  "547": {
+   "assayed": 189,
+   "dedup_2020": 53,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 730,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0053
+  },
+  "548": {
+   "assayed": 84,
+   "dedup_2020": 18,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 531,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0833
+  },
+  "549": {
+   "assayed": 107,
+   "dedup_2020": 61,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 479,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1215
+  },
+  "550": {
+   "assayed": 156,
+   "dedup_2020": 60,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 754,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0256
+  },
+  "551": {
+   "assayed": 50,
+   "dedup_2020": 34,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 341,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.04
+  },
+  "552": {
+   "assayed": 46,
+   "dedup_2020": 24,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 275,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "554": {
+   "assayed": 76,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 610,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "555": {
+   "assayed": 71,
+   "dedup_2020": 17,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 810,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "556": {
+   "assayed": 40,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 506,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "557": {
+   "assayed": 71,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 599,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "558": {
+   "assayed": 64,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 531,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "559": {
+   "assayed": 57,
+   "dedup_2020": 14,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 658,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "56": {
+   "assayed": 0,
+   "dedup_2020": 15,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 308,
+   "set": [],
+   "share": null
+  },
+  "560": {
+   "assayed": 26,
+   "dedup_2020": 14,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 682,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "561": {
+   "assayed": 60,
+   "dedup_2020": 18,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 588,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "562": {
+   "assayed": 79,
+   "dedup_2020": 28,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 937,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "563": {
+   "assayed": 52,
+   "dedup_2020": 17,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 806,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "564": {
+   "assayed": 32,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 504,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "565": {
+   "assayed": 61,
+   "dedup_2020": 22,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 741,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "566": {
+   "assayed": 56,
+   "dedup_2020": 17,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 799,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0179
+  },
+  "567": {
+   "assayed": 31,
+   "dedup_2020": 13,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 488,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "568": {
+   "assayed": 17,
+   "dedup_2020": 5,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 181,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0588
+  },
+  "569": {
+   "assayed": 64,
+   "dedup_2020": 19,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 299,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0156
+  },
+  "57": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 5,
+   "set": [],
+   "share": null
+  },
+  "570": {
+   "assayed": 32,
+   "dedup_2020": 22,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 243,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0312
+  },
+  "571": {
+   "assayed": 47,
+   "dedup_2020": 11,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 250,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0213
+  },
+  "572": {
+   "assayed": 30,
+   "dedup_2020": 24,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 340,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0667
+  },
+  "573": {
+   "assayed": 95,
+   "dedup_2020": 31,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 489,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0105
+  },
+  "574": {
+   "assayed": 58,
+   "dedup_2020": 24,
+   "exceed": 1,
+   "quarantined": 1,
+   "samples": 458,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0172
+  },
+  "575": {
+   "assayed": 41,
+   "dedup_2020": 9,
+   "exceed": 0,
+   "quarantined": 1,
+   "samples": 238,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "576": {
+   "assayed": 25,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 139,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "577": {
+   "assayed": 43,
+   "dedup_2020": 7,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 176,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.093
+  },
+  "578": {
+   "assayed": 13,
+   "dedup_2020": 16,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 144,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "579": {
+   "assayed": 24,
+   "dedup_2020": 8,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 131,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0417
+  },
+  "58": {
+   "assayed": 46,
+   "dedup_2020": 6,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 257,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1739
+  },
+  "580": {
+   "assayed": 53,
+   "dedup_2020": 20,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 305,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0377
+  },
+  "581": {
+   "assayed": 21,
+   "dedup_2020": 14,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 123,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1429
+  },
+  "582": {
+   "assayed": 35,
+   "dedup_2020": 19,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 292,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0571
+  },
+  "583": {
+   "assayed": 39,
+   "dedup_2020": 17,
+   "exceed": 1,
+   "quarantined": 1,
+   "samples": 350,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0256
+  },
+  "584": {
+   "assayed": 73,
+   "dedup_2020": 35,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 318,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0137
+  },
+  "585": {
+   "assayed": 25,
+   "dedup_2020": 8,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 198,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "586": {
+   "assayed": 26,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 229,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "587": {
+   "assayed": 20,
+   "dedup_2020": 6,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 123,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.05
+  },
+  "588": {
+   "assayed": 15,
+   "dedup_2020": 11,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 147,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "589": {
+   "assayed": 15,
+   "dedup_2020": 13,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 224,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1333
+  },
+  "59": {
+   "assayed": 65,
+   "dedup_2020": 15,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 476,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1231
+  },
+  "590": {
+   "assayed": 9,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 88,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "591": {
+   "assayed": 46,
+   "dedup_2020": 19,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 265,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0217
+  },
+  "592": {
+   "assayed": 97,
+   "dedup_2020": 21,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 514,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0103
+  },
+  "593": {
+   "assayed": 25,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 195,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "594": {
+   "assayed": 59,
+   "dedup_2020": 10,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 356,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "595": {
+   "assayed": 46,
+   "dedup_2020": 17,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 345,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "596": {
+   "assayed": 42,
+   "dedup_2020": 32,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 297,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0238
+  },
+  "597": {
+   "assayed": 40,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 221,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "598": {
+   "assayed": 1,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 20,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "60": {
+   "assayed": 26,
+   "dedup_2020": 2,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 98,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1923
+  },
+  "600": {
+   "assayed": 4,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 56,
+   "set": [
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "602": {
+   "assayed": 316,
+   "dedup_2020": 27,
+   "exceed": 47,
+   "quarantined": 0,
+   "samples": 436,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1487
+  },
+  "604": {
+   "assayed": 55,
+   "dedup_2020": 10,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 279,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2182
+  },
+  "605": {
+   "assayed": 24,
+   "dedup_2020": 0,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 135,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.25
+  },
+  "606": {
+   "assayed": 0,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 4,
+   "set": [],
+   "share": null
+  },
+  "607": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 6,
+   "set": [],
+   "share": null
+  },
+  "608": {
+   "assayed": 45,
+   "dedup_2020": 6,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 207,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1333
+  },
+  "609": {
+   "assayed": 47,
+   "dedup_2020": 0,
+   "exceed": 6,
+   "quarantined": 0,
+   "samples": 231,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1277
+  },
+  "61": {
+   "assayed": 42,
+   "dedup_2020": 7,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 215,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1905
+  },
+  "610": {
+   "assayed": 15,
+   "dedup_2020": 12,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 89,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "616": {
+   "assayed": 0,
+   "dedup_2020": 7,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 9,
+   "set": [],
+   "share": null
+  },
+  "617": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [],
+   "share": null
+  },
+  "618": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 7,
+   "set": [],
+   "share": null
+  },
+  "619": {
+   "assayed": 63,
+   "dedup_2020": 13,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 293,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0794
+  },
+  "62": {
+   "assayed": 50,
+   "dedup_2020": 8,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 211,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.02
+  },
+  "623": {
+   "assayed": 4,
+   "dedup_2020": 0,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 4,
+   "set": [
+    "iron"
+   ],
+   "share": 0.25
+  },
+  "627": {
+   "assayed": 35,
+   "dedup_2020": 5,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 83,
+   "set": [
+    "iron"
+   ],
+   "share": 0.3429
+  },
+  "629": {
+   "assayed": 76,
+   "dedup_2020": 3,
+   "exceed": 28,
+   "quarantined": 0,
+   "samples": 87,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3684
+  },
+  "63": {
+   "assayed": 102,
+   "dedup_2020": 16,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 568,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1176
+  },
+  "632": {
+   "assayed": 90,
+   "dedup_2020": 21,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 150,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0778
+  },
+  "634": {
+   "assayed": 29,
+   "dedup_2020": 5,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 190,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0345
+  },
+  "638": {
+   "assayed": 29,
+   "dedup_2020": 17,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 204,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0345
+  },
+  "639": {
+   "assayed": 19,
+   "dedup_2020": 11,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 187,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1579
+  },
+  "64": {
+   "assayed": 34,
+   "dedup_2020": 5,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 216,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1471
+  },
+  "643": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 2,
+   "set": [],
+   "share": null
+  },
+  "644": {
+   "assayed": 1,
+   "dedup_2020": 3,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 8,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 1.0
+  },
+  "645": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 6,
+   "set": [],
+   "share": null
+  },
+  "648": {
+   "assayed": 0,
+   "dedup_2020": 4,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 9,
+   "set": [],
+   "share": null
+  },
+  "649": {
+   "assayed": 0,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 4,
+   "set": [],
+   "share": null
+  },
+  "65": {
+   "assayed": 68,
+   "dedup_2020": 6,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 391,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1324
+  },
+  "650": {
+   "assayed": 3,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 9,
+   "set": [
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "651": {
+   "assayed": 52,
+   "dedup_2020": 3,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 287,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0769
+  },
+  "652": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 2,
+   "set": [],
+   "share": null
+  },
+  "653": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 7,
+   "set": [],
+   "share": null
+  },
+  "654": {
+   "assayed": 0,
+   "dedup_2020": 5,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 11,
+   "set": [],
+   "share": null
+  },
+  "655": {
+   "assayed": 0,
+   "dedup_2020": 3,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 5,
+   "set": [],
+   "share": null
+  },
+  "656": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 2,
+   "set": [],
+   "share": null
+  },
+  "657": {
+   "assayed": 20,
+   "dedup_2020": 0,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 24,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.05
+  },
+  "66": {
+   "assayed": 80,
+   "dedup_2020": 6,
+   "exceed": 12,
+   "quarantined": 0,
+   "samples": 334,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.15
+  },
+  "662": {
+   "assayed": 51,
+   "dedup_2020": 7,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 210,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0588
+  },
+  "665": {
+   "assayed": 46,
+   "dedup_2020": 18,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 366,
+   "set": [
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1739
+  },
+  "667": {
+   "assayed": 18,
+   "dedup_2020": 12,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 194,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1667
+  },
+  "67": {
+   "assayed": 112,
+   "dedup_2020": 7,
+   "exceed": 13,
+   "quarantined": 0,
+   "samples": 491,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1161
+  },
+  "670": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [],
+   "share": null
+  },
+  "674": {
+   "assayed": 0,
+   "dedup_2020": 0,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 1,
+   "set": [],
+   "share": null
+  },
+  "68": {
+   "assayed": 64,
+   "dedup_2020": 2,
+   "exceed": 10,
+   "quarantined": 0,
+   "samples": 236,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1562
+  },
+  "686": {
+   "assayed": 4,
+   "dedup_2020": 2,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 16,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0
+  },
+  "69": {
+   "assayed": 32,
+   "dedup_2020": 6,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 158,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0
+  },
+  "7": {
+   "assayed": 280,
+   "dedup_2020": 35,
+   "exceed": 48,
+   "quarantined": 0,
+   "samples": 694,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1714
+  },
+  "70": {
+   "assayed": 46,
+   "dedup_2020": 10,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 205,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0435
+  },
+  "701": {
+   "assayed": 18,
+   "dedup_2020": 6,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 158,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1667
+  },
+  "703": {
+   "assayed": 22,
+   "dedup_2020": 9,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 67,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3182
+  },
+  "704": {
+   "assayed": 97,
+   "dedup_2020": 33,
+   "exceed": 24,
+   "quarantined": 0,
+   "samples": 319,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2474
+  },
+  "705": {
+   "assayed": 0,
+   "dedup_2020": 1,
+   "exceed": 0,
+   "quarantined": 0,
+   "samples": 2,
+   "set": [],
+   "share": null
+  },
+  "71": {
+   "assayed": 56,
+   "dedup_2020": 3,
+   "exceed": 7,
+   "quarantined": 0,
+   "samples": 295,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.125
+  },
+  "72": {
+   "assayed": 35,
+   "dedup_2020": 5,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 204,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0571
+  },
+  "73": {
+   "assayed": 38,
+   "dedup_2020": 9,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 268,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.0789
+  },
+  "734": {
+   "assayed": 91,
+   "dedup_2020": 2,
+   "exceed": 46,
+   "quarantined": 1,
+   "samples": 231,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.5055
+  },
+  "74": {
+   "assayed": 97,
+   "dedup_2020": 19,
+   "exceed": 11,
+   "quarantined": 0,
+   "samples": 601,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1134
+  },
+  "75": {
+   "assayed": 121,
+   "dedup_2020": 17,
+   "exceed": 14,
+   "quarantined": 0,
+   "samples": 589,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.1157
+  },
+  "76": {
+   "assayed": 60,
+   "dedup_2020": 7,
+   "exceed": 9,
+   "quarantined": 0,
+   "samples": 305,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.15
+  },
+  "77": {
+   "assayed": 2,
+   "dedup_2020": 0,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 9,
+   "set": [
+    "iron"
+   ],
+   "share": 1.0
+  },
+  "78": {
+   "assayed": 22,
+   "dedup_2020": 1,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 90,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0909
+  },
+  "79": {
+   "assayed": 19,
+   "dedup_2020": 3,
+   "exceed": 4,
+   "quarantined": 0,
+   "samples": 87,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2105
+  },
+  "8": {
+   "assayed": 32,
+   "dedup_2020": 7,
+   "exceed": 3,
+   "quarantined": 0,
+   "samples": 52,
+   "set": [
+    "iron"
+   ],
+   "share": 0.0938
+  },
+  "81": {
+   "assayed": 6,
+   "dedup_2020": 0,
+   "exceed": 1,
+   "quarantined": 0,
+   "samples": 32,
+   "set": [
+    "iron"
+   ],
+   "share": 0.1667
+  },
+  "82": {
+   "assayed": 91,
+   "dedup_2020": 12,
+   "exceed": 15,
+   "quarantined": 0,
+   "samples": 422,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1648
+  },
+  "83": {
+   "assayed": 35,
+   "dedup_2020": 2,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 178,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0571
+  },
+  "84": {
+   "assayed": 46,
+   "dedup_2020": 2,
+   "exceed": 2,
+   "quarantined": 0,
+   "samples": 237,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0435
+  },
+  "85": {
+   "assayed": 22,
+   "dedup_2020": 3,
+   "exceed": 5,
+   "quarantined": 0,
+   "samples": 90,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2273
+  },
+  "86": {
+   "assayed": 394,
+   "dedup_2020": 19,
+   "exceed": 104,
+   "quarantined": 0,
+   "samples": 460,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.264
+  },
+  "87": {
+   "assayed": 374,
+   "dedup_2020": 14,
+   "exceed": 96,
+   "quarantined": 0,
+   "samples": 441,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2567
+  },
+  "88": {
+   "assayed": 246,
+   "dedup_2020": 14,
+   "exceed": 68,
+   "quarantined": 0,
+   "samples": 303,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2764
+  },
+  "89": {
+   "assayed": 215,
+   "dedup_2020": 8,
+   "exceed": 75,
+   "quarantined": 0,
+   "samples": 241,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.3488
+  },
+  "90": {
+   "assayed": 475,
+   "dedup_2020": 21,
+   "exceed": 40,
+   "quarantined": 0,
+   "samples": 658,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0842
+  },
+  "91": {
+   "assayed": 392,
+   "dedup_2020": 13,
+   "exceed": 73,
+   "quarantined": 0,
+   "samples": 487,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1862
+  },
+  "92": {
+   "assayed": 391,
+   "dedup_2020": 33,
+   "exceed": 101,
+   "quarantined": 0,
+   "samples": 514,
+   "set": [
+    "arsenic",
+    "iron",
+    "uranium"
+   ],
+   "share": 0.2583
+  },
+  "93": {
+   "assayed": 318,
+   "dedup_2020": 22,
+   "exceed": 40,
+   "quarantined": 0,
+   "samples": 415,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.1258
+  },
+  "94": {
+   "assayed": 160,
+   "dedup_2020": 8,
+   "exceed": 41,
+   "quarantined": 0,
+   "samples": 198,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2562
+  },
+  "95": {
+   "assayed": 269,
+   "dedup_2020": 16,
+   "exceed": 66,
+   "quarantined": 0,
+   "samples": 315,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2454
+  },
+  "96": {
+   "assayed": 328,
+   "dedup_2020": 20,
+   "exceed": 27,
+   "quarantined": 0,
+   "samples": 411,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.0823
+  },
+  "97": {
+   "assayed": 201,
+   "dedup_2020": 10,
+   "exceed": 45,
+   "quarantined": 0,
+   "samples": 229,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2239
+  },
+  "98": {
+   "assayed": 188,
+   "dedup_2020": 11,
+   "exceed": 44,
+   "quarantined": 0,
+   "samples": 215,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.234
+  },
+  "99": {
+   "assayed": 229,
+   "dedup_2020": 12,
+   "exceed": 66,
+   "quarantined": 0,
+   "samples": 255,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.2882
+  },
+  "9999": {
+   "assayed": 19,
+   "dedup_2020": 8,
+   "exceed": 8,
+   "quarantined": 0,
+   "samples": 53,
+   "set": [
+    "arsenic",
+    "iron"
+   ],
+   "share": 0.4211
+  }
+ },
  "meta": {
-  "window": "2000-2025",
-  "effective_through": 2023,
-  "samples": 174635,
-  "samples_2024_25": 16,
   "assayed_parameters": [
    "iron",
    "arsenic",
    "uranium"
   ],
+  "bis_standard": "BIS IS 10500:2012 with Amendment 1 (June 2015: Iron 1.0 mg/L, Arsenic 0.01 mg/L no relaxation) and Amendment 3 (Feb 2021: Uranium 0.03 mg/L)",
+  "deduplicated_2019_2020_clones": 7618,
+  "effective_through": 2023,
+  "empty_header_only_csv_files": 32,
   "empty_parameters": {
-   "nitrate": 0,
-   "fluoride": 0
+   "fluoride": 0,
+   "nitrate": 0
   },
   "limits_mg_per_l": {
-   "iron": 0.3,
    "arsenic": 0.01,
+   "iron": 1.0,
    "uranium": 0.03
   },
   "plausibility_ceiling_mg_per_l": {
-   "iron": 50.0,
    "arsenic": 5.0,
+   "iron": 50.0,
    "uranium": 5.0
   },
   "quarantined": {
    "above_ceiling": 259,
-   "negative": 8,
    "malformed": 1,
+   "negative": 8,
    "total": 268
   },
-  "rule": "a sample counts as exceeding when any assayed contaminant is above its BIS IS 10500 ceiling; the share is over samples with at least one valid assay"
- },
- "districts": {
-  "1": {
-   "samples": 9,
-   "assayed": 6,
-   "exceed": 3,
-   "share": 0.5,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "3": {
-   "samples": 60,
-   "assayed": 32,
-   "exceed": 7,
-   "share": 0.2188,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "5": {
-   "samples": 1194,
-   "assayed": 565,
-   "exceed": 278,
-   "share": 0.492,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "7": {
-   "samples": 729,
-   "assayed": 280,
-   "exceed": 123,
-   "share": 0.4393,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "8": {
-   "samples": 59,
-   "assayed": 32,
-   "exceed": 8,
-   "share": 0.25,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "11": {
-   "samples": 22,
-   "assayed": 16,
-   "exceed": 11,
-   "share": 0.6875,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "12": {
-   "samples": 450,
-   "assayed": 174,
-   "exceed": 87,
-   "share": 0.5,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "13": {
-   "samples": 16,
-   "assayed": 5,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "14": {
-   "samples": 263,
-   "assayed": 134,
-   "exceed": 64,
-   "share": 0.4776,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "16": {
-   "samples": 3,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "17": {
-   "samples": 43,
-   "assayed": 3,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "18": {
-   "samples": 319,
-   "assayed": 21,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "20": {
-   "samples": 36,
-   "assayed": 2,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "22": {
-   "samples": 128,
-   "assayed": 8,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "24": {
-   "samples": 149,
-   "assayed": 11,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "25": {
-   "samples": 174,
-   "assayed": 10,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "26": {
-   "samples": 366,
-   "assayed": 25,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "27": {
-   "samples": 158,
-   "assayed": 40,
-   "exceed": 15,
-   "share": 0.375,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "28": {
-   "samples": 520,
-   "assayed": 112,
-   "exceed": 43,
-   "share": 0.3839,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "29": {
-   "samples": 224,
-   "assayed": 72,
-   "exceed": 15,
-   "share": 0.2083,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 7
-  },
-  "30": {
-   "samples": 193,
-   "assayed": 43,
-   "exceed": 13,
-   "share": 0.3023,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "31": {
-   "samples": 68,
-   "assayed": 16,
-   "exceed": 3,
-   "share": 0.1875,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "32": {
-   "samples": 347,
-   "assayed": 80,
-   "exceed": 33,
-   "share": 0.4125,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "33": {
-   "samples": 347,
-   "assayed": 88,
-   "exceed": 22,
-   "share": 0.25,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "34": {
-   "samples": 238,
-   "assayed": 74,
-   "exceed": 12,
-   "share": 0.1622,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "35": {
-   "samples": 140,
-   "assayed": 37,
-   "exceed": 10,
-   "share": 0.2703,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "36": {
-   "samples": 264,
-   "assayed": 59,
-   "exceed": 18,
-   "share": 0.3051,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "37": {
-   "samples": 262,
-   "assayed": 44,
-   "exceed": 20,
-   "share": 0.4545,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "38": {
-   "samples": 108,
-   "assayed": 37,
-   "exceed": 12,
-   "share": 0.3243,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "39": {
-   "samples": 215,
-   "assayed": 41,
-   "exceed": 13,
-   "share": 0.3171,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "40": {
-   "samples": 109,
-   "assayed": 22,
-   "exceed": 4,
-   "share": 0.1818,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "41": {
-   "samples": 363,
-   "assayed": 76,
-   "exceed": 24,
-   "share": 0.3158,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "42": {
-   "samples": 294,
-   "assayed": 55,
-   "exceed": 18,
-   "share": 0.3273,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "43": {
-   "samples": 239,
-   "assayed": 58,
-   "exceed": 18,
-   "share": 0.3103,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "44": {
-   "samples": 36,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "45": {
-   "samples": 32,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "48": {
-   "samples": 28,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "49": {
-   "samples": 285,
-   "assayed": 19,
-   "exceed": 9,
-   "share": 0.4737,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "50": {
-   "samples": 149,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "51": {
-   "samples": 79,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "52": {
-   "samples": 2,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "56": {
-   "samples": 323,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "57": {
-   "samples": 5,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "58": {
-   "samples": 263,
-   "assayed": 46,
-   "exceed": 11,
-   "share": 0.2391,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "59": {
-   "samples": 491,
-   "assayed": 65,
-   "exceed": 13,
-   "share": 0.2,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "60": {
-   "samples": 100,
-   "assayed": 26,
-   "exceed": 10,
-   "share": 0.3846,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "61": {
-   "samples": 222,
-   "assayed": 42,
-   "exceed": 16,
-   "share": 0.381,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "62": {
-   "samples": 219,
-   "assayed": 50,
-   "exceed": 5,
-   "share": 0.1,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "63": {
-   "samples": 584,
-   "assayed": 102,
-   "exceed": 25,
-   "share": 0.2451,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "64": {
-   "samples": 221,
-   "assayed": 34,
-   "exceed": 10,
-   "share": 0.2941,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "65": {
-   "samples": 397,
-   "assayed": 68,
-   "exceed": 21,
-   "share": 0.3088,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "66": {
-   "samples": 340,
-   "assayed": 80,
-   "exceed": 24,
-   "share": 0.3,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "67": {
-   "samples": 498,
-   "assayed": 112,
-   "exceed": 23,
-   "share": 0.2054,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "68": {
-   "samples": 238,
-   "assayed": 64,
-   "exceed": 11,
-   "share": 0.1719,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "69": {
-   "samples": 164,
-   "assayed": 32,
-   "exceed": 4,
-   "share": 0.125,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "70": {
-   "samples": 215,
-   "assayed": 46,
-   "exceed": 4,
-   "share": 0.087,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "71": {
-   "samples": 298,
-   "assayed": 56,
-   "exceed": 13,
-   "share": 0.2321,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "72": {
-   "samples": 209,
-   "assayed": 35,
-   "exceed": 2,
-   "share": 0.0571,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "73": {
-   "samples": 277,
-   "assayed": 38,
-   "exceed": 6,
-   "share": 0.1579,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "74": {
-   "samples": 620,
-   "assayed": 97,
-   "exceed": 24,
-   "share": 0.2474,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "75": {
-   "samples": 606,
-   "assayed": 121,
-   "exceed": 24,
-   "share": 0.1983,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "76": {
-   "samples": 312,
-   "assayed": 60,
-   "exceed": 21,
-   "share": 0.35,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "77": {
-   "samples": 9,
-   "assayed": 2,
-   "exceed": 2,
-   "share": 1.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "78": {
-   "samples": 91,
-   "assayed": 22,
-   "exceed": 9,
-   "share": 0.4091,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "79": {
-   "samples": 90,
-   "assayed": 19,
-   "exceed": 6,
-   "share": 0.3158,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "81": {
-   "samples": 32,
-   "assayed": 6,
-   "exceed": 3,
-   "share": 0.5,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "82": {
-   "samples": 434,
-   "assayed": 91,
-   "exceed": 33,
-   "share": 0.3626,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "83": {
-   "samples": 180,
-   "assayed": 35,
-   "exceed": 8,
-   "share": 0.2286,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "84": {
-   "samples": 239,
-   "assayed": 46,
-   "exceed": 15,
-   "share": 0.3261,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "85": {
-   "samples": 93,
-   "assayed": 22,
-   "exceed": 10,
-   "share": 0.4545,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "86": {
-   "samples": 479,
-   "assayed": 394,
-   "exceed": 224,
-   "share": 0.5685,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "87": {
-   "samples": 455,
-   "assayed": 374,
-   "exceed": 186,
-   "share": 0.4973,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "88": {
-   "samples": 317,
-   "assayed": 246,
-   "exceed": 156,
-   "share": 0.6341,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "89": {
-   "samples": 249,
-   "assayed": 215,
-   "exceed": 121,
-   "share": 0.5628,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "90": {
-   "samples": 679,
-   "assayed": 475,
-   "exceed": 109,
-   "share": 0.2295,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "91": {
-   "samples": 500,
-   "assayed": 392,
-   "exceed": 172,
-   "share": 0.4388,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "92": {
-   "samples": 547,
-   "assayed": 391,
-   "exceed": 218,
-   "share": 0.5575,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "93": {
-   "samples": 437,
-   "assayed": 318,
-   "exceed": 119,
-   "share": 0.3742,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "94": {
-   "samples": 206,
-   "assayed": 160,
-   "exceed": 88,
-   "share": 0.55,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "95": {
-   "samples": 331,
-   "assayed": 269,
-   "exceed": 138,
-   "share": 0.513,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "96": {
-   "samples": 431,
-   "assayed": 328,
-   "exceed": 95,
-   "share": 0.2896,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "97": {
-   "samples": 239,
-   "assayed": 201,
-   "exceed": 127,
-   "share": 0.6318,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "98": {
-   "samples": 226,
-   "assayed": 188,
-   "exceed": 100,
-   "share": 0.5319,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "99": {
-   "samples": 267,
-   "assayed": 229,
-   "exceed": 136,
-   "share": 0.5939,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "100": {
-   "samples": 467,
-   "assayed": 348,
-   "exceed": 187,
-   "share": 0.5374,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "101": {
-   "samples": 261,
-   "assayed": 206,
-   "exceed": 125,
-   "share": 0.6068,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "102": {
-   "samples": 598,
-   "assayed": 429,
-   "exceed": 241,
-   "share": 0.5618,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "103": {
-   "samples": 610,
-   "assayed": 472,
-   "exceed": 139,
-   "share": 0.2945,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "104": {
-   "samples": 181,
-   "assayed": 117,
-   "exceed": 44,
-   "share": 0.3761,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "105": {
-   "samples": 379,
-   "assayed": 297,
-   "exceed": 148,
-   "share": 0.4983,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "106": {
-   "samples": 195,
-   "assayed": 140,
-   "exceed": 50,
-   "share": 0.3571,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "107": {
-   "samples": 561,
-   "assayed": 370,
-   "exceed": 88,
-   "share": 0.2378,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "108": {
-   "samples": 283,
-   "assayed": 237,
-   "exceed": 96,
-   "share": 0.4051,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "109": {
-   "samples": 277,
-   "assayed": 226,
-   "exceed": 124,
-   "share": 0.5487,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "110": {
-   "samples": 470,
-   "assayed": 293,
-   "exceed": 70,
-   "share": 0.2389,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "111": {
-   "samples": 384,
-   "assayed": 306,
-   "exceed": 102,
-   "share": 0.3333,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "112": {
-   "samples": 413,
-   "assayed": 318,
-   "exceed": 151,
-   "share": 0.4748,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "113": {
-   "samples": 314,
-   "assayed": 253,
-   "exceed": 137,
-   "share": 0.5415,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "114": {
-   "samples": 309,
-   "assayed": 249,
-   "exceed": 63,
-   "share": 0.253,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "115": {
-   "samples": 277,
-   "assayed": 213,
-   "exceed": 89,
-   "share": 0.4178,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "116": {
-   "samples": 285,
-   "assayed": 220,
-   "exceed": 90,
-   "share": 0.4091,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "117": {
-   "samples": 633,
-   "assayed": 527,
-   "exceed": 247,
-   "share": 0.4687,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "118": {
-   "samples": 155,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "119": {
-   "samples": 122,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "120": {
-   "samples": 178,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "121": {
-   "samples": 75,
-   "assayed": 3,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "122": {
-   "samples": 84,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "123": {
-   "samples": 175,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "124": {
-   "samples": 33,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "125": {
-   "samples": 87,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "126": {
-   "samples": 168,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "127": {
-   "samples": 91,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "128": {
-   "samples": 112,
-   "assayed": 2,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "129": {
-   "samples": 186,
-   "assayed": 15,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "130": {
-   "samples": 138,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "131": {
-   "samples": 91,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "132": {
-   "samples": 86,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "133": {
-   "samples": 126,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "134": {
-   "samples": 153,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "135": {
-   "samples": 75,
-   "assayed": 13,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "136": {
-   "samples": 74,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "137": {
-   "samples": 145,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "138": {
-   "samples": 149,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "139": {
-   "samples": 77,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "140": {
-   "samples": 84,
-   "assayed": 3,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "141": {
-   "samples": 61,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "142": {
-   "samples": 120,
-   "assayed": 2,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "143": {
-   "samples": 91,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "144": {
-   "samples": 36,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "145": {
-   "samples": 16,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "146": {
-   "samples": 150,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "147": {
-   "samples": 125,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "148": {
-   "samples": 138,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "149": {
-   "samples": 100,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "150": {
-   "samples": 199,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "151": {
-   "samples": 101,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "152": {
-   "samples": 140,
-   "assayed": 14,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "153": {
-   "samples": 111,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "154": {
-   "samples": 45,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "155": {
-   "samples": 67,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "156": {
-   "samples": 103,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "157": {
-   "samples": 106,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "158": {
-   "samples": 64,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "159": {
-   "samples": 138,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "160": {
-   "samples": 113,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "161": {
-   "samples": 90,
-   "assayed": 2,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "162": {
-   "samples": 121,
-   "assayed": 8,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "163": {
-   "samples": 73,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "164": {
-   "samples": 101,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "165": {
-   "samples": 51,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "166": {
-   "samples": 156,
-   "assayed": 2,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "167": {
-   "samples": 54,
-   "assayed": 2,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "168": {
-   "samples": 76,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "169": {
-   "samples": 82,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "170": {
-   "samples": 76,
-   "assayed": 10,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "171": {
-   "samples": 81,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "172": {
-   "samples": 82,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "173": {
-   "samples": 47,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "174": {
-   "samples": 123,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "175": {
-   "samples": 191,
-   "assayed": 10,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "176": {
-   "samples": 56,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "177": {
-   "samples": 65,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "178": {
-   "samples": 52,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "179": {
-   "samples": 49,
-   "assayed": 5,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "180": {
-   "samples": 103,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "181": {
-   "samples": 23,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "182": {
-   "samples": 97,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "183": {
-   "samples": 177,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "184": {
-   "samples": 88,
-   "assayed": 6,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "185": {
-   "samples": 225,
-   "assayed": 13,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "186": {
-   "samples": 229,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "187": {
-   "samples": 73,
-   "assayed": 14,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "188": {
-   "samples": 28,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "189": {
-   "samples": 102,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "190": {
-   "samples": 65,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "191": {
-   "samples": 123,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "192": {
-   "samples": 83,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "193": {
-   "samples": 109,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "194": {
-   "samples": 86,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "195": {
-   "samples": 56,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "196": {
-   "samples": 84,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "197": {
-   "samples": 99,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "198": {
-   "samples": 72,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "199": {
-   "samples": 95,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "200": {
-   "samples": 59,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "201": {
-   "samples": 109,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "202": {
-   "samples": 68,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "203": {
-   "samples": 48,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "204": {
-   "samples": 41,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "205": {
-   "samples": 55,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "206": {
-   "samples": 93,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "207": {
-   "samples": 56,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "208": {
-   "samples": 126,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "209": {
-   "samples": 162,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "210": {
-   "samples": 84,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "211": {
-   "samples": 71,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "212": {
-   "samples": 170,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "213": {
-   "samples": 122,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "214": {
-   "samples": 104,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "215": {
-   "samples": 104,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "216": {
-   "samples": 70,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "217": {
-   "samples": 62,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "218": {
-   "samples": 137,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "219": {
-   "samples": 20,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "220": {
-   "samples": 11,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "221": {
-   "samples": 58,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "222": {
-   "samples": 97,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "223": {
-   "samples": 107,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "224": {
-   "samples": 76,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "229": {
-   "samples": 33,
-   "assayed": 27,
-   "exceed": 18,
-   "share": 0.6667,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "232": {
-   "samples": 21,
-   "assayed": 20,
-   "exceed": 6,
-   "share": 0.3,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "234": {
-   "samples": 15,
-   "assayed": 10,
-   "exceed": 7,
-   "share": 0.7,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "235": {
-   "samples": 1,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "237": {
-   "samples": 1,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "239": {
-   "samples": 33,
-   "assayed": 27,
-   "exceed": 11,
-   "share": 0.4074,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 2
-  },
-  "244": {
-   "samples": 34,
-   "assayed": 32,
-   "exceed": 14,
-   "share": 0.4375,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "245": {
-   "samples": 5,
-   "assayed": 4,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "247": {
-   "samples": 1,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "250": {
-   "samples": 4,
-   "assayed": 4,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "269": {
-   "samples": 64,
-   "assayed": 42,
-   "exceed": 23,
-   "share": 0.5476,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "270": {
-   "samples": 105,
-   "assayed": 64,
-   "exceed": 42,
-   "share": 0.6562,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 4
-  },
-  "271": {
-   "samples": 116,
-   "assayed": 77,
-   "exceed": 46,
-   "share": 0.5974,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 5
-  },
-  "272": {
-   "samples": 118,
-   "assayed": 103,
-   "exceed": 66,
-   "share": 0.6408,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 5
-  },
-  "273": {
-   "samples": 71,
-   "assayed": 45,
-   "exceed": 19,
-   "share": 0.4222,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "274": {
-   "samples": 29,
-   "assayed": 25,
-   "exceed": 13,
-   "share": 0.52,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "276": {
-   "samples": 22,
-   "assayed": 15,
-   "exceed": 2,
-   "share": 0.1333,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "277": {
-   "samples": 1,
-   "assayed": 1,
-   "exceed": 1,
-   "share": 1.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "278": {
-   "samples": 76,
-   "assayed": 58,
-   "exceed": 23,
-   "share": 0.3966,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "279": {
-   "samples": 9,
-   "assayed": 7,
-   "exceed": 2,
-   "share": 0.2857,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "280": {
-   "samples": 23,
-   "assayed": 17,
-   "exceed": 9,
-   "share": 0.5294,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "281": {
-   "samples": 63,
-   "assayed": 51,
-   "exceed": 30,
-   "share": 0.5882,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "282": {
-   "samples": 108,
-   "assayed": 87,
-   "exceed": 62,
-   "share": 0.7126,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 2
-  },
-  "283": {
-   "samples": 140,
-   "assayed": 113,
-   "exceed": 78,
-   "share": 0.6903,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "284": {
-   "samples": 77,
-   "assayed": 61,
-   "exceed": 39,
-   "share": 0.6393,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "285": {
-   "samples": 67,
-   "assayed": 41,
-   "exceed": 26,
-   "share": 0.6341,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "286": {
-   "samples": 64,
-   "assayed": 48,
-   "exceed": 33,
-   "share": 0.6875,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 3
-  },
-  "287": {
-   "samples": 64,
-   "assayed": 51,
-   "exceed": 26,
-   "share": 0.5098,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "288": {
-   "samples": 31,
-   "assayed": 22,
-   "exceed": 12,
-   "share": 0.5455,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "289": {
-   "samples": 18,
-   "assayed": 10,
-   "exceed": 8,
-   "share": 0.8,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 2
-  },
-  "290": {
-   "samples": 63,
-   "assayed": 44,
-   "exceed": 24,
-   "share": 0.5455,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "291": {
-   "samples": 222,
-   "assayed": 177,
-   "exceed": 117,
-   "share": 0.661,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "292": {
-   "samples": 190,
-   "assayed": 141,
-   "exceed": 91,
-   "share": 0.6454,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "293": {
-   "samples": 53,
-   "assayed": 45,
-   "exceed": 26,
-   "share": 0.5778,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "294": {
-   "samples": 22,
-   "assayed": 16,
-   "exceed": 13,
-   "share": 0.8125,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "295": {
-   "samples": 101,
-   "assayed": 83,
-   "exceed": 53,
-   "share": 0.6386,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "296": {
-   "samples": 57,
-   "assayed": 44,
-   "exceed": 33,
-   "share": 0.75,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "297": {
-   "samples": 178,
-   "assayed": 148,
-   "exceed": 99,
-   "share": 0.6689,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "298": {
-   "samples": 21,
-   "assayed": 16,
-   "exceed": 11,
-   "share": 0.6875,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "300": {
-   "samples": 57,
-   "assayed": 50,
-   "exceed": 24,
-   "share": 0.48,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "301": {
-   "samples": 130,
-   "assayed": 105,
-   "exceed": 69,
-   "share": 0.6571,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "302": {
-   "samples": 96,
-   "assayed": 75,
-   "exceed": 49,
-   "share": 0.6533,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 4
-  },
-  "303": {
-   "samples": 328,
-   "assayed": 71,
-   "exceed": 38,
-   "share": 0.5352,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "304": {
-   "samples": 642,
-   "assayed": 234,
-   "exceed": 172,
-   "share": 0.735,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "305": {
-   "samples": 728,
-   "assayed": 305,
-   "exceed": 198,
-   "share": 0.6492,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "306": {
-   "samples": 451,
-   "assayed": 158,
-   "exceed": 105,
-   "share": 0.6646,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "307": {
-   "samples": 809,
-   "assayed": 207,
-   "exceed": 110,
-   "share": 0.5314,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "308": {
-   "samples": 266,
-   "assayed": 148,
-   "exceed": 73,
-   "share": 0.4932,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "309": {
-   "samples": 205,
-   "assayed": 128,
-   "exceed": 47,
-   "share": 0.3672,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "310": {
-   "samples": 134,
-   "assayed": 59,
-   "exceed": 27,
-   "share": 0.4576,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "311": {
-   "samples": 200,
-   "assayed": 87,
-   "exceed": 55,
-   "share": 0.6322,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "312": {
-   "samples": 284,
-   "assayed": 120,
-   "exceed": 81,
-   "share": 0.675,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "313": {
-   "samples": 237,
-   "assayed": 110,
-   "exceed": 82,
-   "share": 0.7455,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "314": {
-   "samples": 416,
-   "assayed": 245,
-   "exceed": 90,
-   "share": 0.3673,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "316": {
-   "samples": 359,
-   "assayed": 102,
-   "exceed": 61,
-   "share": 0.598,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "317": {
-   "samples": 146,
-   "assayed": 36,
-   "exceed": 16,
-   "share": 0.4444,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "318": {
-   "samples": 360,
-   "assayed": 120,
-   "exceed": 53,
-   "share": 0.4417,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "319": {
-   "samples": 505,
-   "assayed": 144,
-   "exceed": 61,
-   "share": 0.4236,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "320": {
-   "samples": 458,
-   "assayed": 119,
-   "exceed": 81,
-   "share": 0.6807,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "321": {
-   "samples": 555,
-   "assayed": 146,
-   "exceed": 88,
-   "share": 0.6027,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "322": {
-   "samples": 89,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "323": {
-   "samples": 38,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "324": {
-   "samples": 71,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "325": {
-   "samples": 81,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "326": {
-   "samples": 137,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "327": {
-   "samples": 94,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "328": {
-   "samples": 13,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "329": {
-   "samples": 104,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "330": {
-   "samples": 26,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "331": {
-   "samples": 158,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "332": {
-   "samples": 114,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "334": {
-   "samples": 15,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "336": {
-   "samples": 51,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "337": {
-   "samples": 42,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "338": {
-   "samples": 109,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "339": {
-   "samples": 285,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "340": {
-   "samples": 36,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "341": {
-   "samples": 2,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "343": {
-   "samples": 150,
-   "assayed": 2,
-   "exceed": 1,
-   "share": 0.5,
-   "set": [
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "344": {
-   "samples": 619,
-   "assayed": 195,
-   "exceed": 91,
-   "share": 0.4667,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "345": {
-   "samples": 682,
-   "assayed": 194,
-   "exceed": 124,
-   "share": 0.6392,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "346": {
-   "samples": 370,
-   "assayed": 134,
-   "exceed": 85,
-   "share": 0.6343,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "347": {
-   "samples": 886,
-   "assayed": 294,
-   "exceed": 187,
-   "share": 0.6361,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "348": {
-   "samples": 221,
-   "assayed": 62,
-   "exceed": 31,
-   "share": 0.5,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "349": {
-   "samples": 518,
-   "assayed": 152,
-   "exceed": 70,
-   "share": 0.4605,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "350": {
-   "samples": 747,
-   "assayed": 253,
-   "exceed": 127,
-   "share": 0.502,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "351": {
-   "samples": 98,
-   "assayed": 33,
-   "exceed": 14,
-   "share": 0.4242,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "352": {
-   "samples": 569,
-   "assayed": 176,
-   "exceed": 88,
-   "share": 0.5,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "353": {
-   "samples": 329,
-   "assayed": 128,
-   "exceed": 79,
-   "share": 0.6172,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "354": {
-   "samples": 1274,
-   "assayed": 311,
-   "exceed": 170,
-   "share": 0.5466,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "355": {
-   "samples": 211,
-   "assayed": 64,
-   "exceed": 40,
-   "share": 0.625,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "356": {
-   "samples": 353,
-   "assayed": 98,
-   "exceed": 50,
-   "share": 0.5102,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "357": {
-   "samples": 166,
-   "assayed": 54,
-   "exceed": 25,
-   "share": 0.463,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "358": {
-   "samples": 572,
-   "assayed": 206,
-   "exceed": 85,
-   "share": 0.4126,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "359": {
-   "samples": 179,
-   "assayed": 60,
-   "exceed": 21,
-   "share": 0.35,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "360": {
-   "samples": 201,
-   "assayed": 59,
-   "exceed": 24,
-   "share": 0.4068,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "361": {
-   "samples": 821,
-   "assayed": 299,
-   "exceed": 147,
-   "share": 0.4916,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "362": {
-   "samples": 550,
-   "assayed": 219,
-   "exceed": 91,
-   "share": 0.4155,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "363": {
-   "samples": 659,
-   "assayed": 233,
-   "exceed": 46,
-   "share": 0.1974,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "364": {
-   "samples": 239,
-   "assayed": 87,
-   "exceed": 21,
-   "share": 0.2414,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "365": {
-   "samples": 1030,
-   "assayed": 349,
-   "exceed": 133,
-   "share": 0.3811,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "366": {
-   "samples": 286,
-   "assayed": 85,
-   "exceed": 33,
-   "share": 0.3882,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "367": {
-   "samples": 397,
-   "assayed": 142,
-   "exceed": 86,
-   "share": 0.6056,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "368": {
-   "samples": 255,
-   "assayed": 87,
-   "exceed": 54,
-   "share": 0.6207,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "369": {
-   "samples": 727,
-   "assayed": 253,
-   "exceed": 124,
-   "share": 0.4901,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "370": {
-   "samples": 234,
-   "assayed": 80,
-   "exceed": 33,
-   "share": 0.4125,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "371": {
-   "samples": 864,
-   "assayed": 272,
-   "exceed": 154,
-   "share": 0.5662,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "372": {
-   "samples": 531,
-   "assayed": 164,
-   "exceed": 97,
-   "share": 0.5915,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "373": {
-   "samples": 812,
-   "assayed": 285,
-   "exceed": 100,
-   "share": 0.3509,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "374": {
-   "samples": 387,
-   "assayed": 125,
-   "exceed": 23,
-   "share": 0.184,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "375": {
-   "samples": 846,
-   "assayed": 362,
-   "exceed": 168,
-   "share": 0.4641,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 15
-  },
-  "376": {
-   "samples": 77,
-   "assayed": 2,
-   "exceed": 2,
-   "share": 1.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "377": {
-   "samples": 420,
-   "assayed": 170,
-   "exceed": 37,
-   "share": 0.2176,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "378": {
-   "samples": 930,
-   "assayed": 461,
-   "exceed": 64,
-   "share": 0.1388,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 2
-  },
-  "379": {
-   "samples": 685,
-   "assayed": 297,
-   "exceed": 147,
-   "share": 0.4949,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 2
-  },
-  "380": {
-   "samples": 865,
-   "assayed": 379,
-   "exceed": 136,
-   "share": 0.3588,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 8
-  },
-  "381": {
-   "samples": 196,
-   "assayed": 46,
-   "exceed": 8,
-   "share": 0.1739,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 2
-  },
-  "382": {
-   "samples": 200,
-   "assayed": 78,
-   "exceed": 8,
-   "share": 0.1026,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "383": {
-   "samples": 708,
-   "assayed": 339,
-   "exceed": 157,
-   "share": 0.4631,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 3
-  },
-  "384": {
-   "samples": 404,
-   "assayed": 184,
-   "exceed": 37,
-   "share": 0.2011,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "385": {
-   "samples": 436,
-   "assayed": 158,
-   "exceed": 28,
-   "share": 0.1772,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "386": {
-   "samples": 1217,
-   "assayed": 589,
-   "exceed": 184,
-   "share": 0.3124,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 20
-  },
-  "387": {
-   "samples": 1074,
-   "assayed": 411,
-   "exceed": 82,
-   "share": 0.1995,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "388": {
-   "samples": 625,
-   "assayed": 241,
-   "exceed": 31,
-   "share": 0.1286,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "389": {
-   "samples": 993,
-   "assayed": 389,
-   "exceed": 115,
-   "share": 0.2956,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "390": {
-   "samples": 295,
-   "assayed": 31,
-   "exceed": 5,
-   "share": 0.1613,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "391": {
-   "samples": 217,
-   "assayed": 22,
-   "exceed": 4,
-   "share": 0.1818,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "392": {
-   "samples": 696,
-   "assayed": 73,
-   "exceed": 11,
-   "share": 0.1507,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "393": {
-   "samples": 163,
-   "assayed": 16,
-   "exceed": 3,
-   "share": 0.1875,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "394": {
-   "samples": 470,
-   "assayed": 42,
-   "exceed": 4,
-   "share": 0.0952,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "395": {
-   "samples": 303,
-   "assayed": 20,
-   "exceed": 4,
-   "share": 0.2,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "396": {
-   "samples": 221,
-   "assayed": 38,
-   "exceed": 9,
-   "share": 0.2368,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "397": {
-   "samples": 226,
-   "assayed": 24,
-   "exceed": 3,
-   "share": 0.125,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "398": {
-   "samples": 578,
-   "assayed": 54,
-   "exceed": 11,
-   "share": 0.2037,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "399": {
-   "samples": 677,
-   "assayed": 54,
-   "exceed": 10,
-   "share": 0.1852,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "400": {
-   "samples": 331,
-   "assayed": 35,
-   "exceed": 5,
-   "share": 0.1429,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "401": {
-   "samples": 171,
-   "assayed": 23,
-   "exceed": 8,
-   "share": 0.3478,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "402": {
-   "samples": 531,
-   "assayed": 45,
-   "exceed": 7,
-   "share": 0.1556,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "403": {
-   "samples": 333,
-   "assayed": 22,
-   "exceed": 2,
-   "share": 0.0909,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "404": {
-   "samples": 217,
-   "assayed": 22,
-   "exceed": 3,
-   "share": 0.1364,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "405": {
-   "samples": 398,
-   "assayed": 35,
-   "exceed": 2,
-   "share": 0.0571,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "406": {
-   "samples": 348,
-   "assayed": 33,
-   "exceed": 3,
-   "share": 0.0909,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "407": {
-   "samples": 318,
-   "assayed": 29,
-   "exceed": 7,
-   "share": 0.2414,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "408": {
-   "samples": 202,
-   "assayed": 19,
-   "exceed": 2,
-   "share": 0.1053,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "409": {
-   "samples": 372,
-   "assayed": 31,
-   "exceed": 3,
-   "share": 0.0968,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "410": {
-   "samples": 275,
-   "assayed": 27,
-   "exceed": 6,
-   "share": 0.2222,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "411": {
-   "samples": 430,
-   "assayed": 42,
-   "exceed": 8,
-   "share": 0.1905,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "412": {
-   "samples": 188,
-   "assayed": 12,
-   "exceed": 2,
-   "share": 0.1667,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "413": {
-   "samples": 313,
-   "assayed": 26,
-   "exceed": 7,
-   "share": 0.2692,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "414": {
-   "samples": 358,
-   "assayed": 30,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "415": {
-   "samples": 507,
-   "assayed": 39,
-   "exceed": 2,
-   "share": 0.0513,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "416": {
-   "samples": 407,
-   "assayed": 34,
-   "exceed": 5,
-   "share": 0.1471,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "417": {
-   "samples": 285,
-   "assayed": 20,
-   "exceed": 3,
-   "share": 0.15,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "418": {
-   "samples": 349,
-   "assayed": 38,
-   "exceed": 10,
-   "share": 0.2632,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "419": {
-   "samples": 381,
-   "assayed": 30,
-   "exceed": 1,
-   "share": 0.0333,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "420": {
-   "samples": 351,
-   "assayed": 39,
-   "exceed": 5,
-   "share": 0.1282,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "421": {
-   "samples": 454,
-   "assayed": 48,
-   "exceed": 10,
-   "share": 0.2083,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "422": {
-   "samples": 323,
-   "assayed": 26,
-   "exceed": 1,
-   "share": 0.0385,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "423": {
-   "samples": 423,
-   "assayed": 33,
-   "exceed": 3,
-   "share": 0.0909,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "424": {
-   "samples": 506,
-   "assayed": 54,
-   "exceed": 14,
-   "share": 0.2593,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "425": {
-   "samples": 644,
-   "assayed": 53,
-   "exceed": 9,
-   "share": 0.1698,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "426": {
-   "samples": 738,
-   "assayed": 67,
-   "exceed": 12,
-   "share": 0.1791,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "427": {
-   "samples": 323,
-   "assayed": 32,
-   "exceed": 8,
-   "share": 0.25,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "428": {
-   "samples": 697,
-   "assayed": 73,
-   "exceed": 6,
-   "share": 0.0822,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "429": {
-   "samples": 387,
-   "assayed": 28,
-   "exceed": 1,
-   "share": 0.0357,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "430": {
-   "samples": 261,
-   "assayed": 21,
-   "exceed": 2,
-   "share": 0.0952,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "431": {
-   "samples": 364,
-   "assayed": 24,
-   "exceed": 1,
-   "share": 0.0417,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "432": {
-   "samples": 596,
-   "assayed": 38,
-   "exceed": 3,
-   "share": 0.0789,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "433": {
-   "samples": 482,
-   "assayed": 47,
-   "exceed": 10,
-   "share": 0.2128,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "434": {
-   "samples": 341,
-   "assayed": 36,
-   "exceed": 6,
-   "share": 0.1667,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "435": {
-   "samples": 449,
-   "assayed": 36,
-   "exceed": 3,
-   "share": 0.0833,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "436": {
-   "samples": 260,
-   "assayed": 24,
-   "exceed": 3,
-   "share": 0.125,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "437": {
-   "samples": 446,
-   "assayed": 37,
-   "exceed": 4,
-   "share": 0.1081,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "438": {
-   "samples": 216,
-   "assayed": 76,
-   "exceed": 24,
-   "share": 0.3158,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "439": {
-   "samples": 614,
-   "assayed": 215,
-   "exceed": 66,
-   "share": 0.307,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "440": {
-   "samples": 183,
-   "assayed": 77,
-   "exceed": 22,
-   "share": 0.2857,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "441": {
-   "samples": 320,
-   "assayed": 106,
-   "exceed": 32,
-   "share": 0.3019,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "442": {
-   "samples": 528,
-   "assayed": 241,
-   "exceed": 121,
-   "share": 0.5021,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "443": {
-   "samples": 499,
-   "assayed": 133,
-   "exceed": 42,
-   "share": 0.3158,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "444": {
-   "samples": 305,
-   "assayed": 106,
-   "exceed": 49,
-   "share": 0.4623,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "445": {
-   "samples": 295,
-   "assayed": 106,
-   "exceed": 31,
-   "share": 0.2925,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "446": {
-   "samples": 33,
-   "assayed": 19,
-   "exceed": 7,
-   "share": 0.3684,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "447": {
-   "samples": 698,
-   "assayed": 245,
-   "exceed": 66,
-   "share": 0.2694,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "448": {
-   "samples": 775,
-   "assayed": 227,
-   "exceed": 49,
-   "share": 0.2159,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "449": {
-   "samples": 652,
-   "assayed": 279,
-   "exceed": 127,
-   "share": 0.4552,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "450": {
-   "samples": 210,
-   "assayed": 68,
-   "exceed": 16,
-   "share": 0.2353,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "451": {
-   "samples": 256,
-   "assayed": 105,
-   "exceed": 36,
-   "share": 0.3429,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "452": {
-   "samples": 216,
-   "assayed": 91,
-   "exceed": 39,
-   "share": 0.4286,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "453": {
-   "samples": 236,
-   "assayed": 82,
-   "exceed": 27,
-   "share": 0.3293,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "454": {
-   "samples": 366,
-   "assayed": 136,
-   "exceed": 27,
-   "share": 0.1985,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "455": {
-   "samples": 129,
-   "assayed": 61,
-   "exceed": 35,
-   "share": 0.5738,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "456": {
-   "samples": 328,
-   "assayed": 100,
-   "exceed": 18,
-   "share": 0.18,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "457": {
-   "samples": 687,
-   "assayed": 311,
-   "exceed": 84,
-   "share": 0.2701,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "458": {
-   "samples": 532,
-   "assayed": 234,
-   "exceed": 46,
-   "share": 0.1966,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "459": {
-   "samples": 530,
-   "assayed": 214,
-   "exceed": 65,
-   "share": 0.3037,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "460": {
-   "samples": 432,
-   "assayed": 163,
-   "exceed": 46,
-   "share": 0.2822,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "461": {
-   "samples": 515,
-   "assayed": 178,
-   "exceed": 52,
-   "share": 0.2921,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "462": {
-   "samples": 228,
-   "assayed": 85,
-   "exceed": 29,
-   "share": 0.3412,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "464": {
-   "samples": 23,
-   "assayed": 13,
-   "exceed": 2,
-   "share": 0.1538,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "465": {
-   "samples": 169,
-   "assayed": 25,
-   "exceed": 3,
-   "share": 0.12,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "466": {
-   "samples": 6,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "468": {
-   "samples": 985,
-   "assayed": 141,
-   "exceed": 46,
-   "share": 0.3262,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 3
-  },
-  "469": {
-   "samples": 375,
-   "assayed": 105,
-   "exceed": 59,
-   "share": 0.5619,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "470": {
-   "samples": 484,
-   "assayed": 98,
-   "exceed": 30,
-   "share": 0.3061,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "471": {
-   "samples": 476,
-   "assayed": 51,
-   "exceed": 15,
-   "share": 0.2941,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 10
-  },
-  "472": {
-   "samples": 502,
-   "assayed": 85,
-   "exceed": 44,
-   "share": 0.5176,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "473": {
-   "samples": 829,
-   "assayed": 98,
-   "exceed": 41,
-   "share": 0.4184,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 16
-  },
-  "474": {
-   "samples": 435,
-   "assayed": 64,
-   "exceed": 18,
-   "share": 0.2812,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "475": {
-   "samples": 727,
-   "assayed": 72,
-   "exceed": 29,
-   "share": 0.4028,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 10
-  },
-  "476": {
-   "samples": 434,
-   "assayed": 34,
-   "exceed": 11,
-   "share": 0.3235,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 7
-  },
-  "477": {
-   "samples": 267,
-   "assayed": 48,
-   "exceed": 27,
-   "share": 0.5625,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "478": {
-   "samples": 391,
-   "assayed": 57,
-   "exceed": 28,
-   "share": 0.4912,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "479": {
-   "samples": 384,
-   "assayed": 70,
-   "exceed": 35,
-   "share": 0.5,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 3
-  },
-  "480": {
-   "samples": 677,
-   "assayed": 75,
-   "exceed": 29,
-   "share": 0.3867,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "481": {
-   "samples": 414,
-   "assayed": 66,
-   "exceed": 24,
-   "share": 0.3636,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "483": {
-   "samples": 185,
-   "assayed": 37,
-   "exceed": 13,
-   "share": 0.3514,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "484": {
-   "samples": 779,
-   "assayed": 114,
-   "exceed": 45,
-   "share": 0.3947,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 5
-  },
-  "485": {
-   "samples": 525,
-   "assayed": 79,
-   "exceed": 40,
-   "share": 0.5063,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 4
-  },
-  "486": {
-   "samples": 256,
-   "assayed": 35,
-   "exceed": 13,
-   "share": 0.3714,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "487": {
-   "samples": 749,
-   "assayed": 123,
-   "exceed": 57,
-   "share": 0.4634,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 5
-  },
-  "488": {
-   "samples": 305,
-   "assayed": 53,
-   "exceed": 16,
-   "share": 0.3019,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "489": {
-   "samples": 276,
-   "assayed": 49,
-   "exceed": 26,
-   "share": 0.5306,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 3
-  },
-  "490": {
-   "samples": 753,
-   "assayed": 81,
-   "exceed": 33,
-   "share": 0.4074,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "491": {
-   "samples": 457,
-   "assayed": 63,
-   "exceed": 9,
-   "share": 0.1429,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "492": {
-   "samples": 950,
-   "assayed": 128,
-   "exceed": 28,
-   "share": 0.2188,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "493": {
-   "samples": 479,
-   "assayed": 69,
-   "exceed": 33,
-   "share": 0.4783,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "494": {
-   "samples": 789,
-   "assayed": 100,
-   "exceed": 43,
-   "share": 0.43,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 2
-  },
-  "495": {
-   "samples": 835,
-   "assayed": 106,
-   "exceed": 12,
-   "share": 0.1132,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "496": {
-   "samples": 680,
-   "assayed": 69,
-   "exceed": 23,
-   "share": 0.3333,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 4
-  },
-  "497": {
-   "samples": 412,
-   "assayed": 57,
-   "exceed": 13,
-   "share": 0.2281,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "498": {
-   "samples": 758,
-   "assayed": 111,
-   "exceed": 58,
-   "share": 0.5225,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "499": {
-   "samples": 372,
-   "assayed": 48,
-   "exceed": 22,
-   "share": 0.4583,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "500": {
-   "samples": 919,
-   "assayed": 124,
-   "exceed": 71,
-   "share": 0.5726,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "501": {
-   "samples": 696,
-   "assayed": 69,
-   "exceed": 6,
-   "share": 0.087,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "502": {
-   "samples": 3095,
-   "assayed": 462,
-   "exceed": 126,
-   "share": 0.2727,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 2
-  },
-  "503": {
-   "samples": 579,
-   "assayed": 59,
-   "exceed": 3,
-   "share": 0.0508,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "504": {
-   "samples": 404,
-   "assayed": 47,
-   "exceed": 4,
-   "share": 0.0851,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "505": {
-   "samples": 844,
-   "assayed": 69,
-   "exceed": 9,
-   "share": 0.1304,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "506": {
-   "samples": 950,
-   "assayed": 157,
-   "exceed": 6,
-   "share": 0.0382,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "507": {
-   "samples": 170,
-   "assayed": 26,
-   "exceed": 6,
-   "share": 0.2308,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "508": {
-   "samples": 420,
-   "assayed": 36,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "509": {
-   "samples": 730,
-   "assayed": 82,
-   "exceed": 6,
-   "share": 0.0732,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "510": {
-   "samples": 886,
-   "assayed": 111,
-   "exceed": 12,
-   "share": 0.1081,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "511": {
-   "samples": 481,
-   "assayed": 75,
-   "exceed": 10,
-   "share": 0.1333,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "512": {
-   "samples": 541,
-   "assayed": 93,
-   "exceed": 12,
-   "share": 0.129,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "513": {
-   "samples": 439,
-   "assayed": 82,
-   "exceed": 19,
-   "share": 0.2317,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "514": {
-   "samples": 574,
-   "assayed": 142,
-   "exceed": 12,
-   "share": 0.0845,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "515": {
-   "samples": 642,
-   "assayed": 60,
-   "exceed": 15,
-   "share": 0.25,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "516": {
-   "samples": 325,
-   "assayed": 52,
-   "exceed": 15,
-   "share": 0.2885,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "517": {
-   "samples": 614,
-   "assayed": 67,
-   "exceed": 22,
-   "share": 0.3284,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "518": {
-   "samples": 619,
-   "assayed": 106,
-   "exceed": 18,
-   "share": 0.1698,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "519": {
-   "samples": 527,
-   "assayed": 85,
-   "exceed": 8,
-   "share": 0.0941,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "520": {
-   "samples": 835,
-   "assayed": 130,
-   "exceed": 10,
-   "share": 0.0769,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "521": {
-   "samples": 510,
-   "assayed": 89,
-   "exceed": 6,
-   "share": 0.0674,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "522": {
-   "samples": 555,
-   "assayed": 51,
-   "exceed": 1,
-   "share": 0.0196,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "523": {
-   "samples": 568,
-   "assayed": 55,
-   "exceed": 5,
-   "share": 0.0909,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "524": {
-   "samples": 272,
-   "assayed": 37,
-   "exceed": 7,
-   "share": 0.1892,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "525": {
-   "samples": 182,
-   "assayed": 21,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "526": {
-   "samples": 399,
-   "assayed": 64,
-   "exceed": 21,
-   "share": 0.3281,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 11
-  },
-  "527": {
-   "samples": 772,
-   "assayed": 102,
-   "exceed": 23,
-   "share": 0.2255,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "528": {
-   "samples": 258,
-   "assayed": 25,
-   "exceed": 10,
-   "share": 0.4,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 8
-  },
-  "529": {
-   "samples": 358,
-   "assayed": 42,
-   "exceed": 7,
-   "share": 0.1667,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "530": {
-   "samples": 628,
-   "assayed": 74,
-   "exceed": 4,
-   "share": 0.0541,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "531": {
-   "samples": 188,
-   "assayed": 16,
-   "exceed": 1,
-   "share": 0.0625,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "532": {
-   "samples": 692,
-   "assayed": 176,
-   "exceed": 15,
-   "share": 0.0852,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "533": {
-   "samples": 317,
-   "assayed": 41,
-   "exceed": 6,
-   "share": 0.1463,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "534": {
-   "samples": 732,
-   "assayed": 79,
-   "exceed": 19,
-   "share": 0.2405,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "535": {
-   "samples": 340,
-   "assayed": 43,
-   "exceed": 9,
-   "share": 0.2093,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "536": {
-   "samples": 269,
-   "assayed": 57,
-   "exceed": 11,
-   "share": 0.193,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 7
-  },
-  "537": {
-   "samples": 239,
-   "assayed": 28,
-   "exceed": 6,
-   "share": 0.2143,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 7
-  },
-  "538": {
-   "samples": 764,
-   "assayed": 69,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "539": {
-   "samples": 752,
-   "assayed": 137,
-   "exceed": 64,
-   "share": 0.4672,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 3
-  },
-  "540": {
-   "samples": 288,
-   "assayed": 52,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "541": {
-   "samples": 563,
-   "assayed": 136,
-   "exceed": 11,
-   "share": 0.0809,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "542": {
-   "samples": 475,
-   "assayed": 78,
-   "exceed": 19,
-   "share": 0.2436,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "543": {
-   "samples": 298,
-   "assayed": 37,
-   "exceed": 11,
-   "share": 0.2973,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 7
-  },
-  "544": {
-   "samples": 477,
-   "assayed": 93,
-   "exceed": 26,
-   "share": 0.2796,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 15
-  },
-  "545": {
-   "samples": 570,
-   "assayed": 130,
-   "exceed": 27,
-   "share": 0.2077,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 6
-  },
-  "546": {
-   "samples": 488,
-   "assayed": 67,
-   "exceed": 30,
-   "share": 0.4478,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 21
-  },
-  "547": {
-   "samples": 783,
-   "assayed": 189,
-   "exceed": 3,
-   "share": 0.0159,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "548": {
-   "samples": 549,
-   "assayed": 84,
-   "exceed": 10,
-   "share": 0.119,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "549": {
-   "samples": 540,
-   "assayed": 107,
-   "exceed": 19,
-   "share": 0.1776,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "550": {
-   "samples": 814,
-   "assayed": 156,
-   "exceed": 18,
-   "share": 0.1154,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "551": {
-   "samples": 375,
-   "assayed": 50,
-   "exceed": 2,
-   "share": 0.04,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "552": {
-   "samples": 299,
-   "assayed": 46,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "554": {
-   "samples": 623,
-   "assayed": 76,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "555": {
-   "samples": 827,
-   "assayed": 71,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "556": {
-   "samples": 516,
-   "assayed": 40,
-   "exceed": 1,
-   "share": 0.025,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "557": {
-   "samples": 608,
-   "assayed": 71,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "558": {
-   "samples": 540,
-   "assayed": 64,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "559": {
-   "samples": 672,
-   "assayed": 57,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "560": {
-   "samples": 696,
-   "assayed": 26,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "561": {
-   "samples": 606,
-   "assayed": 60,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "562": {
-   "samples": 965,
-   "assayed": 79,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "563": {
-   "samples": 823,
-   "assayed": 52,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "564": {
-   "samples": 517,
-   "assayed": 32,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "565": {
-   "samples": 763,
-   "assayed": 61,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "566": {
-   "samples": 816,
-   "assayed": 56,
-   "exceed": 1,
-   "share": 0.0179,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "567": {
-   "samples": 501,
-   "assayed": 31,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "568": {
-   "samples": 186,
-   "assayed": 17,
-   "exceed": 2,
-   "share": 0.1176,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "569": {
-   "samples": 318,
-   "assayed": 64,
-   "exceed": 6,
-   "share": 0.0938,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "570": {
-   "samples": 265,
-   "assayed": 32,
-   "exceed": 5,
-   "share": 0.1562,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "571": {
-   "samples": 261,
-   "assayed": 47,
-   "exceed": 1,
-   "share": 0.0213,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "572": {
-   "samples": 364,
-   "assayed": 30,
-   "exceed": 3,
-   "share": 0.1,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "573": {
-   "samples": 520,
-   "assayed": 95,
-   "exceed": 1,
-   "share": 0.0105,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "574": {
-   "samples": 482,
-   "assayed": 58,
-   "exceed": 5,
-   "share": 0.0862,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "575": {
-   "samples": 247,
-   "assayed": 41,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "576": {
-   "samples": 142,
-   "assayed": 25,
-   "exceed": 1,
-   "share": 0.04,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "577": {
-   "samples": 183,
-   "assayed": 43,
-   "exceed": 4,
-   "share": 0.093,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "578": {
-   "samples": 160,
-   "assayed": 13,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "579": {
-   "samples": 139,
-   "assayed": 24,
-   "exceed": 3,
-   "share": 0.125,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "580": {
-   "samples": 325,
-   "assayed": 53,
-   "exceed": 3,
-   "share": 0.0566,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "581": {
-   "samples": 137,
-   "assayed": 21,
-   "exceed": 3,
-   "share": 0.1429,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "582": {
-   "samples": 311,
-   "assayed": 35,
-   "exceed": 2,
-   "share": 0.0571,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "583": {
-   "samples": 367,
-   "assayed": 39,
-   "exceed": 3,
-   "share": 0.0769,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 1
-  },
-  "584": {
-   "samples": 353,
-   "assayed": 73,
-   "exceed": 3,
-   "share": 0.0411,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "585": {
-   "samples": 206,
-   "assayed": 25,
-   "exceed": 3,
-   "share": 0.12,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "586": {
-   "samples": 236,
-   "assayed": 26,
-   "exceed": 1,
-   "share": 0.0385,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "587": {
-   "samples": 129,
-   "assayed": 20,
-   "exceed": 2,
-   "share": 0.1,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "588": {
-   "samples": 158,
-   "assayed": 15,
-   "exceed": 1,
-   "share": 0.0667,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "589": {
-   "samples": 237,
-   "assayed": 15,
-   "exceed": 3,
-   "share": 0.2,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "590": {
-   "samples": 91,
-   "assayed": 9,
-   "exceed": 1,
-   "share": 0.1111,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "591": {
-   "samples": 284,
-   "assayed": 46,
-   "exceed": 4,
-   "share": 0.087,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "592": {
-   "samples": 535,
-   "assayed": 97,
-   "exceed": 2,
-   "share": 0.0206,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "593": {
-   "samples": 202,
-   "assayed": 25,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "594": {
-   "samples": 366,
-   "assayed": 59,
-   "exceed": 2,
-   "share": 0.0339,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "595": {
-   "samples": 362,
-   "assayed": 46,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "596": {
-   "samples": 329,
-   "assayed": 42,
-   "exceed": 2,
-   "share": 0.0476,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "597": {
-   "samples": 228,
-   "assayed": 40,
-   "exceed": 1,
-   "share": 0.025,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "598": {
-   "samples": 21,
-   "assayed": 1,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "600": {
-   "samples": 60,
-   "assayed": 4,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "602": {
-   "samples": 463,
-   "assayed": 316,
-   "exceed": 170,
-   "share": 0.538,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "604": {
-   "samples": 289,
-   "assayed": 55,
-   "exceed": 16,
-   "share": 0.2909,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "605": {
-   "samples": 135,
-   "assayed": 24,
-   "exceed": 13,
-   "share": 0.5417,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "606": {
-   "samples": 8,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "607": {
-   "samples": 9,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "608": {
-   "samples": 213,
-   "assayed": 45,
-   "exceed": 10,
-   "share": 0.2222,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "609": {
-   "samples": 231,
-   "assayed": 47,
-   "exceed": 10,
-   "share": 0.2128,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "610": {
-   "samples": 101,
-   "assayed": 15,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "616": {
-   "samples": 16,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "617": {
-   "samples": 1,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "618": {
-   "samples": 9,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "619": {
-   "samples": 306,
-   "assayed": 63,
-   "exceed": 14,
-   "share": 0.2222,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "623": {
-   "samples": 4,
-   "assayed": 4,
-   "exceed": 3,
-   "share": 0.75,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "627": {
-   "samples": 88,
-   "assayed": 35,
-   "exceed": 19,
-   "share": 0.5429,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "629": {
-   "samples": 90,
-   "assayed": 76,
-   "exceed": 50,
-   "share": 0.6579,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "632": {
-   "samples": 171,
-   "assayed": 90,
-   "exceed": 19,
-   "share": 0.2111,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "634": {
-   "samples": 195,
-   "assayed": 29,
-   "exceed": 2,
-   "share": 0.069,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "638": {
-   "samples": 221,
-   "assayed": 29,
-   "exceed": 5,
-   "share": 0.1724,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "639": {
-   "samples": 198,
-   "assayed": 19,
-   "exceed": 5,
-   "share": 0.2632,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "643": {
-   "samples": 3,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "644": {
-   "samples": 11,
-   "assayed": 1,
-   "exceed": 1,
-   "share": 1.0,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "645": {
-   "samples": 9,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "648": {
-   "samples": 13,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "649": {
-   "samples": 6,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "650": {
-   "samples": 12,
-   "assayed": 3,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "651": {
-   "samples": 290,
-   "assayed": 52,
-   "exceed": 14,
-   "share": 0.2692,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "652": {
-   "samples": 3,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "653": {
-   "samples": 10,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "654": {
-   "samples": 16,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "655": {
-   "samples": 8,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "656": {
-   "samples": 3,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "657": {
-   "samples": 24,
-   "assayed": 20,
-   "exceed": 8,
-   "share": 0.4,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "662": {
-   "samples": 217,
-   "assayed": 51,
-   "exceed": 11,
-   "share": 0.2157,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "665": {
-   "samples": 384,
-   "assayed": 46,
-   "exceed": 9,
-   "share": 0.1957,
-   "set": [
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 0
-  },
-  "667": {
-   "samples": 206,
-   "assayed": 18,
-   "exceed": 4,
-   "share": 0.2222,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "670": {
-   "samples": 1,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "674": {
-   "samples": 1,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "686": {
-   "samples": 18,
-   "assayed": 4,
-   "exceed": 0,
-   "share": 0.0,
-   "set": [
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "701": {
-   "samples": 164,
-   "assayed": 18,
-   "exceed": 7,
-   "share": 0.3889,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "703": {
-   "samples": 76,
-   "assayed": 22,
-   "exceed": 10,
-   "share": 0.4545,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "704": {
-   "samples": 352,
-   "assayed": 97,
-   "exceed": 44,
-   "share": 0.4536,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  },
-  "705": {
-   "samples": 3,
-   "assayed": 0,
-   "exceed": 0,
-   "share": null,
-   "set": [],
-   "quarantined": 0
-  },
-  "734": {
-   "samples": 233,
-   "assayed": 91,
-   "exceed": 54,
-   "share": 0.5934,
-   "set": [
-    "arsenic",
-    "iron",
-    "uranium"
-   ],
-   "quarantined": 1
-  },
-  "9999": {
-   "samples": 61,
-   "assayed": 19,
-   "exceed": 9,
-   "share": 0.4737,
-   "set": [
-    "arsenic",
-    "iron"
-   ],
-   "quarantined": 0
-  }
+  "raw_samples": 174635,
+  "rule": "a sample counts as exceeding when any assayed contaminant is above its BIS IS 10500 ceiling; exact 2019->2020 station clones are deduplicated; share is over samples with at least one valid non-quarantined assay",
+  "samples": 167017,
+  "samples_2024_25": 16,
+  "window": "2000-2025"
  }
 }

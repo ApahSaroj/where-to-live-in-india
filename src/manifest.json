@@ -18,8 +18,8 @@
    "path": "inputs/gw_quality_by_code.csv",
    "publisher": "Derived from the National Water Data Portal CGWB water-quality collection (62 state files)",
    "retrieved": "2027-01-01",
-   "bytes": 15442,
-   "sha256": "8007c0dbce641ef7b6503b1fee54ca84fab156938b2f6d3d4cb5c26b217b5b3d",
+   "bytes": 23355,
+   "sha256": "4fac8d0103140be887a3c81fc15c8000932c9c2f791f11d974c9168d94b6bb99",
    "note": "Per-district sample counts and exceedance shares",
    "table_id": "CGWB manual chemical parameters, 63 state files, station rows counted per district",
    "reference_period": "2000-2025",
@@ -78,10 +78,10 @@
    "path": "src/water_quality.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
-   "bytes": 86734,
-   "sha256": "29bc6281ec9b24876dc4188df02f013ff9e42d47773544993e93b40256115c16",
+   "bytes": 98836,
+   "sha256": "44c3b4e994109e03f9ebc8b744ec4b058ad1e81cf8a5d824716c577ff86570c2",
    "note": "Derived from gw_quality_by_code.csv",
-   "table_id": "CGWB manual chemical parameters, station rows aggregated to district; iron, arsenic and uranium assayed, nitrate and fluoride columns empty",
+   "table_id": "CGWB manual chemical parameters, station rows aggregated to district (2019->2020 clones deduplicated); iron (1.0 mg/L, BIS Amendment 1), arsenic (0.01 mg/L), uranium (0.03 mg/L); nitrate and fluoride columns empty",
    "reference_period": "2000-2025, effective through 2023 (16 samples in 2024-25)",
    "grain": "district by the District LGD Code on each sample; the share is over samples with at least one valid assay of iron, arsenic or uranium"
   },
@@ -218,6 +218,18 @@
    "table_id": "NFHS-5 district factsheets, indicators 42, 73, 76 and 84",
    "reference_period": "2019-21",
    "grain": "district, by name and state, joined to the frame's district name; no name was coerced to make a match"
+  },
+  {
+   "file": "src/climate_by_lgd.json",
+   "path": "src/climate_by_lgd.json",
+   "publisher": "Derived in this rebuild from IMD Climatological Tables 1991-2020 and LGD_Districts.parquet",
+   "retrieved": "2027-01-01",
+   "bytes": 128292,
+   "sha256": "736b55e1645d0c661bab2eda9c75c30cacd1b52e3dbc38e2cf006bc2d9639b1b",
+   "note": "Nearest IMD observatory matched strictly by LGD polygon centroid (fixes cross-state homonym collisions)",
+   "table_id": "IMD Climatological Tables 1991-2020 matched to LGD centroids",
+   "reference_period": "1991-2020",
+   "grain": "district by LGD code, nearest IMD station within 200 km"
   }
  ]
 }
