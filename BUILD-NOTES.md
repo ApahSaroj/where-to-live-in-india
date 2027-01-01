@@ -65,3 +65,24 @@ described, in the same message as the claim.
 - `bandRows()` partitions the pool into equivalence bands, alphabetical inside, and
   `render()` uses it instead of sorting by score. Ordinal ranks are gone from the row
   list, the answer, the state table and the map card.
+
+## Bucket 2A on fix/pmo-audit-gates
+
+- `scratch/rebuild_water_quality.py` rebuilds `src/water_quality.json` from the 63
+  NWDP state files: 174,635 samples, years 2000 to 2025, effective through 2023.
+  Only iron, arsenic and uranium carry assays. Nitrate (as NO3-N) and fluoride are
+  empty on every row.
+- A cell is quarantined as invalid, never parsed or coerced: 259 above the physical
+  ceiling (iron 50, arsenic 5, uranium 5 mg/L), 8 negative, 1 malformed (`0.030.05`).
+  268 cells in total, counted by column and reason in the file's `meta.quarantined`.
+- The per-district rate is a share of samples with at least one valid non-quarantined
+  assay, and only where the district has at least 30 such samples. 584 districts carry
+  a record: 117 with no assay, 129 with 1 to 29, 338 with 30 or more. Districts below
+  the minimum get `share: null`, and the page prints no rate instead of 0 per cent.
+- At row level, 338 of the 709 rows carry a safety rate, 329 carry none, and 42 have
+  no water object at all. The `n` field on a row is now the assayed denominator, not
+  the raw sample count.
+- `tests/test_pmo_audit_gates.js`: C9 scans `src/explain.html` as well as the assembled
+  page, C11 asserts the three-contaminant truth (assayed set, empty fluoride and
+  nitrate, BIS limit classes), C12 asserts that a zero-assay district shows no rate.
+- `tests/harness.js` exposes `detail` so the runtime's own detail text can be asserted.
