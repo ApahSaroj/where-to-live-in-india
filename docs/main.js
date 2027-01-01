@@ -860,7 +860,7 @@ function cardMap(r){
       }
       x.fillStyle = "#6d2f27";
       x.font = "600 20px -apple-system,Helvetica,Arial,sans-serif";
-      x.fillText("MEASURED, NOT GUESSED  \xB7  EVERY NUMBER CARRIES ITS YEAR", L, H - 108);
+      x.fillText("EVERY NUMBER CARRIES ITS YEAR AND ITS SOURCE", L, H - 108);
     }
     let _renderTimer = null;
     function queueRender() {
