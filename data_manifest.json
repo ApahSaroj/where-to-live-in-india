@@ -3,13 +3,13 @@
   "bands": [],
   "districts": 707,
   "migration_n": 581,
-  "migration_rho": 0.655,
-  "pca_pc1_share": 39.8,
+  "migration_rho": 0.657,
+  "pca_pc1_share": 39.4,
   "sensitivity": [
    {
     "label": "Health first",
-    "max_shift": 141,
-    "tau": 0.862,
+    "max_shift": 121,
+    "tau": 0.867,
     "top": [
      "Thiruvananthapuram",
      "Ernakulam",
@@ -18,8 +18,8 @@
    },
    {
     "label": "Shelter first",
-    "max_shift": 174,
-    "tau": 0.865,
+    "max_shift": 168,
+    "tau": 0.869,
     "top": [
      "Chandigarh",
      "Ernakulam",
@@ -28,7 +28,7 @@
    },
    {
     "label": "Schools first",
-    "max_shift": 220,
+    "max_shift": 210,
     "tau": 0.805,
     "top": [
      "Ernakulam",
@@ -38,8 +38,8 @@
    },
    {
     "label": "Clean air first",
-    "max_shift": 243,
-    "tau": 0.897,
+    "max_shift": 245,
+    "tau": 0.899,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -48,8 +48,8 @@
    },
    {
     "label": "Climate first",
-    "max_shift": 312,
-    "tau": 0.668,
+    "max_shift": 290,
+    "tau": 0.684,
     "top": [
      "Thiruvananthapuram",
      "Kanniyakumari",
@@ -58,8 +58,8 @@
    },
    {
     "label": "Work first",
-    "max_shift": 209,
-    "tau": 0.849,
+    "max_shift": 200,
+    "tau": 0.853,
     "top": [
      "Daman",
      "Ernakulam",
@@ -68,8 +68,8 @@
    },
    {
     "label": "Power first",
-    "max_shift": 383,
-    "tau": 0.751,
+    "max_shift": 357,
+    "tau": 0.758,
     "top": [
      "Chandigarh",
      "Ernakulam",
@@ -78,18 +78,18 @@
    },
    {
     "label": "Water first",
-    "max_shift": 522,
-    "tau": 0.613,
+    "max_shift": 514,
+    "tau": 0.614,
     "top": [
      "Kanniyakumari",
      "Ernakulam",
-     "North Goa"
+     "East District"
     ]
    },
    {
     "label": "Equal weights",
-    "max_shift": 116,
-    "tau": 0.907,
+    "max_shift": 107,
+    "tau": 0.909,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -138,9 +138,9 @@
    "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5"
   },
   {
-   "bytes": 128292,
+   "bytes": 127687,
    "file": "src/climate_by_lgd.json",
-   "sha256": "736b55e1645d0c661bab2eda9c75c30cacd1b52e3dbc38e2cf006bc2d9639b1b"
+   "sha256": "3ed24680904d71c07c9c881c2ca162fa2d918283a7ccc41505fd706d805d7591"
   },
   {
    "bytes": 5501,
@@ -188,9 +188,9 @@
    "sha256": "44c3b4e994109e03f9ebc8b744ec4b058ad1e81cf8a5d824716c577ff86570c2"
   },
   {
-   "bytes": 241378,
+   "bytes": 253125,
    "file": "src/wmo.json",
-   "sha256": "9f6a076b493e904ae8c85d9eb7fa1a6b9b09372974e63fb5727e6869fc94808d"
+   "sha256": "66449266e7ce1a394a32837325cd1d6728e1a0b1ff3c8a42206289b470f13a4f"
   },
   {
    "bytes": 545408,
@@ -199,12 +199,12 @@
   }
  ],
  "payload": {
-  "bytes": 682212,
+  "bytes": 682334,
   "file": "data/data_709.json",
-  "sha256": "decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca"
+  "sha256": "9be89518b2644da6b020d9364e6d431a8b6425ec11d5c8981a84c54e39ee064e"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420",
+ "seal": "ece8f3b3c2e3cec35cb34e077ef96dadaba672c223637d7afa2b0f14e831f490",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }

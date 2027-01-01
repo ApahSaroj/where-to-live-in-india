@@ -30,6 +30,7 @@ def check(code, name, cond, detail):
 
 # Load canonical data
 DATA = json.load(open("data/data_709.json", encoding="utf-8"))
+WMO = json.load(open("src/wmo.json", encoding="utf-8"))
 DIST = DATA["districts"]
 PARENTS = DATA.get("parents", [])
 WQ = json.load(open("src/water_quality.json", encoding="utf-8"))
@@ -171,5 +172,39 @@ check("P0-11", "Live page footer carries exact data_manifest.json seal",
       f"seal={seal[:16]}... in_html={seal in LIVE_HTML}")
 
 failed = [r for r in RESULTS if not r[2]]
+# ---- IMD station coordinates are real, and the join is by distance from them
+_by = {(r["state"], r["district"]): r for r in DATA["districts"]}
+def _clim(st, dt):
+    r = _by.get((st, dt))
+    return (r or {}).get("climate") or {}
+_una = _clim("Himachal Pradesh", "Una")
+_ham = _clim("Himachal Pradesh", "Hamirpur")
+_gun = _clim("Madhya Pradesh", "Guna")
+check("P0-12", "Himachal Pradesh Una is on UNA (42077), not GUNA (42559)",
+      str(_una.get("sid")) == "42077" and _una.get("station") == "UNA",
+      f"una={_una.get('station')}/{_una.get('sid')} km={_una.get('km')}")
+check("P0-13", "Himachal Pradesh Hamirpur is on a Himachal observatory under 70 km, not GUNA",
+      str(_ham.get("sid")) != "42559" and (_ham.get("km") or 999) < 70,
+      f"hamirpur={_ham.get('station')}/{_ham.get('sid')} km={_ham.get('km')}")
+check("P0-14", "Madhya Pradesh Guna is on GUNA (42559) under 40 km",
+      str(_gun.get("sid")) == "42559" and (_gun.get("km") or 999) < 40,
+      f"guna={_gun.get('station')}/{_gun.get('sid')} km={_gun.get('km')}")
+_hom = {}
+for r in DATA["districts"]:
+    c = r.get("climate") or {}
+    if not c.get("station"):
+        continue
+    _hom.setdefault(r["district"].strip().lower(), set()).add((r["state"], str(c.get("station") or c.get("sid") or "").strip().upper()))
+_shared = {k: sorted(v) for k, v in _hom.items()
+           if k in ("aurangabad", "bijapur", "bilaspur", "hamirpur", "raigarh")
+           and len(v) > 1 and len({s for _, s in v}) == 1}
+check("P0-15", "No cross-state homonym shares one station", not _shared, f"shared={_shared}")
+_kms = [c.get("km") for c in ((r.get("climate") or {}) for r in DATA["districts"]) if c.get("km") is not None]
+check("P0-16", "Every assigned station is within 200 km", bool(_kms) and max(_kms) <= 200,
+      f"n={len(_kms)} max_km={max(_kms) if _kms else None}")
+_nogeo = sum(1 for s in WMO if s.get("lat") is None or s.get("lon") is None)
+check("P0-17", "src/wmo.json carries real coordinates for at least 350 stations", len(WMO) - _nogeo >= 350,
+      f"stations={len(WMO)} geocoded={len(WMO) - _nogeo}")
+
 print(f"\nSUMMARY: {len(RESULTS) - len(failed)} of {len(RESULTS)} independent audit checks PASSED, {len(failed)} FAILED.")
 sys.exit(1 if failed else 0)

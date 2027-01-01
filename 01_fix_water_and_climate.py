@@ -283,9 +283,9 @@ def parse_wmo_stations(wmo_raw):
         hot_m = s.get("hot_month")
         cold_m = s.get("cold_month")
 
-        tmax = s.get("tmax") or s.get("max_temp") or s.get("mean_max")
-        tmin = s.get("tmin") or s.get("min_temp") or s.get("mean_min")
-        rf = s.get("rf") or s.get("rainfall") or s.get("precip")
+        tmax = s.get("tmax") or s.get("max_temp") or s.get("mean_max") or s.get("monthly_max")
+        tmin = s.get("tmin") or s.get("min_temp") or s.get("mean_min") or s.get("monthly_min")
+        rf = s.get("rf") or s.get("rainfall") or s.get("precip") or s.get("monthly_rain")
 
         if hot is None and isinstance(tmax, list) and len(tmax) >= 12:
             vals = [(float(v), i) for i, v in enumerate(tmax[:12]) if v is not None]
@@ -356,44 +356,14 @@ def rebuild_climate_by_lgd():
             "state": st,
         }
 
-    # Inspect current data_709.json to also harvest station coordinates/normals if wmo.json lacks lat/lon
+    # The circular fallback that inferred station coordinates from the districts already
+    # assigned to them is deleted. It manufactured its own evidence: GUNA's coordinate
+    # was harvested from a Himachal district that sat on it, so the nearest-station pass
+    # then put Una on it at 0 km and Hamirpur at 30 km, turning a 790 km error into a
+    # 30 km one. src/wmo.json now carries real IMD coordinates parsed from the PDF.
     data_709 = json.load(open(os.path.join(ROOT, "data", "data_709.json"), encoding="utf-8"))
-    if len(stations) < 50:
-        print(f"[CLIMATE] src/wmo.json had only {len(stations)} geocoded stations; deriving station locations from non-homonym districts + wmo.json")
-        # Build lookup of station -> normals from wmo.json (even without lat/lon) and approximate station coords
-        # from non-homonym districts that have smallest km (km <= 35) to that station.
-        name_counts = collections.Counter(r["district"].strip().lower() for r in data_709["districts"])
-        homonyms = {k for k, v in name_counts.items() if v > 1}
-        by_sid = {}
-        for r in data_709["districts"]:
-            c = r.get("climate")
-            lgd = r.get("lgd")
-            if not c or lgd is None or int(lgd) not in centroids:
-                continue
-            if r["district"].strip().lower() in homonyms:
-                continue
-            sid = str(c.get("sid") or c.get("station"))
-            km = c.get("km")
-            if km is None:
-                km = 999
-            prev = by_sid.get(sid)
-            if prev is None or km < prev["_km"]:
-                by_sid[sid] = {
-                    "station": c["station"],
-                    "sid": str(c.get("sid") or ""),
-                    "lat": centroids[int(lgd)]["lat"],
-                    "lon": centroids[int(lgd)]["lon"],
-                    "hot": c["hot"],
-                    "cold": c["cold"],
-                    "rain": c.get("rain"),
-                    "hot_month": c.get("hot_month"),
-                    "cold_month": c.get("cold_month"),
-                    "_km": km,
-                    "_anchor_state": r["state"],
-                    "_anchor_district": r["district"],
-                }
-        stations = list(by_sid.values())
-
+    if len(stations) < 350:
+        raise SystemExit('ERROR: src/wmo.json carries only %d geocoded stations; 350 are required and the circular fallback is gone' % len(stations))
     # Match every LGD district to its nearest IMD observatory within 200 km by true polygon centroid!
     MAX_KM = 200.0
     matched = {}
