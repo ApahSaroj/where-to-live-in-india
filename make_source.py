@@ -773,6 +773,9 @@ try:
     _prev = _pv['revision'] + ' with SHA-256 ' + _pv['sha256']
 except Exception:
     pass
+_day = '%d %s %d' % (_dt.datetime.now().day, _dt.datetime.now().strftime('%B'), _dt.datetime.now().year)
+html = html.replace('{{BUILD_DAY}}', _day)
+js = js.replace("'31 December 2026  \u00b7  '", "'" + _day + "  \u00b7  '")
 html = html.replace('{{VERSION}}', 'audit-1')
 html = html.replace('{{BUILD_DATE}}', _dt.datetime.now().strftime('%d %B %Y, %H:%M IST'))
 html = html.replace('{{MANIFEST_SHA}}', _man_sha)

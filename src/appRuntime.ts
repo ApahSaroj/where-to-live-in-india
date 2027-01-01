@@ -621,7 +621,7 @@ function drawCard(r, score, why, cov, years, level, lead, dims, npass, prob){
   x.fillStyle = '#6d2f27'; x.font = '600 22px -apple-system,Helvetica,Arial,sans-serif';
   x.fillText('GUNNGUN STUDIO  ·  WHERE TO LIVE', L, 124);
   x.fillStyle = '#6c6557'; x.font = '20px -apple-system,Helvetica,Arial,sans-serif';
-  x.fillText('31 December 2026  ·  ' + (STATE ? STATE + '  ·  ' + DATA.districts.filter(r=>stateOf(r)===STATE).length + ' districts' : 'all ' + DATA.counts.frame + ' districts'), L, 158);
+  x.fillText('1 January 2027  ·  ' + (STATE ? STATE + '  ·  ' + DATA.districts.filter(r=>stateOf(r)===STATE).length + ' districts' : 'all ' + DATA.counts.frame + ' districts'), L, 158);
   x.strokeStyle = '#d8d0bf'; x.lineWidth = 2;
   x.beginPath(); x.moveTo(L, 196); x.lineTo(R, 196); x.stroke();
 
