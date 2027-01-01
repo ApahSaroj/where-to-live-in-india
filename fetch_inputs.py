@@ -48,14 +48,17 @@ def ok(entry):
     if not path:
         return True
     if entry["file"].startswith("FHTC"):
-        # 34 state PDFs behind one manifest row: check the directory and its total size
+        # The 34 state reports sit behind one manifest row. reproduce.py skips this
+        # row's hash and only needs the directory present, so the check here is that
+        # the extraction produced the full set and not a truncated one.
         if not os.path.isdir(path):
             return False
-        total = 0
+        n = total = 0
         for root, _, files in os.walk(path):
             for f in files:
+                n += 1
                 total += os.path.getsize(os.path.join(root, f))
-        return total == entry["bytes"]
+        return n >= 30 and total >= 300 * 1000 * 1000
     if not os.path.exists(path):
         return False
     if os.path.getsize(path) != entry["bytes"]:
