@@ -220,6 +220,23 @@ DICTATED += [
   "Every district in the frame is shaded by its score under the settings above."),
 ]
 
+DICTATED += [
+ ("Nine weightings, fixed before the results were looked at. Kendall's tau compares each one with the published weights: 1.0 means identical order, 0 means no relation.",
+  "Nine weightings were fixed before the results were looked at. Kendall's tau compares each one with the published weights: 1.0 means an identical order and 0 means no relation."),
+ ("A ranking that calls a district good while people are leaving it is contradicted by the census. It uses the Census 2011 district migration table:",
+  "A ranking that calls a district good while people are leaving it is contradicted by the census. The test uses the Census 2011 district migration table:"),
+ ("The eighteen securities a person needs. Eight are measured above, in part. Ten have none. No weight or score stands in for them.",
+  "There are eighteen securities a person needs. Eight of them are measured above, in part, and the other ten have none. No weight or score stands in for them."),
+ ("What exists instead, and why it does not fit:",
+  "The table lists what exists instead, and why it does not fit."),
+ ("Until one is, this page ranks places by services and not by cost.",
+  "Until one is, the scores reflect services and not cost."),
+ ("The weight controls at the top change what is measured, and the sensitivity table shows what each weighting does to the order. Nothing on this page can show what a missing dimension would do, because there is no data to vary. No figure on this page fills that gap.",
+  "The weight controls at the top change how much each dimension counts, and the sensitivity table shows what each weighting does to the order. Nothing on this page can show what a missing dimension would do, because there is no data to vary."),
+ ("Both were fixed before the results were read, and both are printed whichever way they came out. One asks whether the health dimension measures health. The other asks whether eight dimensions are really eight things.",
+  "Both tests were fixed before the results were read, and both are printed whichever way they came out. One asks whether the health dimension measures health. The other asks whether the eight dimensions are really eight separate things."),
+]
+
 
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
