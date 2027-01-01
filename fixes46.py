@@ -86,7 +86,12 @@ JS.append((
 """  if(k==='power') return r.power?['Discom tariff + CEA mix','2026-27']:['not obtained',''];
   return ['',''];""",
 """  if(k==='power') return r.power?['Discom tariff + CEA mix','2026-27']:['not obtained',''];
-  if(k==='water') return r.water?['CGWB extraction stage','2025']:['not obtained',''];
+  if(k==='water'){
+   if(!r.water || (r.water.stage==null && r.water.safety==null && r.water.tap==null)) return ['not obtained',''];
+   if(r.water.stage!=null) return ['CGWB stage'+(r.water.safety!=null?' + NWDP':'')+(r.water.tap!=null?' + JJM':''),'2024-25'];
+   if(r.water.safety!=null) return ['CGWB NWDP assays'+(r.water.tap!=null?' + JJM':''),'2000-23'];
+   return ['JJM rural tap survey','2024'];
+ }
   return ['',''];"""))
 
 JS.append((

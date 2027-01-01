@@ -1,0 +1,23 @@
+[PATCHED] rebuild_data.py: load 20 J&K NFHS-5 districts from src/nfhs_districts.json
+[SKIP already applied] rebuild_data.py: fix empty water dicts and preserve tap-only rows
+[SKIP already applied] rebuild_data.py: include water in dedup merge loops
+[PATCHED] rebuild_data.py: separate undivided parents and apply LGD-keyed climate normals
+[SKIP already applied] rebuild_data.py: recompute all latent PCA weights on clean merged frame
+[SKIP already applied] rebuild_data.py: raise national rankable threshold to cov >= 6
+[SKIP already applied] rebuild_data.py: update rankable count to cov >= 6
+[SKIP already applied] rebuild_data.py: fix homonym overwrite in sensitivity and migration + enforce cov >= 6
+[PATCHED] rebuild_data.py: store undivided parent outlines in out['parents']
+[SKIP already applied] reproduce.py: seal src/power.json in data_manifest.json
+[PATCHED] reproduce.py: regenerate data/districts_709.csv deterministically inside reproduce.py
+[SKIP already applied] make_source.py: fail closed on missing manifest inputs in make_source.py
+[SKIP already applied] render_patch.js: enforce cov >= 6 for national bands in render_patch.js
+[SKIP already applied] render_patch.js: label <6 dim partial-coverage districts transparently
+[SKIP already applied] src/editorial.py: independent Gaussian draws for water subcomponents
+[PATCHED] src/editorial.py: update BIS Iron limit text in editorial.py
+[PATCHED] src/editorial.py: homonym-safe worked example lookup
+[PATCHED] src/editorial.py: include canonical key in answerUnder return
+[PATCHED] src/editorial.py: honest pairwise band separation check in updateUncertainty
+[PATCHED] src/editorial.py: yearsOf checks non-empty water parts
+[PATCHED] fixes46.py: honest water chip source basis
+PATCH FAILED in fixes46.py (water chip renders safety-only districts instead of n/a): expected 1 match(es), found 0 for:
+" if(k==='water'&&r.water){\n   if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';\n   if(r.wate"
