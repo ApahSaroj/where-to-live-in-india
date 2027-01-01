@@ -59,18 +59,18 @@
       .sort(function(a,b){ return b.s - a.s; });
     var lines = [];
     if(scored.length >= 2){
-      lines.push('<strong>Strongest on:</strong> ' + _esc(scored[0].label) + ' (' + scored[0].s.toFixed(0) + ') and ' + _esc(scored[1].label) + ' (' + scored[1].s.toFixed(0) + ').');
+      lines.push('<strong>Stands out for:</strong> ' + _esc(scored[0].label) + ' (' + scored[0].s.toFixed(0) + ') and ' + _esc(scored[1].label) + ' (' + scored[1].s.toFixed(0) + ').');
     } else if(scored.length === 1){
-      lines.push('<strong>Strongest on:</strong> ' + _esc(scored[0].label) + ' (' + scored[0].s.toFixed(0) + ').');
+      lines.push('<strong>Stands out for:</strong> ' + _esc(scored[0].label) + ' (' + scored[0].s.toFixed(0) + ').');
     }
     if(scored.length >= 2){
       var low = scored[scored.length - 1];
-      lines.push('<strong>Weakest measured:</strong> ' + _esc(low.label) + ' (' + low.s.toFixed(0) + ' of 100).');
+      lines.push('<strong>Watch out for:</strong> ' + _esc(low.label) + ' (' + low.s.toFixed(0) + ' of 100).');
     }
     if(missing && missing.length){
-      lines.push('<strong>Not measured here:</strong> ' + missing.map(dimLabel).map(_esc).join(', ') + ' (excluded from average, not treated as clean).');
+      lines.push('<strong>No reading here:</strong> ' + missing.map(dimLabel).map(_esc).join(', ') + ' (excluded from average, not treated as clean).');
     }
-    lines.push('<strong>Outside this index:</strong> rent, local salaries, crime safety, commute. Housing &amp; work use Census 2011.');
+    lines.push('<strong>Not in the numbers:</strong> rent, local salaries, crime, and commute. Housing &amp; work still reflect Census 2011.');
     return lines;
   }
 
@@ -86,7 +86,7 @@
         return '<td><span class="sc-badge ' + rt.cls + '">' + (s===null?'&mdash;':s.toFixed(0)) + '</span></td>';
       }).join('');
       return '<tr class="' + (isA?'is-anchor':'') + '">' +
-        '<td>' + _esc(x.r.district) + (isA?' <span class="dc-pill soft" style="font-size:9px;padding:1px 6px">anchor</span>':'') +
+        '<td>' + _esc(x.r.district) + (isA?' <span class="dc-pill soft" style="font-size:9px;padding:1px 6px">band lead</span>':'') +
         '<br><span style="font-size:11px;color:var(--muted)">' + _esc(x.r.state) + '</span></td>' +
         '<td class="n">' + x.score.toFixed(1) + '</td>' +
         '<td class="n">' + x.lo.toFixed(1) + '&ndash;' + x.hi.toFixed(1) + '</td>' +
@@ -94,7 +94,7 @@
     }).join('');
     return '<div class="dc-peers">' +
       '<h4 class="dc-h4">Compare all ' + band.length + ' districts in Band 1 side by side</h4>' +
-      '<p class="dc-peers-note">The data cannot separate these ' + band.length + ' districts overall, so they are listed alphabetically. Use the dimension columns to break the tie by what matters most to you.</p>' +
+      '<p class="dc-peers-note">These ' + band.length + ' districts are statistically tied overall, so they appear in alphabetical order rather than a forced ranking. Scan the columns below to see which tradeoffs suit you best.</p>' +
       '<div class="table-scroll"><table class="peer-tbl"><thead><tr>' + hdr + '</tr></thead><tbody>' + body + '</tbody></table></div>' +
       '</div>';
   }
@@ -271,7 +271,7 @@
     var sealShort = sealEl ? sealEl.textContent.trim().slice(0, 12) : '05b04ba82896';
     ctx.fillStyle = '#847c6d';
     ctx.font = '500 17px ui-monospace, Menlo, monospace';
-    ctx.fillText('apahsaroj.github.io/where-to-live-in-india   \u00b7   v1.1   \u00b7   seal ' + sealShort, 92, 1282);
+    ctx.fillText('apahsaroj.github.io/where-to-live-in-india   \u00b7   v1.1.2   \u00b7   seal ' + sealShort, 92, 1282);
   };
   if(typeof window !== 'undefined') window.drawCard = drawCard;
 
@@ -297,7 +297,7 @@
     };
     var level = band.filter(function(x){ return x !== top; }).map(function(x){ return x.r.district; });
     var gap = top.score - med.comp;
-    var gapTxt = (gap >= 0 ? '+' : '') + gap.toFixed(1) + ' vs India median (' + med.comp.toFixed(1) + ')';
+    var gapTxt = (gap >= 0 ? '+' + gap.toFixed(1) + ' above' : gap.toFixed(1) + ' below') + ' India median (' + med.comp.toFixed(1) + ')';
 
     var barsHtml = DIMS.map(function(d){
       var s = dimScore(r, d.k, 0);
@@ -329,23 +329,23 @@
       '<div class="dc-top">' +
         '<div>' +
           '<div class="dc-kicker-row">' +
-            '<span class="dc-pill">Band 1 of ' + (window.__bands||11) + '</span>' +
+            '<span class="dc-pill">Top Tier &middot; Band 1 of ' + (window.__bands||11) + '</span>' +
             '<span class="dc-pill soft">' + band.length + (band.length===1?' district':' districts tied') + '</span>' +
             '<span class="dc-pill soft">' + top.cov + ' of 8 measured</span>' +
             ((top.missing && top.missing.length) ? '<span class="dc-pill warn">Missing: ' + top.missing.map(dimLabel).map(_esc).join(', ') + '</span>' : '') +
           '</div>' +
           '<div class="a-name">' + _esc(r.district) + '</div>' +
-          '<div class="a-state">' + _esc(r.state) + ' \u00b7 anchor district (highest lower bound)</div>' +
+          '<div class="a-state">' + _esc(r.state) + ' \u00b7 leads Band 1 with the strongest floor</div>' +
         '</div>' +
         '<div class="dc-scorebox">' +
           '<div class="a-score"><b>' + top.score.toFixed(1) + '</b><small class="outof">/ 100</small>' +
-            '<span class="interval-line">90% interval ' + top.lo.toFixed(1) + ' to ' + top.hi.toFixed(1) + ' \u00b7 ' + Math.round((top.p||0)*100) + '% top tenth</span>' +
+            '<span class="interval-line">Likely range (90% interval ' + top.lo.toFixed(1) + ' to ' + top.hi.toFixed(1) + ') \u00b7 top 10% in ' + Math.round((top.p||0)*100) + '% of draws</span>' +
           '</div>' +
         '</div>' +
       '</div>' +
 
       '<div class="dc-ruler">' +
-        '<div class="dc-ruler-head"><span>Where <strong>' + _esc(r.district) + '</strong> sits vs. India</span><span><strong>' + gapTxt + '</strong> \u00b7 Band 1 spans ' + bandSpan.lo.toFixed(1) + '&ndash;' + bandSpan.hi.toFixed(1) + '</span></div>' +
+        '<div class="dc-ruler-head"><span>How <strong>' + _esc(r.district) + '</strong> compares with the rest of India</span><span><strong>' + gapTxt + '</strong> \u00b7 Band 1 spans ' + bandSpan.lo.toFixed(1) + '&ndash;' + bandSpan.hi.toFixed(1) + '</span></div>' +
         '<div class="dc-track">' +
           '<div class="dc-track-iv" style="left:' + Math.max(0,top.lo).toFixed(1) + '%;width:' + Math.max(1,top.hi-top.lo).toFixed(1) + '%"></div>' +
           '<div class="dc-track-med" style="left:' + med.comp.toFixed(1) + '%"></div>' +
@@ -358,7 +358,7 @@
         '<div><h4 class="dc-h4">Score breakdown (black tick = India median)</h4><div class="dim-bars">' + barsHtml + '</div></div>' +
         '<aside class="dc-aside">' +
           mapHtml +
-          '<h4 class="dc-h4" style="margin:0">What to weigh</h4>' +
+          '<h4 class="dc-h4" style="margin:0">Quick read</h4>' +
           '<ul class="dc-verdict-list">' + bullets + '</ul>' +
           '<div class="dc-actions">' +
             '<button type="button" class="btn-primary" id="toggle-card-btn">Preview Share Card</button>' +
@@ -464,7 +464,7 @@
       '<div class="mkl"><span>25 (lower)</span><span>Composite score</span><span>90 (higher)</span></div>' +
       '<p class="lede"><strong>' + nScored + '</strong> districts shaded in bands under your current settings. <strong>' + nPale + '</strong> districts stay pale (held out because fewer than 6 of 8 dimensions are measured, or excluded by your filters).' +
       (nNoPoly ? ' <strong>' + nNoPoly + '</strong> lack a boundary polygon.' : '') +
-      ' Separately, <strong>' + nOutside + '</strong> boundary polygons fall outside this ' + DATA.districts.length + '-district frame and stay unfilled. Total active frame: <strong>' + (nScored + nPale + nNoPoly) + '</strong> districts.</p></div>';
+      ' Another <strong>' + nOutside + '</strong> boundary areas have no public survey rows in this ' + DATA.districts.length + '-district set and stay unfilled. Total active frame: <strong>' + (nScored + nPale + nNoPoly) + '</strong> districts.</p></div>';
   };
   if(typeof window !== 'undefined') window.renderMap = renderMap;
 
@@ -513,12 +513,12 @@
     var old = document.getElementById('idx');
     if(old && old.remove) old.remove();
     var items = [
-      ['ask', 'Decide'],
+      ['ask', 'Explore'],
       ['mapsec', 'Map & Search'],
-      ['s2', 'All Districts'],
-      ['s4', 'Stress Tests'],
+      ['s2', 'Full List'],
+      ['s4', 'Sanity Checks'],
       ['limits', "What's Missing"],
-      ['declarations', 'Method & Seal']
+      ['declarations', 'Sources & Method']
     ];
     var nav = document.createElement('nav');
     nav.id = 'idx';

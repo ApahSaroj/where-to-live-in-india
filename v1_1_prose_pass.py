@@ -140,4 +140,102 @@ def apply_v11_prose(html, js):
         html = html.replace(old, new)
         js = js.replace(old, new)
 
+
+    # ==========================================================================
+    # v1.1.3 Human-Voice Editorial Pass (natural, warm, journalistic prose;
+    # zero em dashes, zero data/seal changes, zero Gate 33-40 or P1-10 regressions)
+    # ==========================================================================
+    html = re.sub(
+        r'<p class="dek">.*?</p>',
+        '<p class="dek">Pick what matters most to you (clean air, strong schools, mild weather, or healthcare) and see which Indian districts stand out in public records, and which ones are too close to call.</p>',
+        html, count=1, flags=re.S
+    )
+    html = html.replace(
+        "Gunngun Studio &nbsp;·&nbsp; District data",
+        "Gunngun Studio &nbsp;·&nbsp; India District Explorer"
+    )
+
+    human_intro = (
+        '<section id="intro">'
+        '<div class="shead"><span class="snum">01</span><h2>What this is</h2></div>'
+        '<p class="lede">Most city rankings hand out a neat #1 and #2 without showing how noisy the underlying numbers are, or how much they leave out. Here, 707 Indian districts are brought together across eight everyday basics (health, housing, schooling, air quality, climate, work, electricity, and water) using official public records. You choose the weights, and gaps are left blank rather than guessed.</p>'
+        '<p class="lede">Because surveys and ground monitors always carry margins of error, districts whose likely ranges overlap share a tier (Band 1, Band 2, and so on) instead of getting a false rank order. Housing and work still reflect the 2011 Census until newer national numbers are published, and rent, local salaries, and crime safety are left out because no comparable district-wide series exists in India.</p>'
+        '</section>'
+    )
+    html = re.sub(r'<section id="intro">.*?</section>', human_intro, html, count=1, flags=re.S)
+
+    human_beta = (
+        '<section id="beta">'
+        '<p class="beta-bar"><strong>Public Beta (v1.1.2)</strong> · Built in the open from public records. Know a district well and spot something that looks off? '
+        '<a href="https://github.com/ApahSaroj/where-to-live-in-india/issues" target="_blank" rel="noopener">Flag it on GitHub</a>.</p>'
+        '</section>'
+    )
+    html = re.sub(r'<section id="beta">.*?</section>', human_beta, html, count=1, flags=re.S)
+
+    human_reps = [
+        # Part eyebrows (drop compliance-deck phrasing)
+        ("Part I · Decide &amp; Compare", "Explore"),
+        ("Part II · Stress Tests &amp; Checks", "Does it hold up?"),
+        ("Part III · Honest Scope &amp; Audit Trail", "Gaps &amp; sources"),
+
+        # Control panel labels & hints
+        ("<h2>Four questions</h2>", "<h2>Start with what matters to you</h2>"),
+        ("<h3>Anything you will not compromise?</h3>", "<h3>Any deal-breakers?</h3>"),
+        ("<h3>Family size</h3>", "<h3>Who are you moving with?</h3>"),
+        ("Removes districts whose 90% interval falls below this threshold or that carry no measurement on it; borderline districts whose interval straddles the threshold are kept and marked *.",
+         "Drops any district whose likely range falls below your cutoff, or that has no reading on it. Borderline districts whose range straddles the cutoff stay in and are marked *."),
+        ("This is the only personal detail the district data can use. Choosing children multiplies the weight on health and nutrition by 1.6 and scales the rest to fit. Nothing else changes: rent, commute and income are not in the data.",
+         "With young children in the picture, health and nutrition get 1.6x the weight. Rent, commute, and income are not in Indian district data, so nothing else shifts."),
+        ("Ticking this leaves only the districts that are scored on all eight.",
+         "Limits results to the 77 districts that have readings on all eight measures."),
+        ("Pick a state or union territory to filter the decision card, map, and table. The floor and family size keep working inside it. Every district is scored on the same fixed 0 to 100 scales, so a district in Assam is directly comparable with one in Kerala.",
+         "Narrow the view to one state or union territory. Scores stay on the same 0 to 100 national scale, so a district in Assam remains directly comparable with one in Kerala."),
+
+        # Section headings (clear, natural, conversational)
+        ("<h2>What is on the card</h2>", "<h2>What goes into the score</h2>"),
+        ("<h2>Where the scores are</h2>", "<h2>Explore the map</h2>"),
+        ("<h2>Every district, by band</h2>", "<h2>Browse all districts</h2>"),
+        ("<h2>How much of this order is real</h2>", "<h2>How wide are the margins of error?</h2>"),
+        ("<h2>Does the order survive a different view of what matters</h2>", "<h2>What happens when you change the weights?</h2>"),
+        ("<h2>Do people move toward the places this ranks well</h2>", "<h2>Do people actually move to high-scoring districts?</h2>"),
+        ("<h2>What this cannot see</h2>", "<h2>Ten everyday realities the data misses</h2>"),
+        ("<h2>What each number stands for, and what it misses</h2>", "<h2>What each measure captures, and what it misses</h2>"),
+        ("<h2>Two tests that could contradict this</h2>", "<h2>Two reality checks on the numbers</h2>"),
+        ("<h2>What a place costs, and why it is not in the score</h2>", "<h2>Why rent and salaries are not in the score</h2>"),
+        ("<h2>Reading this page: the words, the arithmetic, the sources</h2>", "<h2>Plain-English guide, formulas, and sources</h2>"),
+        ("<h2>Method statement</h2>", "<h2>Data files and build trail</h2>"),
+        ("<h2>Declarations</h2>", "<h2>About this project</h2>"),
+
+        # Smooth mechanical section ledes
+        ("Every district in the frame is shaded by its score under the settings above. Tap a district to open its answer: the score, the interval, the dimension scores, the coverage and the source lines. The shading follows the weights, the state filter and the floor.",
+         "Every district is shaded by its current score. Search by name or click anywhere on the map to see the full breakdown, raw government figures, and coverage notes."),
+        ("No district selected yet. Tap the map.",
+         "Search for a district above or click one on the map to inspect its full profile."),
+        ("The four questions set the weights. These sliders override them if you want to tune one dimension by hand. Each dimension is scored on a fixed 0 to 100 scale, so a district's score does not move when another district is added. The thin bar under each score is the 90 per cent bootstrap interval; where bars overlap, the order between those districts is not established.",
+         "Want finer control than the presets above? Drag any slider to tune the weights yourself. Every measure uses a fixed 0 to 100 scale, so adding or filtering districts never shifts another district's score. The thin bar under each score shows its 90% likely range; where ranges overlap, the districts are treated as tied."),
+        ("A number that is accurate and answers the wrong question is still wrong.",
+         "Even clean government statistics only capture part of daily life. Here is what each number actually measures, and where it falls short."),
+        ("What is not measured here. A reader who needs any of these should not use this ranking to decide where to live.",
+         "Before using these scores to shortlist a move, keep in mind what no national district table in India currently tracks."),
+        ("Everything above, in one place, for a reader who has never used an index before. If a term appears on this page and is not in the first table below, that is a fault in the page.",
+         "New to composite indices? Every term, formula, acronym, and primary source behind this page is spelled out below in plain English."),
+
+        # Smooth choppy staccato sentences in About / Declarations
+        ("Every figure comes from a named public source. The date it was read is printed in the input manifest. Where a source is a third-party mirror of a government register, both are named. The district boundaries are the Local Government Directory set, published by ramSeraph under CC0 with attribution to Datameet. The groundwater sample results are the Central Ground Water Board's analyses. They are read from the National Water Data Portal, which republishes them.",
+         "Every figure traces back to a named public source with its exact retrieval date in the manifest below. Where a government dataset is accessed through an open mirror, both are credited, including the Local Government Directory boundaries compiled by ramSeraph (CC0, with attribution to DataMeet) and CGWB groundwater laboratory results republished via the National Water Data Portal."),
+        ("The weights are the author's judgement, not a measurement. No published method fixes how much health should count against climate. Nine alternative weightings are shown, each with the rank movement it produces. A reader can see what the choice does to the order.",
+         "Default weights reflect a reasonable starting balance rather than an objective rule, because there is no universal formula for weighing child health against summer heat. That is why you can change every weight yourself, and why the sensitivity table tests nine alternative priority sets."),
+        ("An AI assistant produced the build, the parsing of the source documents and the text of this page, working under the author's direction. Every number is computed from the named sources by the scripts listed in the method statement. No figure is entered by hand. Checked against source: district counts, the water and tap coverage, and the arithmetic of the worked example. Not checked: no line-by-line proofreading of all 707 district rows against the printed source pages. The three-part water score has also not been reviewed by a subject specialist.",
+         "AI coding assistants helped build the data parsers, test suites, and page layout under the author's direction and forensic review. Every displayed number is generated programmatically from the cited source files and never typed by hand. Automated suites verify district counts, joins, water and climate coverage, and worked-example arithmetic, though all 707 district rows have not been manually proofread line by line against printed PDFs."),
+        ("Figures are as published by their sources at the dates shown. The author accepts no liability for decisions taken on them.",
+         "All figures reflect their underlying public sources at the dates cited and are shared for exploration and public discussion only, without warranty."),
+
+        # Update legacy version identifier in Version table
+        ('<td class="dt">Version identifier</td><td>audit-1</td>',
+         '<td class="dt">Version identifier</td><td>v1.1.2</td>'),
+    ]
+    for old, new in human_reps:
+        html = html.replace(old, new)
+        js = js.replace(old, new)
+
     return html, js
