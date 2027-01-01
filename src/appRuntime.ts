@@ -14,7 +14,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 10954273,
    "sha256": "f2453ccf635761707926610e5d96300ae0ab1abf748a860bc3b3a998a32f7b8a",
-   "note": "Stage of extraction, Annexure II"
+   "note": "Stage of extraction, Annexure II",
+   "table_id": "Annexure II, district-wise dynamic ground water resource assessment",
+   "reference_period": "2025",
+   "grain": "district; matched to this frame by district name and state, then joined on the LGD district code"
   },
   {
    "file": "gw_quality_by_code.csv",
@@ -23,7 +26,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 15442,
    "sha256": "8007c0dbce641ef7b6503b1fee54ca84fab156938b2f6d3d4cb5c26b217b5b3d",
-   "note": "Per-district sample counts and exceedance shares"
+   "note": "Per-district sample counts and exceedance shares",
+   "table_id": "CGWB manual chemical parameters, 63 state files, station rows counted per district",
+   "reference_period": "2000-2025",
+   "grain": "district, by the District LGD Code carried on each station sample"
   },
   {
    "file": "LGD_Districts.parquet",
@@ -32,7 +38,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 34454472,
    "sha256": "3482b2d53e42a62b80fa36b156995ddee8a33e6c73c8c2b2764084234967571a",
-   "note": "District polygons, simplified for the map"
+   "note": "District polygons, simplified for the map",
+   "table_id": "Local Government Directory district release (ramSeraph build of the LGD register)",
+   "reference_period": "boundary vintages 2011 to 2024, per row in year_stat",
+   "grain": "district polygon keyed by dist_lgd; the join key for every other dataset"
   },
   {
    "file": "FHTC state reports (34 files)",
@@ -41,7 +50,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 316297750,
    "sha256": "60568c237a297d93078bae27f7439de631a10bb16f671779d58958a0ce3fbd0b",
-   "note": "Combined hash over the sorted per-file hashes"
+   "note": "Combined hash over the sorted per-file hashes",
+   "table_id": "Functionality Assessment of Household Tap Connections 2024, state reports, table \"working status of tap connection at household level\"",
+   "reference_period": "2024",
+   "grain": "district, 522 parsed rows joined by LGD code, 418 matched"
   },
   {
    "file": "where-to-live-d65cb912.html",
@@ -50,7 +62,10 @@ const MANIFEST = {
    "retrieved": "2026-12-31",
    "bytes": 545408,
    "sha256": "29f567ef39a032f2b5c1b7f4d77ac295e2582b9833948b92060fd876f748753e",
-   "note": "Base markup and script"
+   "note": "Base markup and script",
+   "table_id": "the app as originally built: markup and script",
+   "reference_period": "2026-12-31",
+   "grain": "not applicable, this is the page shell"
   },
   {
    "file": "src/water.json",
@@ -59,7 +74,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 46539,
    "sha256": "2868fdea25994524f24a2fbf8c196f102167cc02b356c5e2e450e9467917abf3",
-   "note": "Derived from cgwb2025.pdf"
+   "note": "Derived from cgwb2025.pdf",
+   "table_id": "derived from cgwb2025.pdf Annexure II",
+   "reference_period": "2025",
+   "grain": "district by LGD code"
   },
   {
    "file": "src/water_quality.json",
@@ -68,7 +86,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 20119,
    "sha256": "43cb1b3ae4294c4d6d3483742717b2931864bb1cfac809b99bfaac648dcfbb5d",
-   "note": "Derived from gw_quality_by_code.csv"
+   "note": "Derived from gw_quality_by_code.csv",
+   "table_id": "derived from gw_quality_by_code.csv",
+   "reference_period": "2000-2025",
+   "grain": "district by LGD code"
   },
   {
    "file": "src/jjm_tap.json",
@@ -77,7 +98,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 5501,
    "sha256": "8fc5c7a435f3fb5d11e1801097198460700a873a4fbf5dcf9bd1ae46059b16d0",
-   "note": "Derived from the FHTC state reports"
+   "note": "Derived from the FHTC state reports",
+   "table_id": "derived from the FHTC state reports",
+   "reference_period": "2024",
+   "grain": "district by LGD code"
   },
   {
    "file": "src/lgd_codes.json",
@@ -86,7 +110,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 111849,
    "sha256": "35a1e3a9b3634deadbc58267e4d7f0b07df3efa1d680b90ed8067929c566941b",
-   "note": "District to LGD code match"
+   "note": "District to LGD code match",
+   "table_id": "district name to LGD code match, with alias and parent entries",
+   "reference_period": "register as published, 2011 to 2024 vintages",
+   "grain": "district name to LGD code, by state and normalised name"
   },
   {
    "file": "src/lgd_neighbours.json",
@@ -95,7 +122,10 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 27613,
    "sha256": "97d388d06d7b2db0ebd515bfc0119059da2a6a64174b325c3843c815e8652a87",
-   "note": "Adjacency from the LGD boundaries"
+   "note": "Adjacency from the LGD boundaries",
+   "table_id": "adjacency derived from the LGD district polygons",
+   "reference_period": "same as the boundary release",
+   "grain": "district adjacency by LGD code"
   },
   {
    "file": "src/map_paths.json",
@@ -104,7 +134,22 @@ const MANIFEST = {
    "retrieved": "2027-01-01",
    "bytes": 408687,
    "sha256": "25b756601053306a132bf85a049052feb771510ef99a12ea8c5188b83d580305",
-   "note": "Simplified polygons"
+   "note": "Simplified polygons",
+   "table_id": "simplified district polygons derived from LGD_Districts.parquet",
+   "reference_period": "same as the boundary release",
+   "grain": "district polygon keyed by LGD code, or by a parent key for an undivided district"
+  },
+  {
+   "file": "src/air.json",
+   "path": "/downloads/wtl-app/src/air.json",
+   "publisher": "Derived in this build from two upstream sources: annual average PM2.5 for eight urban agglomerations, CPCB annexure to Lok Sabha unstarred question 1438 (2024); and annual average PM2.5 for 2021 from the Centre for Science and Environment Urban Lab compilation of CPCB station data. The upstream CSE file is not held in this build, so no hash of it can be given.",
+   "table_id": "CPCB Lok Sabha Q.1438 annexure II (2024, eight urban agglomerations); CSE Urban Lab annual averages 2021, trend stations meeting the data-completeness rules",
+   "reference_period": "2021 and 2024",
+   "grain": "city or urban agglomeration monitor, carried to the district that contains it; not a district measurement and not population-weighted",
+   "retrieved": "2027-01-01",
+   "bytes": 9527,
+   "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5",
+   "note": "One entry per vintage in the page text; this file carries both"
   }
  ]
 };
@@ -299,7 +344,10 @@ function basis(k,r){
   if(k==='health') return r.health?['NFHS-5','2019-21']:['not obtained',''];
   if(k==='shelter') return r.shelter?['Census','2011']:['not obtained',''];
   if(k==='edu') return r.edu?['NFHS-5 proxy','2019-21']:['not obtained',''];
-  if(k==='air') return r.air?['CPCB', String(r.air.year)]:['not obtained',''];
+  if(k==='air'){
+    if(!r.air) return ['not obtained',''];
+    return (String(r.air.year)==='2024') ? ['CPCB, Lok Sabha Q.1438 annexure','2024'] : ['CSE compilation of CPCB data','2021'];
+  }
   if(k==='climate') return r.climate?['IMD normals','1991-20']:['not obtained',''];
   if(k==='livelihood') return r.livelihood?['Census','2011']:['not obtained',''];
   if(k==='power') return r.power?['Discom tariff + CEA mix','2026-27']:['not obtained',''];
@@ -334,7 +382,7 @@ function sourceLine(r){
   if(r.health) y.push('health NFHS-5 2019-21');
   if(r.shelter) y.push('housing Census 2011');
   if(r.edu) y.push('schools NFHS-5 2019-21 (proxy)');
-  if(r.air) y.push('air CPCB '+r.air.year);
+  if(r.air) y.push(String(r.air.year)==='2024'?'air CPCB annexure 2024':'air CSE compilation of CPCB data 2021');
   if(r.climate) y.push('climate IMD '+r.climate.station+' 1991-2020');
   if(r.livelihood) y.push('work Census 2011');
   if(r.power) y.push('power discom tariff 2026-27 and CEA mix (mix estimated)');
@@ -451,7 +499,8 @@ function renderResult(rows, removedFloor, removedCov){
   const byScore = rows.slice();
   const band = rows.filter(x=>x.band===1);
   const top = band.filter(x=>x.anchor)[0] || band[0];
-  const chosen = {lo: top.lo, hi: Math.max.apply(null, band.map(x=>x.hi))};
+  const chosen = {lo: top.lo, hi: top.hi};
+  const bandSpan = {lo: Math.min.apply(null, band.map(x=>x.lo)), hi: Math.max.apply(null, band.map(x=>x.hi))};
   const level = band.filter(x=>x!==top).map(x=>x.r.district);
   const bandNote = band.length>1 ? (band.length+' districts are inseparable on the intervals: none of them can be put above another. They are listed alphabetically; the one shown is the anchor, the district with the highest lower bound in the band.') : '';
   const stateBlock = STATE ? stateRanking(byScore) + stateStability(rows, top.r.district) : '';
@@ -465,7 +514,7 @@ function renderResult(rows, removedFloor, removedCov){
       '<div class="a-state">'+top.r.state+'</div>'+
       '<div class="a-row">'+
         '<div>'+
-          '<div class="a-score"><b>'+Math.round(top.p*100)+'%</b> chance of being in the top tenth<span>Score '+top.score.toFixed(1)+' of 100 · 90 per cent interval '+chosen.lo.toFixed(1)+' to '+chosen.hi.toFixed(1)+' · band 1 of '+window.__bands+', '+band.length+' districts in it</span></div>'+
+          '<div class="a-score"><b>'+Math.round(top.p*100)+'%</b> chance of being in the top tenth<span>Score '+top.score.toFixed(1)+' of 100 · this district 90 per cent interval '+chosen.lo.toFixed(1)+' to '+chosen.hi.toFixed(1)+' · band 1 of '+window.__bands+', '+band.length+' districts, the band spanning '+bandSpan.lo.toFixed(1)+' to '+bandSpan.hi.toFixed(1)+'</span></div>'+
           '<p class="a-level"><b>'+(level.length? 'Level with '+level.slice(0,6).join(', ')+(level.length>6? ' and '+(level.length-6)+' more' : '') : 'Nothing else is level with it')+'</b></p>'+
           '<p class="a-why">'+(level.length? 'Their intervals overlap this one, so the data does not separate them. Any of them answers your four questions equally well.' : 'No other district overlaps its interval under your settings.')+'</p>'+
       (bandNote? '<p class="a-why">'+bandNote+'</p>' : '')+
@@ -834,7 +883,7 @@ function detail(r){
     if(wt.stage!==null&&wt.stage!==undefined) bits.push('Stage of extraction '+wt.stage+'%');
     if(wt.safety!==null&&wt.safety!==undefined) bits.push('samples above a BIS limit '+(100-wt.safety).toFixed(1)+'% of '+wt.n);
     items.push(['Water', bits.join(' \u00b7 '),
-      'Stage of groundwater extraction from the Central Ground Water Board 2025 assessment; sample results from the National Water Data Portal collection of CGWB analyses',
+      'Stage of groundwater extraction from the Central Ground Water Board 2025 assessment; sample results from the National Water Data Portal collection of CGWB analyses, compared against the BIS IS 10500:2012 acceptable limit; the working-tap part counts rural households only, which is all the Jal Jeevan Mission reports',
       (wt.safety===null||wt.safety===undefined?'This district has fewer than 30 water samples in the national collection, so it is scored on pressure alone. ':'')+'Stage of extraction measures how hard the aquifer is being drawn, not whether the water is safe to drink or arrives every day.']);
   }
   if(r.climate){
@@ -1235,7 +1284,9 @@ function renderMap(){
 function renderManifest(){
   const el=document.getElementById('manifest-table'); if(!el||typeof MANIFEST==='undefined') return;
   el.innerHTML='<table id="mftable"><thead><tr><th>Input</th><th>Publisher</th><th style="width:90px">Retrieved</th><th style="width:90px">Bytes</th><th style="width:180px">SHA-256</th></tr></thead><tbody>'
-   +MANIFEST.entries.map(e=>'<tr><td data-l="Input">'+e.file+(e.note?'<br><span style="color:var(--muted);font-size:11.5px">'+e.note+'</span>':'')+'</td><td data-l="Publisher">'+e.publisher+'</td><td data-l="Retrieved" class="n">'+e.retrieved+'</td><td data-l="Bytes" class="n">'+e.bytes.toLocaleString('en-IN')+'</td><td data-l="SHA-256" class="n" style="font-size:10.5px;word-break:break-all">'+e.sha256+'</td></tr>').join('')
+   +MANIFEST.entries.map(e=>'<tr><td data-l="Input">'+e.file+(e.note?'<br><span style="color:var(--muted);font-size:11.5px">'+e.note+'</span>':'')+
+    '<br><span style="color:var(--muted);font-size:11.5px">'+(e.table_id||'')+'</span>'+
+    '<br><span style="color:var(--muted);font-size:11.5px">'+(e.reference_period||'')+' · '+(e.grain||'')+'</span>'+'</td><td data-l="Publisher">'+e.publisher+'</td><td data-l="Retrieved" class="n">'+e.retrieved+'</td><td data-l="Bytes" class="n">'+e.bytes.toLocaleString('en-IN')+'</td><td data-l="SHA-256" class="n" style="font-size:10.5px;word-break:break-all">'+e.sha256+'</td></tr>').join('')
    +'</tbody></table>';
 }
 

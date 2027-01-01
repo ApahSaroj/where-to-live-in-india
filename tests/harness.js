@@ -112,7 +112,8 @@ globalThis.__api = {
   get COV(){return COV}, setCov(v){COV=v},
   get KIDS(){return KIDS}, setKids(v){KIDS=v},
   get STATE(){return STATE}, setState(v){STATE=v},
-  stateOf, hashStr, scale, basis, chipValue, sourceLine, yearsOf, whyLine, dimLabel, IND_SCALE
+  stateOf, hashStr, scale, basis, chipValue, sourceLine, yearsOf, whyLine, dimLabel, IND_SCALE,
+  DRAWS, MISS_BOUNDS, bandRows, floorClass, dimInterval, canonicalKey
 };`;
   vm.runInContext(body + '\n' + expose, ctx, { filename: 'appRuntime.ts' });
   const api = ctx.__api;

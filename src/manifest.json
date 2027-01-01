@@ -8,7 +8,10 @@
    "retrieved": "2027-01-01",
    "bytes": 10954273,
    "sha256": "f2453ccf635761707926610e5d96300ae0ab1abf748a860bc3b3a998a32f7b8a",
-   "note": "Stage of extraction, Annexure II"
+   "note": "Stage of extraction, Annexure II",
+   "table_id": "Annexure II, district-wise dynamic ground water resource assessment",
+   "reference_period": "2025",
+   "grain": "district; matched to this frame by district name and state, then joined on the LGD district code"
   },
   {
    "file": "gw_quality_by_code.csv",
@@ -17,7 +20,10 @@
    "retrieved": "2027-01-01",
    "bytes": 15442,
    "sha256": "8007c0dbce641ef7b6503b1fee54ca84fab156938b2f6d3d4cb5c26b217b5b3d",
-   "note": "Per-district sample counts and exceedance shares"
+   "note": "Per-district sample counts and exceedance shares",
+   "table_id": "CGWB manual chemical parameters, 63 state files, station rows counted per district",
+   "reference_period": "2000-2025",
+   "grain": "district, by the District LGD Code carried on each station sample"
   },
   {
    "file": "LGD_Districts.parquet",
@@ -26,7 +32,10 @@
    "retrieved": "2027-01-01",
    "bytes": 34454472,
    "sha256": "3482b2d53e42a62b80fa36b156995ddee8a33e6c73c8c2b2764084234967571a",
-   "note": "District polygons, simplified for the map"
+   "note": "District polygons, simplified for the map",
+   "table_id": "Local Government Directory district release (ramSeraph build of the LGD register)",
+   "reference_period": "boundary vintages 2011 to 2024, per row in year_stat",
+   "grain": "district polygon keyed by dist_lgd; the join key for every other dataset"
   },
   {
    "file": "FHTC state reports (34 files)",
@@ -35,7 +44,10 @@
    "retrieved": "2027-01-01",
    "bytes": 316297750,
    "sha256": "60568c237a297d93078bae27f7439de631a10bb16f671779d58958a0ce3fbd0b",
-   "note": "Combined hash over the sorted per-file hashes"
+   "note": "Combined hash over the sorted per-file hashes",
+   "table_id": "Functionality Assessment of Household Tap Connections 2024, state reports, table \"working status of tap connection at household level\"",
+   "reference_period": "2024",
+   "grain": "district, 522 parsed rows joined by LGD code, 418 matched"
   },
   {
    "file": "where-to-live-d65cb912.html",
@@ -44,7 +56,10 @@
    "retrieved": "2026-12-31",
    "bytes": 545408,
    "sha256": "29f567ef39a032f2b5c1b7f4d77ac295e2582b9833948b92060fd876f748753e",
-   "note": "Base markup and script"
+   "note": "Base markup and script",
+   "table_id": "the app as originally built: markup and script",
+   "reference_period": "2026-12-31",
+   "grain": "not applicable, this is the page shell"
   },
   {
    "file": "src/water.json",
@@ -53,7 +68,10 @@
    "retrieved": "2027-01-01",
    "bytes": 46539,
    "sha256": "2868fdea25994524f24a2fbf8c196f102167cc02b356c5e2e450e9467917abf3",
-   "note": "Derived from cgwb2025.pdf"
+   "note": "Derived from cgwb2025.pdf",
+   "table_id": "derived from cgwb2025.pdf Annexure II",
+   "reference_period": "2025",
+   "grain": "district by LGD code"
   },
   {
    "file": "src/water_quality.json",
@@ -62,7 +80,10 @@
    "retrieved": "2027-01-01",
    "bytes": 20119,
    "sha256": "43cb1b3ae4294c4d6d3483742717b2931864bb1cfac809b99bfaac648dcfbb5d",
-   "note": "Derived from gw_quality_by_code.csv"
+   "note": "Derived from gw_quality_by_code.csv",
+   "table_id": "derived from gw_quality_by_code.csv",
+   "reference_period": "2000-2025",
+   "grain": "district by LGD code"
   },
   {
    "file": "src/jjm_tap.json",
@@ -71,7 +92,10 @@
    "retrieved": "2027-01-01",
    "bytes": 5501,
    "sha256": "8fc5c7a435f3fb5d11e1801097198460700a873a4fbf5dcf9bd1ae46059b16d0",
-   "note": "Derived from the FHTC state reports"
+   "note": "Derived from the FHTC state reports",
+   "table_id": "derived from the FHTC state reports",
+   "reference_period": "2024",
+   "grain": "district by LGD code"
   },
   {
    "file": "src/lgd_codes.json",
@@ -80,7 +104,10 @@
    "retrieved": "2027-01-01",
    "bytes": 111849,
    "sha256": "35a1e3a9b3634deadbc58267e4d7f0b07df3efa1d680b90ed8067929c566941b",
-   "note": "District to LGD code match"
+   "note": "District to LGD code match",
+   "table_id": "district name to LGD code match, with alias and parent entries",
+   "reference_period": "register as published, 2011 to 2024 vintages",
+   "grain": "district name to LGD code, by state and normalised name"
   },
   {
    "file": "src/lgd_neighbours.json",
@@ -89,7 +116,10 @@
    "retrieved": "2027-01-01",
    "bytes": 27613,
    "sha256": "97d388d06d7b2db0ebd515bfc0119059da2a6a64174b325c3843c815e8652a87",
-   "note": "Adjacency from the LGD boundaries"
+   "note": "Adjacency from the LGD boundaries",
+   "table_id": "adjacency derived from the LGD district polygons",
+   "reference_period": "same as the boundary release",
+   "grain": "district adjacency by LGD code"
   },
   {
    "file": "src/map_paths.json",
@@ -98,7 +128,22 @@
    "retrieved": "2027-01-01",
    "bytes": 408687,
    "sha256": "25b756601053306a132bf85a049052feb771510ef99a12ea8c5188b83d580305",
-   "note": "Simplified polygons"
+   "note": "Simplified polygons",
+   "table_id": "simplified district polygons derived from LGD_Districts.parquet",
+   "reference_period": "same as the boundary release",
+   "grain": "district polygon keyed by LGD code, or by a parent key for an undivided district"
+  },
+  {
+   "file": "src/air.json",
+   "path": "/downloads/wtl-app/src/air.json",
+   "publisher": "Derived in this build from two upstream sources: annual average PM2.5 for eight urban agglomerations, CPCB annexure to Lok Sabha unstarred question 1438 (2024); and annual average PM2.5 for 2021 from the Centre for Science and Environment Urban Lab compilation of CPCB station data. The upstream CSE file is not held in this build, so no hash of it can be given.",
+   "table_id": "CPCB Lok Sabha Q.1438 annexure II (2024, eight urban agglomerations); CSE Urban Lab annual averages 2021, trend stations meeting the data-completeness rules",
+   "reference_period": "2021 and 2024",
+   "grain": "city or urban agglomeration monitor, carried to the district that contains it; not a district measurement and not population-weighted",
+   "retrieved": "2027-01-01",
+   "bytes": 9527,
+   "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5",
+   "note": "One entry per vintage in the page text; this file carries both"
   }
  ]
 }

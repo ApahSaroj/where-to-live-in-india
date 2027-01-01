@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:06:38.325Z",
+ "generated": "2027-01-01T01:12:21.338Z",
  "results": [
   {
    "gate": "A",
@@ -52,32 +52,32 @@
   {
    "gate": "C",
    "name": "C1 every manifest entry carries the six provenance fields",
-   "pass": false,
-   "detail": "11 manifest entries; missing table_id on 11, reference_period on 11, spatial_grain_and_join on 11. Present: publisher, retrieved, bytes, sha256, note (appRuntime.ts:7-110)"
+   "pass": true,
+   "detail": "all six fields present on every entry"
   },
   {
    "gate": "C",
    "name": "C2 sha256 and access date are well formed",
    "pass": true,
-   "detail": "11 entries, all hashes 64 hex, all dates ISO"
+   "detail": "12 entries, all hashes 64 hex, all dates ISO"
   },
   {
    "gate": "C",
    "name": "C3 the air series has a manifest entry with a raw file hash",
-   "pass": false,
-   "detail": "no manifest entry covers the air series, so the PM2.5 figures have no raw file and no hash; the manifest lists cgwb2025.pdf, gw_quality_by_code.csv, LGD_Districts.parquet, FHTC state reports (34 files), where-to-live-d65cb912.html, src/water.json, src/water_quality.json, src/jjm_tap.json, src/lgd_codes.json, src/lgd_neighbours.json, src/map_paths.json"
+   "pass": true,
+   "detail": "1 entries cover air"
   },
   {
    "gate": "C",
-   "name": "C4 the district chip does not label CSE-compiled air as CPCB",
-   "pass": false,
-   "detail": "76 districts carry 2021 air from the CSE compilation, but basis() labels every air row \"CPCB\" (appRuntime.ts:244), and the chip prints it as the source; the sources table at base_v35.html:365 correctly names Centre for Science and Environment"
+   "name": "C4 air rows are attributed to the right publisher per vintage",
+   "pass": true,
+   "detail": "76 districts attributed to the CSE compilation of CPCB data, 4 to the CPCB annexure; years present {\"2021\":76,\"2024\":4}"
   },
   {
    "gate": "C",
    "name": "C5 the Jal Jeevan row says the coverage is rural only",
-   "pass": false,
-   "detail": "4 rows mention Jal Jeevan and 4 do not say rural. First: \"Water How hard the aquifer is being drawn, how often the water sampled there exceeds a safety limit, and whether installed taps work Central Ground Water Board, 2025 assessment; CGWB sample results through the National Water Data Portal; Ja\"; JJM covers rural households only, so a district tap figure read as all households is overstated"
+   "pass": true,
+   "detail": "4 Jal Jeevan rows, all name rural"
   },
   {
    "gate": "C",
@@ -88,14 +88,26 @@
   {
    "gate": "C",
    "name": "C7 the water rows name the BIS limit class they use",
-   "pass": false,
-   "detail": "4 water rows, none names a BIS limit class: \"National Water Data Portal, CGWB water quality collection CKAN API and CSV download, 62 state files 174,635 station samples, each carrying a district code and 26 chemical parameters. Samples are counted per district; the share exceeding the\""
+   "pass": true,
+   "detail": "both classes named"
   },
   {
    "gate": "C",
    "name": "C8 the water row prints the sample-year range the data actually has",
-   "pass": false,
-   "detail": "the row prints \"1961 to 2025\"; the cached 174,635 samples run 2000 to 2025 (base_v35.html, ground water quality row)"
+   "pass": true,
+   "detail": "row prints 2000 to 2025, matching the cache"
+  },
+  {
+   "gate": "C",
+   "name": "C9 the method prose states the arithmetic the code actually runs",
+   "pass": true,
+   "detail": "draw count, missing-dimension rule, floor grades, band rule and seed all stated and matching the runtime"
+  },
+  {
+   "gate": "C",
+   "name": "C10 the page logs what it tried and did not use",
+   "pass": true,
+   "detail": "the log names every dataset that was tried and left out, with the PLFS counts and the NFHS-6 blockers"
   },
   {
    "gate": "D",

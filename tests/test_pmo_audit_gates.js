@@ -184,18 +184,27 @@ test('C', 'C3 the air series has a manifest entry with a raw file hash', () => {
   return pass(`${air.length} entries cover air`);
 });
 
-test('C', 'C4 the district chip does not label CSE-compiled air as CPCB', () => {
+test('C', 'C4 air rows are attributed to the right publisher per vintage', () => {
   const years = {};
   DATA.districts.forEach(r => { if (r.air) years[r.air.year] = (years[r.air.year] || 0) + 1; });
-  const cseRows = DATA.districts.filter(r => r.air && String(r.air.year) === '2021');
-  if (!cseRows.length) return pass('no 2021 air rows; years present: ' + JSON.stringify(years));
-  const basis = app.basis('air', cseRows[0]);
-  if (/cpcb/i.test(basis[0])) return fail(`${cseRows.length} districts carry 2021 air from the CSE compilation, but basis() labels every air row "${basis[0]}" (appRuntime.ts:244), and the chip prints it as the source; the sources table at base_v35.html:365 correctly names Centre for Science and Environment`);
-  return pass('basis labels match the source');
+  const cse = DATA.districts.filter(r => r.air && String(r.air.year) === '2021');
+  const cpcb = DATA.districts.filter(r => r.air && String(r.air.year) === '2024');
+  if (!cse.length && !cpcb.length) return pass('no air rows to check: ' + JSON.stringify(years));
+  if (cse.length) {
+    const lab = app.basis('air', cse[0])[0];
+    if (!/CSE/i.test(lab)) return fail(`${cse.length} districts carry 2021 air from the CSE compilation but the chip says "${lab}"`);
+    if (/^CPCB$/i.test(lab)) return fail('the 2021 rows are still attributed to CPCB alone');
+  }
+  if (cpcb.length) {
+    const lab = app.basis('air', cpcb[0])[0];
+    if (!/CPCB/i.test(lab)) return fail(`${cpcb.length} districts carry the 2024 CPCB annexure but the chip says "${lab}"`);
+  }
+  return pass(`${cse.length} districts attributed to the CSE compilation of CPCB data, ${cpcb.length} to the CPCB annexure; years present ${JSON.stringify(years)}`);
 });
 
 const base = fs.readFileSync(path.join(ROOT, 'src/base_v35.html'), 'utf8');
 const trs = base.split('<tr>').map(s => s.split('</tr>')[0].replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim());
+const pageText = base.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&deg;/g, 'deg').replace(/\s+/g, ' ');
 
 test('C', 'C5 the Jal Jeevan row says the coverage is rural only', () => {
   const rows = trs.filter(t => /Jal Jeevan/i.test(t));
@@ -237,6 +246,35 @@ test('C', 'C8 the water row prints the sample-year range the data actually has',
     return fail(`the row prints "${m[1]} to ${m[2]}"; the cached ${w.rows.toLocaleString()} samples run ${w.year_min} to ${w.year_max} (base_v35.html, ground water quality row)`);
   }
   return pass(`row prints ${m[1]} to ${m[2]}, matching the cache`);
+});
+
+test('C', 'C9 the method prose states the arithmetic the code actually runs', () => {
+  const prose = pageText;
+  const problems = [];
+  if (!/repeating that whole calculation 200 times/.test(prose)) problems.push('the prose does not state the draw count');
+  if (app.DRAWS !== 200) problems.push('the code uses ' + app.DRAWS + ' draws, the prose says 200');
+  if (!/5th and 95th percentile of that dimension's measured districts/.test(prose)) problems.push('the prose does not state the missing-dimension rule');
+  if (!/unverified/.test(prose) || !/borderline/.test(prose)) problems.push('the prose does not state the floor grades');
+  if (!/highest lower bound/.test(prose) || !/alphabetical/.test(prose)) problems.push('the prose does not state the band rule');
+  if (!/register code, not its name/.test(prose)) problems.push('the prose does not state what the seed is');
+  const b = app.MISS_BOUNDS.air;
+  if (!(b && b.hi > b.lo)) problems.push('the missing-dimension bounds are not a range');
+  if (problems.length) return fail(problems.join('; '));
+  return pass('draw count, missing-dimension rule, floor grades, band rule and seed all stated and matching the runtime');
+});
+
+test('C', 'C10 the page logs what it tried and did not use', () => {
+  const sec = base.slice(base.indexOf('Tried and not used'), base.indexOf('</section>', base.indexOf('Tried and not used')));
+  const text = sec.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  if (!text) return fail('no "Tried and not used" log on the page');
+  const need = {
+    PLFS: /PLFS 2025/, '585 districts': /585 districts/, '47 pooled cells': /47 cells/, 'six UTs': /[Ss]ix union territories/,
+    'NFHS-6': /NFHS-6/, Manipur: /Manipur/, 'Andhra 13': /13 districts/, anaemia: /ICMR/,
+    NCRB: /NCRB/, TRAI: /TRAI/, PRANA: /PRANA/, UDISE: /UDISE/, AMRUT: /AMRUT/, ASUSE: /ASUSE/
+  };
+  const missing = Object.keys(need).filter(k => !need[k].test(text));
+  if (missing.length) return fail('the log is missing: ' + missing.join(', '));
+  return pass('the log names every dataset that was tried and left out, with the PLFS counts and the NFHS-6 blockers');
 });
 
 // ---------------------------------------------------------------- GATE D

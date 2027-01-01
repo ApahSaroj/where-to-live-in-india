@@ -1,0 +1,566 @@
+{
+ "note": "Air series as carried by this build: the 2021 annual averages come from the Centre for Science and Environment Urban Lab compilation of CPCB station data, the 2024 figures from the CPCB annexure to Lok Sabha unstarred question 1438. The upstream CSE file is not held in this build, so its own hash cannot be given; this extract is hashed instead.",
+ "count": 80,
+ "rows": [
+  {
+   "district": "Chittoor",
+   "state": "Andhra Pradesh",
+   "mapkey": "503",
+   "pm25": 28.0,
+   "year": 2021
+  },
+  {
+   "district": "Kamrup Metropolitan",
+   "state": "Assam",
+   "mapkey": "618",
+   "pm25": 63.0,
+   "year": 2021
+  },
+  {
+   "district": "Gaya",
+   "state": "Bihar",
+   "mapkey": "196",
+   "pm25": 63.0,
+   "year": 2021
+  },
+  {
+   "district": "Muzaffarpur",
+   "state": "Bihar",
+   "mapkey": "208",
+   "pm25": 98.0,
+   "year": 2021
+  },
+  {
+   "district": "Patna",
+   "state": "Bihar",
+   "mapkey": "212",
+   "pm25": 113.0,
+   "year": 2021
+  },
+  {
+   "district": "Chandigarh",
+   "state": "Chandigarh",
+   "mapkey": "44",
+   "pm25": 39.0,
+   "year": 2021
+  },
+  {
+   "district": "Gandhinagar",
+   "state": "Gujarat",
+   "mapkey": "446",
+   "pm25": 34.0,
+   "year": 2021
+  },
+  {
+   "district": "Surat",
+   "state": "Gujarat",
+   "mapkey": "459",
+   "pm25": 34,
+   "year": 2024
+  },
+  {
+   "district": "Valsad",
+   "state": "Gujarat",
+   "mapkey": "462",
+   "pm25": 57.0,
+   "year": 2021
+  },
+  {
+   "district": "Ambala",
+   "state": "Haryana",
+   "mapkey": "58",
+   "pm25": 62.0,
+   "year": 2021
+  },
+  {
+   "district": "Bhiwani",
+   "state": "Haryana",
+   "mapkey": "59",
+   "pm25": 50.0,
+   "year": 2021
+  },
+  {
+   "district": "Faridabad",
+   "state": "Haryana",
+   "mapkey": "60",
+   "pm25": 106.0,
+   "year": 2021
+  },
+  {
+   "district": "Hisar",
+   "state": "Haryana",
+   "mapkey": "63",
+   "pm25": 93.0,
+   "year": 2021
+  },
+  {
+   "district": "Jhajjar",
+   "state": "Haryana",
+   "mapkey": "64",
+   "pm25": 92.0,
+   "year": 2021
+  },
+  {
+   "district": "Jind",
+   "state": "Haryana",
+   "mapkey": "65",
+   "pm25": 89.0,
+   "year": 2021
+  },
+  {
+   "district": "Kaithal",
+   "state": "Haryana",
+   "mapkey": "66",
+   "pm25": 58.0,
+   "year": 2021
+  },
+  {
+   "district": "Karnal",
+   "state": "Haryana",
+   "mapkey": "67",
+   "pm25": 61.0,
+   "year": 2021
+  },
+  {
+   "district": "Palwal",
+   "state": "Haryana",
+   "mapkey": "619",
+   "pm25": 37.0,
+   "year": 2021
+  },
+  {
+   "district": "Panchkula",
+   "state": "Haryana",
+   "mapkey": "70",
+   "pm25": 49.0,
+   "year": 2021
+  },
+  {
+   "district": "Panipat",
+   "state": "Haryana",
+   "mapkey": "71",
+   "pm25": 62.0,
+   "year": 2021
+  },
+  {
+   "district": "Rohtak",
+   "state": "Haryana",
+   "mapkey": "73",
+   "pm25": 90.0,
+   "year": 2021
+  },
+  {
+   "district": "Sirsa",
+   "state": "Haryana",
+   "mapkey": "74",
+   "pm25": 58.0,
+   "year": 2021
+  },
+  {
+   "district": "Sonipat",
+   "state": "Haryana",
+   "mapkey": "75",
+   "pm25": 56.0,
+   "year": 2021
+  },
+  {
+   "district": "Yamunanagar",
+   "state": "Haryana",
+   "mapkey": "76",
+   "pm25": 80.0,
+   "year": 2021
+  },
+  {
+   "district": "Srinagar",
+   "state": "Jammu And Kashmir",
+   "mapkey": "13",
+   "pm25": 35.0,
+   "year": 2021
+  },
+  {
+   "district": "Bagalkot",
+   "state": "Karnataka",
+   "mapkey": "524",
+   "pm25": 21.0,
+   "year": 2021
+  },
+  {
+   "district": "Dakshina Kannada",
+   "state": "Karnataka",
+   "mapkey": "534",
+   "pm25": 27.0,
+   "year": 2021
+  },
+  {
+   "district": "Davanagere",
+   "state": "Karnataka",
+   "mapkey": "535",
+   "pm25": 14.0,
+   "year": 2021
+  },
+  {
+   "district": "Raichur",
+   "state": "Karnataka",
+   "mapkey": "546",
+   "pm25": 33.0,
+   "year": 2021
+  },
+  {
+   "district": "Ernakulam",
+   "state": "Kerala",
+   "mapkey": "555",
+   "pm25": 25.0,
+   "year": 2021
+  },
+  {
+   "district": "Kollam",
+   "state": "Kerala",
+   "mapkey": "559",
+   "pm25": 39.0,
+   "year": 2021
+  },
+  {
+   "district": "Kozhikode",
+   "state": "Kerala",
+   "mapkey": "561",
+   "pm25": 20.0,
+   "year": 2021
+  },
+  {
+   "district": "Thiruvananthapuram",
+   "state": "Kerala",
+   "mapkey": "565",
+   "pm25": 25.0,
+   "year": 2021
+  },
+  {
+   "district": "Thrissur",
+   "state": "Kerala",
+   "mapkey": "566",
+   "pm25": 27.0,
+   "year": 2021
+  },
+  {
+   "district": "Bhopal",
+   "state": "Madhya Pradesh",
+   "mapkey": "396",
+   "pm25": 46.0,
+   "year": 2021
+  },
+  {
+   "district": "Damoh",
+   "state": "Madhya Pradesh",
+   "mapkey": "400",
+   "pm25": 41.0,
+   "year": 2021
+  },
+  {
+   "district": "Dewas",
+   "state": "Madhya Pradesh",
+   "mapkey": "402",
+   "pm25": 40.0,
+   "year": 2021
+  },
+  {
+   "district": "Dhar",
+   "state": "Madhya Pradesh",
+   "mapkey": "403",
+   "pm25": 50.0,
+   "year": 2021
+  },
+  {
+   "district": "Gwalior",
+   "state": "Madhya Pradesh",
+   "mapkey": "407",
+   "pm25": 62.0,
+   "year": 2021
+  },
+  {
+   "district": "Indore",
+   "state": "Madhya Pradesh",
+   "mapkey": "410",
+   "pm25": 49.0,
+   "year": 2021
+  },
+  {
+   "district": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "mapkey": "411",
+   "pm25": 50.0,
+   "year": 2021
+  },
+  {
+   "district": "Ratlam",
+   "state": "Madhya Pradesh",
+   "mapkey": "423",
+   "pm25": 42.0,
+   "year": 2021
+  },
+  {
+   "district": "Sagar",
+   "state": "Madhya Pradesh",
+   "mapkey": "425",
+   "pm25": 37.0,
+   "year": 2021
+  },
+  {
+   "district": "Satna",
+   "state": "Madhya Pradesh",
+   "mapkey": "426",
+   "pm25": 22.0,
+   "year": 2021
+  },
+  {
+   "district": "Singrauli",
+   "state": "Madhya Pradesh",
+   "mapkey": "638",
+   "pm25": 87.0,
+   "year": 2021
+  },
+  {
+   "district": "Ujjain",
+   "state": "Madhya Pradesh",
+   "mapkey": "435",
+   "pm25": 47.0,
+   "year": 2021
+  },
+  {
+   "district": "Chandrapur",
+   "state": "Maharashtra",
+   "mapkey": "473",
+   "pm25": 44.0,
+   "year": 2021
+  },
+  {
+   "district": "Nagpur",
+   "state": "Maharashtra",
+   "mapkey": "484",
+   "pm25": 34.0,
+   "year": 2021
+  },
+  {
+   "district": "Nashik",
+   "state": "Maharashtra",
+   "mapkey": "487",
+   "pm25": 40.0,
+   "year": 2021
+  },
+  {
+   "district": "Pune",
+   "state": "Maharashtra",
+   "mapkey": "490",
+   "pm25": 37,
+   "year": 2024
+  },
+  {
+   "district": "Solapur",
+   "state": "Maharashtra",
+   "mapkey": "496",
+   "pm25": 34.0,
+   "year": 2021
+  },
+  {
+   "district": "Thane",
+   "state": "Maharashtra",
+   "mapkey": "497",
+   "pm25": 53.0,
+   "year": 2021
+  },
+  {
+   "district": "Puducherry",
+   "state": "Puducherry",
+   "mapkey": "600",
+   "pm25": 21.0,
+   "year": 2021
+  },
+  {
+   "district": "Amritsar",
+   "state": "Punjab",
+   "mapkey": "27",
+   "pm25": 51.0,
+   "year": 2021
+  },
+  {
+   "district": "Jalandhar",
+   "state": "Punjab",
+   "mapkey": "34",
+   "pm25": 55.0,
+   "year": 2021
+  },
+  {
+   "district": "Ludhiana",
+   "state": "Punjab",
+   "mapkey": "36",
+   "pm25": 55.0,
+   "year": 2021
+  },
+  {
+   "district": "Patiala",
+   "state": "Punjab",
+   "mapkey": "41",
+   "pm25": 50.0,
+   "year": 2021
+  },
+  {
+   "district": "Ajmer",
+   "state": "Rajasthan",
+   "mapkey": "86",
+   "pm25": 45.0,
+   "year": 2021
+  },
+  {
+   "district": "Alwar",
+   "state": "Rajasthan",
+   "mapkey": "87",
+   "pm25": 43.0,
+   "year": 2021
+  },
+  {
+   "district": "Jaipur",
+   "state": "Rajasthan",
+   "mapkey": "102",
+   "pm25": 60.0,
+   "year": 2021
+  },
+  {
+   "district": "Jodhpur",
+   "state": "Rajasthan",
+   "mapkey": "107",
+   "pm25": 75.0,
+   "year": 2021
+  },
+  {
+   "district": "Kota",
+   "state": "Rajasthan",
+   "mapkey": "109",
+   "pm25": 61.0,
+   "year": 2021
+  },
+  {
+   "district": "Pali",
+   "state": "Rajasthan",
+   "mapkey": "111",
+   "pm25": 58.0,
+   "year": 2021
+  },
+  {
+   "district": "Udaipur",
+   "state": "Rajasthan",
+   "mapkey": "117",
+   "pm25": 56.0,
+   "year": 2021
+  },
+  {
+   "district": "Chennai",
+   "state": "Tamil Nadu",
+   "mapkey": "568",
+   "pm25": 27,
+   "year": 2024
+  },
+  {
+   "district": "West Tripura",
+   "state": "Tripura",
+   "mapkey": "272",
+   "pm25": 49.0,
+   "year": 2021
+  },
+  {
+   "district": "Agra",
+   "state": "Uttar Pradesh",
+   "mapkey": "118",
+   "pm25": 80.0,
+   "year": 2021
+  },
+  {
+   "district": "Bulandshahr",
+   "state": "Uttar Pradesh",
+   "mapkey": "134",
+   "pm25": 94.0,
+   "year": 2021
+  },
+  {
+   "district": "Gautam Buddha Nagar",
+   "state": "Uttar Pradesh",
+   "mapkey": "144",
+   "pm25": 101.0,
+   "year": 2021
+  },
+  {
+   "district": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "mapkey": "145",
+   "pm25": 116.0,
+   "year": 2021
+  },
+  {
+   "district": "Kanpur Nagar",
+   "state": "Uttar Pradesh",
+   "mapkey": "157",
+   "pm25": 83.0,
+   "year": 2021
+  },
+  {
+   "district": "Lucknow",
+   "state": "Uttar Pradesh",
+   "mapkey": "162",
+   "pm25": 87.0,
+   "year": 2021
+  },
+  {
+   "district": "Meerut",
+   "state": "Uttar Pradesh",
+   "mapkey": "169",
+   "pm25": 83.0,
+   "year": 2021
+  },
+  {
+   "district": "Moradabad",
+   "state": "Uttar Pradesh",
+   "mapkey": "171",
+   "pm25": 99.0,
+   "year": 2021
+  },
+  {
+   "district": "Muzaffarnagar",
+   "state": "Uttar Pradesh",
+   "mapkey": "172",
+   "pm25": 77.0,
+   "year": 2021
+  },
+  {
+   "district": "Varanasi",
+   "state": "Uttar Pradesh",
+   "mapkey": "187",
+   "pm25": 62.0,
+   "year": 2021
+  },
+  {
+   "district": "Barddhaman",
+   "state": "West Bengal",
+   "mapkey": "306",
+   "pm25": 81.0,
+   "year": 2021
+  },
+  {
+   "district": "Darjeeling",
+   "state": "West Bengal",
+   "mapkey": "309",
+   "pm25": 60.0,
+   "year": 2021
+  },
+  {
+   "district": "Kolkata",
+   "state": "West Bengal",
+   "mapkey": "315",
+   "pm25": 48,
+   "year": 2024
+  },
+  {
+   "district": "Purba Medinipur",
+   "state": "West Bengal",
+   "mapkey": "317",
+   "pm25": 41.0,
+   "year": 2021
+  }
+ ]
+}
