@@ -168,8 +168,8 @@ footer{border-top:1px solid var(--ink);margin-top:52px;padding-top:18px;font-siz
   .rcard .rk{grid-area:rk}.rcard .nm{grid-area:nm}.rcard .sc{grid-area:sc}.rcard .why{grid-area:why}
   .miss-list{columns:1}
   table{font-size:12px;display:block;overflow-x:auto;max-width:100%}
-  #s1 table th:nth-child(5),#s1 table td:nth-child(5){display:none}
-  #validity table th:nth-child(4),#validity table td:nth-child(4){display:none}
+  #s1 table th:nth-child(5),#s1 table td:nth-child(5){display:table-cell}
+  #validity table th:nth-child(4),#validity table td:nth-child(4){display:table-cell}
   th,td{padding:8px 10px 8px 0}
   table thead,table tbody{display:table;width:100%}
   th,td{padding-right:8px}

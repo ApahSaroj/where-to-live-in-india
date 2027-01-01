@@ -145,6 +145,74 @@ JS.extend([
   "m.near.forEach(n=>{ const xr=(window.__rows||[]).filter(x=>x.r.district===n.district&&x.r.state===n.state)[0]; h += '<tr><td>'+n.district+' <span style=\"color:var(--muted)\">'+n.state+'</span></td><td class=\"n\">'+(xr?('B'+xr.band+' · '+xr.score.toFixed(1)+' · '+xr.lo.toFixed(1)+' to '+xr.hi.toFixed(1)):String(n.rank))+'</td>"),
 ])
 
+# ---------- 5c. the legend accounts for all 709 rows ----------
+JS.append((
+"""  const nScored=Object.keys(scored).length;""",
+"""  const nScored=Object.keys(scored).length;
+  const parentUnscored=DATA.districts.filter(r=>r.parent_of).filter(r=>{const k=_mk(r); return !(k&&scored[k]!==undefined);}).length;"""))
+
+JS.append((
+"""   +'<p class="lede">'+nScored+' districts shaded under the current settings. '+pale.length+' have no score here and stay pale. '
+   +noPoly.length+' have no polygon in the boundary file and are not drawn. '+noCov.length+' polygons carry no public survey coverage and are left unfilled.</p>';""",
+"""   +'<p class="lede">'+nScored+' districts shaded under the current settings. '+pale.length+' have no score here and stay pale. '
+   +parentUnscored+' '+(parentUnscored===1?'is':'are')+' drawn as '+(parentUnscored===1?'its':'their')+' parent outline rather than '+(parentUnscored===1?'its':'their')+' own polygon. '
+   +noPoly.length+' have no polygon in the boundary file and are not drawn. '+noCov.length+' polygons carry no public survey coverage and are left unfilled. '
+   +'Together that accounts for all '+DATA.districts.length+' rows in the frame.</p>';"""))
+
+# ---------- 12a. visible dagger note under the ranked list ----------
+JS.append((
+"""  if(tail) tail.innerHTML =""",
+"""  if(tail) tail.innerHTML = '<p class="lede" style="margin:10px 0 0;font-size:12.5px">&#8225; School score covers the district as drawn today; districts created after this frame are not folded in. The same note is on the schooling chip in each row, and it is printed here because a touch screen cannot open a title tooltip.</p>' +"""))
+
+# ---------- 12b. nav pills open the fold they point into ----------
+JS.append((
+"""    const el=document.getElementById(a.getAttribute('data-t')); if(!el) return;
+    e.preventDefault();""",
+"""    const el=document.getElementById(a.getAttribute('data-t')); if(!el) return;
+    let _d=el; while(_d){ if(_d.tagName==='DETAILS') _d.open=true; _d=_d.parentElement; }
+    e.preventDefault();"""))
+
+# ---------- 12c. section numbers run in order ----------
+JS.append((
+"""renderManifest(); initNav();""",
+"""renderManifest(); initNav();
+(function(){ let n=0; document.querySelectorAll('.snum').forEach(function(el){ n+=1; el.textContent=(n<10?'0':'')+n; }); })();"""))
+
+# ---------- 9d. report rows ----------
+JS.append((
+"""the 61 report rows for districts created after this frame are not folded in""",
+"""the 53 report rows for districts created after this frame are not folded in"""))
+
+# ---------- 6. the appendix stops contradicting the build ----------
+HTML.append((
+"""It reads seven data files and one template, and it hashes itself alongside them.""",
+"""It reads thirteen data files and one template, and it hashes every one of them alongside itself."""))
+
+HTML.append((
+"""Each district is drawn 120 times""",
+"""Each district is drawn 200 times"""))
+
+HTML.append((
+"""The generator is seeded from the district name. The same district therefore gets the same interval on every load.""",
+"""The generator is seeded from the district's register code, not its name. The same district therefore gets the same interval on every load, and a correction to its spelling cannot move it."""))
+
+HTML.append((
+"""Regenerate with <span class="hash">python3 build.py</span>, which reads the eight files above and rewrites this page.""",
+"""Regenerate with <span class="hash">python3 reproduce.py</span>, which verifies the thirteen inputs above and rewrites the scored data, then <span class="hash">python3 make_source.py</span> to rebuild this page."""))
+
+# ---------- 11. the eight agglomerations against the frame ----------
+HTML.append((
+"""Delhi's figure there is for the whole National Capital Territory. The rest use""",
+"""Delhi's figure there is for the whole National Capital Territory. Those eight agglomerations are 4 district rows in this 709-district frame; 76 rows carry the 2021 CSE compilation, 80 rows in all. The rest use"""))
+
+# ---------- 12d. mobile keeps every column ----------
+CSS.append((
+"""  #s1 table th:nth-child(5),#s1 table td:nth-child(5){display:none}""",
+"""  #s1 table th:nth-child(5),#s1 table td:nth-child(5){display:table-cell}"""))
+CSS.append((
+"""  #validity table th:nth-child(4),#validity table td:nth-child(4){display:none}""",
+"""  #validity table th:nth-child(4),#validity table td:nth-child(4){display:table-cell}"""))
+
 def apply(html, js, css):
     for ent in JS:
         old, new = ent[0], ent[1]; want = ent[2] if len(ent) > 2 else 1

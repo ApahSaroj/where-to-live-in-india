@@ -808,7 +808,7 @@ function render(){
   renderResult(rows, removedFloor, removedCov);
   paintRows(FIRST_ROWS);
   const tail = document.getElementById('rows-tail');
-  if(tail) tail.innerHTML =
+  if(tail) tail.innerHTML = '<p class="lede" style="margin:10px 0 0;font-size:12.5px">&#8225; School score covers the district as drawn today; districts created after this frame are not folded in. The same note is on the schooling chip in each row, and it is printed here because a touch screen cannot open a title tooltip.</p>' +
     '<p class="lede" style="margin:10px 0 0;font-size:12.5px">† Work describes the shape of work, not its pay. No Indian district series measures wages or vacancies, so a high work score means the district has work outside farming that people take up, not that it pays well.</p>' +
     (thin.length ? '<p class="lede" style="margin:14px 0 0">Not ranked, fewer than three of the '+DATA.counts.ndims+' dimensions measured: <b>' +
       thin.map(x=>x.r.district+' ('+x.cov+')').join(', ') + '</b>. A district with one or two dimensions cannot be placed against one with four.</p>' : '');
@@ -1075,7 +1075,7 @@ function renderStatic(){
   const VAL = [
     ['Health and nutrition','Stunting, underweight, anaemia, institutional births','Whether small children are growing and whether births happen under care','Diet quality, non-communicable disease, adult mortality, and the quality of the care that is reached'],
     ['Shelter and sanitation','Latrine within premises, tap water, water within premises, electricity','Whether a household has the basic fittings','Water safety, supply hours, drainage, waste collection, crowding, rent burden, and anything built after 2011'],
-    ['Schooling (MoE PGI-D)','District score on the Ministry of Education school index','How well the school system a district reports is doing','How much schooling the adults in a district have had, and what a private school there is like. The index is built from data districts upload themselves, and the 61 report rows for districts created after this frame are not folded in'],
+    ['Schooling (MoE PGI-D)','District score on the Ministry of Education school index','How well the school system a district reports is doing','How much schooling the adults in a district have had, and what a private school there is like. The index is built from data districts upload themselves, and the 53 report rows for districts created after this frame are not folded in'],
     ['Air','Annual mean PM2.5 at CPCB monitors','What a monitor in that city recorded across 2024','Exposure where people breathe, indoor air, and the eight cities with no published 2024 figure'],
     ['Climate','Hottest month mean daily maximum, coldest month mean daily minimum','The typical shape of the year at one observatory','Extremes, humidity, heat index, and the difference between a station and a district'],
     ['Work and livelihood','Work participation rate, and the share of workers who are not cultivators or farm labourers','Whether the district economy has work outside farming, and whether people take it up','Wages, vacancies, job security, working conditions and informal employment. No Indian district series measures pay, so this describes the shape of work, not its value'],
@@ -1343,10 +1343,13 @@ function renderMap(){
   const _has={}; DATA.districts.forEach(r=>{ const k=_mk(r); if(k) _has[k]=1; });
   const noCov=Object.keys(paths).filter(c=>!(MAP_PATHS.kinds&&MAP_PATHS.kinds[c])&&!_has[c]);
   const nScored=Object.keys(scored).length;
+  const parentUnscored=DATA.districts.filter(r=>r.parent_of).filter(r=>{const k=_mk(r); return !(k&&scored[k]!==undefined);}).length;
   lg.innerHTML='<div class="mkey">'+[0,0.2,0.4,0.6,0.8,1].map(t=>'<span style="background:'+mapFill(25+65*t)+'"></span>').join('')+'</div>'
    +'<div class="mkl"><span>25</span><span>score, darker is higher</span><span>90</span></div>'
    +'<p class="lede">'+nScored+' districts shaded under the current settings. '+pale.length+' have no score here and stay pale. '
-   +noPoly.length+' have no polygon in the boundary file and are not drawn. '+noCov.length+' polygons carry no public survey coverage and are left unfilled.</p>';
+   +parentUnscored+' '+(parentUnscored===1?'is':'are')+' drawn as '+(parentUnscored===1?'its':'their')+' parent outline rather than '+(parentUnscored===1?'its':'their')+' own polygon. '
+   +noPoly.length+' have no polygon in the boundary file and are not drawn. '+noCov.length+' polygons carry no public survey coverage and are left unfilled. '
+   +'Together that accounts for all '+DATA.districts.length+' rows in the frame.</p>';
   const np=document.getElementById('mapnopoly');
   if(np) np.innerHTML = noPoly.length? ('<b>No polygon in the boundary file: '+noPoly.map(r=>r.district+' ('+r.state+')').join(', ')+'.</b>') : 'Every district in the frame has a polygon.';
 }
@@ -1397,6 +1400,7 @@ function initNav(){
   nav.addEventListener('click',function(e){
     const a=e.target.closest('a'); if(!a) return;
     const el=document.getElementById(a.getAttribute('data-t')); if(!el) return;
+    let _d=el; while(_d){ if(_d.tagName==='DETAILS') _d.open=true; _d=_d.parentElement; }
     e.preventDefault();
     const y=el.getBoundingClientRect().top+window.scrollY-58;
     window.scrollTo({top:y,behavior:'smooth'});
@@ -1415,6 +1419,7 @@ function initNav(){
   });
 })();
 renderManifest(); initNav();
+(function(){ let n=0; document.querySelectorAll('.snum').forEach(function(el){ n+=1; el.textContent=(n<10?'0':'')+n; }); })();
 
 document.getElementById('reset').addEventListener('click',()=>{
   DIMS.forEach(d=>W[d.k]=d.w);
