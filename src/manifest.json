@@ -182,6 +182,30 @@
    "table_id": "power.pras.fun discoms.json and supply.json",
    "reference_period": "2026-27",
    "grain": "discom, mapped to the district it serves, then to the LGD district code"
+  },
+  {
+   "file": "Climatological_Tables_1991-2020.pdf",
+   "path": "data/raw/imd/Climatological_Tables_1991-2020.pdf",
+   "publisher": "India Meteorological Department, Ministry of Earth Sciences, Climatological Tables of Observatories in India 1991-2020, ninth edition 2022. These are the WMO climatological standard normals",
+   "retrieved": "2027-01-01",
+   "bytes": 29722760,
+   "sha256": "09d721ef424f4ad2bb8bc54822d4b802a82b76c911cb4886ba3615e91a544204",
+   "note": "The station normals behind the climate dimension, fetched from imdpune.gov.in at https://imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf on the retrieval date, HTTP 200. 784 observatories. Each district record names the station and the IMD index number it was matched to, and the distance in km",
+   "table_id": "Climatological Tables 1991-2020, the monthly table for each observatory: mean daily maximum and minimum temperature, and rainfall",
+   "reference_period": "1991-2020",
+   "grain": "observatory, by IMD index number and station name"
+  },
+  {
+   "file": "src/wmo.json",
+   "path": "src/wmo.json",
+   "publisher": "Derived in this rebuild from the IMD Climatological Tables 1991-2020",
+   "retrieved": "2027-01-01",
+   "bytes": 241378,
+   "sha256": "9f6a076b493e904ae8c85d9eb7fa1a6b9b09372974e63fb5727e6869fc94808d",
+   "note": "Parsed from the PDF by character column, not by token count. 405 observatories, 399 with an index number. 666 of the 668 districts that carry a climate record resolve to a station here and agree exactly on all three fields; the two that do not are Sukma and Bhadradri Kothagudem, whose station BHADRACHALAM (KOTHAGUDAM) this edition prints without a readable index number",
+   "table_id": "derived from the Climatological Tables 1991-2020, monthly table",
+   "reference_period": "1991-2020",
+   "grain": "observatory, by IMD index number and station name; the district match is the one the page already carries"
   }
  ]
 }

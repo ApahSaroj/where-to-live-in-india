@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T08:04:15.111Z",
+ "generated": "2027-01-01T08:11:01.824Z",
  "results": [
   {
    "gate": "A",
@@ -59,7 +59,7 @@
    "gate": "C",
    "name": "C2 sha256 and access date are well formed",
    "pass": true,
-   "detail": "15 entries, all hashes 64 hex, all dates ISO"
+   "detail": "17 entries, all hashes 64 hex, all dates ISO"
   },
   {
    "gate": "C",
@@ -179,13 +179,13 @@
    "gate": "R",
    "name": "R1 a cold rerun reproduces the payload and the manifest byte for byte, and the page prints the seal",
    "pass": true,
-   "detail": "two cold runs byte-identical, 709 districts, seal fccd7d253729470b printed on the page"
+   "detail": "two cold runs byte-identical, 709 districts, seal e195e2192735ba0a printed on the page"
   },
   {
    "gate": "R",
    "name": "R2 no document states a count that disagrees with src/manifest.json",
    "pass": true,
-   "detail": "manifest lists 15 inputs, 13 of them sealed; 8 stated counts across 6 documents, all agree"
+   "detail": "manifest lists 17 inputs, 15 of them sealed; 8 stated counts across 6 documents, all agree"
   }
  ]
 }

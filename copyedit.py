@@ -249,9 +249,65 @@ DICTATED += [
   'It verifies the SHA-256 of every cached input against the input manifest, then re-derives every score, interval, band, sensitivity and equivalence check from the district records with a fixed seed, and writes <code>data_manifest.json</code>, whose SHA-256 is printed in the row above. It re-derives the statistics from the district records, not the records themselves, and not the compiled page: the markup, the styles and the script that draw them are built separately.'),
 ]
 
+import os as _os
+
+# What each dimension was compiled from, and the files that would let it be
+# rebuilt here. The sentence under the input table is generated from this list,
+# so it cannot go stale: a dimension counts as rebuildable only when the files
+# named for it are actually in the repository.
+_DIM_SOURCES = [
+    ('health', 'NFHS-5', []),
+    ('housing', 'the Census 2011 HL-3 and HL-6 tables', []),
+    ('work', 'the Census 2011 worker tables', []),
+    ('migration', 'the Census 2011 migration tables', []),
+    ('water', 'the Central Ground Water Board assessment', ['src/water.json']),
+    ('schools', 'the PGI-D 2025-26 index', ['src/pgid.json']),
+    ('air', 'the CPCB and CSE station records', ['src/air.json']),
+    ('power', 'the state tariff and generation mix', ['src/power.json']),
+    ('climate', 'the IMD Climatological Tables 1991-2020',
+     ['data/raw/imd/Climatological_Tables_1991-2020.pdf', 'src/wmo.json']),
+    ('the boundaries', 'the LGD district boundaries', ['src/lgd_neighbours.json']),
+]
+_NUM = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six',
+        7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}
+
+
+def provenance_statement():
+    here, absent = [], []
+    for name, source, files in _DIM_SOURCES:
+        (here if files and all(_os.path.exists(f) for f in files) else absent).append((name, source))
+    if not absent:
+        return ('Every dimension on this page is compiled from files that are in this repository, '
+                'and every one of them can be rebuilt from it.')
+    parts = [s + ' for ' + n for n, s in absent]
+    listed = parts[0] if len(parts) == 1 else ', '.join(parts[:-1]) + ' and ' + parts[-1]
+    who = _names([n for n, _ in absent])
+    out = ('%s were compiled from the sources named in the source table: %s. Those compiled files are '
+           'not in this repository, so %s cannot be rebuilt from it.'
+           % (who[0].upper() + who[1:], listed, _those(len(absent))))
+    if here:
+        out += ' %s %s all in the repository and can be rebuilt.' % (
+            _names([n for n, _ in here], cap=True), 'is' if len(here) == 1 else 'are')
+    return out
+
+
+def _names(names, cap=False):
+    if len(names) == 1:
+        s = names[0]
+    elif len(names) == 2:
+        s = names[0] + ' and ' + names[1]
+    else:
+        s = ', '.join(names[:-1]) + ' and ' + names[-1]
+    return s[0].upper() + s[1:] if cap else s
+
+
+def _those(n):
+    return 'that dimension' if n == 1 else 'those %s dimensions' % _NUM.get(n, str(n))
+
+
 DICTATED += [
  ('<table id="hashes"><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody></tbody></table>',
-  '<table id="hashes"><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody></tbody></table>\n  <p style="font-size:12.5px;color:var(--muted);margin-top:10px">Health, housing, work, climate and migration were compiled from the sources named in the source table: NFHS-5 for health, the Census 2011 HL-3 and HL-6 tables for housing, the Census 2011 worker tables for work, the IMD Climatological Tables 1991-2020 for climate, and the Census 2011 migration tables for migration. Those compiled files are not in this repository, so those five dimensions cannot be rebuilt from it. Water, schools, air, power and the boundaries are all in the repository and can be rebuilt.</p>'),
+  '<table id="hashes"><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody></tbody></table>\n  <p style="font-size:12.5px;color:var(--muted);margin-top:10px">' + provenance_statement() + '</p>'),
  ('which verifies the thirteen inputs above and rewrites the scored data', 'which verifies the inputs listed in src/manifest.json and rewrites the scored data'),
 ]
 

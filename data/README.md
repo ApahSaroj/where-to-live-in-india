@@ -19,6 +19,7 @@ They are in the repository now, under `data/raw/`, as well as in the release arc
 | `data/raw/LGD_Districts.parquet` | the LGD district register and boundaries | 34.5 MB |
 | `data/raw/cgwb2025.pdf` | the CGWB 2025 ground water assessment, Annexure II | 11 MB |
 | `data/raw/pgid.pdf` | the Ministry of Education PGI-D 2025-26 report, Annexure-1 | 3.1 MB |
+| `data/raw/imd/Climatological_Tables_1991-2020.pdf` | the India Meteorological Department station normals, ninth edition 2022 | 29.7 MB |
 
 They are also in the release archive, and `fetch_inputs.py` still fetches from there into `inputs/`, so a cold run does not depend on the git copies. Committing them makes the repository complete on its own: a reader can open any source file without downloading anything.
 
@@ -49,5 +50,7 @@ Every entry is verified by `reproduce.py` against `src/manifest.json`. The table
 | `pgid.pdf` | 3,133,920 | `79fe716cdab29eab…` | Ministry of Education, Department of School Education and Literacy, Go | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
 | `src/pgid.json` | 160,840 | `7b0d76abf3dd8508…` | Derived from the Ministry of Education PGI-D 2025-26 report, Annexure- | committed in this repo |
 | `src/power.json` | 34,990 | `f721376810421640…` | Tariff orders published at power.pras.fun for FY 2026-27, and the Cent | committed in this repo |
+| `Climatological_Tables_1991-2020.pdf` | 29,722,760 | `09d721ef424f4ad2…` | India Meteorological Department, Climatological Tables of Observatories | committed in this repo, `data/raw/imd/` |
+| `src/wmo.json` | 241,378 | `9f6a076b493e904a…` | Derived in this rebuild from the IMD Climatological Tables 1991-2020 | committed in this repo |
 
 The archive itself: `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes, sha256 `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299`, attached to the `v1.0-audit-rc1` release. `fetch_inputs.py` checks that hash before it unpacks anything.

@@ -39,9 +39,9 @@ python3 make_source.py
 A correct run ends with:
 
 ```
-OK: 13 inputs verified, 709 districts, 709 with a score
+OK: 15 inputs verified, 709 districts, 709 with a score
 payload sha256: 88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820
-manifest seal: fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf
+manifest seal: e195e2192735ba0a32d999bd50da8dd14a3fe0f6cd3bcee2649447c5d563fcba
 ```
 
 ## For auditors and developers
@@ -51,10 +51,10 @@ manifest seal: fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf
 | Git tag | `v1.0-audit-rc1` |
 | Raw-input archive | `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes (355.8 MB), 79 members |
 | Archive SHA-256 | `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299` |
-| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `26d75fd7fdc7e36d29c7283ec884df38c2f6bbadfc392d3043ce3b3e4a9ebedf` |
-| The same file, hashed as bytes | `2e3a3e300fe6ca2b73aeaf540aa91d1d4a5951dda97694a5ed756962bdf383b8` |
+| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `29c4b651d013b8f5b8cbe18fe533fb9453926f38cffed8e2d223ad252988d985` |
+| The same file, hashed as bytes | `4d783d98b27cf0c0860d983f3232c4594c1b2ab8b2050f016fbad98b0f93adea` |
 | Scored data payload (`data/data_709.json`) | `88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820` |
-| Data seal (`data_manifest.json`) | `fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf` |
+| Data seal (`data_manifest.json`) | `e195e2192735ba0a32d999bd50da8dd14a3fe0f6cd3bcee2649447c5d563fcba` |
 
 The seal is the SHA-256 of the body of `data_manifest.json`, which is the manifest without its own `seal` field, serialised with sorted keys and no whitespace. The page prints it in the footer and in the Version table. If your rebuild prints a different seal, the rebuild is not this build.
 

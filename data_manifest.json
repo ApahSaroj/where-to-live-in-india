@@ -108,6 +108,11 @@
  "does_not_reproduce": "the compiled page: markup, styles and script are built by make_source.py",
  "inputs": [
   {
+   "bytes": 29722760,
+   "file": "Climatological_Tables_1991-2020.pdf",
+   "sha256": "09d721ef424f4ad2bb8bc54822d4b802a82b76c911cb4886ba3615e91a544204"
+  },
+  {
    "bytes": 34454472,
    "file": "LGD_Districts.parquet",
    "sha256": "3482b2d53e42a62b80fa36b156995ddee8a33e6c73c8c2b2764084234967571a"
@@ -168,6 +173,11 @@
    "sha256": "29bc6281ec9b24876dc4188df02f013ff9e42d47773544993e93b40256115c16"
   },
   {
+   "bytes": 241378,
+   "file": "src/wmo.json",
+   "sha256": "9f6a076b493e904ae8c85d9eb7fa1a6b9b09372974e63fb5727e6869fc94808d"
+  },
+  {
    "bytes": 545408,
    "file": "where-to-live-d65cb912.html",
    "sha256": "29f567ef39a032f2b5c1b7f4d77ac295e2582b9833948b92060fd876f748753e"
@@ -180,6 +190,6 @@
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf",
+ "seal": "e195e2192735ba0a32d999bd50da8dd14a3fe0f6cd3bcee2649447c5d563fcba",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }
