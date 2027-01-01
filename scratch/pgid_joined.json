@@ -11920,12 +11920,12 @@
    48
   ],
   "state": "Maharashtra",
-  "lgd": null,
+  "lgd": 482,
   "amb": null,
   "fill_prev": "MAHARASHTRA",
   "fill_next": "MAHARASHTRA",
   "cands": null,
-  "via": "excluded"
+  "via": "spelling"
  },
  {
   "page": 25,
@@ -15517,7 +15517,7 @@
    54
   ],
   "state": "Rajasthan",
-  "lgd": 768,
+  "lgd": 86,
   "amb": null,
   "cands": [
    [
@@ -15526,7 +15526,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 28,
@@ -15622,7 +15623,7 @@
    56
   ],
   "state": "Rajasthan",
-  "lgd": 782,
+  "lgd": 102,
   "amb": null,
   "cands": [
    [
@@ -15631,7 +15632,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 28,
@@ -15647,7 +15649,7 @@
    52
   ],
   "state": "Rajasthan",
-  "lgd": 767,
+  "lgd": 91,
   "amb": null,
   "cands": [
    [
@@ -15656,7 +15658,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 28,
@@ -16087,7 +16090,7 @@
    52
   ],
   "state": "Rajasthan",
-  "lgd": 774,
+  "lgd": 86,
   "amb": null,
   "cands": [
    [
@@ -16096,7 +16099,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 29,
@@ -16112,7 +16116,7 @@
    52
   ],
   "state": "Rajasthan",
-  "lgd": 770,
+  "lgd": 102,
   "amb": null,
   "cands": [
    [
@@ -16121,7 +16125,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 29,
@@ -16377,7 +16382,7 @@
    52
   ],
   "state": "Rajasthan",
-  "lgd": 775,
+  "lgd": 107,
   "amb": null,
   "cands": [
    [
@@ -16386,7 +16391,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 29,
@@ -16573,7 +16579,7 @@
    52
   ],
   "state": "Rajasthan",
-  "lgd": 772,
+  "lgd": 107,
   "amb": null,
   "cands": [
    [
@@ -16582,7 +16588,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 29,
@@ -16653,7 +16660,7 @@
    50
   ],
   "state": "Rajasthan",
-  "lgd": 777,
+  "lgd": 117,
   "amb": null,
   "cands": [
    [
@@ -16662,7 +16669,8 @@
     "reg"
    ]
   ],
-  "via": "exact"
+  "via": "child",
+  "frame_name": null
  },
  {
   "page": 29,

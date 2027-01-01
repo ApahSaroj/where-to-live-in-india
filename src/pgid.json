@@ -3,8 +3,8 @@
   "source": "Ministry of Education, Department of School Education and Literacy, Performance Grading Index for Districts (PGI-D) 2025-26, Annexure-1",
   "document": "PGI-D report for 2025-26, printed pages 15 to 34",
   "rows_parsed": 784,
-  "rows_joined": 719,
-  "districts_covered": 705,
+  "rows_joined": 728,
+  "districts_covered": 706,
   "frame_rows": 709,
   "categories_max": {
    "outcome": 290,
@@ -16,8 +16,8 @@
    "overall": 600
   },
   "rule": "a district score is the unweighted mean of every PGI-D row that maps to it; rolled-up children and blocks are listed with their own scores",
-  "aliases": 62,
-  "rolled_up_rows": 19,
+  "aliases": 63,
+  "rolled_up_rows": 27,
   "held_out": [
    {
     "name": "Anakapalli",
@@ -220,46 +220,6 @@
     "score": 426
    },
    {
-    "name": "Didwana-Kuchaman",
-    "state": "Rajasthan",
-    "score": 342
-   },
-   {
-    "name": "Kotputli-Behror",
-    "state": "Rajasthan",
-    "score": 335
-   },
-   {
-    "name": "Deeg",
-    "state": "Rajasthan",
-    "score": 334
-   },
-   {
-    "name": "Beawar",
-    "state": "Rajasthan",
-    "score": 311
-   },
-   {
-    "name": "Khairthal-Tijara",
-    "state": "Rajasthan",
-    "score": 310
-   },
-   {
-    "name": "Balotra",
-    "state": "Rajasthan",
-    "score": 296
-   },
-   {
-    "name": "Phalodi",
-    "state": "Rajasthan",
-    "score": 280
-   },
-   {
-    "name": "Salumbar",
-    "state": "Rajasthan",
-    "score": 268
-   },
-   {
     "name": "Soreng",
     "state": "Sikkim",
     "score": 354
@@ -337,11 +297,6 @@
     "reason": "LGD 738 Vijayanagar is not a row in our 709-row frame, so the score has nowhere to land"
    },
    {
-    "name": "Mumbai II",
-    "state": "Maharashtra",
-    "reason": "PGI-D prints both Mumbai (Suburban) and Mumbai II; which of our Mumbai and Mumbai Suburban rows the second refers to cannot be established from the report, so it is left out rather than guessed"
-   },
-   {
     "name": "Siliguri",
     "state": "West Bengal",
     "reason": "not a district in the LGD register and no creation notification found; the only 2022 and 2026 sources are demands for a district, not its creation"
@@ -349,7 +304,7 @@
   ],
   "lo": 215,
   "hi": 433,
-  "held_out_count": 61
+  "held_out_count": 53
  },
  "districts": {
   "602": {
@@ -6107,6 +6062,21 @@
    "n_rows": 1,
    "rolled_up": []
   },
+  "482": {
+   "score": 355.0,
+   "rows": [
+    {
+     "name": "Mumbai II",
+     "score": 355,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 355,
+   "max": 355,
+   "n_rows": 1,
+   "rolled_up": []
+  },
   "468": {
    "score": 353.0,
    "rows": [
@@ -7802,6 +7772,36 @@
    "n_rows": 1,
    "rolled_up": []
   },
+  "86": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Didwana-Kuchaman",
+     "score": 342,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Ajmer",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    },
+    {
+     "name": "Beawar",
+     "score": 311,
+     "grade": null,
+     "via": "child"
+    }
+   ],
+   "min": 311,
+   "max": 342,
+   "n_rows": 3,
+   "rolled_up": [
+    "Didwana-Kuchaman",
+    "Beawar"
+   ]
+  },
   "106": {
    "score": 341.0,
    "rows": [
@@ -7818,19 +7818,27 @@
    "rolled_up": []
   },
   "91": {
-   "score": 337.0,
+   "score": 335.5,
    "rows": [
     {
      "name": "Bharatpur",
      "score": 337,
      "grade": null,
      "via": "exact"
+    },
+    {
+     "name": "Deeg",
+     "score": 334,
+     "grade": null,
+     "via": "child"
     }
    ],
-   "min": 337,
+   "min": 334,
    "max": 337,
-   "n_rows": 1,
-   "rolled_up": []
+   "n_rows": 2,
+   "rolled_up": [
+    "Deeg"
+   ]
   },
   "98": {
    "score": 336.0,
@@ -7847,26 +7855,41 @@
    "n_rows": 1,
    "rolled_up": []
   },
+  "102": {
+   "score": 321.0,
+   "rows": [
+    {
+     "name": "Kotputli-Behror",
+     "score": 335,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Jaipur",
+     "score": 318,
+     "grade": null,
+     "via": "exact"
+    },
+    {
+     "name": "Khairthal-Tijara",
+     "score": 310,
+     "grade": null,
+     "via": "child"
+    }
+   ],
+   "min": 310,
+   "max": 335,
+   "n_rows": 3,
+   "rolled_up": [
+    "Kotputli-Behror",
+    "Khairthal-Tijara"
+   ]
+  },
   "110": {
    "score": 325.0,
    "rows": [
     {
      "name": "Nagaur",
-     "score": 325,
-     "grade": null,
-     "via": "exact"
-    }
-   ],
-   "min": 325,
-   "max": 325,
-   "n_rows": 1,
-   "rolled_up": []
-  },
-  "86": {
-   "score": 325.0,
-   "rows": [
-    {
-     "name": "Ajmer",
      "score": 325,
      "grade": null,
      "via": "exact"
@@ -7964,21 +7987,6 @@
    ],
    "min": 319,
    "max": 319,
-   "n_rows": 1,
-   "rolled_up": []
-  },
-  "102": {
-   "score": 318.0,
-   "rows": [
-    {
-     "name": "Jaipur",
-     "score": 318,
-     "grade": null,
-     "via": "exact"
-    }
-   ],
-   "min": 318,
-   "max": 318,
    "n_rows": 1,
    "rolled_up": []
   },
@@ -8088,19 +8096,27 @@
    "rolled_up": []
   },
   "117": {
-   "score": 304.0,
+   "score": 286.0,
    "rows": [
     {
      "name": "Udaipur",
      "score": 304,
      "grade": null,
      "via": "exact"
+    },
+    {
+     "name": "Salumbar",
+     "score": 268,
+     "grade": null,
+     "via": "child"
     }
    ],
-   "min": 304,
+   "min": 268,
    "max": 304,
-   "n_rows": 1,
-   "rolled_up": []
+   "n_rows": 2,
+   "rolled_up": [
+    "Salumbar"
+   ]
   },
   "113": {
    "score": 301.0,
@@ -8178,19 +8194,34 @@
    "rolled_up": []
   },
   "107": {
-   "score": 295.0,
+   "score": 290.33,
    "rows": [
+    {
+     "name": "Balotra",
+     "score": 296,
+     "grade": null,
+     "via": "child"
+    },
     {
      "name": "Jodhpur",
      "score": 295,
      "grade": null,
      "via": "exact"
+    },
+    {
+     "name": "Phalodi",
+     "score": 280,
+     "grade": null,
+     "via": "child"
     }
    ],
-   "min": 295,
-   "max": 295,
-   "n_rows": 1,
-   "rolled_up": []
+   "min": 280,
+   "max": 296,
+   "n_rows": 3,
+   "rolled_up": [
+    "Balotra",
+    "Phalodi"
+   ]
   },
   "94": {
    "score": 293.0,

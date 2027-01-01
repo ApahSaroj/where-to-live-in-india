@@ -380,6 +380,13 @@
    "lgd": 309,
    "state": "West Bengal",
    "kind": "spelling"
+  },
+  {
+   "pgid": "Mumbai II",
+   "lgd": 482,
+   "state": "Maharashtra",
+   "kind": "spelling",
+   "evidence": "the report names its other Mumbai row Mumbai (Suburban) in full, our frame holds exactly two Mumbai districts, and this pairing makes Maharashtra 36 report rows to 36 frame rows"
   }
  ],
  "rollups": [
@@ -515,6 +522,62 @@
    "state": "NCT Delhi",
    "kind": "block",
    "evidence": "UDISE block inside North East Delhi"
+  },
+  {
+   "pgid": "Balotra",
+   "parent_lgd": 107,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Balotra from Jodhpur"
+  },
+  {
+   "pgid": "Beawar",
+   "parent_lgd": 86,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Beawar from Ajmer"
+  },
+  {
+   "pgid": "Deeg",
+   "parent_lgd": 91,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Deeg from Bharatpur"
+  },
+  {
+   "pgid": "Didwana-Kuchaman",
+   "parent_lgd": 86,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Didwana-Kuchaman from Ajmer"
+  },
+  {
+   "pgid": "Khairthal-Tijara",
+   "parent_lgd": 102,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Khairthal-Tijara from Jaipur"
+  },
+  {
+   "pgid": "Kotputli-Behror",
+   "parent_lgd": 102,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Kotputli-Behror from Jaipur"
+  },
+  {
+   "pgid": "Phalodi",
+   "parent_lgd": 107,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Phalodi from Jodhpur"
+  },
+  {
+   "pgid": "Salumbar",
+   "parent_lgd": 117,
+   "state": "Rajasthan",
+   "kind": "child",
+   "evidence": "the Rajasthan district table publishes the parent of each new district: Salumbar from Udaipur"
   }
  ],
  "excluded": [
@@ -532,11 +595,6 @@
    "pgid": "Siliguri",
    "state": "West Bengal",
    "reason": "not a district in the LGD register and no creation notification found; the only 2022 and 2026 sources are demands for a district, not its creation"
-  },
-  {
-   "pgid": "Mumbai II",
-   "state": "Maharashtra",
-   "reason": "PGI-D prints both Mumbai (Suburban) and Mumbai II; which of our Mumbai and Mumbai Suburban rows the second refers to cannot be established from the report, so it is left out rather than guessed"
   }
  ]
 }

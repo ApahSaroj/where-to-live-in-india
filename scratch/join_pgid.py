@@ -68,6 +68,10 @@ unresolved = []
 for r in rows:
     n = norm(r['district'])
     c = idx.get(n, set())
+    if r['lgd'] and r['lgd'] not in app_by_lgd and n in roll:
+        t = roll[n]                       # a district the register knows but our frame lacks
+        r['lgd'] = t.get('parent_lgd'); r['frame_name'] = t.get('frame_name')
+        r['via'] = t['kind']; continue
     if r['lgd']: r['via'] = 'exact'; continue
     if len(c) > 1:                                  # same name in two states
         i = rows.index(r)

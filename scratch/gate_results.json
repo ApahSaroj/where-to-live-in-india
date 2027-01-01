@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:49:57.948Z",
+ "generated": "2027-01-01T01:56:49.383Z",
  "results": [
   {
    "gate": "A",
@@ -137,7 +137,7 @@
    "gate": "C",
    "name": "C15 every rolled-up child is listed and no report row is counted twice",
    "pass": true,
-   "detail": "705 districts, 19 rolled-up rows all listed with their own score, 719 joined + 61 held out + 4 excluded = 784"
+   "detail": "706 districts, 27 rolled-up rows all listed with their own score, 728 joined + 53 held out + 3 excluded = 784"
   },
   {
    "gate": "D",

@@ -249,7 +249,26 @@ def rebuild(DATA, report=False):
             r['edu'] = None; continue
         r['edu'] = {'score': g['score'], 'min': g['min'], 'max': g['max'], 'n': g['n_rows'],
                     'rolled': g['rolled_up'],
+                    'blocks': all(x['via'] == 'block' for x in g['rows'] if x['via'] in ('block', 'child')),
                     'parts': [x['name'] for x in g['rows']]}
+    # which frame rows carry a school score that covers a smaller area than their
+    # polygon: the report lists districts created after this frame that are not
+    # folded in, and their parent rows cannot be named without parentage we do not
+    # have, so the flag is set for every row in a state that carries such rows
+    held_by_state = {}
+    for h in PGID['meta']['held_out']:
+        held_by_state.setdefault(h['state'], []).append(h['name'])
+    DATA.setdefault('pgid', {})['held_by_state'] = held_by_state
+    for r in merged:
+        if not r.get('edu'):
+            r['school_footprint'] = None; continue
+        if r['edu']['rolled']:
+            r['school_footprint'] = 'folded_children'
+        elif held_by_state.get(r['state']):
+            r['school_footprint'] = 'residual_current_boundary'
+            r['school_held'] = len(held_by_state[r['state']])
+        else:
+            r['school_footprint'] = 'current'
     _BOUNDS = set_bounds(merged)
     # the frame carried a misspelling; the seed is the register code, so the
     # rename does not move this district's interval
@@ -376,7 +395,7 @@ def rebuild(DATA, report=False):
     c['nfhs_only']=sum(1 for r in merged if (r.get('health') or r.get('edu')) and not (r.get('shelter') or r.get('livelihood')))
     c['census_only']=sum(1 for r in merged if (r.get('shelter') or r.get('livelihood')) and not (r.get('health') or r.get('edu')))
     # the schooling source's own coverage, so the page can state it rather than imply it
-    DATA['pgid']={'lo':PGID['meta']['lo'],'hi':PGID['meta']['hi'],
+    DATA['pgid']={**DATA.get('pgid', {}), 'lo':PGID['meta']['lo'],'hi':PGID['meta']['hi'],
                   'rows':PGID['meta']['rows_parsed'],'covered':PGID['meta']['districts_covered'],
                   'held_out':PGID['meta']['held_out_count'],'excluded':len(PGID['meta']['excluded']),
                   'source':PGID['meta']['source']}

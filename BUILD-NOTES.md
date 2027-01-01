@@ -110,3 +110,11 @@ described, in the same message as the claim.
 - Gates C13 (manifest completeness and hash), C14 (the Ministry's voluntary-upload
   caveat on the source row, in the method note and on the card) and C15 (rollup
   integrity and the row accounting) are new.
+
+## Bucket 2B clarity pass and footprint flag
+
+- The dimension is labelled "Schooling (MoE PGI-D)" on the card, in the dimension table and in the dimension key; the chip label is "Schooling". The card explains what the index scores and why it diverges from the NFHS-5 attainment figure the page used before.
+- `rebuild_data.py` sets `school_footprint` on every row: `folded_children` where verified children are averaged in, `residual_current_boundary` where the state has report rows for districts created after this frame that are not folded in, and `current` otherwise. The row list marks those rows and the card names the count.
+- Rajasthan's eight new districts are folded into their published parents: Balotra and Phalodi into Jodhpur, Didwana-Kuchaman and Beawar into Ajmer, Deeg into Bharatpur, Khairthal-Tijara and Kotputli-Behror into Jaipur, Salumbar into Udaipur. Five parents move and no band changes.
+- Mumbai II is mapped to Mumbai (LGD 482): the report names its other Mumbai row Mumbai (Suburban) in full, and the pairing makes Maharashtra 36 report rows to 36 frame rows. Mumbai now carries a school score.
+- Held out falls from 61 to 53, joined rises to 728, and the accounting still balances to 784.
