@@ -190,6 +190,15 @@ DICTATED = [
   "This covers every district in the country, not a shortlist of cities. Seven of the eight dimensions are official measurements made at district level. The eighth, power, is carried down from the company that bills the district and from the state supply mix, and each row says so. Every number carries its year and its source, nothing is filled in to cover a gap, and coverage is shown before anything is ranked."),
 ]
 
+DICTATED += [
+ ("This page measures public living essentials: health, schooling, air, water, climate and basic infrastructure. It does not measure IT or corporate salaries, house rent or crime safety, because no Indian government survey publishes those at district level.",
+  "This is a scoring tool, not a survey. The figures come from government publications: a census, national health surveys, pollution monitors, water assessments. What the page adds is one scale across eight dimensions, weights you choose, and the districts whose margins of error overlap, which the data cannot separate. Salaries in IT, house rent and crime safety are left out because no Indian government survey publishes them at district level."),
+ ("The page maps it onto 0 to 100 between 215 and 433 points",
+  "It is mapped onto 0 to 100 between 215 and 433 points"),
+ ("What this page does not measure. A reader who needs any of these",
+  "What is not measured here. A reader who needs any of these"),
+]
+
 
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
@@ -215,13 +224,13 @@ def apply(html, js, css):
     html = re.sub(r'(<span class="snum">)[^<]*(</span>)', _renum, html)
     if _n[0] != 18:
         raise SystemExit('copyedit: expected 18 section chips, found %d' % _n[0])
-    for _a, _b in DICTATED:
-        if html.count(_a) != 1:
-            raise SystemExit('copyedit: %d matches for dictated %r' % (html.count(_a), _a[:50]))
-        html = html.replace(_a, _b)
     for _a, _b in FRAGMENTS:
         if html.count(_a) != 1:
             raise SystemExit('copyedit: %d matches for %r' % (html.count(_a), _a[:60]))
+        html = html.replace(_a, _b)
+    for _a, _b in DICTATED:
+        if html.count(_a) != 1:
+            raise SystemExit('copyedit: %d matches for dictated %r' % (html.count(_a), _a[:50]))
         html = html.replace(_a, _b)
     html = _one(html, SHRINK_OLD, SHRINK_NEW)
     if WATER_OLD in html:
