@@ -991,3 +991,18 @@ section code {
     white-space: nowrap;
   }
 }
+
+/* v1.1 release: mobile-only swipe cue and edge shadow on the Band 1 peer table */
+@media (max-width: 780px) {
+  .dc-peers-note::after {
+    content: "Swipe table sideways to compare all 8 dimensions \2192";
+    display: block;
+    margin-top: 6px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .dc-peers .table-scroll {
+    box-shadow: inset -12px 0 10px -10px rgba(24, 22, 17, 0.18);
+  }
+}
