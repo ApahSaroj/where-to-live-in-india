@@ -244,6 +244,11 @@ DICTATED += [
   "Work counts what work people do, not what it pays."),
 ]
 
+DICTATED += [
+ ('It verifies the SHA-256 of every cached input against the input manifest, rebuilds the scored district tables, the intervals and the sensitivity and equivalence checks from those cached files with a fixed seed, and writes <code>data_manifest.json</code>, whose SHA-256 is printed in the row above. It reproduces the scored data and the statistics, not the compiled page layout: the markup, the styles and the script that draws them are built separately.',
+  'It verifies the SHA-256 of every cached input against the input manifest, then re-derives every score, interval, band, sensitivity and equivalence check from the district records with a fixed seed, and writes <code>data_manifest.json</code>, whose SHA-256 is printed in the row above. It re-derives the statistics from the district records, not the records themselves, and not the compiled page: the markup, the styles and the script that draw them are built separately.'),
+]
+
 
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)

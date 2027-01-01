@@ -1,3 +1,6 @@
+import { APP_HTML_B64, decode } from './appData';
+import { bootApp } from './appRuntime';
+
   // src/main.tsx
   function showError(msg) {
     let el = document.getElementById("boot-error");
