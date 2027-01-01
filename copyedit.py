@@ -199,6 +199,27 @@ DICTATED += [
   "What is not measured here. A reader who needs any of these"),
 ]
 
+DICTATED += [
+ ("All 709 districts, scored on eight measures taken from public government data. Where two districts' margins of error overlap, they go in the same band rather than in an order.",
+  "Every district in the country is scored on eight measures taken from public government data. Where two districts' margins of error overlap, they share a band instead of an order."),
+ ("It does not tell you where to live. It shows what the data supports, what it cannot separate, and what it never measured.",
+  "It does not tell you where to live; it shows what the data supports, what it cannot separate and what was never measured."),
+ ("Where two districts have overlapping margins, their order is a statistical tie, and the page groups them instead of ranking them.",
+  "Where two districts have overlapping margins, their order is a statistical tie, and they sit in the same band rather than in an order."),
+ ("Feedback is welcome, by reply to whoever sent you the link.",
+  "Feedback is welcome: reply to whoever sent you the link."),
+ ("A district scoring below this on that dimension is removed from the list, not down-weighted. The floor is on the same 0 to 100 scale the ranking uses.",
+  "A district scoring below this on that dimension is removed from the list rather than down-weighted. The floor uses the same 0 to 100 scale as the scores."),
+ ("This is the only personal detail the district data can act on. Choosing children multiplies the weight on health and nutrition by 1.6 and renormalises the rest. It does nothing else: no rent, no commute, no income.",
+  "This is the only personal detail the district data can use. Choosing children multiplies the weight on health and nutrition by 1.6 and scales the rest to fit. Nothing else changes: rent, commute and income are not in the data."),
+ ("Ticking this leaves only the districts scored on all eight.",
+  "Ticking this leaves only the districts that are scored on all eight."),
+ ("Pick a state or union territory and the answer, the rank, the card and the table all follow it.",
+  "Pick a state or union territory and the answer, the rank, the card and the table follow it."),
+ ("Every district in the frame, shaded by the score under the settings above.",
+  "Every district in the frame is shaded by its score under the settings above."),
+]
+
 
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
