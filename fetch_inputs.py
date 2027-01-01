@@ -125,13 +125,19 @@ def main():
         staged = os.path.join(tmp, "downloads")
         if not os.path.isdir(staged):
             staged = tmp
+        # The archive keeps its original folder shape, downloads/jjm/ and
+        # downloads/audit/. Files are placed flat in inputs/ by name, and the
+        # FHTC reports keep their own folder, which is how paths.resolve looks
+        # for them.
         n = 0
-        for name in os.listdir(staged):
-            src_p, dst_p = os.path.join(staged, name), os.path.join(INPUTS, name)
-            if os.path.isdir(src_p):
-                shutil.copytree(src_p, dst_p, dirs_exist_ok=True)
-                n += sum(len(f) for _, _, f in os.walk(src_p))
-            else:
+        for root_dir, _, files in os.walk(staged):
+            for name in files:
+                src_p = os.path.join(root_dir, name)
+                if os.path.basename(root_dir) == "jjm":
+                    os.makedirs(os.path.join(INPUTS, "jjm"), exist_ok=True)
+                    dst_p = os.path.join(INPUTS, "jjm", name)
+                else:
+                    dst_p = os.path.join(INPUTS, name)
                 shutil.copy2(src_p, dst_p)
                 n += 1
     print("unpacked", n, "files")
