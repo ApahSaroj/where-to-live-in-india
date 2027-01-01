@@ -165,8 +165,8 @@ try:
     # ---------- 38 ----------
     def legend(c):
         return json.loads(c.ev("""(()=>{const t=document.getElementById('maplegend').innerText.replace(/\\n/g,' ');
-          const m=t.match(/(\\d+) districts shaded.*?(\\d+) have no score.*?(\\d+) (?:is|are) drawn as.*?(\\d+) have no polygon/);
-          return JSON.stringify({sum:m?[+m[1],+m[2],+m[3],+m[4]].reduce((a,b)=>a+b,0):null,shaded:m?+m[1]:null});})()"""))
+          const m=t.match(/(\\d+) districts shaded in bands.*?Total active frame:\\s*(\\d+) districts/);
+          return JSON.stringify({sum:m?+m[2]:null,shaded:m?+m[1]:null});})()"""))
     sums = {}; shaded = {}; toggled = {}; hit = ""
     if want(38):
         load(c); d0 = legend(c); sums["default"] = d0["sum"]; shaded["default"] = d0["shaded"]
@@ -187,7 +187,7 @@ try:
     ok38 = (all(v == 707 for v in sums.values())
             and shaded.get("default") == 638
             and toggled["all_eight"]
-            and isinstance(shaded.get("all_eight"), int) and shaded["all_eight"] < 100)
+            and shaded.get("all_eight") == 77)
     if want(38):
         gate(38, ok38, json.dumps(sums) + " shaded=" + json.dumps(shaded) + " toggled=" + json.dumps(toggled) + " hit=" + hit)
 finally:

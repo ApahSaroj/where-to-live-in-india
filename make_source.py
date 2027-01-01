@@ -804,6 +804,10 @@ import fixes46
 html, js, css = fixes46.apply(html, js, css)
 import copyedit
 html, js, css = copyedit.apply(html, js, css)
+import v1_1_prose_pass
+html, js = v1_1_prose_pass.apply_v11_prose(html, js)
+css = css.rstrip() + '\n\n' + open(ROOT + '/v1_1_design.css', encoding='utf-8').read()
+js = js.rstrip() + '\n\n' + open(ROOT + '/v1_1_ui_enhancements.js', encoding='utf-8').read()
 b64 = lambda s: base64.b64encode(s.encode('utf-8')).decode('ascii')
 os.makedirs(ROOT + '/src', exist_ok=True)
 css = rep(css, '.wgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}', '.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}')
