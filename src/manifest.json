@@ -3,7 +3,7 @@
  "entries": [
   {
    "file": "cgwb2025.pdf",
-   "path": "/downloads/cgwb2025.pdf",
+   "path": "inputs/cgwb2025.pdf",
    "publisher": "Central Ground Water Board, National Compilation on Dynamic Ground Water Resources of India 2025",
    "retrieved": "2027-01-01",
    "bytes": 10954273,
@@ -15,7 +15,7 @@
   },
   {
    "file": "gw_quality_by_code.csv",
-   "path": "/downloads/gw_quality_by_code.csv",
+   "path": "inputs/gw_quality_by_code.csv",
    "publisher": "Derived from the National Water Data Portal CGWB water-quality collection (62 state files)",
    "retrieved": "2027-01-01",
    "bytes": 15442,
@@ -27,7 +27,7 @@
   },
   {
    "file": "LGD_Districts.parquet",
-   "path": "/downloads/LGD_Districts.parquet",
+   "path": "inputs/LGD_Districts.parquet",
    "publisher": "Local Government Directory district boundaries, published by ramSeraph, CC0, attribute Datameet",
    "retrieved": "2027-01-01",
    "bytes": 34454472,
@@ -39,7 +39,7 @@
   },
   {
    "file": "FHTC state reports (34 files)",
-   "path": "/downloads/jjm/",
+   "path": "inputs/jjm/",
    "publisher": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Jal Jeevan Mission",
    "retrieved": "2027-01-01",
    "bytes": 316297750,
@@ -51,7 +51,7 @@
   },
   {
    "file": "where-to-live-d65cb912.html",
-   "path": "/downloads/where-to-live-d65cb912.html",
+   "path": "inputs/where-to-live-d65cb912.html",
    "publisher": "The user's own build of the app",
    "retrieved": "2026-12-31",
    "bytes": 545408,
@@ -63,7 +63,7 @@
   },
   {
    "file": "src/water.json",
-   "path": "/downloads/wtl-app/src/water.json",
+   "path": "src/water.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
    "bytes": 46539,
@@ -75,7 +75,7 @@
   },
   {
    "file": "src/water_quality.json",
-   "path": "/downloads/wtl-app/src/water_quality.json",
+   "path": "src/water_quality.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
    "bytes": 86734,
@@ -87,7 +87,7 @@
   },
   {
    "file": "src/jjm_tap.json",
-   "path": "/downloads/wtl-app/src/jjm_tap.json",
+   "path": "src/jjm_tap.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
    "bytes": 5501,
@@ -99,7 +99,7 @@
   },
   {
    "file": "src/lgd_codes.json",
-   "path": "/downloads/wtl-app/src/lgd_codes.json",
+   "path": "src/lgd_codes.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
    "bytes": 111849,
@@ -111,7 +111,7 @@
   },
   {
    "file": "src/lgd_neighbours.json",
-   "path": "/downloads/wtl-app/src/lgd_neighbours.json",
+   "path": "src/lgd_neighbours.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
    "bytes": 27613,
@@ -123,7 +123,7 @@
   },
   {
    "file": "src/map_paths.json",
-   "path": "/downloads/wtl-app/src/map_paths.json",
+   "path": "src/map_paths.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
    "bytes": 408687,
@@ -135,7 +135,7 @@
   },
   {
    "file": "src/air.json",
-   "path": "/downloads/wtl-app/src/air.json",
+   "path": "src/air.json",
    "publisher": "Derived in this build from two upstream sources: annual average PM2.5 for eight urban agglomerations, CPCB annexure to Lok Sabha unstarred question 1438 (2024); and annual average PM2.5 for 2021 from the Centre for Science and Environment Urban Lab compilation of CPCB station data. The upstream CSE file is not held in this build, so no hash of it can be given.",
    "table_id": "CPCB Lok Sabha Q.1438 annexure II (2024, eight urban agglomerations); CSE Urban Lab annual averages 2021, trend stations meeting the data-completeness rules",
    "reference_period": "2021 and 2024",
@@ -147,7 +147,7 @@
   },
   {
    "file": "pgid.pdf",
-   "path": "/downloads/audit/pgid.pdf",
+   "path": "inputs/pgid.pdf",
    "publisher": "Ministry of Education, Department of School Education and Literacy, Government of India",
    "retrieved": "2027-01-01",
    "bytes": 3133920,
@@ -161,7 +161,7 @@
   },
   {
    "file": "src/pgid.json",
-   "path": "/downloads/wtl-app/src/pgid.json",
+   "path": "src/pgid.json",
    "publisher": "Derived from the Ministry of Education PGI-D 2025-26 report, Annexure-1",
    "retrieved": "2027-01-01",
    "bytes": 160840,
@@ -170,6 +170,18 @@
    "table_id": "PGI-D 2025-26 Annexure-1, joined to the 709-row frame",
    "reference_period": "2025-26",
    "grain": "district; 784 report rows into 707 frame rows, children and Delhi blocks averaged into their parent and listed"
+  },
+  {
+   "file": "src/power.json",
+   "path": "src/power.json",
+   "publisher": "Tariff orders published at power.pras.fun for FY 2026-27, and the Central Electricity Authority supply mix",
+   "retrieved": "2027-01-01",
+   "bytes": 34990,
+   "sha256": "f721376810421640abac730aa7d16c034ceb1fedcf11616e75778437c5517094",
+   "note": "Per-district domestic tariff and the non-fossil share of the state supply mix",
+   "table_id": "power.pras.fun discoms.json and supply.json",
+   "reference_period": "2026-27",
+   "grain": "discom, mapped to the district it serves, then to the LGD district code"
   }
  ]
 }

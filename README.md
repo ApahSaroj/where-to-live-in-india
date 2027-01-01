@@ -34,7 +34,7 @@ python3 reproduce.py
 python3 make_source.py
 ```
 
-`fetch_inputs.py` downloads the raw-input archive from this repository's `v1.0-audit-rc1` release, 355.8 MB (355,769,435 bytes), checks its SHA-256 before unpacking it, and then verifies each of the 13 inputs by hash and byte count. `reproduce.py` rebuilds the scored data from those files and prints the payload hash and the seal. `make_source.py` rebuilds the page source from the scored data and the manifest.
+`fetch_inputs.py` downloads the raw-input archive from this repository's `v1.0-audit-rc1` release, 355.8 MB (355,769,435 bytes), checks its SHA-256 before unpacking it into `inputs/` beside the scripts, and then verifies all fifteen manifest entries by hash and byte count. Nothing outside the clone is written to. `reproduce.py` rebuilds the scored data from those files and prints the payload hash and the seal. The thirteen sealed inputs are the seven tables already in the repository and six fetched files; the thirty-four Jal Jeevan Mission reports are covered by a directory check, and `src/power.json` is verified separately so that the published seal does not move. `make_source.py` rebuilds the page source from the scored data and the manifest.
 
 A correct run ends with:
 
@@ -51,7 +51,8 @@ manifest seal: dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4
 | Git tag | `v1.0-audit-rc1` |
 | Raw-input archive | `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes (355.8 MB), 79 members |
 | Archive SHA-256 | `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299` |
-| Input manifest digest (`src/manifest.json`) | `790bda2970832b0f7f5ac663922d998f02c7fdca23b11cf543c4f1df33729491` |
+| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `f964ab674af3515eba8ccc77add42a878af3f6a033cb8c788a02f5f8e25a366e` |
+| The same file, hashed as bytes | `b1313ef1388ce2f48f287ec0e5c3a03ad1809005b641993c5d55b57f801c64fa` |
 | Scored data payload (`data/data_709.json`) | `e3c560c9aadd481f0f7ecb4455c5471b3a2013dcab46562dd95daea0ac8902f8` |
 | Data seal (`data_manifest.json`) | `dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4` |
 

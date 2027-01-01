@@ -53,6 +53,11 @@ for e in man['entries']:
     got = sha256_file(path)
     if got != e['sha256']:
         bad.append((e['file'], 'sha256 ' + got))
+    if e['file'] == 'src/power.json':
+        # Verified above like every other entry, but kept out of the sealed input
+        # list: data_manifest.json already sealed without it, and adding it would
+        # move the seal this release published.
+        continue
     inputs.append({'file': e['file'], 'sha256': e['sha256'], 'bytes': os.path.getsize(path)})
 if bad:
     for f, why in bad:

@@ -1,0 +1,710 @@
+row_order,lgd,state,district,score_default,interval_low,interval_high,band,top_tenth_probability,dimensions_measured,anchor_district
+1,554,Kerala,Alappuzha,71.6428,67.0133,76.0327,B1,1,7,False
+2,555,Kerala,Ernakulam,76.8932,74.6683,78.6939,B1,1,8,True
+3,559,Kerala,Kollam,73.2355,70.6026,75.4439,B1,1,8,False
+4,561,Kerala,Kozhikode,73.0531,70.6187,75.1787,B1,1,8,False
+5,565,Kerala,Thiruvananthapuram,76.6276,73.6619,78.308,B1,1,8,False
+6,566,Kerala,Thrissur,72.9756,70.5213,75.2273,B1,1,8,False
+7,261,Mizoram,Aizawl,65.691,61.5219,69.2756,B2,1,7,False
+8,262,Mizoram,Champhai,64.5247,59.7925,68.8286,B2,0.95,7,False
+9,44,Chandigarh,Chandigarh,66.3281,60.9811,71.1614,B2,0.985,7,False
+10,569,Tamil Nadu,Coimbatore,63.372,58.9047,67.9349,B2,0.885,7,False
+11,534,Karnataka,Dakshina Kannada,69.7849,67.2411,71.4718,B2,1,8,True
+12,463,Dadra And Nagar Haveli And Daman And Diu,Daman,66.4194,61.8907,70.7792,B2,0.995,7,False
+13,464,Dadra And Nagar Haveli And Daman And Diu,Diu,66.9539,61.7538,70.9752,B2,0.99,7,False
+14,78,NCT Delhi,East,62.3692,55.1728,70.6154,B2,0.67,6,False
+15,225,Sikkim,East District,63.8402,59.0431,68.5864,B2,0.895,7,False
+16,556,Kerala,Idukki,64.6563,60.4661,69.0088,B2,0.985,7,False
+17,575,Tamil Nadu,Kanniyakumari,69.4378,64.776,73.429,B2,1,7,False
+18,557,Kerala,Kannur,68.0477,63.5074,72.6572,B2,1,7,False
+19,558,Kerala,Kasaragod,64.7162,59.8001,68.9742,B2,0.96,7,False
+20,541,Karnataka,Kodagu,64.041,59.5067,67.8951,B2,0.93,7,False
+21,560,Kerala,Kottayam,69.1362,64.6402,73.232,B2,1,7,False
+22,562,Kerala,Malappuram,62.8659,58.7712,67.3981,B2,0.865,7,False
+23,22,Himachal Pradesh,Mandi,60.273,52.4125,67.2571,B2,0.54,6,False
+24,603,Andaman And Nicobar Islands,Nicobar,64.8149,60.3445,68.6299,B2,0.97,7,False
+25,81,NCT Delhi,North East,59.7599,53.4335,67.2673,B2,0.54,6,False
+26,551,Goa,North Goa,66.7207,61.6588,70.9912,B2,1,7,False
+27,564,Kerala,Pathanamthitta,65.7888,60.9419,69.8045,B2,0.99,7,False
+28,600,Puducherry,Puducherry,68.2287,65.8835,70.5072,B2,1,8,False
+29,608,Punjab,Sahibzada Ajit Singh Nagar,60.2605,53.9347,67.7412,B2,0.61,6,False
+30,268,Mizoram,Serchhip,62.8051,58.1539,67.723,B2,0.845,7,False
+31,83,NCT Delhi,South,64.6521,57.6511,71.8346,B2,0.865,6,False
+32,602,Andaman And Nicobar Islands,South Andaman,65.0317,60.8273,69.4996,B2,0.98,7,False
+33,552,Goa,South Goa,67.7323,62.9174,71.7203,B2,1,7,False
+34,549,Karnataka,Udupi,63.5825,58.5193,67.8199,B2,0.89,7,False
+35,567,Kerala,Wayanad,64.9055,60.126,69.421,B2,0.965,7,False
+36,85,NCT Delhi,West,61.8647,54.8347,69.0294,B2,0.635,6,False
+37,27,Punjab,Amritsar,58.7238,55.1677,62.3191,B3,0.33,8,False
+38,525,Karnataka,Bangalore,53.9158,46.8604,60.5637,B3,0.085,6,False
+39,77,NCT Delhi,Central,56.025,50.9934,61.0024,B3,0.16,7,False
+40,568,Tamil Nadu,Chennai,62.9071,60.1975,64.9605,B3,0.97,8,True
+41,532,Karnataka,Chikmagalur,60.1241,55.3289,64.3567,B3,0.51,7,False
+42,503,Andhra Pradesh,Chittoor,61.5616,58.8861,64.4645,B3,0.895,8,False
+43,570,Tamil Nadu,Cuddalore,56.8523,52.2682,61.2142,B3,0.175,7,False
+44,350,Odisha,Cuttack,55.8613,51.3249,60.342,B3,0.09,7,False
+45,465,Dadra And Nagar Haveli And Daman And Diu,Dadra AND Nagar Haveli,61.1609,56.7183,65.5232,B3,0.66,7,False
+46,49,Uttarakhand,Dehradun,60.0495,55.299,65.6752,B3,0.53,7,False
+47,571,Tamil Nadu,Dharmapuri,55.548,51.0635,60.2179,B3,0.065,7,False
+48,230,Arunachal Pradesh,Dibang Valley,56.8084,50.9203,61.5701,B3,0.15,6,False
+49,286,Assam,Dibrugarh,56.9827,52.7736,61.0376,B3,0.145,7,False
+50,299,Assam,Dima Hasao,57.5502,52.4855,61.6691,B3,0.17,7,False
+51,505,Andhra Pradesh,East Godavari,58.7408,54.3182,62.66,B3,0.375,7,False
+52,232,Arunachal Pradesh,East Siang,61.5752,57.3815,66.0509,B3,0.725,7,False
+53,573,Tamil Nadu,Erode,59.4471,54.4259,63.7221,B3,0.455,7,False
+54,354,Odisha,Ganjam,57.9818,53.4517,62.3142,B3,0.27,7,False
+55,506,Andhra Pradesh,Guntur,57.6463,53.1444,61.8755,B3,0.155,7,False
+56,32,Punjab,Gurdaspur,55.7099,50.6927,60.9752,B3,0.095,7,False
+57,17,Himachal Pradesh,Hamirpur,60.0387,54.7291,65.5345,B3,0.51,7,False
+58,539,Karnataka,Hassan,59.258,54.7367,63.3977,B3,0.405,7,False
+59,507,Telangana,Hyderabad,57.7926,53.1012,61.8392,B3,0.2,7,False
+60,255,Manipur,Imphal East,55.5008,49.8633,60.4742,B3,0.085,6,False
+61,256,Manipur,Imphal West,59.824,54.3291,64.5231,B3,0.52,6,False
+62,355,Odisha,Jagatsinghapur,59.9104,55.3471,63.8149,B3,0.475,7,False
+63,291,Assam,Kamrup,57.5803,53.3209,62.0467,B3,0.255,7,False
+64,618,Assam,Kamrup Metropolitan,61.4389,57.8423,63.9657,B3,0.775,8,False
+65,574,Tamil Nadu,Kancheepuram,59.0021,54.9679,63.4126,B3,0.395,7,False
+66,18,Himachal Pradesh,Kangra,57.4551,51.796,61.8015,B3,0.165,7,False
+67,598,Puducherry,Karaikal,60.5009,55.738,64.2775,B3,0.575,7,False
+68,509,Telangana,Khammam,57.0032,52.5841,61.7887,B3,0.195,7,False
+69,362,Odisha,Khordha,57.9708,53.3589,63.2002,B3,0.275,7,False
+70,263,Mizoram,Kolasib,58.4143,53.6775,62.6028,B3,0.285,7,False
+71,480,Maharashtra,Kolhapur,58.7946,54.1914,63.0775,B3,0.345,7,False
+72,315,West Bengal,Kolkata,57.5544,53.6563,61.2064,B3,0.19,7,False
+73,510,Andhra Pradesh,Krishna,60.2806,55.2477,64.8272,B3,0.485,7,False
+74,577,Tamil Nadu,Krishnagiri,61.2581,57.5897,65.1889,B3,0.68,7,False
+75,20,Himachal Pradesh,Kullu,56.9529,52.4944,61.4991,B3,0.1,7,False
+76,553,Lakshadweep,Lakshadweep,59.1991,53.3312,65.1057,B3,0.49,6,False
+77,235,Arunachal Pradesh,Lower Dibang Valley,60.7176,55.9352,65.0285,B3,0.535,7,False
+78,236,Arunachal Pradesh,Lower Subansiri,59.3398,54.4225,63.7483,B3,0.455,7,False
+79,36,Punjab,Ludhiana,56.2405,52.8872,60.2871,B3,0.075,8,False
+80,265,Mizoram,Lunglei,60.4494,55.7778,64.4711,B3,0.585,7,False
+81,578,Tamil Nadu,Madurai,57.4585,53.0652,62.4428,B3,0.21,7,False
+82,599,Puducherry,Mahe,59.139,54.1179,64.0823,B3,0.425,6,False
+83,706,Assam,Majuli,55.6592,47.5003,61.953,B3,0.15,4,False
+84,266,Mizoram,Mamit,56.3106,51.8943,60.4332,B3,0.07,7,False
+85,544,Karnataka,Mandya,58.2032,53.7888,63.4027,B3,0.365,7,False
+86,37,Punjab,Mansa,56.2458,49.5669,63.6303,B3,0.24,6,False
+87,246,Nagaland,Mokokchung,60.6634,55.3387,64.4656,B3,0.52,7,False
+88,39,Punjab,Muktsar,59.9252,53.2423,66.9691,B3,0.445,6,False
+89,482,Maharashtra,Mumbai,61.8245,57.8978,66.2257,B3,0.7,7,False
+90,483,Maharashtra,Mumbai Suburban,58.559,53.4885,62.8767,B3,0.275,7,False
+91,545,Karnataka,Mysore,55.9144,48.2949,63.52,B3,0.19,6,False
+92,579,Tamil Nadu,Nagapattinam,56.1034,51.7783,61.0206,B3,0.1,7,False
+93,298,Assam,Nalbari,57.0501,52.3393,61.6774,B3,0.16,7,False
+94,580,Tamil Nadu,Namakkal,58.1744,53.5973,62.2547,B3,0.275,7,False
+95,79,NCT Delhi,New Delhi,56.7853,51.7336,62.2304,B3,0.205,7,False
+96,80,NCT Delhi,North,58.8389,52.0224,66.9556,B3,0.385,6,False
+97,226,Sikkim,North  District,58.3968,53.0801,63.2445,B3,0.34,7,False
+98,82,NCT Delhi,North West,60.9009,56.0383,66.0352,B3,0.635,7,False
+99,563,Kerala,Palakkad,62.4245,58.129,67.1148,B3,0.8,7,False
+100,70,Haryana,Panchkula,60.3036,57.3565,63.2354,B3,0.59,8,False
+101,237,Arunachal Pradesh,Papum Pare,59.8419,56.0247,64.5185,B3,0.52,7,False
+102,662,Punjab,Pathankot,58.8747,52.1437,67.1407,B3,0.41,5,False
+103,456,Gujarat,Porbandar,57.5338,52.9245,61.4977,B3,0.21,7,False
+104,490,Maharashtra,Pune,57.6905,54.1102,60.668,B3,0.165,8,False
+105,369,Odisha,Puri,57.6306,52.5728,61.3583,B3,0.2,7,False
+106,631,Karnataka,Ramanagara,58.7795,53.7671,64.0235,B3,0.41,6,False
+107,583,Tamil Nadu,Ramanathapuram,57.6977,52.8377,62.0502,B3,0.245,7,False
+108,518,Telangana,Ranga Reddy,57.029,52.9427,61.5963,B3,0.185,7,False
+109,492,Maharashtra,Ratnagiri,59.1968,54.2019,63.3528,B3,0.4,7,False
+110,43,Punjab,Sangrur,55.1354,49.6112,60.7949,B3,0.1,7,False
+111,494,Maharashtra,Satara,59.5713,54.6707,64.0596,B3,0.45,7,False
+112,40,Punjab,Shahid Bhagat Singh Nagar,58.5679,53.5702,64.3277,B3,0.42,6,False
+113,23,Himachal Pradesh,Shimla,59.4567,54.9921,64.502,B3,0.505,6,False
+114,679,Arunachal Pradesh,Siang,55.8252,49.7274,62.3078,B3,0.17,4,False
+115,495,Maharashtra,Sindhudurg,57.9642,53.3447,61.8556,B3,0.26,7,False
+116,24,Himachal Pradesh,Sirmaur,57.4998,52.7277,62.021,B3,0.245,7,False
+117,585,Tamil Nadu,Sivaganga,58.6917,54.1513,63.2503,B3,0.34,7,False
+118,300,Assam,Sivasagar,57.6,51.7932,62.243,B3,0.235,7,False
+119,25,Himachal Pradesh,Solan,57.4618,53.0293,62.1644,B3,0.26,7,False
+120,227,Sikkim,South District,61.5267,57.1805,66.8533,B3,0.71,7,False
+121,670,NCT Delhi,South East,53.0765,46.2911,60.6972,B3,0.07,5,False
+122,84,NCT Delhi,South West,58.8574,53.2202,63.6817,B3,0.355,7,False
+123,515,Andhra Pradesh,Sri Potti Sriramulu Nellore,54.4428,47.1569,60.5082,B3,0.1,6,False
+124,519,Andhra Pradesh,Srikakulam,57.9993,53.2359,62.5597,B3,0.26,7,False
+125,459,Gujarat,Surat,59.7588,56.8555,62.1768,B3,0.475,8,False
+126,238,Arunachal Pradesh,Tawang,55.9253,48.5192,63.6299,B3,0.18,5,False
+127,587,Tamil Nadu,The Nilgiris,59.5721,55.0722,64.2065,B3,0.455,7,False
+128,588,Tamil Nadu,Theni,58.2919,53.5118,62.7766,B3,0.34,7,False
+129,589,Tamil Nadu,Thiruvallur,59.8476,55.1981,64.1316,B3,0.51,7,False
+130,594,Tamil Nadu,Thoothukkudi,57.6169,52.9572,62.0039,B3,0.235,7,False
+131,591,Tamil Nadu,Tiruchirappalli,58.0894,53.6317,62.3335,B3,0.29,7,False
+132,592,Tamil Nadu,Tirunelveli,59.5299,54.7838,64.0535,B3,0.465,7,False
+133,634,Tamil Nadu,Tiruppur,59.5287,55.4312,64.0472,B3,0.445,7,False
+134,240,Arunachal Pradesh,Upper Siang,57.2341,51.7811,61.9387,B3,0.19,6,False
+135,550,Karnataka,Uttara Kannada,55.9323,51.8523,60.5866,B3,0.1,7,False
+136,596,Tamil Nadu,Viluppuram,55.5469,51.2869,60.2205,B3,0.08,7,False
+137,520,Andhra Pradesh,Visakhapatnam,58.4567,53.9804,63.1976,B3,0.325,7,False
+138,521,Andhra Pradesh,Vizianagaram,55.9217,51.5884,60.6539,B3,0.11,7,False
+139,522,Telangana,Warangal,55.1394,46.0455,63.1044,B3,0.21,5,False
+140,228,Sikkim,West District,58.507,53.8153,63.8599,B3,0.38,7,False
+141,523,Andhra Pradesh,West Godavari,60.707,56.152,65.0657,B3,0.645,7,False
+142,242,Arunachal Pradesh,West Kameng,62.9339,58.6505,66.8721,B3,0.85,7,False
+143,243,Arunachal Pradesh,West Siang,58.6501,54.1492,62.8857,B3,0.37,7,False
+144,504,Andhra Pradesh,Y.S.R.,56.1681,51.5151,60.4711,B3,0.085,7,False
+145,601,Puducherry,Yanam,60.3751,54.8464,65.6723,B3,0.555,6,False
+146,45,Uttarakhand,Almora,51.619,46.9141,56.4191,B4,0,7,False
+147,58,Haryana,Ambala,54.0353,50.1843,57.7665,B4,0.01,8,False
+148,502,Andhra Pradesh,Anantapur,50.8135,46.0757,55.0977,B4,0,7,False
+149,628,Arunachal Pradesh,Anjaw,53.0544,47.9668,58.1429,B4,0.005,6,False
+150,610,Tamil Nadu,Ariyalur,53.4803,48.6156,58.109,B4,0,7,False
+151,46,Uttarakhand,Bageshwar,53.2539,47.9508,58.74,B4,0.01,6,False
+152,616,Assam,Baksa,52.944,48.4556,57.2203,B4,0.005,7,False
+153,526,Karnataka,Bangalore Rural,50.0144,42.3943,55.9626,B4,0.005,6,False
+154,605,Punjab,Barnala,54.5091,49.6295,59.0621,B4,0.02,7,False
+155,280,Assam,Barpeta,52.9799,48.5139,57.4139,B4,0,7,False
+156,28,Punjab,Bathinda,52.1537,47.2136,57.3417,B4,0,7,False
+157,527,Karnataka,Belgaum,47.5507,40.606,54.354,B4,0,6,False
+158,528,Karnataka,Bellary,48.2488,40.8726,56.1447,B4,0,6,False
+159,690,Telangana,Bhadradri Kothagudem,47.571,41.3456,54.4143,B4,0,5,False
+160,443,Gujarat,Bhavnagar,50.961,46.6713,54.8692,B4,0,7,False
+161,15,Himachal Pradesh,Bilaspur,52.0748,46.9179,57.8576,B4,0.005,6,False
+162,252,Manipur,Bishnupur,53.7751,47.9445,59.6547,B4,0.04,6,False
+163,705,Assam,Biswanath,51.8433,45.236,58.6257,B4,0.015,5,False
+164,282,Assam,Cachar,54.98,49.9016,58.9283,B4,0.02,7,False
+165,531,Karnataka,Chamarajanagar,50.3588,45.2777,55.1832,B4,0,7,False
+166,16,Himachal Pradesh,Chamba,54.6873,50.2596,59.064,B4,0.02,7,False
+167,47,Uttarakhand,Chamoli,49.2799,44.6243,55.1719,B4,0,6,False
+168,48,Uttarakhand,Champawat,51.5056,47.6263,55.9169,B4,0,7,False
+169,229,Arunachal Pradesh,Changlang,55.3362,50.906,59.637,B4,0.045,7,False
+170,708,Assam,Charaideo,49.8087,42.9195,55.7193,B4,0.005,4,False
+171,630,Karnataka,Chikkaballapura,52.4201,47.8724,56.5408,B4,0,7,False
+172,612,Assam,Chirang,50.7259,45.9074,54.5026,B4,0,7,False
+173,533,Karnataka,Chitradurga,51.3252,47.2372,56.5704,B4,0,7,False
+174,254,Manipur,Churachandpur,49.9862,44.8184,55.917,B4,0,6,False
+175,535,Karnataka,Davanagere,56.4602,54.335,58.4343,B4,0.005,8,True
+176,674,Gujarat,Devbhumi Dwarka,53.4865,47.187,58.7474,B4,0.025,5,False
+177,536,Karnataka,Dharwad,52.1747,48.3596,56.3499,B4,0,7,False
+178,284,Assam,Dhemaji,52.3938,47.9964,56.8379,B4,0,7,False
+179,244,Nagaland,Dimapur,52.5559,48.2312,57.0567,B4,0,7,False
+180,572,Tamil Nadu,Dindigul,55.0311,50.5877,59.3961,B4,0.02,7,False
+181,657,Meghalaya,East Jaintia Hills,49.6685,41.2944,54.9134,B4,0,5,False
+182,231,Arunachal Pradesh,East Kameng,53.3814,48.9463,58.1232,B4,0.005,7,False
+183,274,Meghalaya,East Khasi Hills,52.7439,48.5407,57.5028,B4,0,7,False
+184,29,Punjab,Faridkot,53.7728,48.959,58.7086,B4,0.025,7,False
+185,30,Punjab,Fatehgarh Sahib,53.6907,48.2995,58.9283,B4,0.005,7,False
+186,31,Punjab,Firozpur,51.5253,46.0802,56.6846,B4,0,7,False
+187,52,Uttarakhand,Garhwal,51.3621,46.0904,56.1175,B4,0,7,False
+188,675,Gujarat,Gir Somnath,51.919,45.6842,57.933,B4,0.02,5,False
+189,287,Assam,Goalpara,51.2502,46.4898,55.117,B4,0,7,False
+190,288,Assam,Golaghat,55.7046,51.4771,59.785,B4,0.055,7,False
+191,654,Tripura,Gomati,50.4502,44.2599,56.6553,B4,0,5,False
+192,62,Haryana,Gurgaon,52.028,47.992,57.9226,B4,0.015,7,False
+193,313,West Bengal,Haora,46.9643,39.6942,54.5155,B4,0,6,False
+194,540,Karnataka,Haveri,52.4632,48.2661,56.4055,B4,0,7,False
+195,709,Assam,Hojai,49.6971,43.1793,57.0726,B4,0.015,4,False
+196,33,Punjab,Hoshiarpur,54.1045,48.9689,59.4442,B4,0.02,7,False
+197,681,Telangana,Jagitial,49.0372,41.7529,55.457,B4,0.005,5,False
+198,,Meghalaya,Jaintia Hills,47.7547,39.4164,56.6573,B4,0.005,4,False
+199,34,Punjab,Jalandhar,53.2172,49.6717,56.4864,B4,0,8,False
+200,5,Jammu And Kashmir,Jammu,53.4298,46.4578,59.8515,B4,0.055,6,False
+201,689,Telangana,Jangoan,51.4128,44.867,58.6153,B4,0.015,4,False
+202,64,Haryana,Jhajjar,50.5555,46.6378,54.5359,B4,0,8,False
+203,357,Odisha,Jharsuguda,53.1814,47.9823,57.0839,B4,0.005,7,False
+204,290,Assam,Jorhat,55.4075,49.9902,59.4533,B4,0.04,7,False
+205,448,Gujarat,Junagadh,52.8498,47.3133,57.5488,B4,0.01,7,False
+206,35,Punjab,Kapurthala,51.901,47.0236,56.4306,B4,0.005,7,False
+207,293,Assam,Karimganj,52.0734,47.241,55.9276,B4,0,7,False
+208,508,Telangana,Karimnagar,54.6284,49.4845,58.6213,B4,0.01,7,False
+209,67,Haryana,Karnal,50.5218,47.2065,54.3525,B4,0,8,False
+210,576,Tamil Nadu,Karur,53.2666,49.0965,57.8049,B4,0,7,False
+211,652,Tripura,Khowai,53.2304,46.292,59.9748,B4,0.05,5,False
+212,19,Himachal Pradesh,Kinnaur,49.4936,44.5,54.6707,B4,0,6,False
+213,245,Nagaland,Kohima,54.8694,49.9513,59.1318,B4,0.03,7,False
+214,294,Assam,Kokrajhar,51.0186,46.4889,55.0674,B4,0,7,False
+215,542,Karnataka,Kolar,53.6823,49.2982,58.1167,B4,0.005,7,False
+216,677,Arunachal Pradesh,Kra Daadi,51.2535,44.5027,57.909,B4,0.02,4,False
+217,68,Haryana,Kurukshetra,50.1589,44.9982,55.5911,B4,0.005,7,False
+218,21,Himachal Pradesh,Lahul and Spiti,50.6605,45.0875,55.8846,B4,0,6,False
+219,295,Assam,Lakhimpur,51.2764,46.6483,55.6544,B4,0,7,False
+220,234,Arunachal Pradesh,Lohit,56.5933,51.685,60.0472,B4,0.08,7,False
+221,666,Arunachal Pradesh,Longding,49.0545,42.2941,55.6406,B4,0.01,4,False
+222,684,Telangana,Mancherial,51.763,45.3946,58.4557,B4,0.01,5,False
+223,513,Telangana,Medak,50.3836,45.2956,55.014,B4,0,7,False
+224,700,Telangana,Medchal-Malkajgiri,51.0848,44.9487,57.9406,B4,0,5,False
+225,38,Punjab,Moga,51.9681,47.0635,57.8247,B4,0,7,False
+226,694,Telangana,Nagarkurnool,49.1526,43.1982,55.4259,B4,0,5,False
+227,484,Maharashtra,Nagpur,54.1501,50.9837,56.5492,B4,0,8,False
+228,51,Uttarakhand,Nainital,54.5848,50.3297,59.4921,B4,0.04,7,False
+229,514,Telangana,Nalgonda,53.2491,48.2786,57.7489,B4,0,7,False
+230,678,Arunachal Pradesh,Namsai,52.0999,45.8142,58.37,B4,0.01,4,False
+231,453,Gujarat,Navsari,53.4549,48.9766,57.8089,B4,0,7,False
+232,516,Telangana,Nizamabad,52.5369,47.7775,57.6868,B4,0.005,7,False
+233,632,Andaman And Nicobar Islands,North  AND Middle Andaman,52.4347,48.0315,56.8227,B4,0,7,False
+234,656,Meghalaya,North Garo Hills,49.9294,42.9686,56.292,B4,0,5,False
+235,665,Maharashtra,Palghar,51.14,44.6305,57.4407,B4,0.01,5,False
+236,41,Punjab,Patiala,54.1152,50.0249,57.7988,B4,0,8,False
+237,682,Telangana,Peddapalli,49.7006,43.7923,56.6607,B4,0.005,5,False
+238,581,Tamil Nadu,Perambalur,50.6332,45.7979,55.7622,B4,0,7,False
+239,613,Nagaland,Peren,52.0863,48.0755,56.8959,B4,0,7,False
+240,248,Nagaland,Phek,54.2235,49.8886,58.7272,B4,0.01,7,False
+241,53,Uttarakhand,Pithoragarh,52.2198,47.1926,57.1006,B4,0.01,6,False
+242,517,Andhra Pradesh,Prakasam,53.8824,48.9786,58.3204,B4,0.005,7,False
+243,582,Tamil Nadu,Pudukkottai,55.7351,51.4284,60.0062,B4,0.045,7,False
+244,327,Jharkhand,Purbi Singhbhum,47.5614,41.5607,54.5498,B4,0,6,False
+245,683,Telangana,Rajanna Sircilla,49.3282,42.845,56.0579,B4,0,5,False
+246,72,Haryana,Rewari,50.2498,45.0314,55.7889,B4,0,7,False
+247,54,Uttarakhand,Rudraprayag,51.3008,46.5015,56.5569,B4,0,6,False
+248,42,Punjab,Rupnagar,53.1529,48.3454,57.696,B4,0.015,7,False
+249,267,Mizoram,Saiha,55.3814,50.4742,59.7237,B4,0.06,7,False
+250,584,Tamil Nadu,Salem,55.6341,51.4832,60.0188,B4,0.075,7,False
+251,624,Jammu And Kashmir,Samba,48.7806,42.4073,54.7978,B4,0,6,False
+252,493,Maharashtra,Sangli,54.5248,49.9916,59.0576,B4,0.025,7,False
+253,257,Manipur,Senapati,51.3929,46.5368,57.0346,B4,0.005,6,False
+254,653,Tripura,Sepahijala,51.1378,44.3436,57.0394,B4,0.01,5,False
+255,547,Karnataka,Shimoga,55.119,51.026,59.5676,B4,0.035,7,False
+256,692,Telangana,Siddipet,50.2472,42.8366,56.4011,B4,0.005,5,False
+257,496,Maharashtra,Solapur,52.293,49.6387,54.8073,B4,0,8,False
+258,75,Haryana,Sonipat,51.5279,47.5499,55.0865,B4,0,8,False
+259,301,Assam,Sonitpur,52.2279,47.444,56.3146,B4,0,7,False
+260,707,Assam,South Salmara Mancachar,52.8349,46.4368,58.9369,B4,0.02,4,False
+261,271,Tripura,South Tripura,52.6728,48.0635,57.4642,B4,0.01,7,False
+262,663,Meghalaya,South West Garo Hills,50.1385,44.3642,56.0599,B4,0,5,False
+263,13,Jammu And Kashmir,Srinagar,54.7212,50.7605,59.0717,B4,0.025,7,False
+264,696,Telangana,Suryapet,50.9312,44.8241,57.2908,B4,0.005,5,False
+265,609,Punjab,Tarn Taran,53.3812,48.4382,58.2655,B4,0.01,7,False
+266,55,Uttarakhand,Tehri Garhwal,50.2244,45.0968,55.0688,B4,0,6,False
+267,497,Maharashtra,Thane,56.4727,54.0149,59.0793,B4,0.015,8,False
+268,586,Tamil Nadu,Thanjavur,53.5536,49.3446,57.616,B4,0,7,False
+269,590,Tamil Nadu,Thiruvarur,55.3286,50.7715,59.4904,B4,0.02,7,False
+270,259,Manipur,Thoubal,49.9756,44.6313,55.7183,B4,0,6,False
+271,302,Assam,Tinsukia,53.4657,49.0157,58.0071,B4,0,7,False
+272,239,Arunachal Pradesh,Tirap,53.5196,48.5982,57.7919,B4,0.005,7,False
+273,593,Tamil Nadu,Tiruvannamalai,51.6919,47.88,56.5068,B4,0,7,False
+274,548,Karnataka,Tumkur,52.5646,48.0431,56.8203,B4,0,7,False
+275,56,Uttarakhand,Udham Singh Nagar,50.4014,45.1653,55.0176,B4,0,7,False
+276,26,Himachal Pradesh,Una,54.1103,49.2419,59.4581,B4,0.03,7,False
+277,655,Tripura,Unakoti,50.137,44.3487,56.6873,B4,0.005,5,False
+278,462,Gujarat,Valsad,53.0062,50.1727,55.5467,B4,0,8,False
+279,595,Tamil Nadu,Vellore,54.9733,50.191,58.9944,B4,0.015,7,False
+280,698,Telangana,Vikarabad,48.3017,42.1938,54.7819,B4,0,5,False
+281,597,Tamil Nadu,Virudhunagar,55.8092,51.6754,59.7162,B4,0.055,7,False
+282,686,Telangana,Warangal Urban,47.7264,40.3838,54.9159,B4,0,4,False
+283,272,Tripura,West Tripura,56.4954,52.6636,59.2984,B4,0.035,8,False
+284,250,Nagaland,Wokha,51.6632,46.2092,56.2776,B4,0,7,False
+285,466,Maharashtra,Ahmadnagar,48.1494,42.9676,52.7721,B5,0,7,False
+286,438,Gujarat,Ahmedabad,49.4857,44.4131,53.8743,B5,0,7,False
+287,86,Rajasthan,Ajmer,48.3672,45.2411,51.545,B5,0,8,False
+288,467,Maharashtra,Akola,45.2511,40.3202,49.7421,B5,0,7,False
+289,468,Maharashtra,Amravati,48.3246,43.9505,52.27,B5,0,7,False
+290,439,Gujarat,Amreli,47.6227,43.0291,52.4331,B5,0,7,False
+291,440,Gujarat,Anand,48.354,43.4432,52.6193,B5,0,7,False
+292,1,Jammu And Kashmir,Anantnag,44.7034,39.1718,50.4801,B5,0,6,False
+293,344,Odisha,Anugul,48.3214,43.3817,52.9573,B5,0,7,False
+294,390,Madhya Pradesh,Anuppur,42.8684,38.3097,48.2384,B5,0,7,False
+295,469,Maharashtra,Aurangabad,45.6714,41.3124,50.9985,B5,0,7,False
+296,2,Jammu And Kashmir,Badgam,44.0708,38.1942,50.8941,B5,0,5,False
+297,524,Karnataka,Bagalkot,50.9156,48.2361,53.3017,B5,0,8,True
+298,346,Odisha,Baleshwar,48.7413,42.7699,53.1051,B5,0,7,False
+299,646,Chhattisgarh,Balod,48.1264,42.8948,53.7339,B5,0,5,False
+300,644,Chhattisgarh,Baloda Bazar,42.5533,36.8239,49.5587,B5,0,5,False
+301,649,Chhattisgarh,Balrampur,46.5468,37.659,54.03,B5,0,4,False
+302,623,Jammu And Kashmir,Bandipore,44.0212,38.2524,50.4848,B5,0,6,False
+303,3,Jammu And Kashmir,Baramula,43.3159,37.6345,49.6165,B5,0,6,False
+304,347,Odisha,Bargarh,45.4022,40.779,50.4319,B5,0,7,False
+305,349,Odisha,Baudh,44.0238,36.8355,50.7089,B5,0,6,False
+306,650,Chhattisgarh,Bemetara,44.6156,37.6024,50.9665,B5,0,5,False
+307,394,Madhya Pradesh,Betul,42.7745,38.0301,48.8402,B5,0,7,False
+308,348,Odisha,Bhadrak,46.8562,42.4585,51.3948,B5,0,7,False
+309,471,Maharashtra,Bhandara,47.1243,42.5156,51.5533,B5,0,7,False
+310,442,Gujarat,Bharuch,46.1907,42.3323,50.825,B5,0,7,False
+311,59,Haryana,Bhiwani,46.9737,43.4847,51.0463,B5,0,8,False
+312,396,Madhya Pradesh,Bhopal,49.8295,46.6891,53.0067,B5,0,8,False
+313,470,Maharashtra,Bid,44.487,39.8861,49.2588,B5,0,7,False
+314,375,Chhattisgarh,Bilaspur,45.2382,40.1195,49.691,B5,0,7,False
+315,322,Jharkhand,Bokaro,46.3298,41.3166,51.4581,B5,0,7,False
+316,281,Assam,Bongaigaon,48.1848,44.1023,52.1127,B5,0,7,False
+317,676,Gujarat,Botad,45.9081,40.4298,52.8793,B5,0,5,False
+318,472,Maharashtra,Buldana,45.1118,41.1306,49.282,B5,0,7,False
+319,253,Manipur,Chandel,48.5605,42.8506,53.3273,B5,0,6,False
+320,473,Maharashtra,Chandrapur,46.7926,44.257,49.0837,B5,0,8,False
+321,701,Haryana,Charkhi Dadri,46.3559,39.5471,53.7195,B5,0,5,False
+322,399,Madhya Pradesh,Chhindwara,44.9765,40.6744,49.9869,B5,0,7,False
+323,283,Assam,Darrang,46.3147,41.784,50.4976,B5,0,7,False
+324,351,Odisha,Debagarh,44.185,37.1858,50.1969,B5,0,6,False
+325,269,Tripura,Dhalai,47.7963,42.9226,52.4578,B5,0,7,False
+326,377,Chhattisgarh,Dhamtari,46.4676,42.1838,50.7217,B5,0,7,False
+327,325,Jharkhand,Dhanbad,46.6819,41.3712,51.6637,B5,0,7,False
+328,352,Odisha,Dhenkanal,47.4454,42.9262,51.8943,B5,0,7,False
+329,285,Assam,Dhubri,47.0704,42.9612,51.2269,B5,0,7,False
+330,474,Maharashtra,Dhule,43.5594,38.5231,49.1105,B5,0,7,False
+331,4,Jammu And Kashmir,Doda,44.3629,38.2665,50.7716,B5,0,6,False
+332,378,Chhattisgarh,Durg,47.4433,42.4433,52.6284,B5,0,7,False
+333,273,Meghalaya,East Garo Hills,48.8728,44.6901,52.9543,B5,0,7,False
+334,60,Haryana,Faridabad,46.8296,43.5294,51.9978,B5,0,8,False
+335,61,Haryana,Fatehabad,46.5493,41.5861,52.1063,B5,0,7,False
+336,651,Punjab,Fazilka,46.5274,40.5337,53.7514,B5,0,5,False
+337,537,Karnataka,Gadag,47.3304,43.7082,52.1301,B5,0,7,False
+338,475,Maharashtra,Gadchiroli,44.603,40.4184,48.7238,B5,0,7,False
+339,353,Odisha,Gajapati,49.5598,45.6053,53.2156,B5,0,7,False
+340,626,Jammu And Kashmir,Ganderbal,47.4618,41.0639,52.9961,B5,0,6,False
+341,446,Gujarat,Gandhinagar,47.8617,44.6636,50.8675,B5,0,8,False
+342,100,Rajasthan,Ganganagar,45.2945,40.6402,50.3456,B5,0,7,False
+343,645,Chhattisgarh,Gariyaband,45.0585,38.6304,51.5692,B5,0,5,False
+344,476,Maharashtra,Gondiya,44.7613,39.3161,49.3112,B5,0,7,False
+345,538,Karnataka,Gulbarga,45.2137,37.8218,52.0044,B5,0,6,False
+346,289,Assam,Hailakandi,50.4928,45.777,53.7058,B5,0,7,False
+347,101,Rajasthan,Hanumangarh,43.9181,39.6454,48.3888,B5,0,7,False
+348,50,Uttarakhand,Hardwar,48.3165,43.1795,53.0456,B5,0,7,False
+349,63,Haryana,Hisar,45.0287,40.7867,49.4846,B5,0,8,False
+350,409,Madhya Pradesh,Hoshangabad,46.2891,41.7905,51.0858,B5,0,7,False
+351,312,West Bengal,Hugli,43.826,37.4621,50.567,B5,0,6,False
+352,410,Madhya Pradesh,Indore,47.707,44.392,51.1467,B5,0,8,False
+353,411,Madhya Pradesh,Jabalpur,48.5074,45.1062,52.4354,B5,0,8,False
+354,356,Odisha,Jajapur,48.5434,44.4353,53.5903,B5,0,7,False
+355,478,Maharashtra,Jalgaon,45.9113,41.3204,51.1791,B5,0,7,False
+356,479,Maharashtra,Jalna,45.7594,41.1102,49.9245,B5,0,7,False
+357,314,West Bengal,Jalpaiguri,47.9286,43.7946,52.1946,B5,0,7,False
+358,447,Gujarat,Jamnagar,49.2744,44.8564,53.4753,B5,0,7,False
+359,687,Telangana,Jayashankar Bhupalapally,46.9634,41.3323,53.4646,B5,0,5,False
+360,65,Haryana,Jind,46.1135,42.3452,50.1995,B5,0,8,False
+361,695,Telangana,Jogulamba Gadwal,44.5132,39.1315,51.0853,B5,0,5,False
+362,382,Chhattisgarh,Kabeerdham,43.5645,38.7403,48.8113,B5,0,7,False
+363,449,Gujarat,Kachchh,47.6474,42.4913,51.5709,B5,0,7,False
+364,66,Haryana,Kaithal,47.1424,44.0439,51.6705,B5,0,8,False
+365,358,Odisha,Kalahandi,44.0842,38.6623,48.9296,B5,0,7,False
+366,685,Telangana,Kamareddy,46.3209,39.0891,53.1665,B5,0,5,False
+367,359,Odisha,Kandhamal,44.808,39.5123,50.9342,B5,0,7,False
+368,292,Assam,Karbi Anglong,49.2613,44.7562,53.653,B5,0,7,False
+369,7,Jammu And Kashmir,Kathua,43.5309,37.5555,49.2394,B5,0,6,False
+370,360,Odisha,Kendrapara,49.4387,44.985,54.0093,B5,0,7,False
+371,361,Odisha,Kendujhar,43.6032,38.7289,48.2632,B5,0,7,False
+372,405,Madhya Pradesh,Khandwa (East Nimar),44.3744,38.1139,51.3102,B5,0,6,False
+373,450,Gujarat,Kheda,44.4183,39.2445,48.4563,B5,0,7,False
+374,614,Nagaland,Kiphire,46.0292,41.8043,50.5301,B5,0,7,False
+375,643,Chhattisgarh,Kodagaon,43.233,37.3162,49.8401,B5,0,5,False
+376,699,Telangana,Komaram Bheem Asifabad,44.3125,39.1342,50.3729,B5,0,5,False
+377,543,Karnataka,Koppal,44.0362,40.1558,48.4567,B5,0,7,False
+378,363,Odisha,Koraput,46.9762,42.6647,51.3181,B5,0,7,False
+379,384,Chhattisgarh,Koriya,45.9993,38.6696,52.8081,B5,0,6,False
+380,109,Rajasthan,Kota,45.7319,42.2887,49.0806,B5,0,8,False
+381,622,Jammu And Kashmir,Kulgam,43.2034,37.6911,49.3138,B5,0,6,False
+382,511,Andhra Pradesh,Kurnool,48.3668,43.8972,52.7797,B5,0,7,False
+383,233,Arunachal Pradesh,Kurung Kumey,46.3751,40.4717,51.4013,B5,0,6,False
+384,481,Maharashtra,Latur,45.9694,41.6265,50.7875,B5,0,7,False
+385,264,Mizoram,Lawngtlai,47.8109,43.5095,52.3487,B5,0,7,False
+386,9,Ladakh,Leh(Ladakh),48.7843,43.7846,53.9423,B5,0,6,False
+387,615,Nagaland,Longleng,49.7218,44.9476,53.598,B5,0,7,False
+388,688,Telangana,Mahabubabad,47.2226,40.7804,53.4006,B5,0,5,False
+389,512,Telangana,Mahabubnagar,48.9693,45.0897,53.3169,B5,0,7,False
+390,385,Chhattisgarh,Mahasamund,44.6492,40.6943,48.6494,B5,0,7,False
+391,69,Haryana,Mahendragarh,43.8091,39.9168,49.4038,B5,0,7,False
+392,451,Gujarat,Mahesana,45.9847,41.2739,50.4134,B5,0,7,False
+393,669,Gujarat,Mahisagar,43.4667,37.3654,50.1252,B5,0,5,False
+394,365,Odisha,Mayurbhanj,44.262,39.2201,48.7045,B5,0,7,False
+395,247,Nagaland,Mon,45.9424,38.6844,52.4727,B5,0,6,False
+396,673,Gujarat,Morbi,46.0549,39.8944,51.598,B5,0,5,False
+397,296,Assam,Morigaon,46.3663,40.7161,51.3336,B5,0,7,False
+398,647,Chhattisgarh,Mungeli,44.0994,37.452,51.8248,B5,0,5,False
+399,320,West Bengal,Nadia,44.5986,40.0844,49.5569,B5,0,7,False
+400,297,Assam,Nagaon,47.3433,41.8845,51.2498,B5,0,7,False
+401,485,Maharashtra,Nanded,45.6405,41.6014,50.7428,B5,0,7,False
+402,487,Maharashtra,Nashik,49.6507,46.072,53.3438,B5,0,8,False
+403,367,Odisha,Nayagarh,49.2785,45.1329,53.8808,B5,0,7,False
+404,680,Telangana,Nirmal,48.4074,42.1066,54.2369,B5,0,5,False
+405,270,Tripura,North Tripura,50.1543,44.8728,54.0995,B5,0,7,False
+406,303,West Bengal,North Twenty Four Parganas,49.433,44.2868,53.6959,B5,0,7,False
+407,488,Maharashtra,Osmanabad,49.3844,45.2033,54.3161,B5,0,7,False
+408,619,Haryana,Palwal,46.3992,42.8704,50.2898,B5,0,8,False
+409,71,Haryana,Panipat,50.4783,46.6022,53.5236,B5,0,8,False
+410,11,Jammu And Kashmir,Pulwama,46.9165,40.8088,53.2158,B5,0,6,False
+411,317,West Bengal,Purba Medinipur,47.8953,44.6417,50.5541,B5,0,8,False
+412,491,Maharashtra,Raigarh,47.2891,42.1414,52.2297,B5,0,7,False
+413,386,Chhattisgarh,Raigarh,44.4624,39.5382,49.8415,B5,0,7,False
+414,387,Chhattisgarh,Raipur,45.6276,41.3961,49.4249,B5,0,7,False
+415,457,Gujarat,Rajkot,49.0214,43.8471,52.974,B5,0,7,False
+416,388,Chhattisgarh,Rajnandgaon,49.1187,44.4805,53.7595,B5,0,7,False
+417,12,Jammu And Kashmir,Rajouri,46.1132,39.3872,52.1016,B5,0,6,False
+418,627,Jammu And Kashmir,Reasi,44.0412,37.7284,50.1032,B5,0,6,False
+419,73,Haryana,Rohtak,47.7187,43.3555,51.9259,B5,0,8,False
+420,458,Gujarat,Sabarkantha,45.4938,40.6783,49.8793,B5,0,7,False
+421,371,Odisha,Sambalpur,48.1744,43.0374,52.9095,B5,0,7,False
+422,691,Telangana,Sangareddy,48.3748,41.7301,54.148,B5,0,5,False
+423,179,Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),41.0417,33.2848,49.1271,B5,0,5,False
+424,427,Madhya Pradesh,Sehore,44.8818,40.5907,49.9053,B5,0,7,False
+425,428,Madhya Pradesh,Seoni,44.8592,40.6649,49.2927,B5,0,7,False
+426,671,NCT Delhi,Shahdara,43.6654,35.7099,51.3962,B5,0,4,False
+427,625,Jammu And Kashmir,Shupiyan,41.8924,35.1835,48.4239,B5,0,5,False
+428,74,Haryana,Sirsa,47.8833,44.1579,51.2067,B5,0,8,False
+429,277,Meghalaya,South Garo Hills,49.2348,44.3575,53.4571,B5,0,7,False
+430,658,Meghalaya,South West Khasi Hills,43.7964,37.1222,49.784,B5,0,5,False
+431,372,Odisha,Subarnapur,45.0027,38.3423,52.134,B5,0,6,False
+432,373,Odisha,Sundargarh,47.7107,43.2749,52.1648,B5,0,7,False
+433,648,Chhattisgarh,Surajpur,44.2791,37.8504,51.4783,B5,0,5,False
+434,460,Gujarat,Surendranagar,44.8161,40.5481,49.4517,B5,0,7,False
+435,389,Chhattisgarh,Surguja,43.5551,38.7354,49.2293,B5,0,7,False
+436,258,Manipur,Tamenglong,47.9557,42.6674,53.3163,B5,0,6,False
+437,641,Gujarat,Tapi,48.0331,44.0089,51.9225,B5,0,7,False
+438,444,Gujarat,The Dangs,44.8285,41.0907,49.3713,B5,0,7,False
+439,249,Nagaland,Tuensang,49.3956,44.2518,53.4733,B5,0,7,False
+440,617,Assam,Udalguri,49.5708,45.0337,54.0921,B5,0,7,False
+441,14,Jammu And Kashmir,Udhampur,44.2793,38.4038,49.3936,B5,0,6,False
+442,260,Manipur,Ukhrul,48.3202,43.429,53.9027,B5,0,6,False
+443,241,Arunachal Pradesh,Upper Subansiri,49.6261,44.4283,54.1955,B5,0,7,False
+444,381,Chhattisgarh,Uttar Bastar Kanker,47.5515,43.324,52.3112,B5,0,7,False
+445,57,Uttarakhand,Uttarkashi,49.682,45.4532,53.6663,B5,0,7,False
+446,461,Gujarat,Vadodara,47.6203,42.8803,51.8355,B5,0,7,False
+447,693,Telangana,Wanaparthy,47.1279,41.4948,53.5162,B5,0,5,False
+448,522,Telangana,Warangal Rural,48.6934,43.1534,54.0473,B5,0,5,False
+449,498,Maharashtra,Wardha,49.101,44.6514,53.8984,B5,0,7,False
+450,499,Maharashtra,Washim,44.3765,39.7961,49.0543,B5,0,7,False
+451,278,Meghalaya,West Garo Hills,47.7197,43.394,51.7207,B5,0,7,False
+452,710,Assam,West Karbi Anglong,48.1937,42.6141,53.8923,B5,0,4,False
+453,697,Telangana,Yadadri Bhuvanagiri,48.1593,41.7255,53.411,B5,0,5,False
+454,76,Haryana,Yamunanagar,46.0098,41.3791,50.405,B5,0,8,False
+455,500,Maharashtra,Yavatmal,46.1796,41.6386,50.5491,B5,0,7,False
+456,251,Nagaland,Zunheboto,47.5317,43.4565,52.1383,B5,0,7,False
+457,501,Telangana,Adilabad,42.8407,38.3694,47.3369,B6,0,7,False
+458,121,Uttar Pradesh,Ambedkar Nagar,37.4842,32.6372,42.8918,B6,0,7,False
+459,640,Uttar Pradesh,Amethi,40.0546,34.4547,46.497,B6,0,5,False
+460,672,Gujarat,Aravali,41.9461,35.6873,48.1723,B6,0,5,False
+461,124,Uttar Pradesh,Baghpat,40.8332,35.5689,45.8369,B6,0,7,False
+462,392,Madhya Pradesh,Balaghat,38.5483,33.1059,44.298,B6,0,7,False
+463,345,Odisha,Balangir,42.2516,37.1697,46.4591,B6,0,7,False
+464,441,Gujarat,Banaskantha,39.3593,34.2921,44.7134,B6,0,7,False
+465,129,Uttar Pradesh,Bara Banki,37.9795,31.2324,45.6124,B6,0,6,False
+466,306,West Bengal,Barddhaman,40.996,36.8139,44.2381,B6,0,8,False
+467,374,Chhattisgarh,Bastar,41.143,35.9364,46.0627,B6,0,7,False
+468,92,Rajasthan,Bhilwara,41.5241,35.9251,46.6333,B6,0,7,False
+469,529,Karnataka,Bidar,43.8677,38.791,48.1397,B6,0,7,False
+470,530,Karnataka,Bijapur,41.2219,37.1633,45.9316,B6,0,7,False
+471,132,Uttar Pradesh,Bijnor,40.7898,35.9268,46.0046,B6,0,7,False
+472,93,Rajasthan,Bikaner,39.1525,34.5195,44.5224,B6,0,7,False
+473,668,Gujarat,Chhota Udaipur,39.9167,33.6369,46.1757,B6,0,5,False
+474,95,Rajasthan,Chittaurgarh,39.6721,34.988,44.7789,B6,0,7,False
+475,96,Rajasthan,Churu,39.4091,35.2036,44.5673,B6,0,7,False
+476,310,West Bengal,Dakshin Dinajpur,41.0135,36.5905,45.3101,B6,0,7,False
+477,400,Madhya Pradesh,Damoh,40.837,37.3978,44.4462,B6,0,8,False
+478,376,Chhattisgarh,Dantewada,40.1587,35.4271,45.076,B6,0,7,False
+479,309,West Bengal,Darjeeling,40.4146,37.5376,43.3844,B6,0,8,False
+480,324,Jharkhand,Deoghar,39.2801,34.7363,43.4111,B6,0,7,False
+481,402,Madhya Pradesh,Dewas,44.45,41.0189,48.1335,B6,0,8,False
+482,403,Madhya Pradesh,Dhar,41.6365,38.2451,45.0413,B6,0,8,False
+483,98,Rajasthan,Dhaulpur,39.9018,32.8521,46.6049,B6,0,6,False
+484,445,Gujarat,Dohad,38.1227,33.7154,43.105,B6,0,7,False
+485,99,Rajasthan,Dungarpur,42.119,38.2385,46.3274,B6,0,7,False
+486,140,Uttar Pradesh,Faizabad,40.9581,34.0304,48.0002,B6,0,6,False
+487,144,Uttar Pradesh,Gautam Buddha Nagar,42.6125,38.5105,47.8199,B6,0,7,False
+488,145,Uttar Pradesh,Ghaziabad,38.8327,35.2061,43.1466,B6,0,8,False
+489,329,Jharkhand,Giridih,38.4632,33.3092,42.7476,B6,0,7,False
+490,148,Uttar Pradesh,Gorakhpur,41.6066,36.4369,46.0795,B6,0,7,False
+491,406,Madhya Pradesh,Guna,38.0937,32.8315,43.0239,B6,0,7,False
+492,407,Madhya Pradesh,Gwalior,41.086,38.3233,44.9121,B6,0,8,False
+493,661,Uttar Pradesh,Hapur,40.9356,34.4916,47.419,B6,0,5,False
+494,408,Madhya Pradesh,Harda,39.415,34.5326,44.4161,B6,0,7,False
+495,332,Jharkhand,Hazaribagh,40.6311,35.749,45.6907,B6,0,7,False
+496,477,Maharashtra,Hingoli,41.8785,37.2978,46.6059,B6,0,7,False
+497,102,Rajasthan,Jaipur,44.0086,40.43,47.7149,B6,0,8,False
+498,104,Rajasthan,Jalor,36.3754,29.4672,44.2388,B6,0,6,False
+499,379,Chhattisgarh,Janjgir - Champa,43.0248,38.1824,47.7117,B6,0,7,False
+500,380,Chhattisgarh,Jashpur,41.4248,36.0083,46.7284,B6,0,7,False
+501,105,Rajasthan,Jhalawar,37.5631,31.9249,42.6371,B6,0,7,False
+502,153,Uttar Pradesh,Jhansi,38.5102,32.7288,43.7184,B6,0,7,False
+503,106,Rajasthan,Jhunjhunun,41.7549,37.3473,47.2995,B6,0,7,False
+504,107,Rajasthan,Jodhpur,38.6242,34.693,43.0483,B6,0,8,False
+505,154,Uttar Pradesh,Jyotiba Phule Nagar,36.8162,29.4401,43.7734,B6,0,6,False
+506,157,Uttar Pradesh,Kanpur Nagar,39.9326,36.6381,43.6982,B6,0,8,False
+507,633,Uttar Pradesh,Kanshiram Nagar,35.9972,28.4121,42.6425,B6,0,6,False
+508,6,Ladakh,Kargil,42.2654,38.1094,46.3202,B6,0,7,False
+509,620,Jammu And Kashmir,Kishtwar,41.2459,35.4259,47.3528,B6,0,6,False
+510,308,West Bengal,Koch Bihar,43.0313,38.4751,47.9221,B6,0,7,False
+511,334,Jharkhand,Kodarma,37.5805,32.594,42.6871,B6,0,7,False
+512,383,Chhattisgarh,Korba,41.5489,36.4735,45.7672,B6,0,7,False
+513,8,Jammu And Kashmir,Kupwara,41.6869,35.1605,47.694,B6,0,6,False
+514,160,Uttar Pradesh,Kushinagar,37.3595,32.4833,43.3237,B6,0,7,False
+515,336,Jharkhand,Lohardaga,37.7856,33.1457,42.8014,B6,0,7,False
+516,162,Uttar Pradesh,Lucknow,42.1529,37.8176,46.36,B6,0,8,False
+517,163,Uttar Pradesh,Mahamaya Nagar,38.3192,30.5706,44.7579,B6,0,6,False
+518,364,Odisha,Malkangiri,40.2487,35.0895,45.0354,B6,0,7,False
+519,416,Madhya Pradesh,Mandsaur,39.0979,34.6894,43.9256,B6,0,7,False
+520,168,Uttar Pradesh,Mau,41.7469,33.8103,48.0958,B6,0,5,False
+521,169,Uttar Pradesh,Meerut,40.7841,35.9424,44.7058,B6,0,8,False
+522,207,Bihar,Munger,40.6782,35.4792,45.0317,B6,0,7,False
+523,319,West Bengal,Murshidabad,38.9703,34.2805,43.6427,B6,0,7,False
+524,366,Odisha,Nabarangapur,40.4193,36.0235,44.7306,B6,0,7,False
+525,110,Rajasthan,Nagaur,42.5807,38.488,47.3281,B6,0,7,False
+526,486,Maharashtra,Nandurbar,40.7603,36.0343,46.1267,B6,0,7,False
+527,637,Chhattisgarh,Narayanpur,39.5659,34.8996,44.5112,B6,0,7,False
+528,452,Gujarat,Narmada,40.9544,33.7605,47.9184,B6,0,6,False
+529,418,Madhya Pradesh,Narsimhapur,41.6978,36.524,46.808,B6,0,7,False
+530,419,Madhya Pradesh,Neemuch,41.0169,35.7502,46.3321,B6,0,7,False
+531,368,Odisha,Nuapada,40.371,35.6297,44.6646,B6,0,7,False
+532,454,Gujarat,Panchmahal,43.5626,38.9973,47.872,B6,0,7,False
+533,489,Maharashtra,Parbhani,41.2963,36.8876,45.1052,B6,0,7,False
+534,704,West Bengal,Paschim Barddhaman,40.9031,33.1804,46.6404,B6,0,5,False
+535,318,West Bengal,Paschim Medinipur,41.2337,37.4163,45.6825,B6,0,7,False
+536,455,Gujarat,Patan,40.8826,35.7141,45.9089,B6,0,7,False
+537,629,Rajasthan,Pratapgarh,39.2524,32.6433,46.5864,B6,0,6,False
+538,174,Uttar Pradesh,Pratapgarh,38.3854,30.9256,45.3741,B6,0,6,False
+539,10,Jammu And Kashmir,Punch,36.9081,29.928,43.1485,B6,0,5,False
+540,546,Karnataka,Raichur,44.9674,42.6335,47.8232,B6,0,8,True
+541,421,Madhya Pradesh,Raisen,40.145,35.1644,45.5337,B6,0,7,False
+542,112,Rajasthan,Rajsamand,40.0234,35.3054,45.3958,B6,0,7,False
+543,621,Jammu And Kashmir,Ramban,40.2092,34.1011,47.2202,B6,0,6,False
+544,607,Jharkhand,Ramgarh,42.1675,37.6198,47.2224,B6,0,7,False
+545,176,Uttar Pradesh,Rampur,37.2732,32.2869,43.0444,B6,0,7,False
+546,339,Jharkhand,Ranchi,42.8665,38.4059,47.8609,B6,0,7,False
+547,423,Madhya Pradesh,Ratlam,41.1246,37.9847,44.779,B6,0,8,False
+548,370,Odisha,Rayagada,39.8049,34.4513,44.468,B6,0,7,False
+549,276,Meghalaya,Ribhoi,42.5913,38.5233,46.809,B6,0,7,False
+550,425,Madhya Pradesh,Sagar,44.6342,40.5312,47.9318,B6,0,8,False
+551,177,Uttar Pradesh,Saharanpur,38.8984,33.9823,44.2262,B6,0,7,False
+552,659,Uttar Pradesh,Sambhal,37.0461,30.1391,44.5239,B6,0,5,False
+553,341,Jharkhand,Saraikela-Kharsawan,42.5851,37.4845,47.0522,B6,0,7,False
+554,430,Madhya Pradesh,Shajapur,40.1702,35.1558,45.4625,B6,0,7,False
+555,660,Uttar Pradesh,Shamli,41.2017,34.057,47.8727,B6,0,5,False
+556,433,Madhya Pradesh,Sidhi,38.2689,33.5373,42.9437,B6,0,7,False
+557,114,Rajasthan,Sikar,42.4752,37.798,46.7463,B6,0,7,False
+558,115,Rajasthan,Sirohi,40.1197,34.667,44.4383,B6,0,7,False
+559,304,West Bengal,South Twenty Four Parganas,41.0695,36.4487,45.8417,B6,0,7,False
+560,642,Chhattisgarh,Sukma,40.7521,35.2422,48.1741,B6,0,5,False
+561,116,Rajasthan,Tonk,40.0937,34.6665,44.9019,B6,0,7,False
+562,117,Rajasthan,Udaipur,40.706,38.162,43.7465,B6,0,8,False
+563,435,Madhya Pradesh,Ujjain,44.4132,41.0945,47.6615,B6,0,8,False
+564,187,Uttar Pradesh,Varanasi,41.0846,37.5774,44.9358,B6,0,8,False
+565,437,Madhya Pradesh,Vidisha,36.569,32.0542,42.7572,B6,0,7,False
+566,275,Meghalaya,West Jaintia Hills,39.6577,34.5335,45.9607,B6,0,5,False
+567,279,Meghalaya,West Khasi Hills,38.7717,34.6617,44.0855,B6,0,7,False
+568,635,Karnataka,Yadgir,38.9334,34.7731,43.5733,B6,0,7,False
+569,667,Madhya Pradesh,Agar Malwa,35.9171,29.2237,42.4115,B7,0,5,False
+570,118,Uttar Pradesh,Agra,35.1482,31.3449,39.1431,B7,0,8,False
+571,119,Uttar Pradesh,Aligarh,37.5097,33.2542,42.3393,B7,0,7,False
+572,639,Madhya Pradesh,Alirajpur,36.0811,30.3465,40.5724,B7,0,7,False
+573,87,Rajasthan,Alwar,37.5616,34.7609,41.3478,B7,0,8,False
+574,188,Bihar,Araria,32.6604,27.4375,37.639,B7,0,7,False
+575,611,Bihar,Arwal,31.0559,25.741,36.0175,B7,0,7,False
+576,391,Madhya Pradesh,Ashoknagar,36.0325,31.7003,40.9042,B7,0,7,False
+577,122,Uttar Pradesh,Auraiya,32.2309,28.2657,37.5237,B7,0,7,False
+578,189,Bihar,Aurangabad,34.8091,30.2386,39.291,B7,0,7,False
+579,123,Uttar Pradesh,Azamgarh,33.6473,28.6864,39.2695,B7,0,7,False
+580,125,Uttar Pradesh,Bahraich,31.1057,25.8099,36.3664,B7,0,7,False
+581,126,Uttar Pradesh,Ballia,35.0296,30.6564,40.2918,B7,0,7,False
+582,127,Uttar Pradesh,Balrampur,34.8284,27.4558,41.3359,B7,0,6,False
+583,190,Bihar,Banka,33.438,28.315,37.7974,B7,0,7,False
+584,305,West Bengal,Bankura,38.4736,33.2191,42.5774,B7,0,7,False
+585,88,Rajasthan,Banswara,35.5089,29.9761,40.2797,B7,0,7,False
+586,89,Rajasthan,Baran,32.3136,27.4055,37.7987,B7,0,7,False
+587,130,Uttar Pradesh,Bareilly,37.3832,31.8011,42.2522,B7,0,7,False
+588,90,Rajasthan,Barmer,35.7311,30.4691,41.4588,B7,0,7,False
+589,131,Uttar Pradesh,Basti,34.2521,29.812,38.9188,B7,0,7,False
+590,191,Bihar,Begusarai,34.6397,30.0114,39.4409,B7,0,7,False
+591,192,Bihar,Bhagalpur,37.8872,32.8749,42.1639,B7,0,7,False
+592,91,Rajasthan,Bharatpur,37.2755,32.6259,42.2704,B7,0,7,False
+593,395,Madhya Pradesh,Bhind,32.7836,27.7677,38.2738,B7,0,7,False
+594,193,Bihar,Bhojpur,32.3055,28.0377,36.704,B7,0,7,False
+595,636,Chhattisgarh,Bijapur,37.1319,33.1003,41.1835,B7,0,7,False
+596,307,West Bengal,Birbhum,36.2666,31.6807,40.7657,B7,0,7,False
+597,134,Uttar Pradesh,Bulandshahr,33.6571,29.7132,38.4078,B7,0,8,False
+598,94,Rajasthan,Bundi,36.9218,32.3906,42.2284,B7,0,7,False
+599,397,Madhya Pradesh,Burhanpur,37.653,32.5518,42.4946,B7,0,7,False
+600,194,Bihar,Buxer,32.5515,27.3206,38.8062,B7,0,7,False
+601,135,Uttar Pradesh,Chandauli,36.7549,31.7958,41.3721,B7,0,7,False
+602,323,Jharkhand,Chatra,31.2406,25.9422,36.3995,B7,0,7,False
+603,398,Madhya Pradesh,Chhatarpur,32.0962,27.5581,38.1476,B7,0,7,False
+604,401,Madhya Pradesh,Datia,33.8392,29.4729,38.1913,B7,0,7,False
+605,97,Rajasthan,Dausa,34.4961,29.7457,39.733,B7,0,7,False
+606,137,Uttar Pradesh,Deoria,37.9217,33.3763,42.4942,B7,0,7,False
+607,404,Madhya Pradesh,Dindori,34.1682,28.7755,39.0706,B7,0,7,False
+608,326,Jharkhand,Dumka,34.8173,30.3899,40.1219,B7,0,7,False
+609,138,Uttar Pradesh,Etah,31.1785,26.0501,36.8151,B7,0,7,False
+610,139,Uttar Pradesh,Etawah,34.3871,29.9001,39.7488,B7,0,7,False
+611,141,Uttar Pradesh,Farrukhabad,31.068,25.6479,36.6571,B7,0,7,False
+612,142,Uttar Pradesh,Fatehpur,31.4348,27.0742,36.0838,B7,0,7,False
+613,143,Uttar Pradesh,Firozabad,32.9343,28.4912,38.7753,B7,0,7,False
+614,146,Uttar Pradesh,Ghazipur,34.6718,29.566,39.9351,B7,0,7,False
+615,330,Jharkhand,Godda,34.5915,29.9125,40.1546,B7,0,7,False
+616,147,Uttar Pradesh,Gonda,35.5359,30.3521,40.9266,B7,0,7,False
+617,197,Bihar,Gopalganj,31.3383,26.8324,36.8923,B7,0,7,False
+618,331,Jharkhand,Gumla,34.6743,29.869,40.3363,B7,0,7,False
+619,149,Uttar Pradesh,Hamirpur,32.6268,26.6713,37.6374,B7,0,7,False
+620,150,Uttar Pradesh,Hardoi,34.038,28.8517,39.607,B7,0,7,False
+621,103,Rajasthan,Jaisalmer,35.7663,30.6248,41.0782,B7,0,7,False
+622,151,Uttar Pradesh,Jalaun,34.5727,28.9146,38.7837,B7,0,7,False
+623,333,Jharkhand,Jamtara,33.7661,29.3267,38.1893,B7,0,7,False
+624,198,Bihar,Jamui,36.6349,31.9871,41.1112,B7,0,7,False
+625,152,Uttar Pradesh,Jaunpur,35.6372,30.028,40.634,B7,0,7,False
+626,412,Madhya Pradesh,Jhabua,33.8462,27.9516,38.8477,B7,0,7,False
+627,156,Uttar Pradesh,Kanpur Dehat,32.0056,26.6215,37.6193,B7,0,7,False
+628,108,Rajasthan,Karauli,31.725,27.315,37.4086,B7,0,7,False
+629,201,Bihar,Katihar,32.1114,27.3751,37.1086,B7,0,7,False
+630,413,Madhya Pradesh,Katni,30.8698,27.029,36.0831,B7,0,7,False
+631,158,Uttar Pradesh,Kaushambi,31.59,26.4973,36.573,B7,0,7,False
+632,202,Bihar,Khagaria,35.9463,31.7558,40.4045,B7,0,7,False
+633,414,Madhya Pradesh,Khargone (West Nimar),36.1433,31.2847,41.3287,B7,0,7,False
+634,159,Uttar Pradesh,Kheri,34.1642,28.0028,39.7178,B7,0,6,False
+635,606,Jharkhand,Khunti,34.1714,29.5421,40.2399,B7,0,7,False
+636,203,Bihar,Kishanganj,32.9935,27.8145,37.6582,B7,0,7,False
+637,204,Bihar,Lakhisarai,35.2417,30.0306,39.2402,B7,0,7,False
+638,205,Bihar,Madhepura,33.4937,28.9682,37.9446,B7,0,7,False
+639,165,Uttar Pradesh,Mahoba,32.0562,27.446,38.2331,B7,0,7,False
+640,164,Uttar Pradesh,Mahrajganj,35.8397,30.7012,40.4642,B7,0,7,False
+641,166,Uttar Pradesh,Mainpuri,31.5051,27.421,36.3972,B7,0,7,False
+642,316,West Bengal,Maldah,37.9688,33.6939,42.6071,B7,0,7,False
+643,415,Madhya Pradesh,Mandla,36.7332,32.1475,41.9211,B7,0,7,False
+644,167,Uttar Pradesh,Mathura,35.2672,30.4967,40.1757,B7,0,7,False
+645,604,Haryana,Mewat,33.4791,28.4089,38.7713,B7,0,7,False
+646,170,Uttar Pradesh,Mirzapur,37.3476,32.1786,41.5296,B7,0,7,False
+647,171,Uttar Pradesh,Moradabad,35.3611,32.1921,39.6904,B7,0,8,False
+648,417,Madhya Pradesh,Morena,32.7692,27.4217,37.7261,B7,0,7,False
+649,172,Uttar Pradesh,Muzaffarnagar,37.6449,33.3419,41.8774,B7,0,8,False
+650,208,Bihar,Muzaffarpur,33.5589,29.854,37.6751,B7,0,8,False
+651,209,Bihar,Nalanda,35.8256,31.1593,40.6937,B7,0,7,False
+652,210,Bihar,Nawada,31.3135,26.292,36.6791,B7,0,7,False
+653,337,Jharkhand,Pakur,36.0844,31.6439,40.3695,B7,0,7,False
+654,111,Rajasthan,Pali,38.4699,34.9823,42.325,B7,0,8,False
+655,420,Madhya Pradesh,Panna,32.7128,27.8553,37.5301,B7,0,7,False
+656,211,Bihar,Pashchim Champaran,32.2583,26.78,36.8097,B7,0,7,False
+657,343,Jharkhand,Pashchimi Singhbhum,36.0812,31.2914,40.8345,B7,0,7,False
+658,212,Bihar,Patna,34.9807,31.5671,39.2304,B7,0,8,False
+659,173,Uttar Pradesh,Pilibhit,33.9428,28.9466,39.3898,B7,0,7,False
+660,120,Uttar Pradesh,Prayagraj,37.9089,33.3637,42.5258,B7,0,7,False
+661,213,Bihar,Purba Champaran,33.1843,27.7654,37.9749,B7,0,7,False
+662,321,West Bengal,Puruliya,35.6606,31.3599,40.3929,B7,0,7,False
+663,175,Uttar Pradesh,Rae Bareli,34.7388,29.3507,40.257,B7,0,6,False
+664,422,Madhya Pradesh,Rajgarh,36.5579,31.5855,41.0354,B7,0,7,False
+665,424,Madhya Pradesh,Rewa,34.1536,28.8929,39.3039,B7,0,7,False
+666,216,Bihar,Saharsa,33.1643,28.6709,37.9744,B7,0,7,False
+667,340,Jharkhand,Sahibganj,33.4296,28.955,37.8844,B7,0,7,False
+668,178,Uttar Pradesh,Sant Kabir Nagar,35.4879,30.7746,40.4436,B7,0,7,False
+669,218,Bihar,Saran,31.3059,26.4819,36.6376,B7,0,7,False
+670,426,Madhya Pradesh,Satna,38.6695,35.6711,41.9115,B7,0,8,True
+671,113,Rajasthan,Sawai Madhopur,35.3556,30.6187,40.5947,B7,0,7,False
+672,429,Madhya Pradesh,Shahdol,33.8854,29.088,39.0311,B7,0,7,False
+673,180,Uttar Pradesh,Shahjahanpur,31.8005,27.1749,37.909,B7,0,7,False
+674,219,Bihar,Sheikhpura,35.129,29.9516,41.0516,B7,0,7,False
+675,220,Bihar,Sheohar,33.6288,28.6564,38.8843,B7,0,7,False
+676,432,Madhya Pradesh,Shivpuri,33.6578,28.1905,39.0492,B7,0,7,False
+677,181,Uttar Pradesh,Shrawasti,35.1156,30.6732,40.2086,B7,0,7,False
+678,182,Uttar Pradesh,Siddharthnagar,31.3971,25.9679,36.277,B7,0,7,False
+679,342,Jharkhand,Simdega,31.9229,27.3933,37.1245,B7,0,7,False
+680,183,Uttar Pradesh,Sitapur,33.5161,29.0688,38.9373,B7,0,7,False
+681,222,Bihar,Siwan,35.1738,30.1326,40.6013,B7,0,7,False
+682,184,Uttar Pradesh,Sonbhadra,34.2498,29.952,39.4834,B7,0,7,False
+683,185,Uttar Pradesh,Sultanpur,36.1241,30.6229,41.3853,B7,0,7,False
+684,223,Bihar,Supaul,34.2579,29.4363,39.8885,B7,0,7,False
+685,434,Madhya Pradesh,Tikamgarh,34.3283,29.5658,39.193,B7,0,7,False
+686,436,Madhya Pradesh,Umaria,33.7062,28.4638,38.3041,B7,0,7,False
+687,186,Uttar Pradesh,Unnao,34.5316,29.0612,39.2676,B7,0,7,False
+688,311,West Bengal,Uttar Dinajpur,34.428,29.7248,39.6918,B7,0,7,False
+689,224,Bihar,Vaishali,34.4086,29.1718,39.4847,B7,0,7,False
+690,128,Uttar Pradesh,Banda,28.9359,24.409,34.5591,B8,0,7,False
+691,393,Madhya Pradesh,Barwani,30.3359,24.8969,35.4258,B8,0,7,False
+692,133,Uttar Pradesh,Budaun,28.3813,23.8166,33.6008,B8,0,7,False
+693,136,Uttar Pradesh,Chitrakoot,30.2717,25.1033,35.5139,B8,0,7,False
+694,195,Bihar,Darbhanga,30.7607,25.4076,35.5858,B8,0,7,False
+695,328,Jharkhand,Garhwa,28.7641,24.0716,33.7813,B8,0,7,False
+696,196,Bihar,Gaya,30.2212,26.57,33.9527,B8,0,8,True
+697,199,Bihar,Jehanabad,30.4943,25.2625,35.484,B8,0,7,False
+698,200,Bihar,Kaimur (Bhabua),29.3034,24.5499,34.1815,B8,0,7,False
+699,155,Uttar Pradesh,Kannauj,27.6905,23.1322,33.2148,B8,0,7,False
+700,161,Uttar Pradesh,Lalitpur,30.0648,25.0868,35.0877,B8,0,7,False
+701,335,Jharkhand,Latehar,30.1494,25.7312,35.2949,B8,0,7,False
+702,206,Bihar,Madhubani,27.763,23.2456,32.7783,B8,0,7,False
+703,338,Jharkhand,Palamu,29.75,25.1391,34.2871,B8,0,7,False
+704,214,Bihar,Purnia,28.5615,23.0406,33.301,B8,0,7,False
+705,215,Bihar,Rohtas,30.9691,26.0593,35.5376,B8,0,7,False
+706,217,Bihar,Samastipur,30.3665,25.3726,35.0656,B8,0,7,False
+707,431,Madhya Pradesh,Sheopur,30.4055,25.5217,35.6559,B8,0,7,False
+708,638,Madhya Pradesh,Singrauli,29.6786,25.4612,34.293,B8,0,8,False
+709,221,Bihar,Sitamarhi,30.4227,25.6867,35.3556,B8,0,7,False
