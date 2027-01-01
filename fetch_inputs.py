@@ -4,7 +4,7 @@
 The external inputs are 366 MB, mostly the 316 MB of Jal Jeevan Mission state
 PDFs, so they are not in git. They ship as one release asset:
 
-    https://github.com/ApahSaroj/where-to-live-in-india/releases/download/v1.0-audit-rc1/raw-inputs-v1.0.tar.gz
+    https://github.com/ApahSaroj/where-to-live-in-india/releases/download/v1.0/raw-inputs-v1.0.tar.gz
 
 Usage, on a cold machine, from the root of the clone:
 
@@ -28,8 +28,8 @@ import tempfile
 import urllib.request
 
 ASSET = ("https://github.com/ApahSaroj/where-to-live-in-india/releases/download/"
-         "v1.0-audit-rc1/raw-inputs-v1.0.tar.gz")
-ASSET_SHA256 = "08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299"
+         "v1.0/raw-inputs-v1.0.tar.gz")
+ASSET_SHA256 = "926491a7885430399c6b6e5fad3fb65b6d8462ae7dd1292c7ebc914e245c9235"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 INPUTS = os.path.join(ROOT, "inputs")
 CACHE = os.path.join(tempfile.gettempdir(), "raw-inputs-v1.0.tar.gz")

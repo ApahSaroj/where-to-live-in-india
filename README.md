@@ -34,27 +34,27 @@ python3 reproduce.py
 python3 make_source.py
 ```
 
-`fetch_inputs.py` downloads the raw-input archive from this repository's `v1.0-audit-rc1` release, 355.8 MB (355,769,435 bytes), checks its SHA-256 before unpacking it into `inputs/` beside the scripts, and then verifies every input listed in `src/manifest.json` by hash and byte count. Nothing outside the clone is written to. `reproduce.py` rebuilds the scored data from those files and prints the payload hash and the seal. The sealed inputs are the tables that live in this repository plus the fetched files; the Jal Jeevan Mission state reports are covered by a directory check, and `src/power.json` is verified separately so that the published seal does not move. `make_source.py` rebuilds the page source from the scored data and the manifest.
+`fetch_inputs.py` downloads the raw-input archive from this repository's `v1.0` release, 358.4 MB (358,387,067 bytes), checks its SHA-256 before unpacking it into `inputs/` beside the scripts, and then verifies every input listed in `src/manifest.json` by hash and byte count. Nothing outside the clone is written to. `reproduce.py` rebuilds the scored data from those files and prints the payload hash and the seal. The sealed inputs are the tables that live in this repository plus the fetched files; the Jal Jeevan Mission state reports are covered by a directory check, and `src/power.json` is verified separately so that the published seal does not move. `make_source.py` rebuilds the page source from the scored data and the manifest.
 
 A correct run ends with:
 
 ```
 OK: 18 inputs verified, 707 districts, 707 with a score
-payload sha256: decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca
-manifest seal: 01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420
+payload sha256: b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba
+manifest seal: 05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418
 ```
 
 ## For auditors and developers
 
 | | |
 |---|---|
-| Git tag | `v1.0-audit-rc1` |
-| Raw-input archive | `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes (355.8 MB), 79 members |
-| Archive SHA-256 | `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299` |
-| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `bbcf38690421212e8e5cecf7f4e1ed3d5dfe770981b28de30f7308c7a70546b4` |
-| The same file, hashed as bytes | `333a29babbbf5da9bcae5835e43c4138990483053a6a99e78943305764095ca5` |
-| Scored data payload (`data/data_709.json`) | `decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca` |
-| Data seal (`data_manifest.json`) | `01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420` |
+| Git tag | `v1.0` |
+| Raw-input archive | `raw-inputs-v1.0.tar.gz`, 358,387,067 bytes (358.4 MB), 81 members |
+| Archive SHA-256 | `926491a7885430399c6b6e5fad3fb65b6d8462ae7dd1292c7ebc914e245c9235` |
+| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `2c4d4db0981479c6e8d3b1d158e6079a9570bf9a193e603824c19eac14d43a0e` |
+| The same file, hashed as bytes | `3d43e3a05c6c82ed8af852a32daee11b3ff4a47a7a84350549a56f57665b6967` |
+| Scored data payload (`data/data_709.json`) | `b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba` |
+| Data seal (`data_manifest.json`) | `05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418` |
 
 The seal is the SHA-256 of the body of `data_manifest.json`, which is the manifest without its own `seal` field, serialised with sorted keys and no whitespace. The page prints it in the footer and in the Version table. If your rebuild prints a different seal, the rebuild is not this build.
 

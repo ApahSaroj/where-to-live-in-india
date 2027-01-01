@@ -1,3 +1,41 @@
+# v1.0
+
+The first release. It is the audited tree, cut as it stands: no code, data or seal moved to make this tag, and both audit suites pass on it unchanged (`03_verify_all_fixes.py` 27 of 27, `tests/test_pmo_audit_gates.js` 31 of 31).
+
+## Hashes
+
+```
+payload sha256: b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba
+manifest seal: 05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418
+input manifest, canonical entries: 2c4d4db0981479c6e8d3b1d158e6079a9570bf9a193e603824c19eac14d43a0e
+input manifest, hashed as bytes:   3d43e3a05c6c82ed8af852a32daee11b3ff4a47a7a84350549a56f57665b6967
+raw-input archive: 926491a7885430399c6b6e5fad3fb65b6d8462ae7dd1292c7ebc914e245c9235
+```
+
+`raw-inputs-v1.0.tar.gz`, 358,387,067 bytes, 81 members, on this release. The payload and the seal are the ones rc3 could not have printed: the climate and ranking work below moved both.
+
+## What the release contains, over rc3
+
+1. **Real station coordinates.** Every one of the 405 IMD stations carries the coordinates printed in the Climatological Tables 1991-2020, and the circular fallback that had been filling gaps is deleted. A station that loses its coordinates now fails the build instead of being approximated (`bd9c2b1`, `2773aee`).
+2. **The published ranking follows the page.** `data/published_ranking_709.csv` bands exactly the 638 rows at coverage 6 or above and none of the 69 below, and `DATA['parents']` carries the two undivided outlines, Warangal and Jaintia Hills (`c1e8e57`).
+3. **A gate that could pass on nothing.** Gate 38 could pass on a click that changed no state; it cannot now (`9af0bb8`).
+
+## What this release changed in the packaging
+
+1. **The raw-input archive is re-cut as `v1.0`.** The `v1.0-audit-rc1` archive carries the pre-dedup `gw_quality_by_code.csv` (15,442 bytes, `8007c0db…`), so a cold clone downloaded it over the deduped file the manifest pins (`4fac8d01…`) and `fetch_inputs.py` reported a mismatch that no rebuild could clear. The v1.0 archive carries the deduped file (23,355 bytes, `4fac8d01…`) and is otherwise the same 78 files as rc1.
+2. **`src/wmo.json` byte count.** `src/manifest.json` recorded 253,125 bytes for a file that has always been 253,022. Its SHA-256 was right, so nothing was ever read wrong and no score moved; the byte count alone made `fetch_inputs.py` print FAIL on a file that already matched. Corrected to the size on disk. The seal does not move, because `reproduce.py` seals the size it finds on disk; the input manifest digest the page prints does move, from `99753c00…` to `2c4d4db0…`, and the page is rebuilt for it.
+3. **One-off scripts.** `02_patch_pipeline_and_runtime.py`, which applied the audit's pipeline patches once, is removed from the root. `01_fix_water_and_climate.py` (the climate join step in the rebuild chain) and `03_verify_all_fixes.py` (the audit suite) stay.
+
+## Cold reproduction
+
+```
+python3 fetch_inputs.py
+python3 reproduce.py
+python3 make_source.py
+```
+
+On a fresh clone of this tag: `fetch_inputs.py` verifies the archive and all 18 manifest entries with no FAIL line, `reproduce.py` prints the payload and seal above, and `make_source.py` prints `version block: 2c4d4db0981479c6`.
+
 # v1.0-audit-rc3
 
 The release candidate that removed the midpoint stand-in. Supersedes `v1.0-audit-rc2` and `v1.0-audit-rc1`; those tags stay on their own commits for historical verification, and the hashes printed on them are theirs, not this build's.

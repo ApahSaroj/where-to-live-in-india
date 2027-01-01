@@ -206,7 +206,7 @@ const MANIFEST = {
    "path": "src/wmo.json",
    "publisher": "Derived in this rebuild from the IMD Climatological Tables 1991-2020",
    "retrieved": "2027-01-01",
-   "bytes": 253125,
+   "bytes": 253022,
    "sha256": "705faa804fc3dd486c97341ea7a16edcdd519b8cffe3d9544ce78ff02e5752b9",
    "note": "Parsed from the PDF by character column, not by token count. 405 observatories, 399 with an index number. 666 of the 668 districts that carry a climate record resolve to a station here and agree exactly on all three fields; the two that do not are Sukma and Bhadradri Kothagudem, whose station BHADRACHALAM (KOTHAGUDAM) this edition prints without a readable index number",
    "table_id": "derived from the Climatological Tables 1991-2020, monthly table",

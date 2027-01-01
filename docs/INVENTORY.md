@@ -93,12 +93,12 @@ Taken from /downloads/wtl-app at HEAD 4fada9f. 84 tracked files, 6,493,797 bytes
 
 ## 2. On the Instinct server, NOT in git
 
-### 2a. Raw inputs: cache, all inside the v1.0-audit-rc1 release archive
+### 2a. Raw inputs: cache, all inside the v1.0 release archive
 
 | path | bytes | what it is |
 |---|---|---|
 | cgwb2025.pdf | 10954273 | CGWB 2025 ground water assessment, Annexure II |
-| gw_quality_by_code.csv | 15442 | per-district water quality counts, derived |
+| gw_quality_by_code.csv | 23355 | per-district water quality counts, derived |
 | LGD_Districts.parquet | 34454472 | LGD district register |
 | audit/pgid.pdf | 3133920 | Ministry of Education PGI-D 2025-26 |
 | where-to-live-d65cb912.html | 545408 | original standalone app export; sliced by line number by make_source.py and reproduce.py |
