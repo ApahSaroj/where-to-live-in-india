@@ -376,17 +376,16 @@
         _seed = districtSeed(rows[i].r);
         const v = new Array(D);
         for (let d = 0; d < D; d++) {
-          let num = 0;
+          let num = 0, wsum = 0;
           DIMS.forEach((dd) => {
             const wd = W[dd.k] || 0;
             if (!wd) return;
             const s = dimScore(rows[i].r, dd.k, gauss() * J[dd.k]);
-            if (s === null) {
-              const b = MISS_BOUNDS[dd.k];
-              num += wd * (b.lo + (b.hi - b.lo) * rnd());
-            } else num += wd * s;
+            if (s === null) return;
+            num += wd * s;
+            wsum += wd;
           });
-          v[d] = num;
+          v[d] = wsum ? num / wsum : 0;
         }
         vals[i] = v;
       }
@@ -407,23 +406,19 @@
       return { probs: probs.map((p) => p / D), lo, hi };
     }
     function composite(r, w, jitter) {
-      let num = 0, used = 0;
+      let num = 0, used = 0, wsum = 0;
       const missing = [];
       DIMS.forEach((d) => {
         const wd = w[d.k] || 0;
         const s = dimScore(r, d.k, jitter);
         if (s === null) {
-          if (wd > 0) {
-            missing.push(d.k);
-            const b = MISS_BOUNDS[d.k];
-            num += wd * ((b.lo + b.hi) / 2);
-          }
+          if (wd > 0) missing.push(d.k);
           return;
         }
         used++;
-        if (wd > 0) num += wd * s;
+        if (wd > 0) { num += wd * s; wsum += wd; }
       });
-      return { score: used ? num : null, cov: used, missing };
+      return { score: wsum ? num / wsum : null, cov: used, missing };
     }
     let _seed = 20261231;
     function hashStr(s) {
