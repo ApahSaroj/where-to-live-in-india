@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:37:26.218Z",
+ "generated": "2027-01-01T01:49:57.948Z",
  "results": [
   {
    "gate": "A",
@@ -11,13 +11,13 @@
    "gate": "A",
    "name": "A2 bands partition the pool, never overlap by construction, and read alphabetically",
    "pass": true,
-   "detail": "7 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling"
+   "detail": "8 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling"
   },
   {
    "gate": "A",
    "name": "A3 the answer is the band-1 anchor, with every inseparable peer named",
    "pass": true,
-   "detail": "Ernakulam, lower bound 74.7, interval to 79.7, 13 inseparable peers"
+   "detail": "Ernakulam, lower bound 74.7, interval to 78.7, 5 inseparable peers"
   },
   {
    "gate": "B",
@@ -41,13 +41,13 @@
    "gate": "B",
    "name": "B3 a district with no air is flagged as unmeasured, not shown as clean",
    "pass": true,
-   "detail": "Aizawl carries an unmeasured flag naming air, and its score is 74.6 on 7 of 8 dimensions with air carried at the measured midpoint"
+   "detail": "Alappuzha carries an unmeasured flag naming air, and its score is 71.6 on 7 of 8 dimensions with air carried at the measured midpoint"
   },
   {
    "gate": "B",
    "name": "B4 a missing dimension widens the interval and is recorded on the row",
    "pass": true,
-   "detail": "Nicobar: interval 65.0 to 73.4 (8.5 wide) with air unmeasured against 3.8 if air were dropped; weights still sum to one"
+   "detail": "Nicobar: interval 60.3 to 68.6 (8.3 wide) with air unmeasured against 3.7 if air were dropped; weights still sum to one"
   },
   {
    "gate": "C",
@@ -59,7 +59,7 @@
    "gate": "C",
    "name": "C2 sha256 and access date are well formed",
    "pass": true,
-   "detail": "12 entries, all hashes 64 hex, all dates ISO"
+   "detail": "14 entries, all hashes 64 hex, all dates ISO"
   },
   {
    "gate": "C",
@@ -120,6 +120,24 @@
    "name": "C12 a district with no assay shows no safety rate, never zero per cent",
    "pass": true,
    "detail": "202 zero-assay districts carry no safety rate and read \"no contaminant assayed\"; e.g. Aizawl"
+  },
+  {
+   "gate": "C",
+   "name": "C13 the schooling source is complete in the manifest and matches the bytes on disk",
+   "pass": true,
+   "detail": "pgid.pdf and src/pgid.json carry all six provenance fields, the hash matches the file, 784 rows parsed, overall out of 600"
+  },
+  {
+   "gate": "C",
+   "name": "C14 the page carries the Ministry caveat that districts report this data themselves",
+   "pass": true,
+   "detail": "caveat on the source row, in the method note and on the district card; e.g. Alappuzha at 402 of 600"
+  },
+  {
+   "gate": "C",
+   "name": "C15 every rolled-up child is listed and no report row is counted twice",
+   "pass": true,
+   "detail": "705 districts, 19 rolled-up rows all listed with their own score, 719 joined + 61 held out + 4 excluded = 784"
   },
   {
    "gate": "D",

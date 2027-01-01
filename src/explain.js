@@ -26,7 +26,7 @@ function renderWorked(){
       }).join(' &middot; ');
     } else if(k==='edu'){
       if(!g) return '';
-      detail = 'women with 10 or more years of schooling '+g.school10+' per cent &rarr; '+scale(g.school10,8,65).toFixed(0);
+      detail = 'school system score '+g.score+' of 600 on the Ministry of Education index &rarr; '+scale(g.score,DATA.pgid.lo,DATA.pgid.hi).toFixed(0);
     } else if(k==='water'){
       if(!g) return '';
       detail = 'stage of extraction '+g.stage+' per cent &rarr; '+scale(g.stage,0,150,true).toFixed(0)+' (scale reversed: less drawn is better)';

@@ -1,0 +1,542 @@
+{
+ "note": "Every PGI-D name that is not an exact match to the app frame or the LGD register. kind: spelling = same district, different transliteration or word order, verified by the state block and a unique counterpart; rename = official renaming, source cited; child = district created after our 709-row frame, rolled into its parent; block = UDISE block rolled into its civil district; excluded = no defensible mapping.",
+ "aliases": [
+  {
+   "pgid": "Visakhapatnam",
+   "lgd": 520,
+   "state": "Andhra Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Kadapa",
+   "lgd": 504,
+   "state": "Andhra Pradesh",
+   "kind": "rename",
+   "evidence": "Kadapa is the renamed YSR district; the register keeps Y.S.R."
+  },
+  {
+   "pgid": "Manyam",
+   "lgd": 743,
+   "state": "Andhra Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Sri Satyasai",
+   "lgd": 754,
+   "state": "Andhra Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Nellore",
+   "lgd": 515,
+   "state": "Andhra Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Asr",
+   "lgd": 745,
+   "state": "Andhra Pradesh",
+   "kind": "spelling",
+   "evidence": "ASR is the usual abbreviation of Alluri Sitharama Raju; the row sits inside the Andhra block"
+  },
+  {
+   "pgid": "Andamans",
+   "lgd": 602,
+   "state": "Andaman And Nicobar Islands",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Middle And North Andamans",
+   "lgd": 632,
+   "state": "Andaman And Nicobar Islands",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Capital Complex Itanagar",
+   "lgd": 766,
+   "state": "Arunachal Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Lepa Rada",
+   "lgd": 724,
+   "state": "Arunachal Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Sibsagar",
+   "lgd": 300,
+   "state": "Assam",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Kamrup-Rural",
+   "lgd": 291,
+   "state": "Assam",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "South Salmara- Mankachar",
+   "lgd": 707,
+   "state": "Assam",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Sribhumi",
+   "lgd": 293,
+   "state": "Assam",
+   "kind": "rename",
+   "evidence": "Karimganj renamed Sribhumi by Assam GAD notification dated 21-11-2024"
+  },
+  {
+   "pgid": "Aurangabad (Bihar)",
+   "lgd": 189,
+   "state": "Bihar",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Purba Champaran",
+   "lgd": 213,
+   "state": "Bihar",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Baster",
+   "lgd": 374,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Kawardha",
+   "lgd": 382,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Mohla-Manpur-Chowki",
+   "lgd": 761,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Manendragarh-Chirmiri- Bharatpur",
+   "lgd": 760,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Balodabazar",
+   "lgd": 644,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Khairagarh-Chuikhadan- Gandai",
+   "lgd": 759,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Gariaband",
+   "lgd": 645,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Gourela Pendra Marvahi",
+   "lgd": 734,
+   "state": "Chhattisgarh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Dangs",
+   "lgd": 444,
+   "state": "Gujarat",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Dahod",
+   "lgd": 445,
+   "state": "Gujarat",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Hamirpur (H.P.)",
+   "lgd": 17,
+   "state": "Himachal Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Bilaspur (H.P.)",
+   "lgd": 15,
+   "state": "Himachal Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "East Singhbhum",
+   "lgd": 327,
+   "state": "Jharkhand",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Chikkamangaluru",
+   "lgd": 532,
+   "state": "Karnataka",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Kalburgi",
+   "lgd": 538,
+   "state": "Karnataka",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Yadagiri",
+   "lgd": 635,
+   "state": "Karnataka",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Narsimhapur",
+   "lgd": 418,
+   "state": "Madhya Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Hoshangabad",
+   "lgd": 409,
+   "state": "Madhya Pradesh",
+   "kind": "rename",
+   "evidence": "Hoshangabad renamed Narmadapuram; the register carries the new name against the same LGD code"
+  },
+  {
+   "pgid": "Khandwa",
+   "lgd": 405,
+   "state": "Madhya Pradesh",
+   "kind": "spelling",
+   "evidence": "Khandwa is the working name of East Nimar, which the frame carries as Khandwa (East Nimar)"
+  },
+  {
+   "pgid": "Dharashiv",
+   "lgd": 488,
+   "state": "Maharashtra",
+   "kind": "rename",
+   "evidence": "Osmanabad renamed Dharashiv, Indian Express 16-09-2023"
+  },
+  {
+   "pgid": "Ahilyanagar",
+   "lgd": 466,
+   "state": "Maharashtra",
+   "kind": "rename",
+   "evidence": "Ahmednagar renamed Ahilyanagar, Times of India 09-10-2024"
+  },
+  {
+   "pgid": "Chhatrapati Sambhajinagar",
+   "lgd": 469,
+   "state": "Maharashtra",
+   "kind": "rename",
+   "evidence": "Aurangabad renamed Chhatrapati Sambhajinagar, Indian Express 16-09-2023"
+  },
+  {
+   "pgid": "Raigarh (Maharashtra)",
+   "lgd": 491,
+   "state": "Maharashtra",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Siaha",
+   "lgd": 267,
+   "state": "Mizoram",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Angul",
+   "lgd": 344,
+   "state": "Odisha",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Keonjhar",
+   "lgd": 361,
+   "state": "Odisha",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Jajpur",
+   "lgd": 356,
+   "state": "Odisha",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Balasore",
+   "lgd": 346,
+   "state": "Odisha",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Sivagangai",
+   "lgd": 585,
+   "state": "Tamil Nadu",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Chennai (Ext. Gcc)",
+   "lgd": 568,
+   "state": "Tamil Nadu",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Tiruvarur",
+   "lgd": 590,
+   "state": "Tamil Nadu",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Tiruvallur",
+   "lgd": 589,
+   "state": "Tamil Nadu",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Jangaon",
+   "lgd": 689,
+   "state": "Telangana",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Sant Kabir Nagar",
+   "lgd": 178,
+   "state": "Uttar Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Shrawasti",
+   "lgd": 181,
+   "state": "Uttar Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Bara Banki",
+   "lgd": 129,
+   "state": "Uttar Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Kushinagar",
+   "lgd": 160,
+   "state": "Uttar Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Mahrajganj",
+   "lgd": 164,
+   "state": "Uttar Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Siddharthnagar",
+   "lgd": 182,
+   "state": "Uttar Pradesh",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Uttarkashi",
+   "lgd": 57,
+   "state": "Uttarakhand",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Rudraprayag",
+   "lgd": 54,
+   "state": "Uttarakhand",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Udham Singh Nagar",
+   "lgd": 56,
+   "state": "Uttarakhand",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Purba Medinipur",
+   "lgd": 317,
+   "state": "West Bengal",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Paschim Medinipur",
+   "lgd": 318,
+   "state": "West Bengal",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Puruliya",
+   "lgd": 321,
+   "state": "West Bengal",
+   "kind": "spelling"
+  },
+  {
+   "pgid": "Darjiling",
+   "lgd": 309,
+   "state": "West Bengal",
+   "kind": "spelling"
+  }
+ ],
+ "rollups": [
+  {
+   "pgid": "Keyi Panyor",
+   "parent_lgd": 236,
+   "state": "Arunachal Pradesh",
+   "kind": "child",
+   "evidence": "separated from Lower Subansiri, Arunachal cabinet February 2024"
+  },
+  {
+   "pgid": "Bengaluru U North",
+   "parent_lgd": 525,
+   "state": "Karnataka",
+   "kind": "child",
+   "evidence": "one of the two halves of Bengaluru Urban in the 2025-26 PGI-D list"
+  },
+  {
+   "pgid": "Bengaluru U South",
+   "parent_lgd": 525,
+   "state": "Karnataka",
+   "kind": "child",
+   "evidence": "one of the two halves of Bengaluru Urban in the 2025-26 PGI-D list"
+  },
+  {
+   "pgid": "Tumakuru Madhugiri",
+   "parent_lgd": 548,
+   "state": "Karnataka",
+   "kind": "child",
+   "evidence": "Tumkur division notified 08-02-2024"
+  },
+  {
+   "pgid": "Uttara Kannada Sirsi",
+   "parent_lgd": 550,
+   "state": "Karnataka",
+   "kind": "child",
+   "evidence": "carries its parent district in its name"
+  },
+  {
+   "pgid": "Belagavi Chikkodi",
+   "parent_lgd": 527,
+   "state": "Karnataka",
+   "kind": "child",
+   "evidence": "Belgaum division notified 08-02-2024"
+  },
+  {
+   "pgid": "Pandhurna",
+   "parent_lgd": 399,
+   "state": "Madhya Pradesh",
+   "kind": "child",
+   "evidence": "notified new district, Hindustan Times October 2023; carved from Chhindwara"
+  },
+  {
+   "pgid": "Mauganj",
+   "parent_lgd": 424,
+   "state": "Madhya Pradesh",
+   "kind": "child",
+   "evidence": "district notification 13-08-2023, mauganj.nic.in; carved from Rewa"
+  },
+  {
+   "pgid": "Maihar",
+   "parent_lgd": 426,
+   "state": "Madhya Pradesh",
+   "kind": "child",
+   "evidence": "notified new district, Hindustan Times October 2023; carved from Satna"
+  },
+  {
+   "pgid": "South West A",
+   "parent_lgd": 84,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside South West Delhi"
+  },
+  {
+   "pgid": "South West B-I",
+   "parent_lgd": 84,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside South West Delhi"
+  },
+  {
+   "pgid": "South West B-II",
+   "parent_lgd": 84,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside South West Delhi"
+  },
+  {
+   "pgid": "North West A",
+   "parent_lgd": 82,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside North West Delhi"
+  },
+  {
+   "pgid": "North West B-I",
+   "parent_lgd": 82,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside North West Delhi"
+  },
+  {
+   "pgid": "North West B-II",
+   "parent_lgd": 82,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside North West Delhi"
+  },
+  {
+   "pgid": "West A",
+   "parent_lgd": 85,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside West Delhi"
+  },
+  {
+   "pgid": "West B",
+   "parent_lgd": 85,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside West Delhi"
+  },
+  {
+   "pgid": "North East I",
+   "parent_lgd": 81,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside North East Delhi"
+  },
+  {
+   "pgid": "North East II",
+   "parent_lgd": 81,
+   "state": "NCT Delhi",
+   "kind": "block",
+   "evidence": "UDISE block inside North East Delhi"
+  }
+ ],
+ "excluded": [
+  {
+   "pgid": "Bichom",
+   "state": "Arunachal Pradesh",
+   "reason": "carved from East Kameng and West Kameng together, so no single parent to roll it into"
+  },
+  {
+   "pgid": "Vijayanagara",
+   "state": "Karnataka",
+   "reason": "LGD 738 Vijayanagar is not a row in our 709-row frame, so the score has nowhere to land"
+  },
+  {
+   "pgid": "Siliguri",
+   "state": "West Bengal",
+   "reason": "not a district in the LGD register and no creation notification found; the only 2022 and 2026 sources are demands for a district, not its creation"
+  },
+  {
+   "pgid": "Mumbai II",
+   "state": "Maharashtra",
+   "reason": "PGI-D prints both Mumbai (Suburban) and Mumbai II; which of our Mumbai and Mumbai Suburban rows the second refers to cannot be established from the report, so it is left out rather than guessed"
+  }
+ ]
+}

@@ -86,3 +86,27 @@ described, in the same message as the claim.
   page, C11 asserts the three-contaminant truth (assayed set, empty fluoride and
   nitrate, BIS limit classes), C12 asserts that a zero-assay district shows no rate.
 - `tests/harness.js` exposes `detail` so the runtime's own detail text can be asserted.
+
+## Bucket 2B on fix/pmo-audit-gates
+
+- `scratch/parse_pgid.py` reads Annexure-1 of the PGI-D 2025-26 report from the PDF's
+  word coordinates, not a text dump: 784 district rows, each carrying seven integers,
+  and the six category scores sum to the printed overall on all 784. The 36 state
+  labels assemble into contiguous blocks with no state re-entering.
+- `scratch/pgid_map.json` holds every PGI-D name that is not an exact match: 62
+  spelling aliases, 19 rollups, 4 exclusions. Each entry carries the LGD code and the
+  state, and the five renames cite their notification.
+- `scratch/join_pgid.py` joins on the LGD code and writes `src/pgid.json`: 719 report
+  rows into 705 districts, 61 post-frame districts held out, 4 excluded, and the
+  accounting must balance to 784 or the script fails.
+- A parent's score is the unweighted mean of every report row that maps to it, its own
+  row included, with the child spread kept. `src/pgid.json` records the rows, the
+  minimum, the maximum and which children were rolled up.
+- `rebuild_data.py` replaces the NFHS-5 attainment proxy with the PGI-D overall score
+  and exports `DATA.pgid` (the 215 and 433 point bounds, the row counts, the held-out
+  count), which the page reads instead of recomputing them.
+- The dimension table, the limitations table, the method row, the sources table, the
+  district card and the dimension key all stop describing an attainment proxy.
+- Gates C13 (manifest completeness and hash), C14 (the Ministry's voluntary-upload
+  caveat on the source row, in the method note and on the card) and C15 (rollup
+  integrity and the row accounting) are new.

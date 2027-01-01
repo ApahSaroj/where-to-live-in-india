@@ -1,0 +1,3547 @@
+[
+[
+603,
+"Andaman And Nicobar Islands",
+"Nicobar"
+],
+[
+632,
+"Andaman And Nicobar Islands",
+"North  AND Middle Andaman"
+],
+[
+602,
+"Andaman And Nicobar Islands",
+"South Andaman"
+],
+[
+501,
+"Telangana",
+"Adilabad"
+],
+[
+502,
+"Andhra Pradesh",
+"Anantapur"
+],
+[
+503,
+"Andhra Pradesh",
+"Chittoor"
+],
+[
+505,
+"Andhra Pradesh",
+"East Godavari"
+],
+[
+506,
+"Andhra Pradesh",
+"Guntur"
+],
+[
+507,
+"Telangana",
+"Hyderabad"
+],
+[
+508,
+"Telangana",
+"Karimnagar"
+],
+[
+509,
+"Telangana",
+"Khammam"
+],
+[
+510,
+"Andhra Pradesh",
+"Krishna"
+],
+[
+511,
+"Andhra Pradesh",
+"Kurnool"
+],
+[
+512,
+"Telangana",
+"Mahabubnagar"
+],
+[
+513,
+"Telangana",
+"Medak"
+],
+[
+514,
+"Telangana",
+"Nalgonda"
+],
+[
+516,
+"Telangana",
+"Nizamabad"
+],
+[
+517,
+"Andhra Pradesh",
+"Prakasam"
+],
+[
+518,
+"Telangana",
+"Ranga Reddy"
+],
+[
+519,
+"Andhra Pradesh",
+"Srikakulam"
+],
+[
+515,
+"Andhra Pradesh",
+"Sri Potti Sriramulu Nellore"
+],
+[
+520,
+"Andhra Pradesh",
+"Visakhapatnam"
+],
+[
+521,
+"Andhra Pradesh",
+"Vizianagaram"
+],
+[
+522,
+"Telangana",
+"Warangal"
+],
+[
+523,
+"Andhra Pradesh",
+"West Godavari"
+],
+[
+504,
+"Andhra Pradesh",
+"Y.S.R."
+],
+[
+628,
+"Arunachal Pradesh",
+"Anjaw"
+],
+[
+229,
+"Arunachal Pradesh",
+"Changlang"
+],
+[
+230,
+"Arunachal Pradesh",
+"Dibang Valley"
+],
+[
+231,
+"Arunachal Pradesh",
+"East Kameng"
+],
+[
+232,
+"Arunachal Pradesh",
+"East Siang"
+],
+[
+677,
+"Arunachal Pradesh",
+"Kra Daadi"
+],
+[
+233,
+"Arunachal Pradesh",
+"Kurung Kumey"
+],
+[
+234,
+"Arunachal Pradesh",
+"Lohit"
+],
+[
+666,
+"Arunachal Pradesh",
+"Longding"
+],
+[
+235,
+"Arunachal Pradesh",
+"Lower Dibang Valley"
+],
+[
+236,
+"Arunachal Pradesh",
+"Lower Subansiri"
+],
+[
+678,
+"Arunachal Pradesh",
+"Namsai"
+],
+[
+237,
+"Arunachal Pradesh",
+"Papum Pare"
+],
+[
+679,
+"Arunachal Pradesh",
+"Siang"
+],
+[
+238,
+"Arunachal Pradesh",
+"Tawang"
+],
+[
+239,
+"Arunachal Pradesh",
+"Tirap"
+],
+[
+240,
+"Arunachal Pradesh",
+"Upper Siang"
+],
+[
+241,
+"Arunachal Pradesh",
+"Upper Subansiri"
+],
+[
+242,
+"Arunachal Pradesh",
+"West Kameng"
+],
+[
+243,
+"Arunachal Pradesh",
+"West Siang"
+],
+[
+616,
+"Assam",
+"Baksa"
+],
+[
+280,
+"Assam",
+"Barpeta"
+],
+[
+705,
+"Assam",
+"Biswanath"
+],
+[
+281,
+"Assam",
+"Bongaigaon"
+],
+[
+282,
+"Assam",
+"Cachar"
+],
+[
+708,
+"Assam",
+"Charaideo"
+],
+[
+612,
+"Assam",
+"Chirang"
+],
+[
+283,
+"Assam",
+"Darrang"
+],
+[
+284,
+"Assam",
+"Dhemaji"
+],
+[
+285,
+"Assam",
+"Dhubri"
+],
+[
+286,
+"Assam",
+"Dibrugarh"
+],
+[
+299,
+"Assam",
+"Dima Hasao"
+],
+[
+287,
+"Assam",
+"Goalpara"
+],
+[
+288,
+"Assam",
+"Golaghat"
+],
+[
+289,
+"Assam",
+"Hailakandi"
+],
+[
+709,
+"Assam",
+"Hojai"
+],
+[
+290,
+"Assam",
+"Jorhat"
+],
+[
+291,
+"Assam",
+"Kamrup"
+],
+[
+618,
+"Assam",
+"Kamrup Metropolitan"
+],
+[
+292,
+"Assam",
+"Karbi Anglong"
+],
+[
+293,
+"Assam",
+"Karimganj"
+],
+[
+294,
+"Assam",
+"Kokrajhar"
+],
+[
+295,
+"Assam",
+"Lakhimpur"
+],
+[
+706,
+"Assam",
+"Majuli"
+],
+[
+296,
+"Assam",
+"Morigaon"
+],
+[
+297,
+"Assam",
+"Nagaon"
+],
+[
+298,
+"Assam",
+"Nalbari"
+],
+[
+300,
+"Assam",
+"Sivasagar"
+],
+[
+301,
+"Assam",
+"Sonitpur"
+],
+[
+707,
+"Assam",
+"South Salmara Mancachar"
+],
+[
+302,
+"Assam",
+"Tinsukia"
+],
+[
+617,
+"Assam",
+"Udalguri"
+],
+[
+710,
+"Assam",
+"West Karbi Anglong"
+],
+[
+188,
+"Bihar",
+"Araria"
+],
+[
+611,
+"Bihar",
+"Arwal"
+],
+[
+189,
+"Bihar",
+"Aurangabad"
+],
+[
+190,
+"Bihar",
+"Banka"
+],
+[
+191,
+"Bihar",
+"Begusarai"
+],
+[
+192,
+"Bihar",
+"Bhagalpur"
+],
+[
+193,
+"Bihar",
+"Bhojpur"
+],
+[
+194,
+"Bihar",
+"Buxer"
+],
+[
+195,
+"Bihar",
+"Darbhanga"
+],
+[
+196,
+"Bihar",
+"Gaya"
+],
+[
+197,
+"Bihar",
+"Gopalganj"
+],
+[
+198,
+"Bihar",
+"Jamui"
+],
+[
+199,
+"Bihar",
+"Jehanabad"
+],
+[
+200,
+"Bihar",
+"Kaimur (Bhabua)"
+],
+[
+201,
+"Bihar",
+"Katihar"
+],
+[
+202,
+"Bihar",
+"Khagaria"
+],
+[
+203,
+"Bihar",
+"Kishanganj"
+],
+[
+204,
+"Bihar",
+"Lakhisarai"
+],
+[
+205,
+"Bihar",
+"Madhepura"
+],
+[
+206,
+"Bihar",
+"Madhubani"
+],
+[
+207,
+"Bihar",
+"Munger"
+],
+[
+208,
+"Bihar",
+"Muzaffarpur"
+],
+[
+209,
+"Bihar",
+"Nalanda"
+],
+[
+210,
+"Bihar",
+"Nawada"
+],
+[
+211,
+"Bihar",
+"Pashchim Champaran"
+],
+[
+212,
+"Bihar",
+"Patna"
+],
+[
+213,
+"Bihar",
+"Purba Champaran"
+],
+[
+214,
+"Bihar",
+"Purnia"
+],
+[
+215,
+"Bihar",
+"Rohtas"
+],
+[
+216,
+"Bihar",
+"Saharsa"
+],
+[
+217,
+"Bihar",
+"Samastipur"
+],
+[
+218,
+"Bihar",
+"Saran"
+],
+[
+219,
+"Bihar",
+"Sheikhpura"
+],
+[
+220,
+"Bihar",
+"Sheohar"
+],
+[
+221,
+"Bihar",
+"Sitamarhi"
+],
+[
+222,
+"Bihar",
+"Siwan"
+],
+[
+223,
+"Bihar",
+"Supaul"
+],
+[
+224,
+"Bihar",
+"Vaishali"
+],
+[
+44,
+"Chandigarh",
+"Chandigarh"
+],
+[
+646,
+"Chhattisgarh",
+"Balod"
+],
+[
+644,
+"Chhattisgarh",
+"Baloda Bazar"
+],
+[
+649,
+"Chhattisgarh",
+"Balrampur"
+],
+[
+374,
+"Chhattisgarh",
+"Bastar"
+],
+[
+650,
+"Chhattisgarh",
+"Bemetara"
+],
+[
+636,
+"Chhattisgarh",
+"Bijapur"
+],
+[
+375,
+"Chhattisgarh",
+"Bilaspur"
+],
+[
+376,
+"Chhattisgarh",
+"Dantewada"
+],
+[
+377,
+"Chhattisgarh",
+"Dhamtari"
+],
+[
+378,
+"Chhattisgarh",
+"Durg"
+],
+[
+645,
+"Chhattisgarh",
+"Gariyaband"
+],
+[
+379,
+"Chhattisgarh",
+"Janjgir - Champa"
+],
+[
+380,
+"Chhattisgarh",
+"Jashpur"
+],
+[
+382,
+"Chhattisgarh",
+"Kabeerdham"
+],
+[
+643,
+"Chhattisgarh",
+"Kodagaon"
+],
+[
+383,
+"Chhattisgarh",
+"Korba"
+],
+[
+384,
+"Chhattisgarh",
+"Koriya"
+],
+[
+385,
+"Chhattisgarh",
+"Mahasamund"
+],
+[
+647,
+"Chhattisgarh",
+"Mungeli"
+],
+[
+637,
+"Chhattisgarh",
+"Narayanpur"
+],
+[
+386,
+"Chhattisgarh",
+"Raigarh"
+],
+[
+387,
+"Chhattisgarh",
+"Raipur"
+],
+[
+388,
+"Chhattisgarh",
+"Rajnandgaon"
+],
+[
+642,
+"Chhattisgarh",
+"Sukma"
+],
+[
+648,
+"Chhattisgarh",
+"Surajpur"
+],
+[
+389,
+"Chhattisgarh",
+"Surguja"
+],
+[
+381,
+"Chhattisgarh",
+"Uttar Bastar Kanker"
+],
+[
+465,
+"Dadra And Nagar Haveli And Daman And Diu",
+"Dadra AND Nagar Haveli"
+],
+[
+463,
+"Dadra And Nagar Haveli And Daman And Diu",
+"Daman"
+],
+[
+464,
+"Dadra And Nagar Haveli And Daman And Diu",
+"Diu"
+],
+[
+551,
+"Goa",
+"North Goa"
+],
+[
+552,
+"Goa",
+"South Goa"
+],
+[
+438,
+"Gujarat",
+"Ahmedabad"
+],
+[
+439,
+"Gujarat",
+"Amreli"
+],
+[
+440,
+"Gujarat",
+"Anand"
+],
+[
+672,
+"Gujarat",
+"Aravali"
+],
+[
+441,
+"Gujarat",
+"Banaskantha"
+],
+[
+442,
+"Gujarat",
+"Bharuch"
+],
+[
+443,
+"Gujarat",
+"Bhavnagar"
+],
+[
+676,
+"Gujarat",
+"Botad"
+],
+[
+668,
+"Gujarat",
+"Chhota Udaipur"
+],
+[
+445,
+"Gujarat",
+"Dohad"
+],
+[
+674,
+"Gujarat",
+"Devbhumi Dwarka"
+],
+[
+446,
+"Gujarat",
+"Gandhinagar"
+],
+[
+675,
+"Gujarat",
+"Gir Somnath"
+],
+[
+447,
+"Gujarat",
+"Jamnagar"
+],
+[
+448,
+"Gujarat",
+"Junagadh"
+],
+[
+449,
+"Gujarat",
+"Kachchh"
+],
+[
+450,
+"Gujarat",
+"Kheda"
+],
+[
+451,
+"Gujarat",
+"Mahesana"
+],
+[
+669,
+"Gujarat",
+"Mahisagar"
+],
+[
+673,
+"Gujarat",
+"Morbi"
+],
+[
+452,
+"Gujarat",
+"Narmada"
+],
+[
+453,
+"Gujarat",
+"Navsari"
+],
+[
+454,
+"Gujarat",
+"Panchmahal"
+],
+[
+455,
+"Gujarat",
+"Patan"
+],
+[
+456,
+"Gujarat",
+"Porbandar"
+],
+[
+457,
+"Gujarat",
+"Rajkot"
+],
+[
+458,
+"Gujarat",
+"Sabarkantha"
+],
+[
+459,
+"Gujarat",
+"Surat"
+],
+[
+460,
+"Gujarat",
+"Surendranagar"
+],
+[
+641,
+"Gujarat",
+"Tapi"
+],
+[
+444,
+"Gujarat",
+"The Dangs"
+],
+[
+461,
+"Gujarat",
+"Vadodara"
+],
+[
+462,
+"Gujarat",
+"Valsad"
+],
+[
+58,
+"Haryana",
+"Ambala"
+],
+[
+59,
+"Haryana",
+"Bhiwani"
+],
+[
+701,
+"Haryana",
+"Charkhi Dadri"
+],
+[
+60,
+"Haryana",
+"Faridabad"
+],
+[
+61,
+"Haryana",
+"Fatehabad"
+],
+[
+62,
+"Haryana",
+"Gurgaon"
+],
+[
+63,
+"Haryana",
+"Hisar"
+],
+[
+64,
+"Haryana",
+"Jhajjar"
+],
+[
+65,
+"Haryana",
+"Jind"
+],
+[
+66,
+"Haryana",
+"Kaithal"
+],
+[
+67,
+"Haryana",
+"Karnal"
+],
+[
+68,
+"Haryana",
+"Kurukshetra"
+],
+[
+69,
+"Haryana",
+"Mahendragarh"
+],
+[
+604,
+"Haryana",
+"Mewat"
+],
+[
+619,
+"Haryana",
+"Palwal"
+],
+[
+70,
+"Haryana",
+"Panchkula"
+],
+[
+71,
+"Haryana",
+"Panipat"
+],
+[
+72,
+"Haryana",
+"Rewari"
+],
+[
+73,
+"Haryana",
+"Rohtak"
+],
+[
+74,
+"Haryana",
+"Sirsa"
+],
+[
+75,
+"Haryana",
+"Sonipat"
+],
+[
+76,
+"Haryana",
+"Yamunanagar"
+],
+[
+15,
+"Himachal Pradesh",
+"Bilaspur"
+],
+[
+16,
+"Himachal Pradesh",
+"Chamba"
+],
+[
+17,
+"Himachal Pradesh",
+"Hamirpur"
+],
+[
+18,
+"Himachal Pradesh",
+"Kangra"
+],
+[
+19,
+"Himachal Pradesh",
+"Kinnaur"
+],
+[
+20,
+"Himachal Pradesh",
+"Kullu"
+],
+[
+21,
+"Himachal Pradesh",
+"Lahul and Spiti"
+],
+[
+22,
+"Himachal Pradesh",
+"Mandi"
+],
+[
+23,
+"Himachal Pradesh",
+"Shimla"
+],
+[
+24,
+"Himachal Pradesh",
+"Sirmaur"
+],
+[
+25,
+"Himachal Pradesh",
+"Solan"
+],
+[
+26,
+"Himachal Pradesh",
+"Una"
+],
+[
+1,
+"Jammu And Kashmir",
+"Anantnag"
+],
+[
+2,
+"Jammu And Kashmir",
+"Badgam"
+],
+[
+623,
+"Jammu And Kashmir",
+"Bandipore"
+],
+[
+3,
+"Jammu And Kashmir",
+"Baramula"
+],
+[
+4,
+"Jammu And Kashmir",
+"Doda"
+],
+[
+626,
+"Jammu And Kashmir",
+"Ganderbal"
+],
+[
+5,
+"Jammu And Kashmir",
+"Jammu"
+],
+[
+6,
+"Ladakh",
+"Kargil"
+],
+[
+7,
+"Jammu And Kashmir",
+"Kathua"
+],
+[
+620,
+"Jammu And Kashmir",
+"Kishtwar"
+],
+[
+622,
+"Jammu And Kashmir",
+"Kulgam"
+],
+[
+8,
+"Jammu And Kashmir",
+"Kupwara"
+],
+[
+9,
+"Ladakh",
+"Leh(Ladakh)"
+],
+[
+11,
+"Jammu And Kashmir",
+"Pulwama"
+],
+[
+10,
+"Jammu And Kashmir",
+"Punch"
+],
+[
+12,
+"Jammu And Kashmir",
+"Rajouri"
+],
+[
+621,
+"Jammu And Kashmir",
+"Ramban"
+],
+[
+627,
+"Jammu And Kashmir",
+"Reasi"
+],
+[
+624,
+"Jammu And Kashmir",
+"Samba"
+],
+[
+625,
+"Jammu And Kashmir",
+"Shupiyan"
+],
+[
+13,
+"Jammu And Kashmir",
+"Srinagar"
+],
+[
+14,
+"Jammu And Kashmir",
+"Udhampur"
+],
+[
+322,
+"Jharkhand",
+"Bokaro"
+],
+[
+323,
+"Jharkhand",
+"Chatra"
+],
+[
+324,
+"Jharkhand",
+"Deoghar"
+],
+[
+325,
+"Jharkhand",
+"Dhanbad"
+],
+[
+326,
+"Jharkhand",
+"Dumka"
+],
+[
+328,
+"Jharkhand",
+"Garhwa"
+],
+[
+329,
+"Jharkhand",
+"Giridih"
+],
+[
+330,
+"Jharkhand",
+"Godda"
+],
+[
+331,
+"Jharkhand",
+"Gumla"
+],
+[
+332,
+"Jharkhand",
+"Hazaribagh"
+],
+[
+333,
+"Jharkhand",
+"Jamtara"
+],
+[
+606,
+"Jharkhand",
+"Khunti"
+],
+[
+334,
+"Jharkhand",
+"Kodarma"
+],
+[
+335,
+"Jharkhand",
+"Latehar"
+],
+[
+336,
+"Jharkhand",
+"Lohardaga"
+],
+[
+337,
+"Jharkhand",
+"Pakur"
+],
+[
+338,
+"Jharkhand",
+"Palamu"
+],
+[
+343,
+"Jharkhand",
+"Pashchimi Singhbhum"
+],
+[
+327,
+"Jharkhand",
+"Purbi Singhbhum"
+],
+[
+607,
+"Jharkhand",
+"Ramgarh"
+],
+[
+339,
+"Jharkhand",
+"Ranchi"
+],
+[
+340,
+"Jharkhand",
+"Sahibganj"
+],
+[
+341,
+"Jharkhand",
+"Saraikela-Kharsawan"
+],
+[
+342,
+"Jharkhand",
+"Simdega"
+],
+[
+524,
+"Karnataka",
+"Bagalkot"
+],
+[
+525,
+"Karnataka",
+"Bangalore"
+],
+[
+526,
+"Karnataka",
+"Bangalore Rural"
+],
+[
+527,
+"Karnataka",
+"Belgaum"
+],
+[
+528,
+"Karnataka",
+"Bellary"
+],
+[
+529,
+"Karnataka",
+"Bidar"
+],
+[
+530,
+"Karnataka",
+"Bijapur"
+],
+[
+531,
+"Karnataka",
+"Chamarajanagar"
+],
+[
+630,
+"Karnataka",
+"Chikkaballapura"
+],
+[
+532,
+"Karnataka",
+"Chikmagalur"
+],
+[
+533,
+"Karnataka",
+"Chitradurga"
+],
+[
+534,
+"Karnataka",
+"Dakshina Kannada"
+],
+[
+535,
+"Karnataka",
+"Davanagere"
+],
+[
+536,
+"Karnataka",
+"Dharwad"
+],
+[
+537,
+"Karnataka",
+"Gadag"
+],
+[
+538,
+"Karnataka",
+"Gulbarga"
+],
+[
+539,
+"Karnataka",
+"Hassan"
+],
+[
+540,
+"Karnataka",
+"Haveri"
+],
+[
+541,
+"Karnataka",
+"Kodagu"
+],
+[
+542,
+"Karnataka",
+"Kolar"
+],
+[
+543,
+"Karnataka",
+"Koppal"
+],
+[
+544,
+"Karnataka",
+"Mandya"
+],
+[
+545,
+"Karnataka",
+"Mysore"
+],
+[
+546,
+"Karnataka",
+"Raichur"
+],
+[
+631,
+"Karnataka",
+"Ramanagara"
+],
+[
+547,
+"Karnataka",
+"Shimoga"
+],
+[
+548,
+"Karnataka",
+"Tumkur"
+],
+[
+549,
+"Karnataka",
+"Udupi"
+],
+[
+550,
+"Karnataka",
+"Uttara Kannada"
+],
+[
+635,
+"Karnataka",
+"Yadgir"
+],
+[
+554,
+"Kerala",
+"Alappuzha"
+],
+[
+555,
+"Kerala",
+"Ernakulam"
+],
+[
+556,
+"Kerala",
+"Idukki"
+],
+[
+557,
+"Kerala",
+"Kannur"
+],
+[
+558,
+"Kerala",
+"Kasaragod"
+],
+[
+559,
+"Kerala",
+"Kollam"
+],
+[
+560,
+"Kerala",
+"Kottayam"
+],
+[
+561,
+"Kerala",
+"Kozhikode"
+],
+[
+562,
+"Kerala",
+"Malappuram"
+],
+[
+563,
+"Kerala",
+"Palakkad"
+],
+[
+564,
+"Kerala",
+"Pathanamthitta"
+],
+[
+565,
+"Kerala",
+"Thiruvananthapuram"
+],
+[
+566,
+"Kerala",
+"Thrissur"
+],
+[
+567,
+"Kerala",
+"Wayanad"
+],
+[
+553,
+"Lakshadweep",
+"Lakshadweep"
+],
+[
+667,
+"Madhya Pradesh",
+"Agar Malwa"
+],
+[
+639,
+"Madhya Pradesh",
+"Alirajpur"
+],
+[
+390,
+"Madhya Pradesh",
+"Anuppur"
+],
+[
+391,
+"Madhya Pradesh",
+"Ashoknagar"
+],
+[
+392,
+"Madhya Pradesh",
+"Balaghat"
+],
+[
+393,
+"Madhya Pradesh",
+"Barwani"
+],
+[
+394,
+"Madhya Pradesh",
+"Betul"
+],
+[
+395,
+"Madhya Pradesh",
+"Bhind"
+],
+[
+396,
+"Madhya Pradesh",
+"Bhopal"
+],
+[
+397,
+"Madhya Pradesh",
+"Burhanpur"
+],
+[
+398,
+"Madhya Pradesh",
+"Chhatarpur"
+],
+[
+399,
+"Madhya Pradesh",
+"Chhindwara"
+],
+[
+400,
+"Madhya Pradesh",
+"Damoh"
+],
+[
+401,
+"Madhya Pradesh",
+"Datia"
+],
+[
+402,
+"Madhya Pradesh",
+"Dewas"
+],
+[
+403,
+"Madhya Pradesh",
+"Dhar"
+],
+[
+404,
+"Madhya Pradesh",
+"Dindori"
+],
+[
+406,
+"Madhya Pradesh",
+"Guna"
+],
+[
+407,
+"Madhya Pradesh",
+"Gwalior"
+],
+[
+408,
+"Madhya Pradesh",
+"Harda"
+],
+[
+409,
+"Madhya Pradesh",
+"Hoshangabad"
+],
+[
+410,
+"Madhya Pradesh",
+"Indore"
+],
+[
+411,
+"Madhya Pradesh",
+"Jabalpur"
+],
+[
+412,
+"Madhya Pradesh",
+"Jhabua"
+],
+[
+413,
+"Madhya Pradesh",
+"Katni"
+],
+[
+405,
+"Madhya Pradesh",
+"Khandwa (East Nimar)"
+],
+[
+414,
+"Madhya Pradesh",
+"Khargone (West Nimar)"
+],
+[
+415,
+"Madhya Pradesh",
+"Mandla"
+],
+[
+416,
+"Madhya Pradesh",
+"Mandsaur"
+],
+[
+417,
+"Madhya Pradesh",
+"Morena"
+],
+[
+418,
+"Madhya Pradesh",
+"Narsimhapur"
+],
+[
+419,
+"Madhya Pradesh",
+"Neemuch"
+],
+[
+420,
+"Madhya Pradesh",
+"Panna"
+],
+[
+421,
+"Madhya Pradesh",
+"Raisen"
+],
+[
+422,
+"Madhya Pradesh",
+"Rajgarh"
+],
+[
+423,
+"Madhya Pradesh",
+"Ratlam"
+],
+[
+424,
+"Madhya Pradesh",
+"Rewa"
+],
+[
+425,
+"Madhya Pradesh",
+"Sagar"
+],
+[
+426,
+"Madhya Pradesh",
+"Satna"
+],
+[
+427,
+"Madhya Pradesh",
+"Sehore"
+],
+[
+428,
+"Madhya Pradesh",
+"Seoni"
+],
+[
+429,
+"Madhya Pradesh",
+"Shahdol"
+],
+[
+430,
+"Madhya Pradesh",
+"Shajapur"
+],
+[
+431,
+"Madhya Pradesh",
+"Sheopur"
+],
+[
+432,
+"Madhya Pradesh",
+"Shivpuri"
+],
+[
+433,
+"Madhya Pradesh",
+"Sidhi"
+],
+[
+638,
+"Madhya Pradesh",
+"Singrauli"
+],
+[
+434,
+"Madhya Pradesh",
+"Tikamgarh"
+],
+[
+435,
+"Madhya Pradesh",
+"Ujjain"
+],
+[
+436,
+"Madhya Pradesh",
+"Umaria"
+],
+[
+437,
+"Madhya Pradesh",
+"Vidisha"
+],
+[
+466,
+"Maharashtra",
+"Ahmadnagar"
+],
+[
+467,
+"Maharashtra",
+"Akola"
+],
+[
+468,
+"Maharashtra",
+"Amravati"
+],
+[
+469,
+"Maharashtra",
+"Aurangabad"
+],
+[
+471,
+"Maharashtra",
+"Bhandara"
+],
+[
+470,
+"Maharashtra",
+"Bid"
+],
+[
+472,
+"Maharashtra",
+"Buldana"
+],
+[
+473,
+"Maharashtra",
+"Chandrapur"
+],
+[
+474,
+"Maharashtra",
+"Dhule"
+],
+[
+475,
+"Maharashtra",
+"Gadchiroli"
+],
+[
+476,
+"Maharashtra",
+"Gondiya"
+],
+[
+477,
+"Maharashtra",
+"Hingoli"
+],
+[
+478,
+"Maharashtra",
+"Jalgaon"
+],
+[
+479,
+"Maharashtra",
+"Jalna"
+],
+[
+480,
+"Maharashtra",
+"Kolhapur"
+],
+[
+481,
+"Maharashtra",
+"Latur"
+],
+[
+482,
+"Maharashtra",
+"Mumbai"
+],
+[
+483,
+"Maharashtra",
+"Mumbai Suburban"
+],
+[
+484,
+"Maharashtra",
+"Nagpur"
+],
+[
+485,
+"Maharashtra",
+"Nanded"
+],
+[
+486,
+"Maharashtra",
+"Nandurbar"
+],
+[
+487,
+"Maharashtra",
+"Nashik"
+],
+[
+488,
+"Maharashtra",
+"Osmanabad"
+],
+[
+665,
+"Maharashtra",
+"Palghar"
+],
+[
+489,
+"Maharashtra",
+"Parbhani"
+],
+[
+490,
+"Maharashtra",
+"Pune"
+],
+[
+491,
+"Maharashtra",
+"Raigarh"
+],
+[
+492,
+"Maharashtra",
+"Ratnagiri"
+],
+[
+493,
+"Maharashtra",
+"Sangli"
+],
+[
+494,
+"Maharashtra",
+"Satara"
+],
+[
+495,
+"Maharashtra",
+"Sindhudurg"
+],
+[
+496,
+"Maharashtra",
+"Solapur"
+],
+[
+497,
+"Maharashtra",
+"Thane"
+],
+[
+498,
+"Maharashtra",
+"Wardha"
+],
+[
+499,
+"Maharashtra",
+"Washim"
+],
+[
+500,
+"Maharashtra",
+"Yavatmal"
+],
+[
+252,
+"Manipur",
+"Bishnupur"
+],
+[
+253,
+"Manipur",
+"Chandel"
+],
+[
+254,
+"Manipur",
+"Churachandpur"
+],
+[
+255,
+"Manipur",
+"Imphal East"
+],
+[
+256,
+"Manipur",
+"Imphal West"
+],
+[
+257,
+"Manipur",
+"Senapati"
+],
+[
+258,
+"Manipur",
+"Tamenglong"
+],
+[
+259,
+"Manipur",
+"Thoubal"
+],
+[
+260,
+"Manipur",
+"Ukhrul"
+],
+[
+273,
+"Meghalaya",
+"East Garo Hills"
+],
+[
+657,
+"Meghalaya",
+"East Jaintia Hills"
+],
+[
+274,
+"Meghalaya",
+"East Khasi Hills"
+],
+[
+null,
+"Meghalaya",
+"Jaintia Hills"
+],
+[
+656,
+"Meghalaya",
+"North Garo Hills"
+],
+[
+276,
+"Meghalaya",
+"Ribhoi"
+],
+[
+277,
+"Meghalaya",
+"South Garo Hills"
+],
+[
+663,
+"Meghalaya",
+"South West Garo Hills"
+],
+[
+658,
+"Meghalaya",
+"South West Khasi Hills"
+],
+[
+278,
+"Meghalaya",
+"West Garo Hills"
+],
+[
+275,
+"Meghalaya",
+"West Jaintia Hills"
+],
+[
+279,
+"Meghalaya",
+"West Khasi Hills"
+],
+[
+261,
+"Mizoram",
+"Aizawl"
+],
+[
+262,
+"Mizoram",
+"Champhai"
+],
+[
+263,
+"Mizoram",
+"Kolasib"
+],
+[
+264,
+"Mizoram",
+"Lawngtlai"
+],
+[
+265,
+"Mizoram",
+"Lunglei"
+],
+[
+266,
+"Mizoram",
+"Mamit"
+],
+[
+267,
+"Mizoram",
+"Saiha"
+],
+[
+268,
+"Mizoram",
+"Serchhip"
+],
+[
+244,
+"Nagaland",
+"Dimapur"
+],
+[
+614,
+"Nagaland",
+"Kiphire"
+],
+[
+245,
+"Nagaland",
+"Kohima"
+],
+[
+615,
+"Nagaland",
+"Longleng"
+],
+[
+246,
+"Nagaland",
+"Mokokchung"
+],
+[
+247,
+"Nagaland",
+"Mon"
+],
+[
+613,
+"Nagaland",
+"Peren"
+],
+[
+248,
+"Nagaland",
+"Phek"
+],
+[
+249,
+"Nagaland",
+"Tuensang"
+],
+[
+250,
+"Nagaland",
+"Wokha"
+],
+[
+251,
+"Nagaland",
+"Zunheboto"
+],
+[
+77,
+"NCT Delhi",
+"Central"
+],
+[
+78,
+"NCT Delhi",
+"East"
+],
+[
+79,
+"NCT Delhi",
+"New Delhi"
+],
+[
+80,
+"NCT Delhi",
+"North"
+],
+[
+81,
+"NCT Delhi",
+"North East"
+],
+[
+82,
+"NCT Delhi",
+"North West"
+],
+[
+671,
+"NCT Delhi",
+"Shahdara"
+],
+[
+83,
+"NCT Delhi",
+"South"
+],
+[
+670,
+"NCT Delhi",
+"South East"
+],
+[
+84,
+"NCT Delhi",
+"South West"
+],
+[
+85,
+"NCT Delhi",
+"West"
+],
+[
+344,
+"Odisha",
+"Anugul"
+],
+[
+345,
+"Odisha",
+"Balangir"
+],
+[
+346,
+"Odisha",
+"Baleshwar"
+],
+[
+347,
+"Odisha",
+"Bargarh"
+],
+[
+349,
+"Odisha",
+"Baudh"
+],
+[
+348,
+"Odisha",
+"Bhadrak"
+],
+[
+350,
+"Odisha",
+"Cuttack"
+],
+[
+351,
+"Odisha",
+"Debagarh"
+],
+[
+352,
+"Odisha",
+"Dhenkanal"
+],
+[
+353,
+"Odisha",
+"Gajapati"
+],
+[
+354,
+"Odisha",
+"Ganjam"
+],
+[
+355,
+"Odisha",
+"Jagatsinghapur"
+],
+[
+356,
+"Odisha",
+"Jajapur"
+],
+[
+357,
+"Odisha",
+"Jharsuguda"
+],
+[
+358,
+"Odisha",
+"Kalahandi"
+],
+[
+359,
+"Odisha",
+"Kandhamal"
+],
+[
+360,
+"Odisha",
+"Kendrapara"
+],
+[
+361,
+"Odisha",
+"Kendujhar"
+],
+[
+362,
+"Odisha",
+"Khordha"
+],
+[
+363,
+"Odisha",
+"Koraput"
+],
+[
+364,
+"Odisha",
+"Malkangiri"
+],
+[
+365,
+"Odisha",
+"Mayurbhanj"
+],
+[
+366,
+"Odisha",
+"Nabarangapur"
+],
+[
+367,
+"Odisha",
+"Nayagarh"
+],
+[
+368,
+"Odisha",
+"Nuapada"
+],
+[
+369,
+"Odisha",
+"Puri"
+],
+[
+370,
+"Odisha",
+"Rayagada"
+],
+[
+371,
+"Odisha",
+"Sambalpur"
+],
+[
+372,
+"Odisha",
+"Subarnapur"
+],
+[
+373,
+"Odisha",
+"Sundargarh"
+],
+[
+598,
+"Puducherry",
+"Karaikal"
+],
+[
+599,
+"Puducherry",
+"Mahe"
+],
+[
+600,
+"Puducherry",
+"Puducherry"
+],
+[
+601,
+"Puducherry",
+"Yanam"
+],
+[
+27,
+"Punjab",
+"Amritsar"
+],
+[
+605,
+"Punjab",
+"Barnala"
+],
+[
+28,
+"Punjab",
+"Bathinda"
+],
+[
+29,
+"Punjab",
+"Faridkot"
+],
+[
+30,
+"Punjab",
+"Fatehgarh Sahib"
+],
+[
+651,
+"Punjab",
+"Fazilka"
+],
+[
+31,
+"Punjab",
+"Firozpur"
+],
+[
+32,
+"Punjab",
+"Gurdaspur"
+],
+[
+33,
+"Punjab",
+"Hoshiarpur"
+],
+[
+34,
+"Punjab",
+"Jalandhar"
+],
+[
+35,
+"Punjab",
+"Kapurthala"
+],
+[
+36,
+"Punjab",
+"Ludhiana"
+],
+[
+37,
+"Punjab",
+"Mansa"
+],
+[
+38,
+"Punjab",
+"Moga"
+],
+[
+39,
+"Punjab",
+"Muktsar"
+],
+[
+662,
+"Punjab",
+"Pathankot"
+],
+[
+41,
+"Punjab",
+"Patiala"
+],
+[
+42,
+"Punjab",
+"Rupnagar"
+],
+[
+608,
+"Punjab",
+"Sahibzada Ajit Singh Nagar"
+],
+[
+43,
+"Punjab",
+"Sangrur"
+],
+[
+40,
+"Punjab",
+"Shahid Bhagat Singh Nagar"
+],
+[
+609,
+"Punjab",
+"Tarn Taran"
+],
+[
+86,
+"Rajasthan",
+"Ajmer"
+],
+[
+87,
+"Rajasthan",
+"Alwar"
+],
+[
+88,
+"Rajasthan",
+"Banswara"
+],
+[
+89,
+"Rajasthan",
+"Baran"
+],
+[
+90,
+"Rajasthan",
+"Barmer"
+],
+[
+91,
+"Rajasthan",
+"Bharatpur"
+],
+[
+92,
+"Rajasthan",
+"Bhilwara"
+],
+[
+93,
+"Rajasthan",
+"Bikaner"
+],
+[
+94,
+"Rajasthan",
+"Bundi"
+],
+[
+95,
+"Rajasthan",
+"Chittaurgarh"
+],
+[
+96,
+"Rajasthan",
+"Churu"
+],
+[
+97,
+"Rajasthan",
+"Dausa"
+],
+[
+98,
+"Rajasthan",
+"Dhaulpur"
+],
+[
+99,
+"Rajasthan",
+"Dungarpur"
+],
+[
+100,
+"Rajasthan",
+"Ganganagar"
+],
+[
+101,
+"Rajasthan",
+"Hanumangarh"
+],
+[
+102,
+"Rajasthan",
+"Jaipur"
+],
+[
+103,
+"Rajasthan",
+"Jaisalmer"
+],
+[
+104,
+"Rajasthan",
+"Jalor"
+],
+[
+105,
+"Rajasthan",
+"Jhalawar"
+],
+[
+106,
+"Rajasthan",
+"Jhunjhunun"
+],
+[
+107,
+"Rajasthan",
+"Jodhpur"
+],
+[
+108,
+"Rajasthan",
+"Karauli"
+],
+[
+109,
+"Rajasthan",
+"Kota"
+],
+[
+110,
+"Rajasthan",
+"Nagaur"
+],
+[
+111,
+"Rajasthan",
+"Pali"
+],
+[
+629,
+"Rajasthan",
+"Pratapgarh"
+],
+[
+112,
+"Rajasthan",
+"Rajsamand"
+],
+[
+113,
+"Rajasthan",
+"Sawai Madhopur"
+],
+[
+114,
+"Rajasthan",
+"Sikar"
+],
+[
+115,
+"Rajasthan",
+"Sirohi"
+],
+[
+116,
+"Rajasthan",
+"Tonk"
+],
+[
+117,
+"Rajasthan",
+"Udaipur"
+],
+[
+225,
+"Sikkim",
+"East District"
+],
+[
+226,
+"Sikkim",
+"North  District"
+],
+[
+227,
+"Sikkim",
+"South District"
+],
+[
+228,
+"Sikkim",
+"West District"
+],
+[
+610,
+"Tamil Nadu",
+"Ariyalur"
+],
+[
+568,
+"Tamil Nadu",
+"Chennai"
+],
+[
+569,
+"Tamil Nadu",
+"Coimbatore"
+],
+[
+570,
+"Tamil Nadu",
+"Cuddalore"
+],
+[
+571,
+"Tamil Nadu",
+"Dharmapuri"
+],
+[
+572,
+"Tamil Nadu",
+"Dindigul"
+],
+[
+573,
+"Tamil Nadu",
+"Erode"
+],
+[
+574,
+"Tamil Nadu",
+"Kancheepuram"
+],
+[
+575,
+"Tamil Nadu",
+"Kanniyakumari"
+],
+[
+576,
+"Tamil Nadu",
+"Karur"
+],
+[
+577,
+"Tamil Nadu",
+"Krishnagiri"
+],
+[
+578,
+"Tamil Nadu",
+"Madurai"
+],
+[
+579,
+"Tamil Nadu",
+"Nagapattinam"
+],
+[
+580,
+"Tamil Nadu",
+"Namakkal"
+],
+[
+581,
+"Tamil Nadu",
+"Perambalur"
+],
+[
+582,
+"Tamil Nadu",
+"Pudukkottai"
+],
+[
+583,
+"Tamil Nadu",
+"Ramanathapuram"
+],
+[
+584,
+"Tamil Nadu",
+"Salem"
+],
+[
+585,
+"Tamil Nadu",
+"Sivaganga"
+],
+[
+586,
+"Tamil Nadu",
+"Thanjavur"
+],
+[
+588,
+"Tamil Nadu",
+"Theni"
+],
+[
+587,
+"Tamil Nadu",
+"The Nilgiris"
+],
+[
+589,
+"Tamil Nadu",
+"Thiruvallur"
+],
+[
+590,
+"Tamil Nadu",
+"Thiruvarur"
+],
+[
+594,
+"Tamil Nadu",
+"Thoothukkudi"
+],
+[
+591,
+"Tamil Nadu",
+"Tiruchirappalli"
+],
+[
+592,
+"Tamil Nadu",
+"Tirunelveli"
+],
+[
+634,
+"Tamil Nadu",
+"Tiruppur"
+],
+[
+593,
+"Tamil Nadu",
+"Tiruvannamalai"
+],
+[
+595,
+"Tamil Nadu",
+"Vellore"
+],
+[
+596,
+"Tamil Nadu",
+"Viluppuram"
+],
+[
+597,
+"Tamil Nadu",
+"Virudhunagar"
+],
+[
+690,
+"Telangana",
+"Bhadradri Kothagudem"
+],
+[
+681,
+"Telangana",
+"Jagitial"
+],
+[
+689,
+"Telangana",
+"Jangoan"
+],
+[
+687,
+"Telangana",
+"Jayashankar Bhupalapally"
+],
+[
+695,
+"Telangana",
+"Jogulamba Gadwal"
+],
+[
+685,
+"Telangana",
+"Kamareddy"
+],
+[
+699,
+"Telangana",
+"Komaram Bheem Asifabad"
+],
+[
+688,
+"Telangana",
+"Mahabubabad"
+],
+[
+684,
+"Telangana",
+"Mancherial"
+],
+[
+700,
+"Telangana",
+"Medchal-Malkajgiri"
+],
+[
+694,
+"Telangana",
+"Nagarkurnool"
+],
+[
+680,
+"Telangana",
+"Nirmal"
+],
+[
+682,
+"Telangana",
+"Peddapalli"
+],
+[
+683,
+"Telangana",
+"Rajanna Sircilla"
+],
+[
+691,
+"Telangana",
+"Sangareddy"
+],
+[
+692,
+"Telangana",
+"Siddipet"
+],
+[
+696,
+"Telangana",
+"Suryapet"
+],
+[
+698,
+"Telangana",
+"Vikarabad"
+],
+[
+693,
+"Telangana",
+"Wanaparthy"
+],
+[
+522,
+"Telangana",
+"Warangal Rural"
+],
+[
+686,
+"Telangana",
+"Warangal Urban"
+],
+[
+697,
+"Telangana",
+"Yadadri Bhuvanagiri"
+],
+[
+269,
+"Tripura",
+"Dhalai"
+],
+[
+654,
+"Tripura",
+"Gomati"
+],
+[
+652,
+"Tripura",
+"Khowai"
+],
+[
+270,
+"Tripura",
+"North Tripura"
+],
+[
+653,
+"Tripura",
+"Sepahijala"
+],
+[
+271,
+"Tripura",
+"South Tripura"
+],
+[
+655,
+"Tripura",
+"Unakoti"
+],
+[
+272,
+"Tripura",
+"West Tripura"
+],
+[
+45,
+"Uttarakhand",
+"Almora"
+],
+[
+46,
+"Uttarakhand",
+"Bageshwar"
+],
+[
+47,
+"Uttarakhand",
+"Chamoli"
+],
+[
+48,
+"Uttarakhand",
+"Champawat"
+],
+[
+49,
+"Uttarakhand",
+"Dehradun"
+],
+[
+52,
+"Uttarakhand",
+"Garhwal"
+],
+[
+50,
+"Uttarakhand",
+"Hardwar"
+],
+[
+51,
+"Uttarakhand",
+"Nainital"
+],
+[
+53,
+"Uttarakhand",
+"Pithoragarh"
+],
+[
+54,
+"Uttarakhand",
+"Rudraprayag"
+],
+[
+55,
+"Uttarakhand",
+"Tehri Garhwal"
+],
+[
+56,
+"Uttarakhand",
+"Udham Singh Nagar"
+],
+[
+57,
+"Uttarakhand",
+"Uttarkashi"
+],
+[
+118,
+"Uttar Pradesh",
+"Agra"
+],
+[
+119,
+"Uttar Pradesh",
+"Aligarh"
+],
+[
+121,
+"Uttar Pradesh",
+"Ambedkar Nagar"
+],
+[
+640,
+"Uttar Pradesh",
+"Amethi"
+],
+[
+122,
+"Uttar Pradesh",
+"Auraiya"
+],
+[
+123,
+"Uttar Pradesh",
+"Azamgarh"
+],
+[
+124,
+"Uttar Pradesh",
+"Baghpat"
+],
+[
+125,
+"Uttar Pradesh",
+"Bahraich"
+],
+[
+126,
+"Uttar Pradesh",
+"Ballia"
+],
+[
+127,
+"Uttar Pradesh",
+"Balrampur"
+],
+[
+128,
+"Uttar Pradesh",
+"Banda"
+],
+[
+129,
+"Uttar Pradesh",
+"Bara Banki"
+],
+[
+130,
+"Uttar Pradesh",
+"Bareilly"
+],
+[
+131,
+"Uttar Pradesh",
+"Basti"
+],
+[
+132,
+"Uttar Pradesh",
+"Bijnor"
+],
+[
+133,
+"Uttar Pradesh",
+"Budaun"
+],
+[
+134,
+"Uttar Pradesh",
+"Bulandshahr"
+],
+[
+135,
+"Uttar Pradesh",
+"Chandauli"
+],
+[
+136,
+"Uttar Pradesh",
+"Chitrakoot"
+],
+[
+137,
+"Uttar Pradesh",
+"Deoria"
+],
+[
+138,
+"Uttar Pradesh",
+"Etah"
+],
+[
+139,
+"Uttar Pradesh",
+"Etawah"
+],
+[
+140,
+"Uttar Pradesh",
+"Faizabad"
+],
+[
+141,
+"Uttar Pradesh",
+"Farrukhabad"
+],
+[
+142,
+"Uttar Pradesh",
+"Fatehpur"
+],
+[
+143,
+"Uttar Pradesh",
+"Firozabad"
+],
+[
+144,
+"Uttar Pradesh",
+"Gautam Buddha Nagar"
+],
+[
+145,
+"Uttar Pradesh",
+"Ghaziabad"
+],
+[
+146,
+"Uttar Pradesh",
+"Ghazipur"
+],
+[
+147,
+"Uttar Pradesh",
+"Gonda"
+],
+[
+148,
+"Uttar Pradesh",
+"Gorakhpur"
+],
+[
+149,
+"Uttar Pradesh",
+"Hamirpur"
+],
+[
+661,
+"Uttar Pradesh",
+"Hapur"
+],
+[
+150,
+"Uttar Pradesh",
+"Hardoi"
+],
+[
+151,
+"Uttar Pradesh",
+"Jalaun"
+],
+[
+152,
+"Uttar Pradesh",
+"Jaunpur"
+],
+[
+153,
+"Uttar Pradesh",
+"Jhansi"
+],
+[
+154,
+"Uttar Pradesh",
+"Jyotiba Phule Nagar"
+],
+[
+155,
+"Uttar Pradesh",
+"Kannauj"
+],
+[
+156,
+"Uttar Pradesh",
+"Kanpur Dehat"
+],
+[
+157,
+"Uttar Pradesh",
+"Kanpur Nagar"
+],
+[
+633,
+"Uttar Pradesh",
+"Kanshiram Nagar"
+],
+[
+158,
+"Uttar Pradesh",
+"Kaushambi"
+],
+[
+159,
+"Uttar Pradesh",
+"Kheri"
+],
+[
+160,
+"Uttar Pradesh",
+"Kushinagar"
+],
+[
+161,
+"Uttar Pradesh",
+"Lalitpur"
+],
+[
+162,
+"Uttar Pradesh",
+"Lucknow"
+],
+[
+163,
+"Uttar Pradesh",
+"Mahamaya Nagar"
+],
+[
+165,
+"Uttar Pradesh",
+"Mahoba"
+],
+[
+164,
+"Uttar Pradesh",
+"Mahrajganj"
+],
+[
+166,
+"Uttar Pradesh",
+"Mainpuri"
+],
+[
+167,
+"Uttar Pradesh",
+"Mathura"
+],
+[
+168,
+"Uttar Pradesh",
+"Mau"
+],
+[
+169,
+"Uttar Pradesh",
+"Meerut"
+],
+[
+170,
+"Uttar Pradesh",
+"Mirzapur"
+],
+[
+171,
+"Uttar Pradesh",
+"Moradabad"
+],
+[
+172,
+"Uttar Pradesh",
+"Muzaffarnagar"
+],
+[
+173,
+"Uttar Pradesh",
+"Pilibhit"
+],
+[
+174,
+"Uttar Pradesh",
+"Pratapgarh"
+],
+[
+120,
+"Uttar Pradesh",
+"Prayagraj"
+],
+[
+175,
+"Uttar Pradesh",
+"Rae Bareli"
+],
+[
+176,
+"Uttar Pradesh",
+"Rampur"
+],
+[
+177,
+"Uttar Pradesh",
+"Saharanpur"
+],
+[
+659,
+"Uttar Pradesh",
+"Sambhal"
+],
+[
+178,
+"Uttar Pradesh",
+"Sant Kabir Nagar"
+],
+[
+179,
+"Uttar Pradesh",
+"Sant Ravidas Nagar (Bhadohi)"
+],
+[
+180,
+"Uttar Pradesh",
+"Shahjahanpur"
+],
+[
+660,
+"Uttar Pradesh",
+"Shamli"
+],
+[
+181,
+"Uttar Pradesh",
+"Shrawasti"
+],
+[
+182,
+"Uttar Pradesh",
+"Siddharthnagar"
+],
+[
+183,
+"Uttar Pradesh",
+"Sitapur"
+],
+[
+184,
+"Uttar Pradesh",
+"Sonbhadra"
+],
+[
+185,
+"Uttar Pradesh",
+"Sultanpur"
+],
+[
+186,
+"Uttar Pradesh",
+"Unnao"
+],
+[
+187,
+"Uttar Pradesh",
+"Varanasi"
+],
+[
+305,
+"West Bengal",
+"Bankura"
+],
+[
+306,
+"West Bengal",
+"Barddhaman"
+],
+[
+307,
+"West Bengal",
+"Birbhum"
+],
+[
+310,
+"West Bengal",
+"Dakshin Dinajpur"
+],
+[
+309,
+"West Bengal",
+"Darjeeling"
+],
+[
+313,
+"West Bengal",
+"Haora"
+],
+[
+312,
+"West Bengal",
+"Hugli"
+],
+[
+314,
+"West Bengal",
+"Jalpaiguri"
+],
+[
+308,
+"West Bengal",
+"Koch Bihar"
+],
+[
+315,
+"West Bengal",
+"Kolkata"
+],
+[
+316,
+"West Bengal",
+"Maldah"
+],
+[
+319,
+"West Bengal",
+"Murshidabad"
+],
+[
+320,
+"West Bengal",
+"Nadia"
+],
+[
+303,
+"West Bengal",
+"North Twenty Four Parganas"
+],
+[
+704,
+"West Bengal",
+"Paschim Barddhaman"
+],
+[
+318,
+"West Bengal",
+"Paschim Medinipur"
+],
+[
+317,
+"West Bengal",
+"Purba Medinipur"
+],
+[
+321,
+"West Bengal",
+"Puruliya"
+],
+[
+304,
+"West Bengal",
+"South Twenty Four Parganas"
+],
+[
+311,
+"West Bengal",
+"Uttar Dinajpur"
+]
+]

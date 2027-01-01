@@ -310,6 +310,70 @@ test('C', 'C12 a district with no assay shows no safety rate, never zero per cen
   return pass(`${zero.length} zero-assay districts carry no safety rate and read "no contaminant assayed"; e.g. ${zero[0].r.district}`);
 });
 
+test('C', 'C13 the schooling source is complete in the manifest and matches the bytes on disk', () => {
+  const crypto = require('crypto');
+  const mf = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/manifest.json'), 'utf8'));
+  const need = ['publisher', 'retrieved', 'bytes', 'sha256', 'table_id', 'reference_period', 'grain', 'note'];
+  const problems = [];
+  for (const f of ['pgid.pdf', 'src/pgid.json']) {
+    const e = mf.entries.find(x => x.file === f);
+    if (!e) { problems.push(f + ' is not in the manifest'); continue; }
+    for (const k of need) if (!e[k]) problems.push(f + ' carries no ' + k);
+    if (e.reference_period !== '2025-26') problems.push(f + ' does not carry the 2025-26 reference period');
+    if (f === 'src/pgid.json') {
+      const h = crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, f))).digest('hex');
+      if (h !== e.sha256) problems.push('the manifest hash for src/pgid.json does not match the file on disk');
+      if (e.bytes !== fs.statSync(path.join(ROOT, f)).size) problems.push('the manifest byte count for src/pgid.json is wrong');
+    }
+  }
+  const pg = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/pgid.json'), 'utf8'));
+  if (pg.meta.rows_parsed !== 784) problems.push('the parsed row count is ' + pg.meta.rows_parsed + ', not 784');
+  if (pg.meta.categories_max.overall !== 600) problems.push('the overall maximum is not recorded as 600');
+  if (problems.length) return fail(problems.join('; '));
+  return pass(`pgid.pdf and src/pgid.json carry all six provenance fields, the hash matches the file, ${pg.meta.rows_parsed} rows parsed, overall out of ${pg.meta.categories_max.overall}`);
+});
+
+test('C', 'C14 the page carries the Ministry caveat that districts report this data themselves', () => {
+  const text = pageText + ' ' + trs.join(' ');
+  const problems = [];
+  if (!/upload/i.test(text)) problems.push('no text says the data is uploaded by districts');
+  if (!/district education officer/i.test(text)) problems.push('the Ministry disclaimer is not quoted');
+  if (!/Reported by districts/i.test(base)) problems.push('the PGI-D source row does not mark the figure as reported by districts');
+  const rows = renderWith();
+  const withEdu = rows.filter(x => x.r.edu && x.r.edu.score != null);
+  if (!withEdu.length) return fail('no district carries a school score');
+  const card = app.detail(withEdu[0].r);
+  if (!/upload/i.test(card)) problems.push(`${withEdu[0].r.district}'s card does not repeat the caveat`);
+  if (!/of 600/.test(card)) problems.push('the card does not give the score against its 600-point maximum');
+  if (problems.length) return fail(problems.join('; '));
+  return pass(`caveat on the source row, in the method note and on the district card; e.g. ${withEdu[0].r.district} at ${withEdu[0].r.edu.score} of 600`);
+});
+
+test('C', 'C15 every rolled-up child is listed and no report row is counted twice', () => {
+  const pg = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/pgid.json'), 'utf8'));
+  const problems = [];
+  let rolled = 0;
+  for (const [key, d] of Object.entries(pg.districts)) {
+    if (d.n_rows !== d.rows.length) problems.push(`${key} says ${d.n_rows} rows but lists ${d.rows.length}`);
+    const vals = d.rows.map(r => r.score);
+    const mean = Math.round(vals.reduce((a, b) => a + b, 0) / vals.length * 100) / 100;
+    if (Math.abs(mean - d.score) > 0.011) problems.push(`${key} score ${d.score} is not the mean of its rows (${mean})`);
+    if (Math.min(...vals) !== d.min || Math.max(...vals) !== d.max) problems.push(`${key} spread does not match its rows`);
+    for (const c of d.rolled_up) {
+      rolled++;
+      if (!d.rows.some(r => r.name === c)) problems.push(`${key} lists ${c} as rolled up but carries no row for it`);
+    }
+    if (d.rolled_up.length && d.n_rows !== d.rolled_up.length + (d.rows.some(r => !d.rolled_up.includes(r.name)) ? 1 : 0)) {
+      problems.push(`${key} has ${d.n_rows} rows and ${d.rolled_up.length} rolled-up children`);
+    }
+  }
+  const acc = pg.meta.rows_joined + pg.meta.held_out_count + pg.meta.excluded.length;
+  if (acc !== pg.meta.rows_parsed) problems.push(`the accounting does not balance: ${pg.meta.rows_joined} joined + ${pg.meta.held_out_count} held out + ${pg.meta.excluded.length} excluded is ${acc}, not ${pg.meta.rows_parsed}`);
+  if (!new RegExp(pg.meta.held_out_count + ' of those report rows').test(pageText)) problems.push(`the page does not state that ${pg.meta.held_out_count} report rows are held out`);
+  if (problems.length) return fail(problems.slice(0, 6).join('; '));
+  return pass(`${Object.keys(pg.districts).length} districts, ${rolled} rolled-up rows all listed with their own score, ${pg.meta.rows_joined} joined + ${pg.meta.held_out_count} held out + ${pg.meta.excluded.length} excluded = ${pg.meta.rows_parsed}`);
+});
+
 // ---------------------------------------------------------------- GATE D
 console.log('\n=== GATE D: LGD join and split districts ===');
 const fixturePath = path.join(ROOT, 'scratch/lgd_fixture.json');

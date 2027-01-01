@@ -3,9 +3,9 @@
 PASS  A  A1 the list prints no ordinal rank number
         rank cell reads "B1"
 PASS  A  A2 bands partition the pool, never overlap by construction, and read alphabetically
-        7 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling
+        8 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling
 PASS  A  A3 the answer is the band-1 anchor, with every inseparable peer named
-        Ernakulam, lower bound 74.7, interval to 79.7, 13 inseparable peers
+        Ernakulam, lower bound 74.7, interval to 78.7, 5 inseparable peers
 
 === GATE B: floors are non-compensatory ===
 PASS  B  B0 how many districts carry no air measurement at all
@@ -15,15 +15,15 @@ PASS  B  B1 an air floor does not admit districts with no air measurement
 PASS  B  B2 a water floor does not admit districts with no water measurement
         no unmeasured district survives the water floor
 PASS  B  B3 a district with no air is flagged as unmeasured, not shown as clean
-        Aizawl carries an unmeasured flag naming air, and its score is 74.6 on 7 of 8 dimensions with air carried at the measured midpoint
+        Alappuzha carries an unmeasured flag naming air, and its score is 71.6 on 7 of 8 dimensions with air carried at the measured midpoint
 PASS  B  B4 a missing dimension widens the interval and is recorded on the row
-        Nicobar: interval 65.0 to 73.4 (8.5 wide) with air unmeasured against 3.8 if air were dropped; weights still sum to one
+        Nicobar: interval 60.3 to 68.6 (8.3 wide) with air unmeasured against 3.7 if air were dropped; weights still sum to one
 
 === GATE C: provenance and labels ===
 PASS  C  C1 every manifest entry carries the six provenance fields
         all six fields present on every entry
 PASS  C  C2 sha256 and access date are well formed
-        12 entries, all hashes 64 hex, all dates ISO
+        14 entries, all hashes 64 hex, all dates ISO
 PASS  C  C3 the air series has a manifest entry with a raw file hash
         1 entries cover air
 PASS  C  C4 air rows are attributed to the right publisher per vintage
@@ -44,6 +44,12 @@ PASS  C  C11 the page claims only the contaminants the extract actually carries
         three contaminants named, fluoride and nitrate declared unmeasured, denominator and 2023 end stated, 268 cells quarantined in the data
 PASS  C  C12 a district with no assay shows no safety rate, never zero per cent
         202 zero-assay districts carry no safety rate and read "no contaminant assayed"; e.g. Aizawl
+PASS  C  C13 the schooling source is complete in the manifest and matches the bytes on disk
+        pgid.pdf and src/pgid.json carry all six provenance fields, the hash matches the file, 784 rows parsed, overall out of 600
+PASS  C  C14 the page carries the Ministry caveat that districts report this data themselves
+        caveat on the source row, in the method note and on the district card; e.g. Alappuzha at 402 of 600
+PASS  C  C15 every rolled-up child is listed and no report row is counted twice
+        705 districts, 19 rolled-up rows all listed with their own score, 719 joined + 61 held out + 4 excluded = 784
 
 === GATE D: LGD join and split districts ===
 PASS  D  D1 every district resolves to a polygon through an explicit key
@@ -62,7 +68,7 @@ PASS  M  M1 the map draws every polygon and names the uncovered ones
 === SUMMARY ===
 Gate A: 3 pass, 0 fail
 Gate B: 5 pass, 0 fail
-Gate C: 12 pass, 0 fail
+Gate C: 15 pass, 0 fail
 Gate D: 5 pass, 0 fail
 Gate M: 1 pass, 0 fail
-26 of 26 checks pass, 0 fail
+29 of 29 checks pass, 0 fail

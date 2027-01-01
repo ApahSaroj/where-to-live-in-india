@@ -54,7 +54,7 @@ def make_scorers(latent, DATA_ROWS):
             return tot/wsum if wsum else None
         if k=='edu':
             e=r.get('edu')
-            return None if not e or e.get('school10') is None else scale(e['school10'],8,65,False)
+            return None if not e or e.get('score') is None else scale(e['score'],215,433,False)
         if k=='water':
             w=r.get('water')
             if not w: return None
@@ -236,6 +236,20 @@ def rebuild(DATA, report=False):
         base['smooth']=None; base['smooth_shift']=None; base['n_neigh']=None
         dedup.append(base)
     merged = dedup
+
+    # ---- schooling: the Ministry of Education's district index replaces the
+    # NFHS-5 attainment proxy. The raw score is the overall PGI-D points out of 600;
+    # the page maps it onto 0 to 100 between the 1st and 99th percentile of the 784
+    # report rows, and both sides read those bounds from DATA.pgid so they cannot drift.
+    PGID = json.load(open('/downloads/wtl-app/src/pgid.json', encoding='utf-8'))
+    PG = PGID['districts']
+    for r in merged:
+        g = PG.get(str(r.get('lgd'))) or PG.get('name:' + r['district'])
+        if not g:
+            r['edu'] = None; continue
+        r['edu'] = {'score': g['score'], 'min': g['min'], 'max': g['max'], 'n': g['n_rows'],
+                    'rolled': g['rolled_up'],
+                    'parts': [x['name'] for x in g['rows']]}
     _BOUNDS = set_bounds(merged)
     # the frame carried a misspelling; the seed is the register code, so the
     # rename does not move this district's interval
@@ -361,6 +375,11 @@ def rebuild(DATA, report=False):
     c['under3']=sum(1 for r in merged if r['cov']<3)
     c['nfhs_only']=sum(1 for r in merged if (r.get('health') or r.get('edu')) and not (r.get('shelter') or r.get('livelihood')))
     c['census_only']=sum(1 for r in merged if (r.get('shelter') or r.get('livelihood')) and not (r.get('health') or r.get('edu')))
+    # the schooling source's own coverage, so the page can state it rather than imply it
+    DATA['pgid']={'lo':PGID['meta']['lo'],'hi':PGID['meta']['hi'],
+                  'rows':PGID['meta']['rows_parsed'],'covered':PGID['meta']['districts_covered'],
+                  'held_out':PGID['meta']['held_out_count'],'excluded':len(PGID['meta']['excluded']),
+                  'source':PGID['meta']['source']}
 
     # ---- seven weightings
     def rankmap(w):

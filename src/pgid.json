@@ -1,0 +1,11046 @@
+{
+ "meta": {
+  "source": "Ministry of Education, Department of School Education and Literacy, Performance Grading Index for Districts (PGI-D) 2025-26, Annexure-1",
+  "document": "PGI-D report for 2025-26, printed pages 15 to 34",
+  "rows_parsed": 784,
+  "rows_joined": 719,
+  "districts_covered": 705,
+  "frame_rows": 709,
+  "categories_max": {
+   "outcome": 290,
+   "ect": 90,
+   "ifse": 51,
+   "sscp": 35,
+   "dl": 50,
+   "gp": 84,
+   "overall": 600
+  },
+  "rule": "a district score is the unweighted mean of every PGI-D row that maps to it; rolled-up children and blocks are listed with their own scores",
+  "aliases": 62,
+  "rolled_up_rows": 19,
+  "held_out": [
+   {
+    "name": "Anakapalli",
+    "state": "Andhra Pradesh",
+    "score": 361
+   },
+   {
+    "name": "Ntr",
+    "state": "Andhra Pradesh",
+    "score": 355
+   },
+   {
+    "name": "Bapatla",
+    "state": "Andhra Pradesh",
+    "score": 355
+   },
+   {
+    "name": "Palnadu",
+    "state": "Andhra Pradesh",
+    "score": 354
+   },
+   {
+    "name": "Nandyal",
+    "state": "Andhra Pradesh",
+    "score": 343
+   },
+   {
+    "name": "Manyam",
+    "state": "Andhra Pradesh",
+    "score": 342
+   },
+   {
+    "name": "Kakinada",
+    "state": "Andhra Pradesh",
+    "score": 339
+   },
+   {
+    "name": "Tirupati",
+    "state": "Andhra Pradesh",
+    "score": 337
+   },
+   {
+    "name": "Sri Satyasai",
+    "state": "Andhra Pradesh",
+    "score": 336
+   },
+   {
+    "name": "Annamayya",
+    "state": "Andhra Pradesh",
+    "score": 336
+   },
+   {
+    "name": "Konaseema",
+    "state": "Andhra Pradesh",
+    "score": 331
+   },
+   {
+    "name": "Eluru",
+    "state": "Andhra Pradesh",
+    "score": 329
+   },
+   {
+    "name": "Asr",
+    "state": "Andhra Pradesh",
+    "score": 317
+   },
+   {
+    "name": "Capital Complex Itanagar",
+    "state": "Arunachal Pradesh",
+    "score": 285
+   },
+   {
+    "name": "Lepa Rada",
+    "state": "Arunachal Pradesh",
+    "score": 247
+   },
+   {
+    "name": "Lower Siang",
+    "state": "Arunachal Pradesh",
+    "score": 245
+   },
+   {
+    "name": "Pakke Kessang",
+    "state": "Arunachal Pradesh",
+    "score": 231
+   },
+   {
+    "name": "Kamle",
+    "state": "Arunachal Pradesh",
+    "score": 216
+   },
+   {
+    "name": "Shi Yomi",
+    "state": "Arunachal Pradesh",
+    "score": 206
+   },
+   {
+    "name": "Bajali",
+    "state": "Assam",
+    "score": 367
+   },
+   {
+    "name": "Tamulpur",
+    "state": "Assam",
+    "score": 328
+   },
+   {
+    "name": "Mohla-Manpur-Chowki",
+    "state": "Chhattisgarh",
+    "score": 308
+   },
+   {
+    "name": "Sarangarh-Bilaigarh",
+    "state": "Chhattisgarh",
+    "score": 301
+   },
+   {
+    "name": "Manendragarh-Chirmiri- Bharatpur",
+    "state": "Chhattisgarh",
+    "score": 299
+   },
+   {
+    "name": "Khairagarh-Chuikhadan- Gandai",
+    "state": "Chhattisgarh",
+    "score": 292
+   },
+   {
+    "name": "Sakti",
+    "state": "Chhattisgarh",
+    "score": 291
+   },
+   {
+    "name": "Gourela Pendra Marvahi",
+    "state": "Chhattisgarh",
+    "score": 289
+   },
+   {
+    "name": "Niwari",
+    "state": "Madhya Pradesh",
+    "score": 245
+   },
+   {
+    "name": "Kakching",
+    "state": "Manipur",
+    "score": 290
+   },
+   {
+    "name": "Kangpokpi",
+    "state": "Manipur",
+    "score": 257
+   },
+   {
+    "name": "Kamjong",
+    "state": "Manipur",
+    "score": 250
+   },
+   {
+    "name": "Tengnoupal",
+    "state": "Manipur",
+    "score": 239
+   },
+   {
+    "name": "Noney",
+    "state": "Manipur",
+    "score": 236
+   },
+   {
+    "name": "Pherzawl",
+    "state": "Manipur",
+    "score": 227
+   },
+   {
+    "name": "Jiribam",
+    "state": "Manipur",
+    "score": 223
+   },
+   {
+    "name": "Eastern West Khasi Hills",
+    "state": "Meghalaya",
+    "score": 203
+   },
+   {
+    "name": "Saitual",
+    "state": "Mizoram",
+    "score": 270
+   },
+   {
+    "name": "Hnahthial",
+    "state": "Mizoram",
+    "score": 257
+   },
+   {
+    "name": "Khawzawl",
+    "state": "Mizoram",
+    "score": 255
+   },
+   {
+    "name": "Malerkotla",
+    "state": "Punjab",
+    "score": 426
+   },
+   {
+    "name": "Didwana-Kuchaman",
+    "state": "Rajasthan",
+    "score": 342
+   },
+   {
+    "name": "Kotputli-Behror",
+    "state": "Rajasthan",
+    "score": 335
+   },
+   {
+    "name": "Deeg",
+    "state": "Rajasthan",
+    "score": 334
+   },
+   {
+    "name": "Beawar",
+    "state": "Rajasthan",
+    "score": 311
+   },
+   {
+    "name": "Khairthal-Tijara",
+    "state": "Rajasthan",
+    "score": 310
+   },
+   {
+    "name": "Balotra",
+    "state": "Rajasthan",
+    "score": 296
+   },
+   {
+    "name": "Phalodi",
+    "state": "Rajasthan",
+    "score": 280
+   },
+   {
+    "name": "Salumbar",
+    "state": "Rajasthan",
+    "score": 268
+   },
+   {
+    "name": "Soreng",
+    "state": "Sikkim",
+    "score": 354
+   },
+   {
+    "name": "Pakyong",
+    "state": "Sikkim",
+    "score": 340
+   },
+   {
+    "name": "Kallakurichi",
+    "state": "Tamil Nadu",
+    "score": 326
+   },
+   {
+    "name": "Chengalpattu",
+    "state": "Tamil Nadu",
+    "score": 325
+   },
+   {
+    "name": "Tenkasi",
+    "state": "Tamil Nadu",
+    "score": 324
+   },
+   {
+    "name": "Mayiladuthurai",
+    "state": "Tamil Nadu",
+    "score": 308
+   },
+   {
+    "name": "Tirupathur",
+    "state": "Tamil Nadu",
+    "score": 307
+   },
+   {
+    "name": "Ranipet",
+    "state": "Tamil Nadu",
+    "score": 305
+   },
+   {
+    "name": "Narayanpet",
+    "state": "Telangana",
+    "score": 310
+   },
+   {
+    "name": "Mulugu",
+    "state": "Telangana",
+    "score": 284
+   },
+   {
+    "name": "Alipurduar",
+    "state": "West Bengal",
+    "score": 257
+   },
+   {
+    "name": "Kalimpong",
+    "state": "West Bengal",
+    "score": 254
+   },
+   {
+    "name": "Jhargram",
+    "state": "West Bengal",
+    "score": 250
+   }
+  ],
+  "excluded": [
+   {
+    "name": "Bichom",
+    "state": "Arunachal Pradesh",
+    "reason": "carved from East Kameng and West Kameng together, so no single parent to roll it into"
+   },
+   {
+    "name": "Vijayanagara",
+    "state": "Karnataka",
+    "reason": "LGD 738 Vijayanagar is not a row in our 709-row frame, so the score has nowhere to land"
+   },
+   {
+    "name": "Mumbai II",
+    "state": "Maharashtra",
+    "reason": "PGI-D prints both Mumbai (Suburban) and Mumbai II; which of our Mumbai and Mumbai Suburban rows the second refers to cannot be established from the report, so it is left out rather than guessed"
+   },
+   {
+    "name": "Siliguri",
+    "state": "West Bengal",
+    "reason": "not a district in the LGD register and no creation notification found; the only 2022 and 2026 sources are demands for a district, not its creation"
+   }
+  ],
+  "lo": 215,
+  "hi": 433,
+  "held_out_count": 61
+ },
+ "districts": {
+  "602": {
+   "score": 349.0,
+   "rows": [
+    {
+     "name": "Andamans",
+     "score": 349,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 349,
+   "max": 349,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "603": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Nicobars",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "632": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Middle And North Andamans",
+     "score": 299,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "520": {
+   "score": 377.0,
+   "rows": [
+    {
+     "name": "Visakhapatnam",
+     "score": 377,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 377,
+   "max": 377,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "510": {
+   "score": 374.0,
+   "rows": [
+    {
+     "name": "Krishna",
+     "score": 374,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 374,
+   "max": 374,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "521": {
+   "score": 366.0,
+   "rows": [
+    {
+     "name": "Vizianagaram",
+     "score": 366,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 366,
+   "max": 366,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "506": {
+   "score": 362.0,
+   "rows": [
+    {
+     "name": "Guntur",
+     "score": 362,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 362,
+   "max": 362,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "504": {
+   "score": 348.0,
+   "rows": [
+    {
+     "name": "Kadapa",
+     "score": 348,
+     "grade": null,
+     "via": "rename"
+    }
+   ],
+   "min": 348,
+   "max": 348,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "505": {
+   "score": 342.0,
+   "rows": [
+    {
+     "name": "East Godavari",
+     "score": 342,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 342,
+   "max": 342,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "503": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Chittoor",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "523": {
+   "score": 336.0,
+   "rows": [
+    {
+     "name": "West Godavari",
+     "score": 336,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 336,
+   "max": 336,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "515": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Nellore",
+     "score": 335,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "517": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Prakasam",
+     "score": 335,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "519": {
+   "score": 331.0,
+   "rows": [
+    {
+     "name": "Srikakulam",
+     "score": 331,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 331,
+   "max": 331,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "511": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Kurnool",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "502": {
+   "score": 321.0,
+   "rows": [
+    {
+     "name": "Anantapur",
+     "score": 321,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 321,
+   "max": 321,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "236": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Lower Subansiri",
+     "score": 291,
+     "grade": null,
+     "via": "exact"
+    },
+    {
+     "name": "Keyi Panyor",
+     "score": 267,
+     "grade": null,
+     "via": "child"
+    }
+   ],
+   "min": 267,
+   "max": 291,
+   "n_rows": 2,
+   "rolled_up": [
+    "Keyi Panyor"
+   ]
+  },
+  "232": {
+   "score": 281.0,
+   "rows": [
+    {
+     "name": "East Siang",
+     "score": 281,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 281,
+   "max": 281,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "242": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "West Kameng",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "229": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Changlang",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "238": {
+   "score": 267.0,
+   "rows": [
+    {
+     "name": "Tawang",
+     "score": 267,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 267,
+   "max": 267,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "230": {
+   "score": 262.0,
+   "rows": [
+    {
+     "name": "Dibang Valley",
+     "score": 262,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 262,
+   "max": 262,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "678": {
+   "score": 255.0,
+   "rows": [
+    {
+     "name": "Namsai",
+     "score": 255,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 255,
+   "max": 255,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "235": {
+   "score": 254.0,
+   "rows": [
+    {
+     "name": "Lower Dibang Valley",
+     "score": 254,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 254,
+   "max": 254,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "237": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Papum Pare",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "231": {
+   "score": 246.0,
+   "rows": [
+    {
+     "name": "East Kameng",
+     "score": 246,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 246,
+   "max": 246,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "234": {
+   "score": 246.0,
+   "rows": [
+    {
+     "name": "Lohit",
+     "score": 246,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 246,
+   "max": 246,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "239": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "Tirap",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "240": {
+   "score": 241.0,
+   "rows": [
+    {
+     "name": "Upper Siang",
+     "score": 241,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 241,
+   "max": 241,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "679": {
+   "score": 235.0,
+   "rows": [
+    {
+     "name": "Siang",
+     "score": 235,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 235,
+   "max": 235,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "677": {
+   "score": 231.0,
+   "rows": [
+    {
+     "name": "Kra Daadi",
+     "score": 231,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 231,
+   "max": 231,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "243": {
+   "score": 230.0,
+   "rows": [
+    {
+     "name": "West Siang",
+     "score": 230,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 230,
+   "max": 230,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "628": {
+   "score": 225.0,
+   "rows": [
+    {
+     "name": "Anjaw",
+     "score": 225,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 225,
+   "max": 225,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "233": {
+   "score": 217.0,
+   "rows": [
+    {
+     "name": "Kurung Kumey",
+     "score": 217,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 217,
+   "max": 217,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "241": {
+   "score": 204.0,
+   "rows": [
+    {
+     "name": "Upper Subansiri",
+     "score": 204,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 204,
+   "max": 204,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "666": {
+   "score": 189.0,
+   "rows": [
+    {
+     "name": "Longding",
+     "score": 189,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 189,
+   "max": 189,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "300": {
+   "score": 386.0,
+   "rows": [
+    {
+     "name": "Sibsagar",
+     "score": 386,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 386,
+   "max": 386,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "295": {
+   "score": 376.0,
+   "rows": [
+    {
+     "name": "Lakhimpur",
+     "score": 376,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 376,
+   "max": 376,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "706": {
+   "score": 374.0,
+   "rows": [
+    {
+     "name": "Majuli",
+     "score": 374,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 374,
+   "max": 374,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "291": {
+   "score": 373.0,
+   "rows": [
+    {
+     "name": "Kamrup-Rural",
+     "score": 373,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 373,
+   "max": 373,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "290": {
+   "score": 371.0,
+   "rows": [
+    {
+     "name": "Jorhat",
+     "score": 371,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 371,
+   "max": 371,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "284": {
+   "score": 371.0,
+   "rows": [
+    {
+     "name": "Dhemaji",
+     "score": 371,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 371,
+   "max": 371,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "286": {
+   "score": 370.0,
+   "rows": [
+    {
+     "name": "Dibrugarh",
+     "score": 370,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 370,
+   "max": 370,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "618": {
+   "score": 360.0,
+   "rows": [
+    {
+     "name": "Kamrup-Metro",
+     "score": 360,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 360,
+   "max": 360,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "298": {
+   "score": 360.0,
+   "rows": [
+    {
+     "name": "Nalbari",
+     "score": 360,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 360,
+   "max": 360,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "708": {
+   "score": 359.0,
+   "rows": [
+    {
+     "name": "Charaideo",
+     "score": 359,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 359,
+   "max": 359,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "616": {
+   "score": 358.0,
+   "rows": [
+    {
+     "name": "Baksa",
+     "score": 358,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 358,
+   "max": 358,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "705": {
+   "score": 356.0,
+   "rows": [
+    {
+     "name": "Biswanath",
+     "score": 356,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 356,
+   "max": 356,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "288": {
+   "score": 351.0,
+   "rows": [
+    {
+     "name": "Golaghat",
+     "score": 351,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 351,
+   "max": 351,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "296": {
+   "score": 350.0,
+   "rows": [
+    {
+     "name": "Morigaon",
+     "score": 350,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 350,
+   "max": 350,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "299": {
+   "score": 346.0,
+   "rows": [
+    {
+     "name": "Dima Hasao",
+     "score": 346,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 346,
+   "max": 346,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "297": {
+   "score": 342.0,
+   "rows": [
+    {
+     "name": "Nagaon",
+     "score": 342,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 342,
+   "max": 342,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "280": {
+   "score": 341.0,
+   "rows": [
+    {
+     "name": "Barpeta",
+     "score": 341,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 341,
+   "max": 341,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "612": {
+   "score": 341.0,
+   "rows": [
+    {
+     "name": "Chirang",
+     "score": 341,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 341,
+   "max": 341,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "302": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Tinsukia",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "709": {
+   "score": 337.0,
+   "rows": [
+    {
+     "name": "Hojai",
+     "score": 337,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 337,
+   "max": 337,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "287": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Goalpara",
+     "score": 335,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "282": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Cachar",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "281": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Bongaigaon",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "283": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Darrang",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "710": {
+   "score": 331.0,
+   "rows": [
+    {
+     "name": "West Karbi Anglong",
+     "score": 331,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 331,
+   "max": 331,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "285": {
+   "score": 331.0,
+   "rows": [
+    {
+     "name": "Dhubri",
+     "score": 331,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 331,
+   "max": 331,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "294": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Kokrajhar",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "707": {
+   "score": 327.0,
+   "rows": [
+    {
+     "name": "South Salmara- Mankachar",
+     "score": 327,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 327,
+   "max": 327,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "292": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Karbi Anglong",
+     "score": 326,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "293": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Sribhumi",
+     "score": 326,
+     "grade": null,
+     "via": "rename"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "289": {
+   "score": 319.0,
+   "rows": [
+    {
+     "name": "Hailakandi",
+     "score": 319,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 319,
+   "max": 319,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "617": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Udalguri",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "301": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Sonitpur",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "209": {
+   "score": 311.0,
+   "rows": [
+    {
+     "name": "Nalanda",
+     "score": 311,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 311,
+   "max": 311,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "219": {
+   "score": 309.0,
+   "rows": [
+    {
+     "name": "Sheikhpura",
+     "score": 309,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 309,
+   "max": 309,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "200": {
+   "score": 289.0,
+   "rows": [
+    {
+     "name": "Kaimur (Bhabua)",
+     "score": 289,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 289,
+   "max": 289,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "212": {
+   "score": 288.0,
+   "rows": [
+    {
+     "name": "Patna",
+     "score": 288,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 288,
+   "max": 288,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "207": {
+   "score": 288.0,
+   "rows": [
+    {
+     "name": "Munger",
+     "score": 288,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 288,
+   "max": 288,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "224": {
+   "score": 285.0,
+   "rows": [
+    {
+     "name": "Vaishali",
+     "score": 285,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 285,
+   "max": 285,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "191": {
+   "score": 284.0,
+   "rows": [
+    {
+     "name": "Begusarai",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 284,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "199": {
+   "score": 283.0,
+   "rows": [
+    {
+     "name": "Jehanabad",
+     "score": 283,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 283,
+   "max": 283,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "611": {
+   "score": 282.0,
+   "rows": [
+    {
+     "name": "Arwal",
+     "score": 282,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 282,
+   "max": 282,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "208": {
+   "score": 282.0,
+   "rows": [
+    {
+     "name": "Muzaffarpur",
+     "score": 282,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 282,
+   "max": 282,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "193": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Bhojpur",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "195": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Darbhanga",
+     "score": 279,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "210": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Nawada",
+     "score": 279,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "196": {
+   "score": 278.0,
+   "rows": [
+    {
+     "name": "Gaya",
+     "score": 278,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 278,
+   "max": 278,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "198": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Jamui",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "189": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Aurangabad (Bihar)",
+     "score": 277,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "192": {
+   "score": 275.0,
+   "rows": [
+    {
+     "name": "Bhagalpur",
+     "score": 275,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 275,
+   "max": 275,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "211": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Pashchim Champaran",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "217": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Samastipur",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "204": {
+   "score": 269.0,
+   "rows": [
+    {
+     "name": "Lakhisarai",
+     "score": 269,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 269,
+   "max": 269,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "222": {
+   "score": 269.0,
+   "rows": [
+    {
+     "name": "Siwan",
+     "score": 269,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 269,
+   "max": 269,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "194": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Buxar",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "215": {
+   "score": 262.0,
+   "rows": [
+    {
+     "name": "Rohtas",
+     "score": 262,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 262,
+   "max": 262,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "202": {
+   "score": 260.0,
+   "rows": [
+    {
+     "name": "Khagaria",
+     "score": 260,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 260,
+   "max": 260,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "216": {
+   "score": 258.0,
+   "rows": [
+    {
+     "name": "Saharsa",
+     "score": 258,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 258,
+   "max": 258,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "190": {
+   "score": 258.0,
+   "rows": [
+    {
+     "name": "Banka",
+     "score": 258,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 258,
+   "max": 258,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "205": {
+   "score": 257.0,
+   "rows": [
+    {
+     "name": "Madhepura",
+     "score": 257,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 257,
+   "max": 257,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "218": {
+   "score": 252.0,
+   "rows": [
+    {
+     "name": "Saran",
+     "score": 252,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 252,
+   "max": 252,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "213": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Purba Champaran",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "214": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Purnia",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "223": {
+   "score": 248.0,
+   "rows": [
+    {
+     "name": "Supaul",
+     "score": 248,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 248,
+   "max": 248,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "201": {
+   "score": 246.0,
+   "rows": [
+    {
+     "name": "Katihar",
+     "score": 246,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 246,
+   "max": 246,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "220": {
+   "score": 242.0,
+   "rows": [
+    {
+     "name": "Sheohar",
+     "score": 242,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 242,
+   "max": 242,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "197": {
+   "score": 231.0,
+   "rows": [
+    {
+     "name": "Gopalganj",
+     "score": 231,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 231,
+   "max": 231,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "203": {
+   "score": 231.0,
+   "rows": [
+    {
+     "name": "Kishanganj",
+     "score": 231,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 231,
+   "max": 231,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "206": {
+   "score": 225.0,
+   "rows": [
+    {
+     "name": "Madhubani",
+     "score": 225,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 225,
+   "max": 225,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "221": {
+   "score": 225.0,
+   "rows": [
+    {
+     "name": "Sitamarhi",
+     "score": 225,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 225,
+   "max": 225,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "188": {
+   "score": 223.0,
+   "rows": [
+    {
+     "name": "Araria",
+     "score": 223,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 223,
+   "max": 223,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "44": {
+   "score": 437.0,
+   "rows": [
+    {
+     "name": "Chandigarh",
+     "score": 437,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 437,
+   "max": 437,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "386": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Raigarh",
+     "score": 329,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "389": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Surguja",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "636": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Bijapur",
+     "score": 323,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "378": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Durg",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "380": {
+   "score": 319.0,
+   "rows": [
+    {
+     "name": "Jashpur",
+     "score": 319,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 319,
+   "max": 319,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "385": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Mahasamund",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "374": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Baster",
+     "score": 315,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "381": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Kanker",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "375": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Bilaspur",
+     "score": 314,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "384": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Koriya",
+     "score": 313,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 313,
+   "max": 313,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "382": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Kawardha",
+     "score": 313,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 313,
+   "max": 313,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "649": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Balrampur",
+     "score": 313,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 313,
+   "max": 313,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "646": {
+   "score": 312.0,
+   "rows": [
+    {
+     "name": "Balod",
+     "score": 312,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 312,
+   "max": 312,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "377": {
+   "score": 309.0,
+   "rows": [
+    {
+     "name": "Dhamtari",
+     "score": 309,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 309,
+   "max": 309,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "387": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Raipur",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "388": {
+   "score": 303.0,
+   "rows": [
+    {
+     "name": "Rajnandgaon",
+     "score": 303,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 303,
+   "max": 303,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "648": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Surajpur",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "647": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Mungeli",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "650": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Bemetara",
+     "score": 299,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "644": {
+   "score": 293.0,
+   "rows": [
+    {
+     "name": "Balodabazar",
+     "score": 293,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 293,
+   "max": 293,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "376": {
+   "score": 292.0,
+   "rows": [
+    {
+     "name": "Dantewada",
+     "score": 292,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 292,
+   "max": 292,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "645": {
+   "score": 289.0,
+   "rows": [
+    {
+     "name": "Gariaband",
+     "score": 289,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 289,
+   "max": 289,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "379": {
+   "score": 288.0,
+   "rows": [
+    {
+     "name": "Janjgir - Champa",
+     "score": 288,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 288,
+   "max": 288,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "383": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Korba",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "643": {
+   "score": 281.0,
+   "rows": [
+    {
+     "name": "Kondagaon",
+     "score": 281,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 281,
+   "max": 281,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "637": {
+   "score": 264.0,
+   "rows": [
+    {
+     "name": "Narayanpur",
+     "score": 264,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 264,
+   "max": 264,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "642": {
+   "score": 255.0,
+   "rows": [
+    {
+     "name": "Sukma",
+     "score": 255,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 255,
+   "max": 255,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "464": {
+   "score": 471.0,
+   "rows": [
+    {
+     "name": "Diu",
+     "score": 471,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 471,
+   "max": 471,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "465": {
+   "score": 397.0,
+   "rows": [
+    {
+     "name": "Dadra And Nagar Haveli",
+     "score": 397,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 397,
+   "max": 397,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "463": {
+   "score": 369.0,
+   "rows": [
+    {
+     "name": "Daman",
+     "score": 369,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 369,
+   "max": 369,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "84": {
+   "score": 419.33,
+   "rows": [
+    {
+     "name": "South West B-II",
+     "score": 426,
+     "grade": null,
+     "via": "block"
+    },
+    {
+     "name": "South West B-I",
+     "score": 421,
+     "grade": null,
+     "via": "block"
+    },
+    {
+     "name": "South West A",
+     "score": 411,
+     "grade": null,
+     "via": "block"
+    }
+   ],
+   "min": 411,
+   "max": 426,
+   "n_rows": 3,
+   "rolled_up": [
+    "South West B-II",
+    "South West B-I",
+    "South West A"
+   ]
+  },
+  "79": {
+   "score": 424.0,
+   "rows": [
+    {
+     "name": "New Delhi",
+     "score": 424,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 424,
+   "max": 424,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "82": {
+   "score": 411.33,
+   "rows": [
+    {
+     "name": "North West B-II",
+     "score": 421,
+     "grade": null,
+     "via": "block"
+    },
+    {
+     "name": "North West B-I",
+     "score": 408,
+     "grade": null,
+     "via": "block"
+    },
+    {
+     "name": "North West A",
+     "score": 405,
+     "grade": null,
+     "via": "block"
+    }
+   ],
+   "min": 405,
+   "max": 421,
+   "n_rows": 3,
+   "rolled_up": [
+    "North West B-II",
+    "North West B-I",
+    "North West A"
+   ]
+  },
+  "670": {
+   "score": 415.0,
+   "rows": [
+    {
+     "name": "South East",
+     "score": 415,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 415,
+   "max": 415,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "78": {
+   "score": 414.0,
+   "rows": [
+    {
+     "name": "East",
+     "score": 414,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 414,
+   "max": 414,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "83": {
+   "score": 414.0,
+   "rows": [
+    {
+     "name": "South",
+     "score": 414,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 414,
+   "max": 414,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "85": {
+   "score": 408.5,
+   "rows": [
+    {
+     "name": "West A",
+     "score": 409,
+     "grade": null,
+     "via": "block"
+    },
+    {
+     "name": "West B",
+     "score": 408,
+     "grade": null,
+     "via": "block"
+    }
+   ],
+   "min": 408,
+   "max": 409,
+   "n_rows": 2,
+   "rolled_up": [
+    "West A",
+    "West B"
+   ]
+  },
+  "80": {
+   "score": 406.0,
+   "rows": [
+    {
+     "name": "North",
+     "score": 406,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 406,
+   "max": 406,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "81": {
+   "score": 372.5,
+   "rows": [
+    {
+     "name": "North East II",
+     "score": 385,
+     "grade": null,
+     "via": "block"
+    },
+    {
+     "name": "North East I",
+     "score": 360,
+     "grade": null,
+     "via": "block"
+    }
+   ],
+   "min": 360,
+   "max": 385,
+   "n_rows": 2,
+   "rolled_up": [
+    "North East II",
+    "North East I"
+   ]
+  },
+  "77": {
+   "score": 384.0,
+   "rows": [
+    {
+     "name": "Central",
+     "score": 384,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 384,
+   "max": 384,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "552": {
+   "score": 351.0,
+   "rows": [
+    {
+     "name": "South Goa",
+     "score": 351,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 351,
+   "max": 351,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "551": {
+   "score": 344.0,
+   "rows": [
+    {
+     "name": "North Goa",
+     "score": 344,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 344,
+   "max": 344,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "669": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Mahisagar",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "453": {
+   "score": 339.0,
+   "rows": [
+    {
+     "name": "Navsari",
+     "score": 339,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 339,
+   "max": 339,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "446": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Gandhinagar",
+     "score": 335,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "451": {
+   "score": 334.0,
+   "rows": [
+    {
+     "name": "Mahesana",
+     "score": 334,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 334,
+   "max": 334,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "448": {
+   "score": 330.0,
+   "rows": [
+    {
+     "name": "Junagadh",
+     "score": 330,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 330,
+   "max": 330,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "440": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Anand",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "459": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Surat",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "462": {
+   "score": 327.0,
+   "rows": [
+    {
+     "name": "Valsad",
+     "score": 327,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 327,
+   "max": 327,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "461": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Vadodara",
+     "score": 326,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "460": {
+   "score": 325.0,
+   "rows": [
+    {
+     "name": "Surendranagar",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 325,
+   "max": 325,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "641": {
+   "score": 325.0,
+   "rows": [
+    {
+     "name": "Tapi",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 325,
+   "max": 325,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "443": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Bhavnagar",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "458": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Sabar Kantha",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "454": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Panch Mahals",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "674": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Devbhumi Dwarka",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "676": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Botad",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "457": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Rajkot",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "452": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Narmada",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "455": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Patan",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "456": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Porbandar",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "675": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Gir Somnath",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "450": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Kheda",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "672": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Arvalli",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "673": {
+   "score": 312.0,
+   "rows": [
+    {
+     "name": "Morbi",
+     "score": 312,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 312,
+   "max": 312,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "444": {
+   "score": 310.0,
+   "rows": [
+    {
+     "name": "Dangs",
+     "score": 310,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 310,
+   "max": 310,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "442": {
+   "score": 308.0,
+   "rows": [
+    {
+     "name": "Bharuch",
+     "score": 308,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 308,
+   "max": 308,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "441": {
+   "score": 304.0,
+   "rows": [
+    {
+     "name": "Banas Kantha",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 304,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "438": {
+   "score": 304.0,
+   "rows": [
+    {
+     "name": "Ahmedabad",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 304,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "439": {
+   "score": 304.0,
+   "rows": [
+    {
+     "name": "Amreli",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 304,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "447": {
+   "score": 297.0,
+   "rows": [
+    {
+     "name": "Jamnagar",
+     "score": 297,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 297,
+   "max": 297,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "449": {
+   "score": 297.0,
+   "rows": [
+    {
+     "name": "Kachchh",
+     "score": 297,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 297,
+   "max": 297,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "668": {
+   "score": 296.0,
+   "rows": [
+    {
+     "name": "Chhotaudepur",
+     "score": 296,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 296,
+   "max": 296,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "445": {
+   "score": 294.0,
+   "rows": [
+    {
+     "name": "Dahod",
+     "score": 294,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 294,
+   "max": 294,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "62": {
+   "score": 383.0,
+   "rows": [
+    {
+     "name": "Gurugram",
+     "score": 383,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 383,
+   "max": 383,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "72": {
+   "score": 373.0,
+   "rows": [
+    {
+     "name": "Rewari",
+     "score": 373,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 373,
+   "max": 373,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "70": {
+   "score": 373.0,
+   "rows": [
+    {
+     "name": "Panchkula",
+     "score": 373,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 373,
+   "max": 373,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "67": {
+   "score": 370.0,
+   "rows": [
+    {
+     "name": "Karnal",
+     "score": 370,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 370,
+   "max": 370,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "65": {
+   "score": 369.0,
+   "rows": [
+    {
+     "name": "Jind",
+     "score": 369,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 369,
+   "max": 369,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "71": {
+   "score": 359.0,
+   "rows": [
+    {
+     "name": "Panipat",
+     "score": 359,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 359,
+   "max": 359,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "68": {
+   "score": 359.0,
+   "rows": [
+    {
+     "name": "Kurukshetra",
+     "score": 359,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 359,
+   "max": 359,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "60": {
+   "score": 357.0,
+   "rows": [
+    {
+     "name": "Faridabad",
+     "score": 357,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 357,
+   "max": 357,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "64": {
+   "score": 356.0,
+   "rows": [
+    {
+     "name": "Jhajjar",
+     "score": 356,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 356,
+   "max": 356,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "66": {
+   "score": 356.0,
+   "rows": [
+    {
+     "name": "Kaithal",
+     "score": 356,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 356,
+   "max": 356,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "75": {
+   "score": 353.0,
+   "rows": [
+    {
+     "name": "Sonipat",
+     "score": 353,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 353,
+   "max": 353,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "701": {
+   "score": 352.0,
+   "rows": [
+    {
+     "name": "Charkhi Dadri",
+     "score": 352,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 352,
+   "max": 352,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "73": {
+   "score": 347.0,
+   "rows": [
+    {
+     "name": "Rohtak",
+     "score": 347,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 347,
+   "max": 347,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "61": {
+   "score": 346.0,
+   "rows": [
+    {
+     "name": "Fatehabad",
+     "score": 346,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 346,
+   "max": 346,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "74": {
+   "score": 345.0,
+   "rows": [
+    {
+     "name": "Sirsa",
+     "score": 345,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 345,
+   "max": 345,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "58": {
+   "score": 343.0,
+   "rows": [
+    {
+     "name": "Ambala",
+     "score": 343,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 343,
+   "max": 343,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "69": {
+   "score": 342.0,
+   "rows": [
+    {
+     "name": "Mahendragarh",
+     "score": 342,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 342,
+   "max": 342,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "59": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Bhiwani",
+     "score": 335,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "63": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Hisar",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "76": {
+   "score": 328.0,
+   "rows": [
+    {
+     "name": "Yamunanagar",
+     "score": 328,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 328,
+   "max": 328,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "619": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Palwal",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "604": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "Nuh",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "17": {
+   "score": 422.0,
+   "rows": [
+    {
+     "name": "Hamirpur (H.P.)",
+     "score": 422,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 422,
+   "max": 422,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "23": {
+   "score": 402.0,
+   "rows": [
+    {
+     "name": "Shimla",
+     "score": 402,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 402,
+   "max": 402,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "20": {
+   "score": 393.0,
+   "rows": [
+    {
+     "name": "Kullu",
+     "score": 393,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 393,
+   "max": 393,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "16": {
+   "score": 392.0,
+   "rows": [
+    {
+     "name": "Chamba",
+     "score": 392,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 392,
+   "max": 392,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "26": {
+   "score": 391.0,
+   "rows": [
+    {
+     "name": "Una",
+     "score": 391,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 391,
+   "max": 391,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "25": {
+   "score": 390.0,
+   "rows": [
+    {
+     "name": "Solan",
+     "score": 390,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 390,
+   "max": 390,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "18": {
+   "score": 389.0,
+   "rows": [
+    {
+     "name": "Kangra",
+     "score": 389,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 389,
+   "max": 389,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "15": {
+   "score": 381.0,
+   "rows": [
+    {
+     "name": "Bilaspur (H.P.)",
+     "score": 381,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 381,
+   "max": 381,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "24": {
+   "score": 378.0,
+   "rows": [
+    {
+     "name": "Sirmaur",
+     "score": 378,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 378,
+   "max": 378,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "21": {
+   "score": 376.0,
+   "rows": [
+    {
+     "name": "Lahul & Spiti",
+     "score": 376,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 376,
+   "max": 376,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "22": {
+   "score": 373.0,
+   "rows": [
+    {
+     "name": "Mandi",
+     "score": 373,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 373,
+   "max": 373,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "19": {
+   "score": 360.0,
+   "rows": [
+    {
+     "name": "Kinnaur",
+     "score": 360,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 360,
+   "max": 360,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "11": {
+   "score": 339.0,
+   "rows": [
+    {
+     "name": "Pulwama",
+     "score": 339,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 339,
+   "max": 339,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "13": {
+   "score": 338.0,
+   "rows": [
+    {
+     "name": "Srinagar",
+     "score": 338,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 338,
+   "max": 338,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "625": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Shopian",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "626": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Ganderbal",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "1": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Anantnag",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "5": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Jammu",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "2": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Budgam",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "622": {
+   "score": 303.0,
+   "rows": [
+    {
+     "name": "Kulgam",
+     "score": 303,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 303,
+   "max": 303,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "624": {
+   "score": 303.0,
+   "rows": [
+    {
+     "name": "Samba",
+     "score": 303,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 303,
+   "max": 303,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "620": {
+   "score": 297.0,
+   "rows": [
+    {
+     "name": "Kishtwar",
+     "score": 297,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 297,
+   "max": 297,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "3": {
+   "score": 296.0,
+   "rows": [
+    {
+     "name": "Baramulla",
+     "score": 296,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 296,
+   "max": 296,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "7": {
+   "score": 290.0,
+   "rows": [
+    {
+     "name": "Kathua",
+     "score": 290,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 290,
+   "max": 290,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "8": {
+   "score": 286.0,
+   "rows": [
+    {
+     "name": "Kupwara",
+     "score": 286,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 286,
+   "max": 286,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "10": {
+   "score": 281.0,
+   "rows": [
+    {
+     "name": "Poonch",
+     "score": 281,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 281,
+   "max": 281,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "4": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Doda",
+     "score": 279,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "623": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Bandipora",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "14": {
+   "score": 273.0,
+   "rows": [
+    {
+     "name": "Udhampur",
+     "score": 273,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 273,
+   "max": 273,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "12": {
+   "score": 269.0,
+   "rows": [
+    {
+     "name": "Rajouri",
+     "score": 269,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 269,
+   "max": 269,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "621": {
+   "score": 261.0,
+   "rows": [
+    {
+     "name": "Ramban",
+     "score": 261,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 261,
+   "max": 261,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "627": {
+   "score": 254.0,
+   "rows": [
+    {
+     "name": "Reasi",
+     "score": 254,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 254,
+   "max": 254,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "327": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "East Singhbhum",
+     "score": 317,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "322": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Bokaro",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "324": {
+   "score": 302.0,
+   "rows": [
+    {
+     "name": "Deoghar",
+     "score": 302,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 302,
+   "max": 302,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "341": {
+   "score": 301.0,
+   "rows": [
+    {
+     "name": "Saraikela Kharsawan",
+     "score": 301,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 301,
+   "max": 301,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "607": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Ramgarh",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "339": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Ranchi",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "325": {
+   "score": 292.0,
+   "rows": [
+    {
+     "name": "Dhanbad",
+     "score": 292,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 292,
+   "max": 292,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "334": {
+   "score": 292.0,
+   "rows": [
+    {
+     "name": "Koderma",
+     "score": 292,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 292,
+   "max": 292,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "336": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Lohardaga",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "332": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Hazaribagh",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "343": {
+   "score": 273.0,
+   "rows": [
+    {
+     "name": "West Singhbhum",
+     "score": 273,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 273,
+   "max": 273,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "333": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Jamtara",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "342": {
+   "score": 267.0,
+   "rows": [
+    {
+     "name": "Simdega",
+     "score": 267,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 267,
+   "max": 267,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "329": {
+   "score": 264.0,
+   "rows": [
+    {
+     "name": "Giridih",
+     "score": 264,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 264,
+   "max": 264,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "326": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Dumka",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "606": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Khunti",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "337": {
+   "score": 259.0,
+   "rows": [
+    {
+     "name": "Pakur",
+     "score": 259,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 259,
+   "max": 259,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "323": {
+   "score": 256.0,
+   "rows": [
+    {
+     "name": "Chatra",
+     "score": 256,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 256,
+   "max": 256,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "330": {
+   "score": 252.0,
+   "rows": [
+    {
+     "name": "Godda",
+     "score": 252,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 252,
+   "max": 252,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "335": {
+   "score": 251.0,
+   "rows": [
+    {
+     "name": "Latehar",
+     "score": 251,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 251,
+   "max": 251,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "338": {
+   "score": 249.0,
+   "rows": [
+    {
+     "name": "Palamu",
+     "score": 249,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 249,
+   "max": 249,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "331": {
+   "score": 243.0,
+   "rows": [
+    {
+     "name": "Gumla",
+     "score": 243,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 243,
+   "max": 243,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "328": {
+   "score": 243.0,
+   "rows": [
+    {
+     "name": "Garhwa",
+     "score": 243,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 243,
+   "max": 243,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "340": {
+   "score": 241.0,
+   "rows": [
+    {
+     "name": "Sahebganj",
+     "score": 241,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 241,
+   "max": 241,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "534": {
+   "score": 347.0,
+   "rows": [
+    {
+     "name": "Dakshina Kannada",
+     "score": 347,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 347,
+   "max": 347,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "545": {
+   "score": 336.0,
+   "rows": [
+    {
+     "name": "Mysuru",
+     "score": 336,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 336,
+   "max": 336,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "549": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Udupi",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "539": {
+   "score": 331.0,
+   "rows": [
+    {
+     "name": "Hassan",
+     "score": 331,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 331,
+   "max": 331,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "550": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Uttara Kannada",
+     "score": 330,
+     "grade": null,
+     "via": "exact"
+    },
+    {
+     "name": "Uttara Kannada Sirsi",
+     "score": 322,
+     "grade": null,
+     "via": "child"
+    }
+   ],
+   "min": 322,
+   "max": 330,
+   "n_rows": 2,
+   "rolled_up": [
+    "Uttara Kannada Sirsi"
+   ]
+  },
+  "525": {
+   "score": 326.5,
+   "rows": [
+    {
+     "name": "Bengaluru U South",
+     "score": 327,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Bengaluru U North",
+     "score": 326,
+     "grade": null,
+     "via": "child"
+    }
+   ],
+   "min": 326,
+   "max": 327,
+   "n_rows": 2,
+   "rolled_up": [
+    "Bengaluru U South",
+    "Bengaluru U North"
+   ]
+  },
+  "541": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Kodagu",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "548": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Tumakuru Madhugiri",
+     "score": 322,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Tumakuru",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 322,
+   "n_rows": 2,
+   "rolled_up": [
+    "Tumakuru Madhugiri"
+   ]
+  },
+  "527": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Belagavi Chikkodi",
+     "score": 321,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Belagavi",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 321,
+   "n_rows": 2,
+   "rolled_up": [
+    "Belagavi Chikkodi"
+   ]
+  },
+  "526": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Bengaluru Rural",
+     "score": 313,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 313,
+   "max": 313,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "532": {
+   "score": 308.0,
+   "rows": [
+    {
+     "name": "Chikkamangaluru",
+     "score": 308,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 308,
+   "max": 308,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "544": {
+   "score": 307.0,
+   "rows": [
+    {
+     "name": "Mandya",
+     "score": 307,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 307,
+   "max": 307,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "524": {
+   "score": 306.0,
+   "rows": [
+    {
+     "name": "Bagalkot",
+     "score": 306,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 306,
+   "max": 306,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "630": {
+   "score": 304.0,
+   "rows": [
+    {
+     "name": "Chikkaballapura",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 304,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "547": {
+   "score": 302.0,
+   "rows": [
+    {
+     "name": "Shivamogga",
+     "score": 302,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 302,
+   "max": 302,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "537": {
+   "score": 301.0,
+   "rows": [
+    {
+     "name": "Gadag",
+     "score": 301,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 301,
+   "max": 301,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "535": {
+   "score": 301.0,
+   "rows": [
+    {
+     "name": "Davanagere",
+     "score": 301,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 301,
+   "max": 301,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "533": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Chitradurga",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "631": {
+   "score": 293.0,
+   "rows": [
+    {
+     "name": "Ramanagara",
+     "score": 293,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 293,
+   "max": 293,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "536": {
+   "score": 292.0,
+   "rows": [
+    {
+     "name": "Dharwad",
+     "score": 292,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 292,
+   "max": 292,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "540": {
+   "score": 291.0,
+   "rows": [
+    {
+     "name": "Haveri",
+     "score": 291,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 291,
+   "max": 291,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "531": {
+   "score": 290.0,
+   "rows": [
+    {
+     "name": "Chamarajanagara",
+     "score": 290,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 290,
+   "max": 290,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "542": {
+   "score": 288.0,
+   "rows": [
+    {
+     "name": "Kolar",
+     "score": 288,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 288,
+   "max": 288,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "528": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Ballari",
+     "score": 279,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "530": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Vijayapura",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "543": {
+   "score": 273.0,
+   "rows": [
+    {
+     "name": "Koppal",
+     "score": 273,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 273,
+   "max": 273,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "538": {
+   "score": 261.0,
+   "rows": [
+    {
+     "name": "Kalburgi",
+     "score": 261,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 261,
+   "max": 261,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "635": {
+   "score": 258.0,
+   "rows": [
+    {
+     "name": "Yadagiri",
+     "score": 258,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 258,
+   "max": 258,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "546": {
+   "score": 257.0,
+   "rows": [
+    {
+     "name": "Raichur",
+     "score": 257,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 257,
+   "max": 257,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "529": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Bidar",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "555": {
+   "score": 433.0,
+   "rows": [
+    {
+     "name": "Ernakulam",
+     "score": 433,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 433,
+   "max": 433,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "559": {
+   "score": 429.0,
+   "rows": [
+    {
+     "name": "Kollam",
+     "score": 429,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 429,
+   "max": 429,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "565": {
+   "score": 421.0,
+   "rows": [
+    {
+     "name": "Thiruvananthapuram",
+     "score": 421,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 421,
+   "max": 421,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "566": {
+   "score": 416.0,
+   "rows": [
+    {
+     "name": "Thrissur",
+     "score": 416,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 416,
+   "max": 416,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "557": {
+   "score": 408.0,
+   "rows": [
+    {
+     "name": "Kannur",
+     "score": 408,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 408,
+   "max": 408,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "561": {
+   "score": 405.0,
+   "rows": [
+    {
+     "name": "Kozhikode",
+     "score": 405,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 405,
+   "max": 405,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "554": {
+   "score": 402.0,
+   "rows": [
+    {
+     "name": "Alappuzha",
+     "score": 402,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 402,
+   "max": 402,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "560": {
+   "score": 397.0,
+   "rows": [
+    {
+     "name": "Kottayam",
+     "score": 397,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 397,
+   "max": 397,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "562": {
+   "score": 390.0,
+   "rows": [
+    {
+     "name": "Malappuram",
+     "score": 390,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 390,
+   "max": 390,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "563": {
+   "score": 385.0,
+   "rows": [
+    {
+     "name": "Palakkad",
+     "score": 385,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 385,
+   "max": 385,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "556": {
+   "score": 378.0,
+   "rows": [
+    {
+     "name": "Idukki",
+     "score": 378,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 378,
+   "max": 378,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "567": {
+   "score": 377.0,
+   "rows": [
+    {
+     "name": "Wayanad",
+     "score": 377,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 377,
+   "max": 377,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "558": {
+   "score": 376.0,
+   "rows": [
+    {
+     "name": "Kasaragod",
+     "score": 376,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 376,
+   "max": 376,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "564": {
+   "score": 372.0,
+   "rows": [
+    {
+     "name": "Pathanamthitta",
+     "score": 372,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 372,
+   "max": 372,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "9": {
+   "score": 337.0,
+   "rows": [
+    {
+     "name": "Leh Ladakh",
+     "score": 337,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 337,
+   "max": 337,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "6": {
+   "score": 275.0,
+   "rows": [
+    {
+     "name": "Kargil",
+     "score": 275,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 275,
+   "max": 275,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "553": {
+   "score": 396.0,
+   "rows": [
+    {
+     "name": "Lakshadweep District",
+     "score": 396,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 396,
+   "max": 396,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "433": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Sidhi",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "435": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Ujjain",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "430": {
+   "score": 318.0,
+   "rows": [
+    {
+     "name": "Shajapur",
+     "score": 318,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 318,
+   "max": 318,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "400": {
+   "score": 312.0,
+   "rows": [
+    {
+     "name": "Damoh",
+     "score": 312,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 312,
+   "max": 312,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "418": {
+   "score": 307.0,
+   "rows": [
+    {
+     "name": "Narsimhapur",
+     "score": 307,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 307,
+   "max": 307,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "425": {
+   "score": 301.0,
+   "rows": [
+    {
+     "name": "Sagar",
+     "score": 301,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 301,
+   "max": 301,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "419": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Neemuch",
+     "score": 299,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "409": {
+   "score": 296.0,
+   "rows": [
+    {
+     "name": "Hoshangabad",
+     "score": 296,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 296,
+   "max": 296,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "427": {
+   "score": 295.0,
+   "rows": [
+    {
+     "name": "Sehore",
+     "score": 295,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 295,
+   "max": 295,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "399": {
+   "score": 289.0,
+   "rows": [
+    {
+     "name": "Pandhurna",
+     "score": 294,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Chhindwara",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 294,
+   "n_rows": 2,
+   "rolled_up": [
+    "Pandhurna"
+   ]
+  },
+  "420": {
+   "score": 291.0,
+   "rows": [
+    {
+     "name": "Panna",
+     "score": 291,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 291,
+   "max": 291,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "398": {
+   "score": 288.0,
+   "rows": [
+    {
+     "name": "Chhatarpur",
+     "score": 288,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 288,
+   "max": 288,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "394": {
+   "score": 286.0,
+   "rows": [
+    {
+     "name": "Betul",
+     "score": 286,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 286,
+   "max": 286,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "396": {
+   "score": 285.0,
+   "rows": [
+    {
+     "name": "Bhopal",
+     "score": 285,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 285,
+   "max": 285,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "410": {
+   "score": 284.0,
+   "rows": [
+    {
+     "name": "Indore",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 284,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "391": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Ashoknagar",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "402": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Dewas",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "421": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Raisen",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "405": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Khandwa",
+     "score": 279,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "392": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Balaghat",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "407": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Gwalior",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "428": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Seoni",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "434": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "Tikamgarh",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "422": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Rajgarh",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "395": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Bhind",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "411": {
+   "score": 267.0,
+   "rows": [
+    {
+     "name": "Jabalpur",
+     "score": 267,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 267,
+   "max": 267,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "408": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Harda",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "429": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Shahdol",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "437": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Vidisha",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "638": {
+   "score": 264.0,
+   "rows": [
+    {
+     "name": "Singrauli",
+     "score": 264,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 264,
+   "max": 264,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "424": {
+   "score": 262.0,
+   "rows": [
+    {
+     "name": "Mauganj",
+     "score": 263,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Rewa",
+     "score": 261,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 261,
+   "max": 263,
+   "n_rows": 2,
+   "rolled_up": [
+    "Mauganj"
+   ]
+  },
+  "403": {
+   "score": 262.0,
+   "rows": [
+    {
+     "name": "Dhar",
+     "score": 262,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 262,
+   "max": 262,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "401": {
+   "score": 262.0,
+   "rows": [
+    {
+     "name": "Datia",
+     "score": 262,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 262,
+   "max": 262,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "436": {
+   "score": 261.0,
+   "rows": [
+    {
+     "name": "Umaria",
+     "score": 261,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 261,
+   "max": 261,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "667": {
+   "score": 259.0,
+   "rows": [
+    {
+     "name": "Agar Malwa",
+     "score": 259,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 259,
+   "max": 259,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "417": {
+   "score": 259.0,
+   "rows": [
+    {
+     "name": "Morena",
+     "score": 259,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 259,
+   "max": 259,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "432": {
+   "score": 258.0,
+   "rows": [
+    {
+     "name": "Shivpuri",
+     "score": 258,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 258,
+   "max": 258,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "406": {
+   "score": 257.0,
+   "rows": [
+    {
+     "name": "Guna",
+     "score": 257,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 257,
+   "max": 257,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "404": {
+   "score": 257.0,
+   "rows": [
+    {
+     "name": "Dindori",
+     "score": 257,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 257,
+   "max": 257,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "390": {
+   "score": 257.0,
+   "rows": [
+    {
+     "name": "Anuppur",
+     "score": 257,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 257,
+   "max": 257,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "426": {
+   "score": 255.0,
+   "rows": [
+    {
+     "name": "Maihar",
+     "score": 255,
+     "grade": null,
+     "via": "child"
+    },
+    {
+     "name": "Satna",
+     "score": 255,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 255,
+   "max": 255,
+   "n_rows": 2,
+   "rolled_up": [
+    "Maihar"
+   ]
+  },
+  "413": {
+   "score": 255.0,
+   "rows": [
+    {
+     "name": "Katni",
+     "score": 255,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 255,
+   "max": 255,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "416": {
+   "score": 252.0,
+   "rows": [
+    {
+     "name": "Mandsaur",
+     "score": 252,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 252,
+   "max": 252,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "415": {
+   "score": 252.0,
+   "rows": [
+    {
+     "name": "Mandla",
+     "score": 252,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 252,
+   "max": 252,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "431": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Sheopur",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "397": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Burhanpur",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "423": {
+   "score": 246.0,
+   "rows": [
+    {
+     "name": "Ratlam",
+     "score": 246,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 246,
+   "max": 246,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "393": {
+   "score": 231.0,
+   "rows": [
+    {
+     "name": "Barwani",
+     "score": 231,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 231,
+   "max": 231,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "414": {
+   "score": 229.0,
+   "rows": [
+    {
+     "name": "Khargone",
+     "score": 229,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 229,
+   "max": 229,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "639": {
+   "score": 228.0,
+   "rows": [
+    {
+     "name": "Alirajpur",
+     "score": 228,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 228,
+   "max": 228,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "412": {
+   "score": 226.0,
+   "rows": [
+    {
+     "name": "Jhabua",
+     "score": 226,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 226,
+   "max": 226,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "480": {
+   "score": 461.0,
+   "rows": [
+    {
+     "name": "Kolhapur",
+     "score": 461,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 461,
+   "max": 461,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "494": {
+   "score": 432.0,
+   "rows": [
+    {
+     "name": "Satara",
+     "score": 432,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 432,
+   "max": 432,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "493": {
+   "score": 388.0,
+   "rows": [
+    {
+     "name": "Sangli",
+     "score": 388,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 388,
+   "max": 388,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "492": {
+   "score": 386.0,
+   "rows": [
+    {
+     "name": "Ratnagiri",
+     "score": 386,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 386,
+   "max": 386,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "495": {
+   "score": 383.0,
+   "rows": [
+    {
+     "name": "Sindhudurg",
+     "score": 383,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 383,
+   "max": 383,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "496": {
+   "score": 381.0,
+   "rows": [
+    {
+     "name": "Solapur",
+     "score": 381,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 381,
+   "max": 381,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "490": {
+   "score": 374.0,
+   "rows": [
+    {
+     "name": "Pune",
+     "score": 374,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 374,
+   "max": 374,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "478": {
+   "score": 373.0,
+   "rows": [
+    {
+     "name": "Jalgaon",
+     "score": 373,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 373,
+   "max": 373,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "475": {
+   "score": 372.0,
+   "rows": [
+    {
+     "name": "Gadchiroli",
+     "score": 372,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 372,
+   "max": 372,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "500": {
+   "score": 369.0,
+   "rows": [
+    {
+     "name": "Yavatmal",
+     "score": 369,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 369,
+   "max": 369,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "498": {
+   "score": 366.0,
+   "rows": [
+    {
+     "name": "Wardha",
+     "score": 366,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 366,
+   "max": 366,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "488": {
+   "score": 365.0,
+   "rows": [
+    {
+     "name": "Dharashiv",
+     "score": 365,
+     "grade": null,
+     "via": "rename"
+    }
+   ],
+   "min": 365,
+   "max": 365,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "487": {
+   "score": 365.0,
+   "rows": [
+    {
+     "name": "Nashik",
+     "score": 365,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 365,
+   "max": 365,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "466": {
+   "score": 364.0,
+   "rows": [
+    {
+     "name": "Ahilyanagar",
+     "score": 364,
+     "grade": null,
+     "via": "rename"
+    }
+   ],
+   "min": 364,
+   "max": 364,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "499": {
+   "score": 361.0,
+   "rows": [
+    {
+     "name": "Washim",
+     "score": 361,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 361,
+   "max": 361,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "472": {
+   "score": 361.0,
+   "rows": [
+    {
+     "name": "Buldana",
+     "score": 361,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 361,
+   "max": 361,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "473": {
+   "score": 357.0,
+   "rows": [
+    {
+     "name": "Chandrapur",
+     "score": 357,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 357,
+   "max": 357,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "468": {
+   "score": 353.0,
+   "rows": [
+    {
+     "name": "Amravati",
+     "score": 353,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 353,
+   "max": 353,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "479": {
+   "score": 349.0,
+   "rows": [
+    {
+     "name": "Jalna",
+     "score": 349,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 349,
+   "max": 349,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "484": {
+   "score": 349.0,
+   "rows": [
+    {
+     "name": "Nagpur",
+     "score": 349,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 349,
+   "max": 349,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "471": {
+   "score": 347.0,
+   "rows": [
+    {
+     "name": "Bhandara",
+     "score": 347,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 347,
+   "max": 347,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "470": {
+   "score": 342.0,
+   "rows": [
+    {
+     "name": "Bid",
+     "score": 342,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 342,
+   "max": 342,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "497": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Thane",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "485": {
+   "score": 339.0,
+   "rows": [
+    {
+     "name": "Nanded",
+     "score": 339,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 339,
+   "max": 339,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "474": {
+   "score": 338.0,
+   "rows": [
+    {
+     "name": "Dhule",
+     "score": 338,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 338,
+   "max": 338,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "476": {
+   "score": 337.0,
+   "rows": [
+    {
+     "name": "Gondiya",
+     "score": 337,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 337,
+   "max": 337,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "491": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Raigarh (Maharashtra)",
+     "score": 335,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "486": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Nandurbar",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "477": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Hingoli",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "467": {
+   "score": 327.0,
+   "rows": [
+    {
+     "name": "Akola",
+     "score": 327,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 327,
+   "max": 327,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "665": {
+   "score": 325.0,
+   "rows": [
+    {
+     "name": "Palghar",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 325,
+   "max": 325,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "469": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Chhatrapati Sambhajinagar",
+     "score": 323,
+     "grade": null,
+     "via": "rename"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "489": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Parbhani",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "483": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Mumbai (Suburban)",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "481": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Latur",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "256": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Imphal West",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "257": {
+   "score": 296.0,
+   "rows": [
+    {
+     "name": "Senapati",
+     "score": 296,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 296,
+   "max": 296,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "255": {
+   "score": 289.0,
+   "rows": [
+    {
+     "name": "Imphal East",
+     "score": 289,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 289,
+   "max": 289,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "259": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Thoubal",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "260": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Ukhrul",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "253": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Chandel",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "258": {
+   "score": 270.0,
+   "rows": [
+    {
+     "name": "Tamenglong",
+     "score": 270,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 270,
+   "max": 270,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "252": {
+   "score": 270.0,
+   "rows": [
+    {
+     "name": "Bishnupur",
+     "score": 270,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 270,
+   "max": 270,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "254": {
+   "score": 260.0,
+   "rows": [
+    {
+     "name": "Churachandpur",
+     "score": 260,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 260,
+   "max": 260,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "274": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "East Khasi Hills",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "658": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "South West Khasi Hills",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "276": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "Ri Bhoi",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "273": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "East Garo Hills",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "657": {
+   "score": 236.0,
+   "rows": [
+    {
+     "name": "East Jaintia Hills",
+     "score": 236,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 236,
+   "max": 236,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "277": {
+   "score": 225.0,
+   "rows": [
+    {
+     "name": "South Garo Hills",
+     "score": 225,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 225,
+   "max": 225,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "278": {
+   "score": 224.0,
+   "rows": [
+    {
+     "name": "West Garo Hills",
+     "score": 224,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 224,
+   "max": 224,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "663": {
+   "score": 217.0,
+   "rows": [
+    {
+     "name": "South West Garo Hills",
+     "score": 217,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 217,
+   "max": 217,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "275": {
+   "score": 208.0,
+   "rows": [
+    {
+     "name": "West Jaintia Hills",
+     "score": 208,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 208,
+   "max": 208,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "656": {
+   "score": 207.0,
+   "rows": [
+    {
+     "name": "North Garo Hills",
+     "score": 207,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 207,
+   "max": 207,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "279": {
+   "score": 201.0,
+   "rows": [
+    {
+     "name": "West Khasi Hills",
+     "score": 201,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 201,
+   "max": 201,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "262": {
+   "score": 308.0,
+   "rows": [
+    {
+     "name": "Champhai",
+     "score": 308,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 308,
+   "max": 308,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "268": {
+   "score": 288.0,
+   "rows": [
+    {
+     "name": "Serchhip",
+     "score": 288,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 288,
+   "max": 288,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "261": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Aizawl",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "266": {
+   "score": 285.0,
+   "rows": [
+    {
+     "name": "Mamit",
+     "score": 285,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 285,
+   "max": 285,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "265": {
+   "score": 268.0,
+   "rows": [
+    {
+     "name": "Lunglei",
+     "score": 268,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 268,
+   "max": 268,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "267": {
+   "score": 267.0,
+   "rows": [
+    {
+     "name": "Siaha",
+     "score": 267,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 267,
+   "max": 267,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "263": {
+   "score": 266.0,
+   "rows": [
+    {
+     "name": "Kolasib",
+     "score": 266,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 266,
+   "max": 266,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "264": {
+   "score": 216.0,
+   "rows": [
+    {
+     "name": "Lawngtlai",
+     "score": 216,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 216,
+   "max": 216,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "246": {
+   "score": 325.0,
+   "rows": [
+    {
+     "name": "Mokokchung",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 325,
+   "max": 325,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "245": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Kohima",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "244": {
+   "score": 306.0,
+   "rows": [
+    {
+     "name": "Dimapur",
+     "score": 306,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 306,
+   "max": 306,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "248": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Phek",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "613": {
+   "score": 294.0,
+   "rows": [
+    {
+     "name": "Peren",
+     "score": 294,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 294,
+   "max": 294,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "250": {
+   "score": 291.0,
+   "rows": [
+    {
+     "name": "Wokha",
+     "score": 291,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 291,
+   "max": 291,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "251": {
+   "score": 283.0,
+   "rows": [
+    {
+     "name": "Zunheboto",
+     "score": 283,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 283,
+   "max": 283,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "615": {
+   "score": 266.0,
+   "rows": [
+    {
+     "name": "Longleng",
+     "score": 266,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 266,
+   "max": 266,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "249": {
+   "score": 260.0,
+   "rows": [
+    {
+     "name": "Tuensang",
+     "score": 260,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 260,
+   "max": 260,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "247": {
+   "score": 254.0,
+   "rows": [
+    {
+     "name": "Mon",
+     "score": 254,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 254,
+   "max": 254,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "614": {
+   "score": 241.0,
+   "rows": [
+    {
+     "name": "Kiphire",
+     "score": 241,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 241,
+   "max": 241,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "357": {
+   "score": 405.0,
+   "rows": [
+    {
+     "name": "Jharsuguda",
+     "score": 405,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 405,
+   "max": 405,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "355": {
+   "score": 370.0,
+   "rows": [
+    {
+     "name": "Jagatsinghapur",
+     "score": 370,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 370,
+   "max": 370,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "371": {
+   "score": 368.0,
+   "rows": [
+    {
+     "name": "Sambalpur",
+     "score": 368,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 368,
+   "max": 368,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "344": {
+   "score": 367.0,
+   "rows": [
+    {
+     "name": "Angul",
+     "score": 367,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 367,
+   "max": 367,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "350": {
+   "score": 367.0,
+   "rows": [
+    {
+     "name": "Cuttack",
+     "score": 367,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 367,
+   "max": 367,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "373": {
+   "score": 362.0,
+   "rows": [
+    {
+     "name": "Sundargarh",
+     "score": 362,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 362,
+   "max": 362,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "358": {
+   "score": 361.0,
+   "rows": [
+    {
+     "name": "Kalahandi",
+     "score": 361,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 361,
+   "max": 361,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "352": {
+   "score": 360.0,
+   "rows": [
+    {
+     "name": "Dhenkanal",
+     "score": 360,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 360,
+   "max": 360,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "362": {
+   "score": 359.0,
+   "rows": [
+    {
+     "name": "Khordha",
+     "score": 359,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 359,
+   "max": 359,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "354": {
+   "score": 352.0,
+   "rows": [
+    {
+     "name": "Ganjam",
+     "score": 352,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 352,
+   "max": 352,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "348": {
+   "score": 350.0,
+   "rows": [
+    {
+     "name": "Bhadrak",
+     "score": 350,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 350,
+   "max": 350,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "361": {
+   "score": 350.0,
+   "rows": [
+    {
+     "name": "Keonjhar",
+     "score": 350,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 350,
+   "max": 350,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "367": {
+   "score": 347.0,
+   "rows": [
+    {
+     "name": "Nayagarh",
+     "score": 347,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 347,
+   "max": 347,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "369": {
+   "score": 347.0,
+   "rows": [
+    {
+     "name": "Puri",
+     "score": 347,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 347,
+   "max": 347,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "363": {
+   "score": 342.0,
+   "rows": [
+    {
+     "name": "Koraput",
+     "score": 342,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 342,
+   "max": 342,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "345": {
+   "score": 342.0,
+   "rows": [
+    {
+     "name": "Balangir",
+     "score": 342,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 342,
+   "max": 342,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "349": {
+   "score": 341.0,
+   "rows": [
+    {
+     "name": "Boudh",
+     "score": 341,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 341,
+   "max": 341,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "368": {
+   "score": 341.0,
+   "rows": [
+    {
+     "name": "Nuapada",
+     "score": 341,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 341,
+   "max": 341,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "356": {
+   "score": 339.0,
+   "rows": [
+    {
+     "name": "Jajpur",
+     "score": 339,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 339,
+   "max": 339,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "360": {
+   "score": 338.0,
+   "rows": [
+    {
+     "name": "Kendrapara",
+     "score": 338,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 338,
+   "max": 338,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "372": {
+   "score": 338.0,
+   "rows": [
+    {
+     "name": "Sonepur",
+     "score": 338,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 338,
+   "max": 338,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "346": {
+   "score": 338.0,
+   "rows": [
+    {
+     "name": "Balasore",
+     "score": 338,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 338,
+   "max": 338,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "359": {
+   "score": 336.0,
+   "rows": [
+    {
+     "name": "Kandhamal",
+     "score": 336,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 336,
+   "max": 336,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "347": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Bargarh",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "351": {
+   "score": 330.0,
+   "rows": [
+    {
+     "name": "Deogarh",
+     "score": 330,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 330,
+   "max": 330,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "370": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Rayagada",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "365": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Mayurbhanj",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "353": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Gajapati",
+     "score": 326,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "366": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Nabarangpur",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "364": {
+   "score": 306.0,
+   "rows": [
+    {
+     "name": "Malkangiri",
+     "score": 306,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 306,
+   "max": 306,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "599": {
+   "score": 370.0,
+   "rows": [
+    {
+     "name": "Mahe",
+     "score": 370,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 370,
+   "max": 370,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "600": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Pondicherry",
+     "score": 326,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "598": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Karaikal",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "601": {
+   "score": 285.0,
+   "rows": [
+    {
+     "name": "Yanam",
+     "score": 285,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 285,
+   "max": 285,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "605": {
+   "score": 462.0,
+   "rows": [
+    {
+     "name": "Barnala",
+     "score": 462,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 462,
+   "max": 462,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "39": {
+   "score": 447.0,
+   "rows": [
+    {
+     "name": "Sri Muktsar Sahib",
+     "score": 447,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 447,
+   "max": 447,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "40": {
+   "score": 445.0,
+   "rows": [
+    {
+     "name": "Shahid Bhagat Singh Nagar",
+     "score": 445,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 445,
+   "max": 445,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "33": {
+   "score": 438.0,
+   "rows": [
+    {
+     "name": "Hoshiarpur",
+     "score": 438,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 438,
+   "max": 438,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "43": {
+   "score": 435.0,
+   "rows": [
+    {
+     "name": "Sangrur",
+     "score": 435,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 435,
+   "max": 435,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "609": {
+   "score": 425.0,
+   "rows": [
+    {
+     "name": "Tarn Taran",
+     "score": 425,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 425,
+   "max": 425,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "32": {
+   "score": 417.0,
+   "rows": [
+    {
+     "name": "Gurdaspur",
+     "score": 417,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 417,
+   "max": 417,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "37": {
+   "score": 415.0,
+   "rows": [
+    {
+     "name": "Mansa",
+     "score": 415,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 415,
+   "max": 415,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "662": {
+   "score": 414.0,
+   "rows": [
+    {
+     "name": "Pathankot",
+     "score": 414,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 414,
+   "max": 414,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "31": {
+   "score": 412.0,
+   "rows": [
+    {
+     "name": "Ferozepur",
+     "score": 412,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 412,
+   "max": 412,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "608": {
+   "score": 410.0,
+   "rows": [
+    {
+     "name": "S.A.S Nagar",
+     "score": 410,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 410,
+   "max": 410,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "28": {
+   "score": 402.0,
+   "rows": [
+    {
+     "name": "Bathinda",
+     "score": 402,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 402,
+   "max": 402,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "29": {
+   "score": 400.0,
+   "rows": [
+    {
+     "name": "Faridkot",
+     "score": 400,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 400,
+   "max": 400,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "36": {
+   "score": 399.0,
+   "rows": [
+    {
+     "name": "Ludhiana",
+     "score": 399,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 399,
+   "max": 399,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "42": {
+   "score": 396.0,
+   "rows": [
+    {
+     "name": "Rupnagar",
+     "score": 396,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 396,
+   "max": 396,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "38": {
+   "score": 392.0,
+   "rows": [
+    {
+     "name": "Moga",
+     "score": 392,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 392,
+   "max": 392,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "30": {
+   "score": 389.0,
+   "rows": [
+    {
+     "name": "Fatehgarh Sahib",
+     "score": 389,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 389,
+   "max": 389,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "35": {
+   "score": 389.0,
+   "rows": [
+    {
+     "name": "Kapurthala",
+     "score": 389,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 389,
+   "max": 389,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "27": {
+   "score": 387.0,
+   "rows": [
+    {
+     "name": "Amritsar",
+     "score": 387,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 387,
+   "max": 387,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "651": {
+   "score": 384.0,
+   "rows": [
+    {
+     "name": "Fazilka",
+     "score": 384,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 384,
+   "max": 384,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "41": {
+   "score": 382.0,
+   "rows": [
+    {
+     "name": "Patiala",
+     "score": 382,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 382,
+   "max": 382,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "34": {
+   "score": 371.0,
+   "rows": [
+    {
+     "name": "Jalandhar",
+     "score": 371,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 371,
+   "max": 371,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "106": {
+   "score": 341.0,
+   "rows": [
+    {
+     "name": "Jhunjhunu",
+     "score": 341,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 341,
+   "max": 341,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "91": {
+   "score": 337.0,
+   "rows": [
+    {
+     "name": "Bharatpur",
+     "score": 337,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 337,
+   "max": 337,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "98": {
+   "score": 336.0,
+   "rows": [
+    {
+     "name": "Dholpur",
+     "score": 336,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 336,
+   "max": 336,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "110": {
+   "score": 325.0,
+   "rows": [
+    {
+     "name": "Nagaur",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 325,
+   "max": 325,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "86": {
+   "score": 325.0,
+   "rows": [
+    {
+     "name": "Ajmer",
+     "score": 325,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 325,
+   "max": 325,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "100": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Ganganagar",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "116": {
+   "score": 322.0,
+   "rows": [
+    {
+     "name": "Tonk",
+     "score": 322,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 322,
+   "max": 322,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "114": {
+   "score": 322.0,
+   "rows": [
+    {
+     "name": "Sikar",
+     "score": 322,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 322,
+   "max": 322,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "92": {
+   "score": 321.0,
+   "rows": [
+    {
+     "name": "Bhilwara",
+     "score": 321,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 321,
+   "max": 321,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "101": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Hanumangarh",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "95": {
+   "score": 319.0,
+   "rows": [
+    {
+     "name": "Chittorgarh",
+     "score": 319,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 319,
+   "max": 319,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "102": {
+   "score": 318.0,
+   "rows": [
+    {
+     "name": "Jaipur",
+     "score": 318,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 318,
+   "max": 318,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "96": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Churu",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "99": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Dungarpur",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "109": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Kota",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "105": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Jhalawar",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "97": {
+   "score": 312.0,
+   "rows": [
+    {
+     "name": "Dausa",
+     "score": 312,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 312,
+   "max": 312,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "111": {
+   "score": 309.0,
+   "rows": [
+    {
+     "name": "Pali",
+     "score": 309,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 309,
+   "max": 309,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "112": {
+   "score": 307.0,
+   "rows": [
+    {
+     "name": "Rajsamand",
+     "score": 307,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 307,
+   "max": 307,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "117": {
+   "score": 304.0,
+   "rows": [
+    {
+     "name": "Udaipur",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 304,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "113": {
+   "score": 301.0,
+   "rows": [
+    {
+     "name": "Sawai Madhopur",
+     "score": 301,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 301,
+   "max": 301,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "115": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Sirohi",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "87": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Alwar",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "108": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Karauli",
+     "score": 299,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "90": {
+   "score": 296.0,
+   "rows": [
+    {
+     "name": "Barmer",
+     "score": 296,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 296,
+   "max": 296,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "107": {
+   "score": 295.0,
+   "rows": [
+    {
+     "name": "Jodhpur",
+     "score": 295,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 295,
+   "max": 295,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "94": {
+   "score": 293.0,
+   "rows": [
+    {
+     "name": "Bundi",
+     "score": 293,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 293,
+   "max": 293,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "93": {
+   "score": 293.0,
+   "rows": [
+    {
+     "name": "Bikaner",
+     "score": 293,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 293,
+   "max": 293,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "103": {
+   "score": 292.0,
+   "rows": [
+    {
+     "name": "Jaisalmer",
+     "score": 292,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 292,
+   "max": 292,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "629": {
+   "score": 292.0,
+   "rows": [
+    {
+     "name": "Pratapgarh",
+     "score": 292,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 292,
+   "max": 292,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "89": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Baran",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "104": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Jalore",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "88": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Banswara",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "225": {
+   "score": 361.0,
+   "rows": [
+    {
+     "name": "Gangtok",
+     "score": 361,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 361,
+   "max": 361,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "227": {
+   "score": 353.0,
+   "rows": [
+    {
+     "name": "Namchi",
+     "score": 353,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 353,
+   "max": 353,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "228": {
+   "score": 351.0,
+   "rows": [
+    {
+     "name": "Gyalshing",
+     "score": 351,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 351,
+   "max": 351,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "226": {
+   "score": 338.0,
+   "rows": [
+    {
+     "name": "Mangan",
+     "score": 338,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 338,
+   "max": 338,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "591": {
+   "score": 353.0,
+   "rows": [
+    {
+     "name": "Tiruchirappalli",
+     "score": 353,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 353,
+   "max": 353,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "577": {
+   "score": 349.0,
+   "rows": [
+    {
+     "name": "Krishnagiri",
+     "score": 349,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 349,
+   "max": 349,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "575": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Kanniyakumari",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "573": {
+   "score": 336.0,
+   "rows": [
+    {
+     "name": "Erode",
+     "score": 336,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 336,
+   "max": 336,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "571": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Dharmapuri",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "569": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Coimbatore",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "576": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Karur",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "574": {
+   "score": 320.0,
+   "rows": [
+    {
+     "name": "Kancheepuram",
+     "score": 320,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 320,
+   "max": 320,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "587": {
+   "score": 319.0,
+   "rows": [
+    {
+     "name": "The Nilgiris",
+     "score": 319,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 319,
+   "max": 319,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "592": {
+   "score": 318.0,
+   "rows": [
+    {
+     "name": "Tirunelveli",
+     "score": 318,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 318,
+   "max": 318,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "585": {
+   "score": 318.0,
+   "rows": [
+    {
+     "name": "Sivagangai",
+     "score": 318,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 318,
+   "max": 318,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "579": {
+   "score": 318.0,
+   "rows": [
+    {
+     "name": "Nagapattinam",
+     "score": 318,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 318,
+   "max": 318,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "578": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Madurai",
+     "score": 316,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "568": {
+   "score": 316.0,
+   "rows": [
+    {
+     "name": "Chennai (Ext. Gcc)",
+     "score": 316,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 316,
+   "max": 316,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "580": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Namakkal",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "610": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Ariyalur",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "572": {
+   "score": 314.0,
+   "rows": [
+    {
+     "name": "Dindigul",
+     "score": 314,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 314,
+   "max": 314,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "596": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Villupuram",
+     "score": 313,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 313,
+   "max": 313,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "586": {
+   "score": 311.0,
+   "rows": [
+    {
+     "name": "Thanjavur",
+     "score": 311,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 311,
+   "max": 311,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "597": {
+   "score": 308.0,
+   "rows": [
+    {
+     "name": "Virudhunagar",
+     "score": 308,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 308,
+   "max": 308,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "584": {
+   "score": 307.0,
+   "rows": [
+    {
+     "name": "Salem",
+     "score": 307,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 307,
+   "max": 307,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "590": {
+   "score": 307.0,
+   "rows": [
+    {
+     "name": "Tiruvarur",
+     "score": 307,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 307,
+   "max": 307,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "595": {
+   "score": 306.0,
+   "rows": [
+    {
+     "name": "Vellore",
+     "score": 306,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 306,
+   "max": 306,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "581": {
+   "score": 306.0,
+   "rows": [
+    {
+     "name": "Perambalur",
+     "score": 306,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 306,
+   "max": 306,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "589": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Tiruvallur",
+     "score": 305,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "594": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Thoothukkudi",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "634": {
+   "score": 304.0,
+   "rows": [
+    {
+     "name": "Tiruppur",
+     "score": 304,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 304,
+   "max": 304,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "593": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Tiruvannamalai",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "582": {
+   "score": 300.0,
+   "rows": [
+    {
+     "name": "Pudukkottai",
+     "score": 300,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 300,
+   "max": 300,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "570": {
+   "score": 298.0,
+   "rows": [
+    {
+     "name": "Cuddalore",
+     "score": 298,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 298,
+   "max": 298,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "583": {
+   "score": 295.0,
+   "rows": [
+    {
+     "name": "Ramanathapuram",
+     "score": 295,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 295,
+   "max": 295,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "588": {
+   "score": 295.0,
+   "rows": [
+    {
+     "name": "Theni",
+     "score": 295,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 295,
+   "max": 295,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "689": {
+   "score": 383.0,
+   "rows": [
+    {
+     "name": "Jangaon",
+     "score": 383,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 383,
+   "max": 383,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "684": {
+   "score": 360.0,
+   "rows": [
+    {
+     "name": "Mancherial",
+     "score": 360,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 360,
+   "max": 360,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "682": {
+   "score": 351.0,
+   "rows": [
+    {
+     "name": "Peddapalli",
+     "score": 351,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 351,
+   "max": 351,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "692": {
+   "score": 348.0,
+   "rows": [
+    {
+     "name": "Siddipet",
+     "score": 348,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 348,
+   "max": 348,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "509": {
+   "score": 347.0,
+   "rows": [
+    {
+     "name": "Khammam",
+     "score": 347,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 347,
+   "max": 347,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "516": {
+   "score": 344.0,
+   "rows": [
+    {
+     "name": "Nizamabad",
+     "score": 344,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 344,
+   "max": 344,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "700": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Medchal Malkajgiri",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "686": {
+   "score": 334.0,
+   "rows": [
+    {
+     "name": "Hanumakonda",
+     "score": 334,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 334,
+   "max": 334,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "694": {
+   "score": 333.0,
+   "rows": [
+    {
+     "name": "Nagarkurnool",
+     "score": 333,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 333,
+   "max": 333,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "680": {
+   "score": 332.0,
+   "rows": [
+    {
+     "name": "Nirmal",
+     "score": 332,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 332,
+   "max": 332,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "681": {
+   "score": 330.0,
+   "rows": [
+    {
+     "name": "Jagitial",
+     "score": 330,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 330,
+   "max": 330,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "685": {
+   "score": 330.0,
+   "rows": [
+    {
+     "name": "Kamareddy",
+     "score": 330,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 330,
+   "max": 330,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "513": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Medak",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "698": {
+   "score": 329.0,
+   "rows": [
+    {
+     "name": "Vikarabad",
+     "score": 329,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 329,
+   "max": 329,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "508": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Karimnagar",
+     "score": 326,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "514": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Nalgonda",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "696": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Suryapet",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "518": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Ranga Reddy",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "522": {
+   "score": 323.0,
+   "rows": [
+    {
+     "name": "Warangal",
+     "score": 323,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 323,
+   "max": 323,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "691": {
+   "score": 322.0,
+   "rows": [
+    {
+     "name": "Sangareddy",
+     "score": 322,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 322,
+   "max": 322,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "697": {
+   "score": 321.0,
+   "rows": [
+    {
+     "name": "Yadadri Bhuvanagiri",
+     "score": 321,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 321,
+   "max": 321,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "687": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Jayashankar Bhupalapally",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "683": {
+   "score": 315.0,
+   "rows": [
+    {
+     "name": "Rajanna Sircilla",
+     "score": 315,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 315,
+   "max": 315,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "507": {
+   "score": 311.0,
+   "rows": [
+    {
+     "name": "Hyderabad",
+     "score": 311,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 311,
+   "max": 311,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "693": {
+   "score": 309.0,
+   "rows": [
+    {
+     "name": "Wanaparthy",
+     "score": 309,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 309,
+   "max": 309,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "699": {
+   "score": 306.0,
+   "rows": [
+    {
+     "name": "Kumuram Bheem Asifabad",
+     "score": 306,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 306,
+   "max": 306,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "695": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Jogulamba Gadwal",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "512": {
+   "score": 294.0,
+   "rows": [
+    {
+     "name": "Mahabubnagar",
+     "score": 294,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 294,
+   "max": 294,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "688": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Mahabubabad",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "690": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Bhadradri Kothagudem",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "501": {
+   "score": 284.0,
+   "rows": [
+    {
+     "name": "Adilabad",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 284,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "652": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Khowai",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "272": {
+   "score": 297.0,
+   "rows": [
+    {
+     "name": "West Tripura",
+     "score": 297,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 297,
+   "max": 297,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "655": {
+   "score": 282.0,
+   "rows": [
+    {
+     "name": "Unakoti",
+     "score": 282,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 282,
+   "max": 282,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "270": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "North Tripura",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "269": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Dhalai",
+     "score": 279,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "271": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "South Tripura",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "653": {
+   "score": 273.0,
+   "rows": [
+    {
+     "name": "Sepahijala",
+     "score": 273,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 273,
+   "max": 273,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "654": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Gomati",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "153": {
+   "score": 318.0,
+   "rows": [
+    {
+     "name": "Jhansi",
+     "score": 318,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 318,
+   "max": 318,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "145": {
+   "score": 310.0,
+   "rows": [
+    {
+     "name": "Ghaziabad",
+     "score": 310,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 310,
+   "max": 310,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "144": {
+   "score": 307.0,
+   "rows": [
+    {
+     "name": "Gautam Buddha Nagar",
+     "score": 307,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 307,
+   "max": 307,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "124": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Baghpat",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "187": {
+   "score": 305.0,
+   "rows": [
+    {
+     "name": "Varanasi",
+     "score": 305,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 305,
+   "max": 305,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "660": {
+   "score": 302.0,
+   "rows": [
+    {
+     "name": "Shamli",
+     "score": 302,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 302,
+   "max": 302,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "165": {
+   "score": 302.0,
+   "rows": [
+    {
+     "name": "Mahoba",
+     "score": 302,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 302,
+   "max": 302,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "157": {
+   "score": 301.0,
+   "rows": [
+    {
+     "name": "Kanpur Nagar",
+     "score": 301,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 301,
+   "max": 301,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "148": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Gorakhpur",
+     "score": 299,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "120": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Prayagraj",
+     "score": 299,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "134": {
+   "score": 296.0,
+   "rows": [
+    {
+     "name": "Bulandshahr",
+     "score": 296,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 296,
+   "max": 296,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "162": {
+   "score": 295.0,
+   "rows": [
+    {
+     "name": "Lucknow",
+     "score": 295,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 295,
+   "max": 295,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "179": {
+   "score": 294.0,
+   "rows": [
+    {
+     "name": "Bhadohi",
+     "score": 294,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 294,
+   "max": 294,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "661": {
+   "score": 291.0,
+   "rows": [
+    {
+     "name": "Hapur",
+     "score": 291,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 291,
+   "max": 291,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "119": {
+   "score": 291.0,
+   "rows": [
+    {
+     "name": "Aligarh",
+     "score": 291,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 291,
+   "max": 291,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "166": {
+   "score": 289.0,
+   "rows": [
+    {
+     "name": "Mainpuri",
+     "score": 289,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 289,
+   "max": 289,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "146": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Ghazipur",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "142": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Fatehpur",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "178": {
+   "score": 287.0,
+   "rows": [
+    {
+     "name": "Sant Kabir Nagar",
+     "score": 287,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 287,
+   "max": 287,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "152": {
+   "score": 286.0,
+   "rows": [
+    {
+     "name": "Jaunpur",
+     "score": 286,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 286,
+   "max": 286,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "170": {
+   "score": 286.0,
+   "rows": [
+    {
+     "name": "Mirzapur",
+     "score": 286,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 286,
+   "max": 286,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "121": {
+   "score": 286.0,
+   "rows": [
+    {
+     "name": "Ambedkar Nagar",
+     "score": 286,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 286,
+   "max": 286,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "140": {
+   "score": 285.0,
+   "rows": [
+    {
+     "name": "Ayodhya",
+     "score": 285,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 285,
+   "max": 285,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "139": {
+   "score": 285.0,
+   "rows": [
+    {
+     "name": "Etawah",
+     "score": 285,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 285,
+   "max": 285,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "143": {
+   "score": 284.0,
+   "rows": [
+    {
+     "name": "Firozabad",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 284,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "181": {
+   "score": 284.0,
+   "rows": [
+    {
+     "name": "Shrawasti",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 284,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "633": {
+   "score": 284.0,
+   "rows": [
+    {
+     "name": "Kasganj",
+     "score": 284,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 284,
+   "max": 284,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "135": {
+   "score": 283.0,
+   "rows": [
+    {
+     "name": "Chandauli",
+     "score": 283,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 283,
+   "max": 283,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "129": {
+   "score": 283.0,
+   "rows": [
+    {
+     "name": "Bara Banki",
+     "score": 283,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 283,
+   "max": 283,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "184": {
+   "score": 283.0,
+   "rows": [
+    {
+     "name": "Sonbhadra",
+     "score": 283,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 283,
+   "max": 283,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "138": {
+   "score": 282.0,
+   "rows": [
+    {
+     "name": "Etah",
+     "score": 282,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 282,
+   "max": 282,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "149": {
+   "score": 281.0,
+   "rows": [
+    {
+     "name": "Hamirpur",
+     "score": 281,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 281,
+   "max": 281,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "136": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Chitrakoot",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "132": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Bijnor",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "185": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Sultanpur",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "137": {
+   "score": 280.0,
+   "rows": [
+    {
+     "name": "Deoria",
+     "score": 280,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 280,
+   "max": 280,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "163": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Hathras",
+     "score": 279,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "174": {
+   "score": 279.0,
+   "rows": [
+    {
+     "name": "Pratapgarh",
+     "score": 279,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 279,
+   "max": 279,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "130": {
+   "score": 278.0,
+   "rows": [
+    {
+     "name": "Bareilly",
+     "score": 278,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 278,
+   "max": 278,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "141": {
+   "score": 278.0,
+   "rows": [
+    {
+     "name": "Farrukhabad",
+     "score": 278,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 278,
+   "max": 278,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "640": {
+   "score": 278.0,
+   "rows": [
+    {
+     "name": "Amethi",
+     "score": 278,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 278,
+   "max": 278,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "169": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "Meerut",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "172": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "Muzaffarnagar",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "118": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "Agra",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "151": {
+   "score": 276.0,
+   "rows": [
+    {
+     "name": "Jalaun",
+     "score": 276,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 276,
+   "max": 276,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "167": {
+   "score": 275.0,
+   "rows": [
+    {
+     "name": "Mathura",
+     "score": 275,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 275,
+   "max": 275,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "150": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Hardoi",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "158": {
+   "score": 274.0,
+   "rows": [
+    {
+     "name": "Kaushambi",
+     "score": 274,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 274,
+   "max": 274,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "175": {
+   "score": 273.0,
+   "rows": [
+    {
+     "name": "Rae Bareli",
+     "score": 273,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 273,
+   "max": 273,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "131": {
+   "score": 272.0,
+   "rows": [
+    {
+     "name": "Basti",
+     "score": 272,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 272,
+   "max": 272,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "171": {
+   "score": 272.0,
+   "rows": [
+    {
+     "name": "Moradabad",
+     "score": 272,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 272,
+   "max": 272,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "186": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Unnao",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "126": {
+   "score": 271.0,
+   "rows": [
+    {
+     "name": "Ballia",
+     "score": 271,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 271,
+   "max": 271,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "128": {
+   "score": 270.0,
+   "rows": [
+    {
+     "name": "Banda",
+     "score": 270,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 270,
+   "max": 270,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "122": {
+   "score": 270.0,
+   "rows": [
+    {
+     "name": "Auraiya",
+     "score": 270,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 270,
+   "max": 270,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "177": {
+   "score": 270.0,
+   "rows": [
+    {
+     "name": "Saharanpur",
+     "score": 270,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 270,
+   "max": 270,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "156": {
+   "score": 267.0,
+   "rows": [
+    {
+     "name": "Kanpur Dehat",
+     "score": 267,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 267,
+   "max": 267,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "161": {
+   "score": 266.0,
+   "rows": [
+    {
+     "name": "Lalitpur",
+     "score": 266,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 266,
+   "max": 266,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "659": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Sambhal",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "183": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Sitapur",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "160": {
+   "score": 264.0,
+   "rows": [
+    {
+     "name": "Kushinagar",
+     "score": 264,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 264,
+   "max": 264,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "127": {
+   "score": 264.0,
+   "rows": [
+    {
+     "name": "Balrampur",
+     "score": 264,
+     "grade": null,
+     "via": "state-disambiguated"
+    }
+   ],
+   "min": 264,
+   "max": 264,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "123": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Azamgarh",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "168": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Mau",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "176": {
+   "score": 263.0,
+   "rows": [
+    {
+     "name": "Rampur",
+     "score": 263,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 263,
+   "max": 263,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "159": {
+   "score": 262.0,
+   "rows": [
+    {
+     "name": "Kheri",
+     "score": 262,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 262,
+   "max": 262,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "147": {
+   "score": 259.0,
+   "rows": [
+    {
+     "name": "Gonda",
+     "score": 259,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 259,
+   "max": 259,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "154": {
+   "score": 259.0,
+   "rows": [
+    {
+     "name": "Amroha",
+     "score": 259,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 259,
+   "max": 259,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "173": {
+   "score": 252.0,
+   "rows": [
+    {
+     "name": "Pilibhit",
+     "score": 252,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 252,
+   "max": 252,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "164": {
+   "score": 252.0,
+   "rows": [
+    {
+     "name": "Mahrajganj",
+     "score": 252,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 252,
+   "max": 252,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "180": {
+   "score": 247.0,
+   "rows": [
+    {
+     "name": "Shahjahanpur",
+     "score": 247,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 247,
+   "max": 247,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "182": {
+   "score": 247.0,
+   "rows": [
+    {
+     "name": "Siddharthnagar",
+     "score": 247,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 247,
+   "max": 247,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "125": {
+   "score": 245.0,
+   "rows": [
+    {
+     "name": "Bahraich",
+     "score": 245,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 245,
+   "max": 245,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "133": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "Budaun",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "155": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "Kannauj",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "47": {
+   "score": 352.0,
+   "rows": [
+    {
+     "name": "Chamoli",
+     "score": 352,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 352,
+   "max": 352,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "53": {
+   "score": 344.0,
+   "rows": [
+    {
+     "name": "Pithoragarh",
+     "score": 344,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 344,
+   "max": 344,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "46": {
+   "score": 343.0,
+   "rows": [
+    {
+     "name": "Bageshwar",
+     "score": 343,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 343,
+   "max": 343,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "49": {
+   "score": 340.0,
+   "rows": [
+    {
+     "name": "Dehradun",
+     "score": 340,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 340,
+   "max": 340,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "52": {
+   "score": 335.0,
+   "rows": [
+    {
+     "name": "Pauri Garhwal",
+     "score": 335,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 335,
+   "max": 335,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "45": {
+   "score": 327.0,
+   "rows": [
+    {
+     "name": "Almora",
+     "score": 327,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 327,
+   "max": 327,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "51": {
+   "score": 326.0,
+   "rows": [
+    {
+     "name": "Nainital",
+     "score": 326,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 326,
+   "max": 326,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "48": {
+   "score": 324.0,
+   "rows": [
+    {
+     "name": "Champawat",
+     "score": 324,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 324,
+   "max": 324,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "55": {
+   "score": 322.0,
+   "rows": [
+    {
+     "name": "Tehri Garhwal",
+     "score": 322,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 322,
+   "max": 322,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "57": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Uttarkashi",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "54": {
+   "score": 317.0,
+   "rows": [
+    {
+     "name": "Rudraprayag",
+     "score": 317,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 317,
+   "max": 317,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "56": {
+   "score": 313.0,
+   "rows": [
+    {
+     "name": "Udham Singh Nagar",
+     "score": 313,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 313,
+   "max": 313,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "50": {
+   "score": 310.0,
+   "rows": [
+    {
+     "name": "Haridwar",
+     "score": 310,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 310,
+   "max": 310,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "315": {
+   "score": 299.0,
+   "rows": [
+    {
+     "name": "Kolkata",
+     "score": 299,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 299,
+   "max": 299,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "317": {
+   "score": 286.0,
+   "rows": [
+    {
+     "name": "Purba Medinipur",
+     "score": 286,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 286,
+   "max": 286,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "312": {
+   "score": 283.0,
+   "rows": [
+    {
+     "name": "Hooghly",
+     "score": 283,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 283,
+   "max": 283,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "313": {
+   "score": 278.0,
+   "rows": [
+    {
+     "name": "Howrah",
+     "score": 278,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 278,
+   "max": 278,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "318": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "Paschim Medinipur",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "303": {
+   "score": 277.0,
+   "rows": [
+    {
+     "name": "North Twenty Four Parganas",
+     "score": 277,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 277,
+   "max": 277,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "320": {
+   "score": 272.0,
+   "rows": [
+    {
+     "name": "Nadia",
+     "score": 272,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 272,
+   "max": 272,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "305": {
+   "score": 272.0,
+   "rows": [
+    {
+     "name": "Bankura",
+     "score": 272,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 272,
+   "max": 272,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "704": {
+   "score": 267.0,
+   "rows": [
+    {
+     "name": "Paschim Bardhaman",
+     "score": 267,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 267,
+   "max": 267,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "306": {
+   "score": 265.0,
+   "rows": [
+    {
+     "name": "Purba Bardhaman",
+     "score": 265,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 265,
+   "max": 265,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "304": {
+   "score": 260.0,
+   "rows": [
+    {
+     "name": "South Twenty Four Parganas",
+     "score": 260,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 260,
+   "max": 260,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "321": {
+   "score": 254.0,
+   "rows": [
+    {
+     "name": "Puruliya",
+     "score": 254,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 254,
+   "max": 254,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "319": {
+   "score": 250.0,
+   "rows": [
+    {
+     "name": "Murshidabad",
+     "score": 250,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 250,
+   "max": 250,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "314": {
+   "score": 249.0,
+   "rows": [
+    {
+     "name": "Jalpaiguri",
+     "score": 249,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 249,
+   "max": 249,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "307": {
+   "score": 248.0,
+   "rows": [
+    {
+     "name": "Birbhum",
+     "score": 248,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 248,
+   "max": 248,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "308": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "Coochbehar",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "310": {
+   "score": 244.0,
+   "rows": [
+    {
+     "name": "Dakshin Dinajpur",
+     "score": 244,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 244,
+   "max": 244,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "309": {
+   "score": 231.0,
+   "rows": [
+    {
+     "name": "Darjiling",
+     "score": 231,
+     "grade": null,
+     "via": "spelling"
+    }
+   ],
+   "min": 231,
+   "max": 231,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "316": {
+   "score": 215.0,
+   "rows": [
+    {
+     "name": "Maldah",
+     "score": 215,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 215,
+   "max": 215,
+   "n_rows": 1,
+   "rolled_up": []
+  },
+  "311": {
+   "score": 214.0,
+   "rows": [
+    {
+     "name": "Uttar Dinajpur",
+     "score": 214,
+     "grade": null,
+     "via": "exact"
+    }
+   ],
+   "min": 214,
+   "max": 214,
+   "n_rows": 1,
+   "rolled_up": []
+  }
+ }
+}

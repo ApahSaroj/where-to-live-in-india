@@ -144,6 +144,30 @@
    "bytes": 9527,
    "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5",
    "note": "One entry per vintage in the page text; this file carries both"
+  },
+  {
+   "file": "pgid.pdf",
+   "path": "/downloads/audit/pgid.pdf",
+   "publisher": "Ministry of Education, Department of School Education and Literacy, Government of India",
+   "retrieved": "2027-01-01",
+   "bytes": 3133920,
+   "sha256": "79fe716cdab29eab15945b5274042b5388d144e9f6dca5a84a102ec867d85281",
+   "note": "Performance Grading Index for Districts, report for 2025-26. Annexure-1, district-wise score for all six categories, printed pages 15 to 34",
+   "table_id": "Annexure-1, district wise score for all the 6 categories of PGI-D for 2025-26",
+   "reference_period": "2025-26",
+   "grain": "district; 784 rows parsed from the PDF's word coordinates, every row checked by the six category scores summing to the printed overall"
+  },
+  {
+   "file": "src/pgid.json",
+   "path": "/downloads/wtl-app/src/pgid.json",
+   "publisher": "Derived from the Ministry of Education PGI-D 2025-26 report, Annexure-1",
+   "retrieved": "2027-01-01",
+   "bytes": 160584,
+   "sha256": "26b6b27d93aca077931981ec3b26eb74ae5b7a776d6fcb7ffc69fc2525b54c10",
+   "note": "Per-district school-system score, overall points out of 600, joined to this frame by LGD code",
+   "table_id": "PGI-D 2025-26 Annexure-1, joined to the 709-row frame",
+   "reference_period": "2025-26",
+   "grain": "district; 784 report rows into 706 frame rows, children and Delhi blocks averaged into their parent and listed"
   }
  ]
 }
