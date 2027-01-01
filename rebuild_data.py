@@ -171,13 +171,16 @@ def rebuild(DATA, report=False):
     for r in merged:
         st = wmap.get((canon_state(r['state']), norm(r['district'])))
         _c = r.get('lgd') or _code.get((canon_state(r['state']), norm(r['district'])))
-        q = WQ.get(str(_c)) if _c is not None else None
+        q = WQ['districts'].get(str(_c)) if _c is not None else None
         if st is None and q is None:
             r['water'] = None
         else:
+            # safety needs 30 samples that were actually assayed for at least one
+            # of iron, arsenic or uranium; a sample with no assay is not evidence
             r['water'] = {'stage': (round(float(st), 2) if st is not None else None),
-                          'safety': (round(100*(1-q['share']), 1) if (q and q['n'] >= 30) else None),
-                          'n': (q['n'] if q else None),
+                          'safety': (round(100*(1-q['share']), 1) if (q and q['assayed'] >= 30 and q['share'] is not None) else None),
+                          'n': (q['assayed'] if q else None),
+                          'assayed': (q['set'] if q else []),
                           'tap': (TAP.get(str(_c)) if _c is not None else None),
                           'src': 'cgwb'}; wsrc += 1
 

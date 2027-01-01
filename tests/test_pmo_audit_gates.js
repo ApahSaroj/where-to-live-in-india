@@ -249,7 +249,8 @@ test('C', 'C8 the water row prints the sample-year range the data actually has',
 });
 
 test('C', 'C9 the method prose states the arithmetic the code actually runs', () => {
-  const prose = pageText;
+  const explain = fs.readFileSync(path.join(ROOT, 'src/explain.html'), 'utf8').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+  const prose = pageText + ' ' + explain;
   const problems = [];
   if (!/repeating that whole calculation 200 times/.test(prose)) problems.push('the prose does not state the draw count');
   if (app.DRAWS !== 200) problems.push('the code uses ' + app.DRAWS + ' draws, the prose says 200');
@@ -275,6 +276,38 @@ test('C', 'C10 the page logs what it tried and did not use', () => {
   const missing = Object.keys(need).filter(k => !need[k].test(text));
   if (missing.length) return fail('the log is missing: ' + missing.join(', '));
   return pass('the log names every dataset that was tried and left out, with the PLFS counts and the NFHS-6 blockers');
+});
+
+test('C', 'C11 the page claims only the contaminants the extract actually carries', () => {
+  const wq = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/water_quality.json'), 'utf8'));
+  const meta = wq.meta || {};
+  const empty = meta.empty_parameters || {};
+  const text = pageText + ' ' + trs.join(' ');
+  const problems = [];
+  if (!/iron/.test(text) || !/arsenic/.test(text) || !/uranium/.test(text)) problems.push('the three assayed contaminants are not all named');
+  if (empty.fluoride !== 0 || empty.nitrate !== 0) problems.push('the empty columns are not recorded as empty in the data');
+  if (!/fluoride/i.test(text)) problems.push('the page does not name fluoride as unmeasured');
+  if (!/nitrate/i.test(text)) problems.push('the page does not name nitrate as unmeasured');
+  if (/five contaminants|5 contaminants|five parameters/i.test(text)) problems.push('the page still claims five contaminants');
+  if (!/at least one valid assay|samples with at least one valid assay/i.test(text)) problems.push('the denominator is not stated');
+  if (!/effective coverage through 2023/i.test(text)) problems.push('the effective end of the series is not stated');
+  const q = meta.quarantined || {};
+  if (!q.total) problems.push('quarantine counts are missing from the data');
+  if (problems.length) return fail(problems.join('; '));
+  return pass(`three contaminants named, fluoride and nitrate declared unmeasured, denominator and 2023 end stated, ${q.total} cells quarantined in the data`);
+});
+
+test('C', 'C12 a district with no assay shows no safety rate, never zero per cent', () => {
+  const rows = renderWith();
+  const zero = rows.filter(x => x.r.water && (x.r.water.assayed || []).length === 0);
+  const withRate = rows.filter(x => x.r.water && x.r.water.safety != null && (x.r.water.assayed || []).length === 0);
+  if (withRate.length) return fail(`${withRate.length} districts carry a safety rate without naming a single assayed contaminant`);
+  if (!zero.length) return pass('no zero-assay district in the current frame');
+  const html = app.rowHtml(zero[0], 0) + app.detail(zero[0].r);
+  if (!/no contaminant assayed/i.test(html)) return fail(`${zero[0].r.district} has no assay but neither its row nor its card says so`);
+  const s = zero[0].r.water.safety;
+  if (s !== null && s !== undefined) return fail(`${zero[0].r.district} has no assay yet carries safety ${s}`);
+  return pass(`${zero.length} zero-assay districts carry no safety rate and read "no contaminant assayed"; e.g. ${zero[0].r.district}`);
 });
 
 // ---------------------------------------------------------------- GATE D

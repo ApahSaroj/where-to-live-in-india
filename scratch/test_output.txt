@@ -5,7 +5,7 @@ PASS  A  A1 the list prints no ordinal rank number
 PASS  A  A2 bands partition the pool, never overlap by construction, and read alphabetically
         7 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling
 PASS  A  A3 the answer is the band-1 anchor, with every inseparable peer named
-        Ernakulam, lower bound 74.7, interval to 79.7, 14 inseparable peers
+        Ernakulam, lower bound 74.7, interval to 79.7, 13 inseparable peers
 
 === GATE B: floors are non-compensatory ===
 PASS  B  B0 how many districts carry no air measurement at all
@@ -40,6 +40,10 @@ PASS  C  C9 the method prose states the arithmetic the code actually runs
         draw count, missing-dimension rule, floor grades, band rule and seed all stated and matching the runtime
 PASS  C  C10 the page logs what it tried and did not use
         the log names every dataset that was tried and left out, with the PLFS counts and the NFHS-6 blockers
+PASS  C  C11 the page claims only the contaminants the extract actually carries
+        three contaminants named, fluoride and nitrate declared unmeasured, denominator and 2023 end stated, 268 cells quarantined in the data
+PASS  C  C12 a district with no assay shows no safety rate, never zero per cent
+        202 zero-assay districts carry no safety rate and read "no contaminant assayed"; e.g. Aizawl
 
 === GATE D: LGD join and split districts ===
 PASS  D  D1 every district resolves to a polygon through an explicit key
@@ -58,7 +62,7 @@ PASS  M  M1 the map draws every polygon and names the uncovered ones
 === SUMMARY ===
 Gate A: 3 pass, 0 fail
 Gate B: 5 pass, 0 fail
-Gate C: 10 pass, 0 fail
+Gate C: 12 pass, 0 fail
 Gate D: 5 pass, 0 fail
 Gate M: 1 pass, 0 fail
-24 of 24 checks pass, 0 fail
+26 of 26 checks pass, 0 fail

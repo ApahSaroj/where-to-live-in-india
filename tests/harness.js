@@ -113,7 +113,7 @@ globalThis.__api = {
   get KIDS(){return KIDS}, setKids(v){KIDS=v},
   get STATE(){return STATE}, setState(v){STATE=v},
   stateOf, hashStr, scale, basis, chipValue, sourceLine, yearsOf, whyLine, dimLabel, IND_SCALE,
-  DRAWS, MISS_BOUNDS, bandRows, floorClass, dimInterval, canonicalKey
+  DRAWS, MISS_BOUNDS, bandRows, floorClass, dimInterval, canonicalKey, detail
 };`;
   vm.runInContext(body + '\n' + expose, ctx, { filename: 'appRuntime.ts' });
   const api = ctx.__api;

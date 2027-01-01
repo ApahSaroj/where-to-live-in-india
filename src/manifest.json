@@ -78,12 +78,12 @@
    "path": "/downloads/wtl-app/src/water_quality.json",
    "publisher": "Derived in this build",
    "retrieved": "2027-01-01",
-   "bytes": 20119,
-   "sha256": "43cb1b3ae4294c4d6d3483742717b2931864bb1cfac809b99bfaac648dcfbb5d",
+   "bytes": 86734,
+   "sha256": "29bc6281ec9b24876dc4188df02f013ff9e42d47773544993e93b40256115c16",
    "note": "Derived from gw_quality_by_code.csv",
-   "table_id": "derived from gw_quality_by_code.csv",
-   "reference_period": "2000-2025",
-   "grain": "district by LGD code"
+   "table_id": "CGWB manual chemical parameters, station rows aggregated to district; iron, arsenic and uranium assayed, nitrate and fluoride columns empty",
+   "reference_period": "2000-2025, effective through 2023 (16 samples in 2024-25)",
+   "grain": "district by the District LGD Code on each sample; the share is over samples with at least one valid assay of iron, arsenic or uranium"
   },
   {
    "file": "src/jjm_tap.json",

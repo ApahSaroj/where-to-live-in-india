@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:21:44.806Z",
+ "generated": "2027-01-01T01:35:18.077Z",
  "results": [
   {
    "gate": "A",
@@ -17,7 +17,7 @@
    "gate": "A",
    "name": "A3 the answer is the band-1 anchor, with every inseparable peer named",
    "pass": true,
-   "detail": "Ernakulam, lower bound 74.7, interval to 79.7, 14 inseparable peers"
+   "detail": "Ernakulam, lower bound 74.7, interval to 79.7, 13 inseparable peers"
   },
   {
    "gate": "B",
@@ -108,6 +108,18 @@
    "name": "C10 the page logs what it tried and did not use",
    "pass": true,
    "detail": "the log names every dataset that was tried and left out, with the PLFS counts and the NFHS-6 blockers"
+  },
+  {
+   "gate": "C",
+   "name": "C11 the page claims only the contaminants the extract actually carries",
+   "pass": true,
+   "detail": "three contaminants named, fluoride and nitrate declared unmeasured, denominator and 2023 end stated, 268 cells quarantined in the data"
+  },
+  {
+   "gate": "C",
+   "name": "C12 a district with no assay shows no safety rate, never zero per cent",
+   "pass": true,
+   "detail": "202 zero-assay districts carry no safety rate and read \"no contaminant assayed\"; e.g. Aizawl"
   },
   {
    "gate": "D",
