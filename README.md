@@ -40,8 +40,8 @@ A correct run ends with:
 
 ```
 OK: 13 inputs verified, 709 districts, 709 with a score
-payload sha256: e3c560c9aadd481f0f7ecb4455c5471b3a2013dcab46562dd95daea0ac8902f8
-manifest seal: dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4
+payload sha256: 88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820
+manifest seal: fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf
 ```
 
 ## For auditors and developers
@@ -53,8 +53,8 @@ manifest seal: dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4
 | Archive SHA-256 | `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299` |
 | Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `f964ab674af3515eba8ccc77add42a878af3f6a033cb8c788a02f5f8e25a366e` |
 | The same file, hashed as bytes | `b1313ef1388ce2f48f287ec0e5c3a03ad1809005b641993c5d55b57f801c64fa` |
-| Scored data payload (`data/data_709.json`) | `e3c560c9aadd481f0f7ecb4455c5471b3a2013dcab46562dd95daea0ac8902f8` |
-| Data seal (`data_manifest.json`) | `dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4` |
+| Scored data payload (`data/data_709.json`) | `88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820` |
+| Data seal (`data_manifest.json`) | `fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf` |
 
 The seal is the SHA-256 of the body of `data_manifest.json`, which is the manifest without its own `seal` field, serialised with sorted keys and no whitespace. The page prints it in the footer and in the Version table. If your rebuild prints a different seal, the rebuild is not this build.
 
