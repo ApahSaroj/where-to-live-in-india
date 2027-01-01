@@ -1,0 +1,1887 @@
+        Functionality Assessment of Household Tap
+                        Connections
+                        State Report 2024 – Madhya Pradesh
+
+
+
+
+Survey Period: Sep - 2024 – Oct - 2024
+
+
+
+
+                                                             Page 1
+Page 2
+                                                        FOREWORD
+The Jal Jeevan Mission (JJM) embodies a revolutionary step towards sustainable development, dedicated to revolutionizing the
+way water is delivered to rural households across India. Launched by the Hon’ble Prime Minister on August 15th, 2019, JJM aspires to
+provide Functional Household Tap Connections (FHTC) to all rural households by 2024, ensuring that every household receives
+water supply directly from the tap. Reflecting this commitment, the Department of Drinking Water and Sanitation (DDWS) under the
+Ministry of Jal Shakti has embarked on the journey of tracking the functionality and efficacy of these connections since 2020.
+The 2024 functionality assessment marks the third iteration of this vital evaluation. Conducted independently, this nationwide survey
+covered 19,812 Har Ghar Jal (HGJ) Villages and 2,37,608 households spread across 761 rural districts in 34 states and union
+territories, ensuring a comprehensive view of the initiative’s current status. Employing a cross-sectional research design, this
+assessment included a well-selected sample drawn through population proportionate to size (PPS) methodology, focusing solely on
+villages with piped water schemes.
+Unlike previous assessments, this report stands unique owing to its specific criteria:
+  1. This report covers only Har Ghar Jal Villages (i.e., villages reported 100% availability of tap connections on the IMIS of the Jal
+                                                               Jeevan Mission).
+  2.    The survey conducted in 2022 was mostly in dry season spanning between February to April 2022, whereas the survey
+     conducted in 2024 coincided with the monsoon period spanning between July to October 2024, leading to disruptions due to
+                                               floods and waterlogging in several states.
+  3. In the 2022 round of the assessment, the quality of water was tested in State-owned NABL- accredited labs, whereas in 2024
+              survey the water samples were tested in a third-party NABL- accredited private labs to improve reliability.
+
+It should be noted that this report is not directly comparable with previous rounds of functionality assessments due to the varying
+methodological, temporal, and environmental circumstances that might have been encountered on the ground. As such, the report
+must be interpreted in this context.
+
+
+
+
+                                                                                                                                    Page 3
+             TABLE OF CONTENTS
+
+                           GLOSSARY                Page 5
+
+
+    01                NATIONAL FACTSHEET           Page 6
+
+
+   02                      OVERVIEW                Page 7
+
+
+   03                SURVEY METHODOLOGY            Page 11
+
+
+   04                   STATE SNAPSHOT             Page 20
+
+
+   05                   SURVEY RESULTS             Page 23
+
+
+Annexure 1      APPROVAL OF THE SAMPLING PLAN BY
+                     TECHNICAL COMMITTEE
+                                                   Page 39
+
+
+Annexure 2      STATE WISE SAMPLED AND ESTIMATED   Page 45
+
+
+Annexure 3               QUESTIONNAIRE             Page 46
+
+
+
+
+                                                         Page 4
+                                                           Glossary
+
+Water Sources – Sources which are available for drinking and domestic use - Groundwater (open well, borewell, tubewell,
+handpump, etc.)/ surface water (spring, check dam, river, lake, pond, reservoir, etc.)/rainwater.
+Har Ghar Jal Village - A village with 100% households having provision of functional tap connections & reported on IMIS.
+Quality of water at public institutions – The quality of water at public institutions has been considered as water of prescribed
+quality if the E.Coli and total coliform are absent and PH and Chlorine level are within permissible limit.
+Working Tap Connection – If household has received water through tap connection in last one week.
+Regularity of water supply at Household level – If a household receives water as per the schedule.
+Regularity of water supply at village level - Regularity of water at village level is considered when a village receives water for 12
+months or daily basis
+Adequate water supply – 55 liters per capita per day (lpcd) is the service level for tap water connections in rural households in
+India as per the Jal Jeevan Mission (JJM) guidelines
+Functional Scheme – The PWS Scheme which has been found functional on the day of survey is considered as functional scheme
+Public Institutions - The public institutions in the survey include Anganwadi Centre (AWC), Health Facilities, Schools.
+Functional Household Tap Connection (FHTC) – A tap connection to a rural household has been considered as functional
+household tap connections if the household is receiving water in adequate quantity of prescribed quality with regular supply.
+Households with their own arrangement within premises – If the household has reported that the main source of drinking water is
+piped into house/dwelling or piped into yard, compound, plot or the household is having tubewell/borewell within premise, the
+household has been considered having their own arrangement within premises.
+Non PWS Sources – A water sources has been considered as non PWS Sources if that water source is other than piped water source
+and being used by a group of people in the village for example, handpump, wells etc.
+Water Quality Parameters: Acceptable and Permissible Limits
+                                                       Requirement
+ Sl.No             Parameter               Unit                             Permissible Limit in the absence of alternate source
+                                                    (Acceptable Limit)
+       1   Turbidity                      NTU                          1                                                          5
+       2   Total Hardness                 mg/L                      200                                                       600
+       3   Total Alkalinity               mg/L                      200                                                       600
+       4   Chloride                       mg/L                      250                                                      1000
+       5   Ammonia                        mg/L                       0.5                                             No relaxation
+       6   Sulphate                       mg/L                      200                                                       400
+       7   Total Dissolved Solids         mg/L                      500                                                      2000
+       8   Total coliform bacteria        Shall not be detectable in 100 ml sample
+       9   E.coli bacteria                Shall not be detectable in 100 ml sample
+     10    Residual chlorine (On site)    mg/L                       0.2                                                          1
+      11   pH (On site)                   ..                         6.5                                                        8.5
+     12    Iron                           mg/L                         1                                             No relaxation
+     13    Nitrate                        mg/L                        45                                             No relaxation
+     14    Fluoride                       mg/L                         1                                                        1.5
+     15    Arsenic (in hotspots)          mg/L                      0.01                                             No relaxation
+
+
+
+
+                                                                                                                                Page 5
+                                      Chapter 1: State Factsheet
+   Functionality Assessment of Household tap Connections: Har
+                                                                   INDIA         Madhya Pradesh
+                           Ghar Jal Survey
+Availability of Tap Water Connection at Households (Excluding
+                                                                        98.1%                     98.4%
+Private Tap Connection)
+Availability of Working Tap Water Connections at Households            86.5%                      83.4%
+Regularity of Water Supplied at Households (as per schedule)           83.6%                      76.6%
+Quantity of Water Supplied at Households (≥55 LPCD)                    80.2%                      67.0%
+Quality of Water Supplied at Households (percentage of sample
+                                                                           76%                    63.3%
+passed)
+Functionality Status of Household Tap Connection                           76%                    63.3%
+
+                         User Satisfaction                         INDIA         Madhya Pradesh
+User Satisfaction on Quantity of Water Supplied                         83.1%                     78.0%
+User Satisfaction on Quality of Water Supplied                         92.4%                      96.3%
+User Satisfaction on Pressure of Water Supplied                        83.5%                      78.7%
+
+                         Village-Level Findings                    INDIA         Madhya Pradesh
+Availability of piped water schemes in villages                        98.8%                      99.1%
+Availability of functional schemes in the villages on the day of
+                                                                       84.8%                      79.7%
+survey
+Institutional Management: Availability of VWSC/Paani Samiti at
+                                                                       55.2%                      43.5%
+village level
+Availability of Skilled manpower in the village for 0&M                58.1%                      48.4%
+Availability of Field Test Kits (FTKs) in the Village                  27.2%                      22.3%
+Households having seen Signage and IEC messages for water
+                                                                       62.4%                      53.4%
+conservation
+Water Disinfection Mechanism: Availability of Chlorination
+                                                                       70.3%                      63.3%
+mechanism in the village
+
+       Assessment of Tap Connection at Public Institutions         INDIA         Madhya Pradesh
+Availability of tap connection at public institutions                  68.0%                      58.3%
+Quality of Water Supplied at Public Institutions (percentage of
+                                                                       72.8%                      64.6%
+sample passed)
+
+
+
+
+                                                                                                    Page 6
+               Chapter 2: Overview of Rural Water Supply in India
+
+Access to clean and adequate drinking water is essential for public health and socio-economic development. In rural India, ensuring
+a reliable and safe water supply has been a persistent challenge due to geographical diversity, population growth, and varying
+climatic conditions. In pre-Independent India, water management systems and structures were sufficient to meet the needs of the
+small population. Local communities utilized traditional knowledge and wisdom to design their own systems, adapting to various soil
+and climate conditions. However, with population growth, changes in rainfall patterns, and reduced storage capacity, water scarcity
+challenges have become increasingly severe.
+The rural population of India comprises more around 19,34,19,393 households spread in 5,81,458 villages. Providing drinking water to
+such a large population is an enormous challenge. Further, the country is also characterised by non-uniformity in level of awareness,
+socio-economic development, education, poverty, practices and rituals which add to the complexity of providing water.
+The government has undertaken various programmes since independence to ensure universal access to safe drinking water to the
+rural masses and the State Governments have also initiated rural water supply programs to ensure safe drinking water for rural
+populations. JJM is a paradigm shift, focusing not just on infrastructure creation but on sustained functionality, water quality, and
+community ownership to ensure long-term water security in rural areas.
+2.1. Genesis and Journey of Rural Water Supply in India
+The provision of clean drinking water has been a national priority since India’s independence. Article 47 of the Indian Constitution
+mandates the state to ensure public health and provide safe drinking water. Rural water supply (RWS) programs in have evolved
+since 1949 as mentioned below
+Post Independence, over the decades, various initiatives and policy measures have been implemented to enhance rural water
+supply, as outlined below:
+1949: In the early years following India's independence, the Environment Hygiene Committee in 1949 advised that a safe water
+supply should aim to reach 90% of the country's population within a span of 40 years.
+1950: The Constitution of India designated water resources as a matter under state jurisdiction, ensuring citizens' entitlement to safe
+drinking water.
+1969: The National Rural Drinking Water Supply Program was launched with UNICEF assistance , leading to an expenditure of
+Rs.254.90 crore, the drilling of 1.2 million bore wells, and the implementation of 17,000 piped water supply schemes.
+1972-73: : The Accelerated Rural Water Supply Programme (ARWSP) was introduced to expedite the drinking water coverage.
+1981: India, as a participant in the International Drinking Water Supply and Sanitation Decade, formed a national Apex Committee to
+develop policies.
+1986: The National Drinking Water Mission (NDWM) was established, and in 1987, the Ministry of Water Resources created the
+inaugural National Water Policy.
+1991:The National Drinking Water Mission (NDWM) was rebranded as the Rajiv Gandhi National Drinking Water Mission (RGNDWM).
+1994: The 73rd Constitutional Amendment transferred the responsibility of rural water supply management to Panchayati Raj
+Institutions (PRIs), promoting local governance and community participation
+1999: To ensure the sustainability of systems, measures were undertaken to embed community involvement in executing rural
+drinking water supply schemes via sector reform. This reform marked a shift from a ‘Government- oriented, supply driven approach’
+to a ‘People-oriented, demand-responsive approach.’ The government’s role was redefined from being a provider to a facilitator.
+Under this reform, the government funded 90% of the infrastructure, while the community was expected to contribute the remaining
+10% towards infrastructure costs and cover 100% of the operation and maintenance expenses. Sector reform projects were piloted
+in 67 districts nationwide
+2002: Sector reform was scaled up nationwide as Swajaldhara, and the National Water Policy was revised, prioritizing under-served
+villages. India committed to the Millennium Development Goals to level up the proportion of people with sustainable access to safe
+drinking water and basic sanitation.
+2004: This year marked as year of consolidation, where all drinking water programs were merged under RGNDWM.
+2005: The Bharat Nirman Programme was initiated to enhance infrastructure in rural areas. One of the target of this program was to
+supply drinking water to 55,069 uncovered habitations, including those impacted by poor water quality and habitations that had
+regressed, based on a 2003 survey, within a five-year period
+2007: The Swajaldhara Scheme, funding patterns underwent changes, altering the previous 90:10 central-community share to a
+50:50 centre-state share, with community contributions becoming optional.
+2009: The Accelerated Rural Water Supply Programme was transformed into the National Rural Drinking Water Programme
+(NRDWP), focusing significantly on sustainable water availability in terms of safety, sufficiency, convenience, affordability, and
+
+
+                                                                                                                                  Page 7
+fairness. It also embraced a decentralized strategy that includes participation from Panchayati Raj Institutions (PRIs) and
+community organizations.
+2019: The Government of India approved the restructuring and integration of the ongoing National Rural Drinking Water
+Programme (NRDWP) into a new initiative called the Jal Jeevan Mission (JJM) in 2019. The aim of JJM is to deliver functional
+household tap connections (FHTC) to every rural household by 2024, ensuring a service level of 55 litres per capita per day (lpcd)
+2.2. Origin and Overview of Jal Jeevan Mission
+The Jal Jeevan Mission's goal is to aid and empower States and Union Territories (UTs) by helping them design a collaborative rural
+water supply approach to ensure long-term access to safe drinking water for every rural household and public institution, such as
+Gram Panchayat buildings, schools, Anganwadi centres, and health and wellness centres. The mission supports the construction of
+water supply infrastructure to provide every rural household with a Functional Tap Connection (FHTC) by 2024, ensuring the
+availability of adequate, quality water regularly. It encourages States and UTs to prioritize their drinking water security and guides
+Gram Panchayats and rural communities to independently plan, implement, manage, own, and maintain their in-village water supply
+systems. Furthermore, the mission promotes the development of strong institutions focused on service delivery and financial
+sustainability through a utility-driven approach. It emphasizes stakeholder capacity building and community awareness of water's
+importance for life quality improvement. Additionally, the mission facilitates financial support mobilization for States and UTs to
+execute the initiative.
+The mission aligns with the broader goal of improving public health, reducing the drudgery of fetching water (especially for women
+and children), and ensuring long-term water security in rural India. This mission focuses on ensuring access to clean and safe tap
+water supply, meeting a minimum service level of 55 litres per capita per day (LPCD) in accordance with the quality standards set
+by the Bureau of Indian Standards (BIS 10500). The mission is being implemented by the Department of Drinking Water and
+Sanitation (DDWS), Ministry of Jal Shakti. The Jal Jeevan Mission is a significant stride towards enhancing the quality of life in rural
+areas, as it not only ensures access to a necessity like clean water but also employs data-driven mechanisms to facilitate efficient
+planning, monitoring, and decision-making for continued progress.
+
+
+
+
+The Broad Objective of Jal Jeevan Mission are:
+
+                 1                               2                                 3                                4
+       To provide FHTC to             To prioritize provision of         To provide functional           To promote and ensure
+      every rural household.               FHTCs in quality                tap connection to                voluntary ownership
+                                      affected areas, villages            Schools, Anganwadi             among local community
+                                       in drought prone and              centres, GP buildings,           by way of contribution
+                                       desert areas, Sansad             Health centres, wellness            in cash, kind and/or
+                                        Adarsh Gram Yojana              centres and community              labour and voluntary
+                                         (SAGY) villages, etc                  buildings                    labour (shramdaan)
+
+
+
+
+                                                                                                                                   Page 8
+                                5                                 6                             7
+                       To assist in ensuring              To empower and             To bring awareness on
+                      sustainability of water              develop human               various aspects and
+                     supply system, i.e. water         resource in the sector          significance of safe
+                       source, water supply           such that the demands             drinking water and
+                        infrastructure, and                of construction,               involvement of
+                      funds for regular O&M             plumbing, electrical,        stakeholders in manner
+                                                            water quality                that make water
+                                                        management, water              everyone's business
+                                                       treatment, catchment
+                                                        protection, O&M, etc.
+                                                        are taken care of in
+                                                        short and long term
+
+
+
+2.3. Background of the Study
+To track the progress of the mission in providing functional household tap connection in rural India, Department of Drinking Water
+and Sanitation (DDWS) has been conducting a functionality assessment survey. In the year 2024, the third round of FHTC survey
+was done between July 2024 to October 2024. This survey aimed to track the progress and conduct a functionality assessment of
+households as well as pivotal public institute such as schools, Anganwadi centres, gram panchayat buildings, public health, and
+wellness centres. Through this assessment, the department seeks to drive meaningful improvements in water supply programs by
+conducting a thorough evaluation, engaging with the stakeholders for insights, and formulating actionable recommendations for
+enhanced functionality and efficiency. The study contributes to the broader goal of ensuring a reliable and accessible water supply
+for communities while promoting sustainable and effective program implementation.
+
+
+
+
+Scope of the Survey:
+
+
+
+
+   On-ground assessment of             Large scale survey of          Measuring quantity of         Daily Water quantity was
+    indicators of Jal Jeevan               households for             water supplied through        calculated by multiplying
+   Mission via sample survey        functionality assessment of       bucket method, in the            flow rate by supply
+         in Households                    tap connection               surveyed households          duration. If tap water isn't
+                                                                                                     available daily, LPCD is
+                                                                                                        calculated weekly
+
+
+
+
+                                                                                                                               Page 9
+Page 10
+                                    Chapter 3: Survey Methodology
+The assessment followed a structured methodology to ensure a comprehensive, data-driven, and unbiased evaluation of the
+availability, adequacy, regularity, and quality of piped water supply in rural households. A cross-section research design was used
+for this study. Quantitative data was collected from sampled villages in 761 districts across 34 States and UTs (excluding Delhi and
+Chandigarh as they do not have any villages). In each of the sampled village , 12 households were sampled at village level to
+achieve the desired sample at the district level. Moreover, all public institutions (i.e., AWC, School, Health Centre) in the village were
+covered.
+Water sample was collected from all PWS Source/Scheme in each sampled village and was tested for chemical parameters in NABL
+accredited labs. Water sample was also collected from two households per scheme in each sampled village. Water sample was
+collected from all public institutions (i.e., AWC, School, Health Centre) in each sampled village. These water samples were tested in
+the NABL accredited lab for microbiological parameters.
+A Technical Committee(TC) was formed by the Department of Drinking Water and Sanitation (DDWS) to provide guidance to the
+overall research team. The technical committee (TC) provided advice and approvals on the overall sample and research design,
+questionnaires for the survey, and the reports. (Approval of TC is placed at Annexture – 3
+
+
+
+
+3.1. Sampling Design
+The household sample size was estimated at district level, at 90% confidence level (CI) and 5% margin of error (MoE).
+Methodology followed for sampling of Har Ghar Jal (HGJ) Villages for Functionality Assessment
+As per the scope of work, which was approved by the technical advisory committee (TAC), 18,000±10% villages were supposed to be
+survey from the Har Ghar Jal strata. It was required to distribute these villages to all the states as per the proportions of their
+respective HGJ population available on the IMIS portal of Jal Jeevan Mission.
+The sampled villages to be covered in the state was further distributed to all the districts in the state as per the proportions of their
+respective HGJ population available on the IMIS portal of JJM for the state. For generating district level estimates with reliable
+precision at least 23 villages were surveyed in each district.
+To ensure that we had a statistically representative sample at district level, at least 273 households (90% confidence interval and 5%
+margin of error) was sampled. This meant we needed to cover approximately 23 villages (considering 12 households to be covered
+in each village) in each district. Hence, if in any district the number of villages allocated was less than 23 (basis the proportion of the
+population) then the number of villages to be sampled was increase to 23.
+In case the number of villages in a district was less than 23 then all available villages were surveyed. Based on allocation if done by
+population in some districts, if done by population the number of villages allocated were more than 23 (to max of 201 village in the
+district), and this was adjusted by capping the number of villages to be taken from any district to 40. The adjustment was done to
+ensure that total sample of HGJ villages was approximately equal to 18,000 (±10%). After the total sample of HGJ villages to be
+survey was decided at district level, the sampled villages at district level were further distributed into following three categories
+(based on HGJ population) of villages in each district proportionately, the number of villages of these categories of villages
+available in a district.
+
+
+  a. C1 category: Includes villages with population of fewer than 1,000 individuals
+
+                                                                                                                                     Page 11
+  b. C2 category: Includes villages with a population ranging from 1,000 to 5,000 individuals
+  c. C3 category: Includes villages with a population exceeding 5,000 individuals
+
+Post allocation of the sample villages in the district, we arrived at the final number of HGJ villages to be covered in each State. While
+selecting the villages in the district, simple random sampling without replacement (SRSWOR) technique was used.
+The final sampling of HGJ Villages was done from a sampling frame of 2,17,312 HGJ villages listed in the IMIS of JJM (DDWS) as on
+1st May 2024. Villages with less than 20 households were excluded from the sampling frame. The sampling was done using a macro-
+based algorithm in SPSS covering all the criteria of selections and exclusions mentioned above. Using this method 19,812 HGJ
+Villages were sampled for the survey and 2,37,608 households were sampled for the interviews.
+There was technical committee that guided on the sampling. The minutes of the approval on the sampling process is placed at the
+annexure 1
+The villages were sampled using SRSWOR and is statistically robust at 90% confidence interval and 5% margin of error for district
+level representation. Using the sampling size formula of unlimited population (which is used when the population is more than
+50,000) we get 273 as the desired number of sample per district. It is to be noted that in few villages number of household were less
+than 12 and in such cases all household in that village were sampled
+
+
+
+
+where :
+z is z score
+p̂ is the population proportion
+
+n and n' are sample size
+N is the population size
+
+
+In each village 12 households were selected using simple random sampling method and any adult member of the household was
+interviewed. Apart from the household interview water samples were also collected from the household for checking if they were
+free from contamination. The samples were tested in the third party NABL accredited laboratories.
+The Ministry of Jal Shakti onboarded a third-party survey agency through open tendering, Ipsos Research Private Limited to
+conduct the nationwide survey, where the data was collected in the field from Sep - 2024 to Oct - 2024
+
+
+
+
+3.1.1. Selection of Household and Public Institution
+12 households were randomly selected in each sampled village ensuring sample spread over all hamlet/habitations and having
+proper representation of the village. The field survey team adopted the following methodology for sampling the household in the
+village
+Household Sampling Methodology
+
+
+                                                                                                                                   Page 12
+Household level interviews in HGJ villages
+Step 1: With the help of the Sarpanch/ village representatives a rough sketch of the layout map was prepared (Details mentioned in
+Step 4 of village level activities).
+Step 2: The total number of households in each hamlets/ habitation was captured.
+Step 3: Basis the total number of households in each hamlets/ habitation, the number of households to be covered in
+hamlet/habitation was decided using the following method.
+   i. The total number of households in the village (i.e., sum of all households in all hamlets/ habitations) was calculated.
+  ii. Number of sampled households to be covered in each hamlets/ habitation was determined using the following formula.
+
+
+
+            = Number  of households in hamlets/ habitations
+              Total number of households in the village     * 12 Sample households to be covered in the village
+Illustration for the same is shown in the diagram below:
+
+
+
+
+Step 4: Selection of households: Starting from the north east corner of the hamlet/habitation a household was selected randomly
+and then using the right hand rule method the interviewer selected the next household, using the sample interval calculated for that
+hamlet/habitation. Geographical spread was maintained while selecting households in the hamlet/ habitation. This ensured sample
+spread and proper representation.
+Please Note: Ipsos team ensured, as far as possible that all hamlets/ habitations was covered in the survey.
+Village having households with private/personal tap connection (HGJ Village as per IMIS)
+Scenario 1: In case some households had their own (private/personal) arrangements for drinking water such as Boring / tube bell
+etc and if these households were very few in numbers (less than 10% of total households in the village). During random walk if these
+households get selected then the assessor skipped this households and selected the next which had tap connection.
+Scenario 2: In case more than 10% households (of total households in the village) had their own (private/personal) arrangements for
+drinking water such as Boring / tube bell etc. Then we ensured that the households were drawn in the proportion of coverage in the
+village. During random walk if these households got selected then the assessor covered the household as per the proportion
+decided.
+Scenario 3: In case entire village had no household tap connection then we tried to take a signoff in written from the Sarpanch/
+Village Head/ Village Representative etc. Post which the survey was conducted, and village was reported as not having tap
+connection.
+For village reported having greater than 240 Households
+ A. If the village sampled was greater than 240 households then the village was divided into segments (or subgroups) based on the
+    population of the villages as mentioned in below table:
+    Guide for Segmentation (Hamlet):
+                IMIS Households of the village (Hamlet)                                 No. of subgroup (Hamlet)
+     Less than 240                                                                                                               1
+     More than and equal to 240 and less than 480                                                                                2
+     More than or equal to 480 and less than 720                                                                                 3
+     More than or equal to 720 and less than 960                                                                                 4
+     More than or equal to 960 and less than 1200                                                                                5
+     …….and so on                                                                                                                -
+
+
+                                                                                                                                Page 13
+  B. Upon the successful preparation of these segments in a given village, for Villages with partial coverage and Zero FHTC Villages
+     a random segment was selected; for Villages with partial coverage the segment that had adequate representation of both
+     households with and without tap connections was selected
+  C. Subsequently, 12 households within this selected segment was chosen following the steps mentioned above (i.e., Step 2 to Step
+     4)
+
+
+Visiting Sampled Households
+The assessor visited each of the 12 selected households considering all habitation is covered. This involved physically locating and
+approaching the households for the interview and water quality assessment.
+Household Survey
+The assessor carried out a detailed household survey by interviewing an adult member of the household using a pre-designed
+household questionnaire.
+Screening Households and Water Sampling
+While screening households with Functional Household Tap Connections (FHTCs), out of 12 sampled households, the assessor
+covered one household per hamlet/ habitation to measure the flow rate and two households per PWS scheme for collecting water
+samples.
+On-site Residual Chlorine and pH Measurement
+The assessor tested the pH of the collected water samples on-site using FTK. The data was directly entered into the CAPI tool for
+further analysis
+Selection of Public Institutions
+All available schools, Anganwadi centres, public health centres and wellness centres were covered for selected in the village and
+water from the piped water connection was collected from these institutions if available.
+
+
+3.2. Approach to measuring quantity of water supplied
+ In order to estimate the quantity of water supplied to the household the flow rate was measured using the bucket method. Water
+              Quantity Measurement (Flow Rate) was carried out one household per hamlet/ habitation in each village
+                          Steps to measure quantity of water supplied to households during time of Supply
+
+
+
+
+In the case of households where the connection was directly linked to the storage tap and there was no external tap outside
+                       before the water flows into the storage tank. The following method was used:
+
+
+
+
+For multi-village/regional schemes, water flow was measured at the delivery point to determine the quantity supplied to the village.
+3.3 Methods for tap water quality assessment
+Water quality was tested for all public institutions available in the villages, including schools, AWCs, gram panchayat buildings, public
+health facilities, and wellness centres. Two household per scheme was selected for quality assessment in each village. The following
+
+
+                                                                                                                                   Page 14
+quality tests were carried out for household and Public Institutions in the sampled village- a) Residual Chlorine and PH were tested
+using field test kits (i.e., FTKs) on ground, and b) Total Coliform & E. Coli (Microbiological test), for which the water sample was
+collected and transported to nearby NABL accredited/ recognized lab. The water quality testing for chemical parameters was
+conducted for the water collected from the source of water supply.
+
+                                                            FIELD TEST KITS
+
+
+
+
+                                                        Water Sample collection
+
+Household-level: Water samples was collected from two households per scheme in each village and tested for Microbiological
+Parameters in NABL - accredited labs.
+Source/Scheme: Samples were collected from all PWS sources/schemes and tested for chemical parameters in NABL labs.
+Public Institute: Water sample was collected from two public institutions (i.e., AWC, School, Health Centre) in each village.
+
+
+
+
+3.4 Survey Implementation (Activities performed during, pre and after survey)
+The survey was implemented in three phases and the activities done in each phase is described below:
+
+
+
+
+                                                                                                                                Page 15
+3.5. Survey Quality Assurance Mechanism
+A portal was developed and used for monitoring and tracking the progress of the fieldwork at Village, District and State level. Data
+quality check was also carried out and feedback was given to the field teams through the portal. Mapping of GPS coordinates was
+also done to check if the interviewer on the field was doing the assessment in the correct sampled village.
+
+
+
+                                                                                                                              Page 16
+Different stakeholders had instant access to a range of metrices and updates related to the progress of the field work. The goal of
+implementing this real-time tracking and quality assurance system was to ensure that the data collected is of the highest quality
+possible.
+The dashboard hosted the unprocessed data in real-time, providing a comprehensive overview of the ongoing data collection
+efforts.
+
+
+
+
+                                                                                                                             Page 17
+                                           Assessor monitoring team step-up
+
+
+
+
+Full-fledged team of more than 100+ AMC assessors was set for conducting the real time monitoring and quality check for field
+assessment. The peculiarity of AMC is the fast-paced monitoring and connecting with filed assessor on real time basis to guide.
+3.6. Limitation of the Survey
+This sample survey was conducted from July 2024 to October 2024. Since the implementation work under the Jal Jeevan Mission is
+ongoing in many districts, there may be differences between the survey data and the status at the time of the report's publication.
+For instance, a village where data was collected in June might have had its construction status changed from 'under construction' to
+'completed and functional' by March 2025 when the report is finalized.
+An important limitation of the survey is the inability to cover 57 villages in Manipur due to the ongoing unrest in the state. This
+exclusion could lead to incomplete data representation and may affect the overall findings and conclusions about the state.
+
+
+3.7. Sample Coverage
+Below is the Sample Coverage for FHTC:
+
+
+
+
+3.8. Weight Calculation for analysis and reporting
+The basic objective of weighting sample data was to try and maximize the representativeness of the sample in terms of the size,
+distribution, and characteristics of the study population. As described in the section above we see that the sample units have been
+
+
+                                                                                                                              Page 18
+selected with differing probabilities (C1, C2, C3), hence it is important to weight the results inversely proportional to the unit selection
+probabilities, i.e., the design weight, to reflect the actual situation in the population. For the purpose of analysis and presenting the
+findings, a ‘multiplier’ approach is used to calculate the weights, and is applied for household level analysis. This approach involves
+determining a multiplier for each stage of random sampling. Given the sampling was done separately of three sub stratum of Har
+Ghar Jal (HGJ) villages, namely C1 (villages with population fewer than 1,000 individuals) ,C2 (villages with population ranging from
+1,000 to 5,000 individuals) and C3 (villages with population exceeding 5,000 individuals). The weighting processes is furnished below:
+The PSU-level (Village - level) weights were calculated as below
+PSU level weight = Nij/nij
+Where, Nij = Number of PSUs (or stratum size) of the ith sub-staratum in the jth district nij= Number of PSUs selected from the ith stratum/sub stratum
+of the jth district
+The final weight at household-level was calculated as below
+(Nij÷nij) × (Hsij÷hsij)
+Where, Hsij = total number of households in the sth PSU of the ith sub-stratum of the jth district hsij= total number of households selected surveyed
+from the sth PSU of the ith sub stratum of the jth district.
+The household level analysis has been done by using the final weight mentioned above i.e., (Nij÷nij) × (Hsij÷hsij). The percentages for
+all household level findings in this report are estimated percentages after applying the weights.
+The findings for the data collected at village level and public institutions have been reported as sample proportions.
+Estimated households after applying weights is shown in annexure 2
+
+
+
+
+                                                                                                                                                  Page 19
+                         Chapter 4: State Snapshot: Madhya Pradesh
+4.1. Demographics
+ Rural Population:                                                                                                        5,97,69,400
+ Total Household:                                                                                                             11,18,110
+ Total FHTC:                                                                                                                 74,43,180
+ Total Number of District:                                                                                                           52
+ Number of HGJ District:                                                                                                               2
+ Number of HGJ (Har Ghar Jal) reported districts:                                                                                      2
+ Number of HGJ (Har Ghar Jal) certified districts:                                                                                     1
+ Number of Aspirational districts:                                                                                                     8
+ Number of SC/ST dominated districts:                                                                                                 11
+ Number of JE/AES (Japanese encephalitis (JE/ Acute
+                                                                                                                                      0
+ encephalitis syndrome) affected district:
+ Number of districts with QA (Quality Affected) habitations:                                                                          0
+
+4.2. Access to Tap Water Connection
+               Access to Tap Water Connection                                                   Response
+ Type of system available in the State to apply for a household
+                                                                     Apply with Sarpanch or Panchayat member
+ tap water connection:
+ Time Required to set up a household tap water connection in
+                                                                     No timeline
+ the state:
+ Maintenance of Consumer list at the state level:                    Not maintained by local Panchayat.
+ Is the Consumer list available Digitally:                           No
+
+Note - The figure reported in chapter 4 is based on the State level interview
+4.3. Water Infrastructure
+                      Water Infrastructure                                                      Response
+ Length of Supply network laid under JJM:                                                                                           0
+ Number of Water Treatment Plants available:                                                                                        5
+ Number of reservoir available:                                                    response for this question not received from state
+ Capacity of solar power for water supply system:                                  response for this question not received from state
+
+
+
+4.4. Status of Quantity of water produced at State level
+volume of water produced
+                            Type of Source                                                 Quantity (in MCM)
+ Surface water                                                                     response for this question not received from state
+ Ground water                                                                      response for this question not received from state
+ Spring water                                                                      response for this question not received from state
+
+*MCM*= Million cubic meters
+Cost incurred in last 1 year (in Rs. per Kilo Liter): 0
+
+
+
+
+                                                                                                                                 Page 20
+4.5. Status of asset Quality of drinking water at state level
+             Status of asset Quality of drinking water                                      Response
+ Frequency of Collection of water Samples for Quality Testing    response for this question not received from state
+ Has the state defined any role of Pani Samiti in testing &
+                                                                 response for this question not received from state
+ collection of water samples:
+ Is there any SOP present for water quality monitoring           response for this question not received from state
+ Type of monitoring system in place to deal with any
+                                                                 response for this question not received from state
+ contamination found in water sample:
+ Type of monitoring system for Bacteriological parameters:       response for this question not received from state
+ Type of disinfection system being used:                         response for this question not received from state
+ Method of controlling disinfection in a water supply scheme:    response for this question not received from state
+ Person in charge for monitoring the accreditation and
+                                                                 response for this question not received from state
+ performance of labs
+
+
+
+4.6. Operations and Maintenance
+                    Responsibility of O&M                                                  Percentage
+ GP / VWSC directly                                                                                                     100
+ GP / VWSC through contract                                                                                               0
+ PHED / RWS / PWD directly                                                                                                0
+ PHED / RWS / PWD through contract                                                                                        0
+ Others                                                                                                                   0
+
+
+
+
+Institutional arrangement to ensure effective operation of water supply schemes:
+Handed over to local body
+Structure of O&M at State level:
+Maintained by local panchayat
+
+
+
+4.7 Water Source Reported
+                    Water Sources Reported                                                  Response
+ Surface water                                                                                                         3,925
+ Spring                                                                                                                  100
+ Groundwater                                                                                                          16,547
+
+4.8. Status of service delivery related grievances and redressal
+   Status of service delivery related grievances and redressal                                Response
+ Type of Grievance                                               Call centre with toll free number
+ Total number of grievances reported/ received in the last one
+                                                                                                                      97,857
+ year:
+
+
+                                                                                                                       Page 21
+   Status of service delivery related grievances and redressal                             Response
+ Total number of grievances resolved in the last one year:                                                             90,219
+ Average time for resolution of complain:                                                                             7 Days
+
+4.9. Financial Sustainability
+ Total amount incurred & outstanding under the following head
+                                                                  Amount Incurred (In Lakhs)   Amount Outstanding (In Lakhs)
+   for the operation and maintenance in the last financial year
+ Electricity                                                                               0                               0
+ Chemicals                                                                                 0                               0
+ Manpower                                                                                  0                               0
+ Cost of repairs                                                                           0                               0
+ Other's                                                                                   0                               0
+
+
+
+
+                                                                                                                        Page 22
+                                           Chapter 5: Survey Results
+5.1. Coverage of the Survey
+       Number of districts Covered : 52
+       Number of Village Covered : 1,258
+       Number of Household Covered : 15,094
+
+5.2. Functionality Assessment of Household tap Connections
+5.2.1. Availability of Tap water Connection (Excluding Private Tap connection)
+The objective of Jal Jeevan Mission is to provide tap water connection to households in a village. In this section the information
+related to the availability of water supply scheme and availability of tap water connection in the household is presented.
+Availability of Tap Water Connection at HH (Excluding Private Tap connection)
+At Household level 98.4% tap water connection was found available.
+
+
+
+
+                                        Availability of Tap Water Connection at HH- District Wise
+                             District                                           Availability of Tap Water Connection at HH
+ Agar                                                                                                                         98.9%
+ Alirajpur                                                                                                                    96.4%
+ Anuppur                                                                                                                      98.3%
+ Ashoknagar                                                                                                                   99.2%
+ Balaghat                                                                                                                    100.0%
+ Barwani                                                                                                                     100.0%
+ Betul                                                                                                                        99.5%
+ Bhind                                                                                                                        97.5%
+ Bhopal                                                                                                                       91.9%
+ Burhanpur                                                                                                                     99.1%
+ Chhatarpur                                                                                                                   95.0%
+ Chhindwara                                                                                                                   98.8%
+ Damoh                                                                                                                        93.2%
+ Datia                                                                                                                        94.5%
+ Dewas                                                                                                                        98.2%
+ Dhar                                                                                                                          99.1%
+ Dindori                                                                                                                      99.7%
+ Guna                                                                                                                         99.8%
+ Gwalior                                                                                                                       97.1%
+ Harda                                                                                                                        95.8%
+ Hoshangabad                                                                                                                   97.1%
+ Indore                                                                                                                      100.0%
+
+
+                                                                                                                               Page 23
+                          District                                    Availability of Tap Water Connection at HH
+Jabalpur                                                                                                            96.7%
+Jhabua                                                                                                              95.5%
+Katni                                                                                                               94.9%
+Khandwa                                                                                                             99.8%
+Khargone                                                                                                           100.0%
+Mandla                                                                                                             100.0%
+Mandsaur                                                                                                            92.4%
+Morena                                                                                                              99.5%
+Narsinghpur                                                                                                         98.5%
+Neemuch                                                                                                            100.0%
+Niwari                                                                                                             100.0%
+Panna                                                                                                               98.4%
+Raisen                                                                                                               97.1%
+Rajgarh                                                                                                             99.0%
+Ratlam                                                                                                              97.0%
+Rewa                                                                                                                97.6%
+Sagar                                                                                                              100.0%
+Satna                                                                                                               96.2%
+Sehore                                                                                                              99.2%
+Seoni                                                                                                               98.5%
+Shahdol                                                                                                            100.0%
+Shajapur                                                                                                           100.0%
+Sheopur                                                                                                            100.0%
+Shivpuri                                                                                                           100.0%
+Sidhi                                                                                                               94.7%
+Singrouli                                                                                                           91.9%
+Tikamgarh                                                                                                          100.0%
+Ujjain                                                                                                             100.0%
+Umaria                                                                                                              99.0%
+Vidisha                                                                                                            100.0%
+
+Availability of Tap Water Connection at Households – Households having PWS Scheme+ Households with their own arrangement
+                     with premises State Numbers of Household with Tap Connection through PWS Scheme
+                  Numbers of Household with Tap Connection through PWS          HHs with their own arrangement within
+   District
+                                        Scheme                                                 premises
+Agar                                                                 283                                                 0
+Alirajpur                                                            268                                                 1
+Anuppur                                                              272                                                 1
+Ashoknagar                                                           266                                                 7
+Balaghat                                                             324                                                 0
+Barwani                                                              276                                                 0
+Betul                                                                286                                                 1
+Bhind                                                                268                                                 1
+Bhopal                                                               237                                                22
+Burhanpur                                                             310                                                0
+Chhatarpur                                                           265                                                 2
+Chhindwara                                                           243                                                 5
+Damoh                                                                250                                                 0
+Datia                                                                247                                                 1
+Dewas                                                                270                                                 4
+Dhar                                                                 467                                                 8
+Dindori                                                              275                                                 0
+Guna                                                                 262                                                 0
+Gwalior                                                              273                                                 8
+Harda                                                                256                                                 8
+Hoshangabad                                                          234                                                25
+Indore                                                               468                                                12
+Jabalpur                                                             266                                                 2
+
+
+                                                                                                                     Page 24
+                    Numbers of Household with Tap Connection through PWS             HHs with their own arrangement within
+    District
+                                          Scheme                                                    premises
+ Jhabua                                                                272                                                    1
+ Katni                                                                 227                                                    1
+ Khandwa                                                               394                                                    1
+ Khargone                                                              396                                                    0
+ Mandla                                                                276                                                    0
+ Mandsaur                                                               261                                                   1
+ Morena                                                                268                                                    4
+ Narsinghpur                                                           270                                                    1
+ Neemuch                                                               276                                                    0
+ Niwari                                                                276                                                    0
+ Panna                                                                 260                                                    1
+ Raisen                                                                269                                                    1
+ Rajgarh                                                                413                                                   3
+ Ratlam                                                                256                                                    2
+ Rewa                                                                  243                                                   18
+ Sagar                                                                 276                                                    0
+ Satna                                                                 268                                                    5
+ Sehore                                                                267                                                    6
+ Seoni                                                                  261                                                   4
+ Shahdol                                                               276                                                    0
+ Shajapur                                                              276                                                    0
+ Sheopur                                                               276                                                    0
+ Shivpuri                                                              275                                                    1
+ Sidhi                                                                 255                                                   13
+ Singrouli                                                              216                                                  15
+ Tikamgarh                                                             276                                                    0
+ Ujjain                                                                276                                                    0
+ Umaria                                                                254                                                    6
+ Vidisha                                                               258                                                    6
+
+5.2.2. Availability of Working tap connection at Household
+83.4% of household have working tap connection.
+
+
+
+
+                               Working status of tap connection at household level District Wise
+                            District                                        Availability of working tap connections
+ Agar                                                                                                                   72.2%
+ Alirajpur                                                                                                              29.0%
+ Anuppur                                                                                                                95.5%
+ Ashoknagar                                                                                                             58.1%
+ Balaghat                                                                                                               98.1%
+
+
+                                                                                                                         Page 25
+                              District                                           Availability of working tap connections
+ Barwani                                                                                                                      100.0%
+ Betul                                                                                                                         92.0%
+ Bhind                                                                                                                         33.7%
+ Bhopal                                                                                                                        78.8%
+ Burhanpur                                                                                                                    100.0%
+ Chhatarpur                                                                                                                    97.7%
+ Chhindwara                                                                                                                    79.9%
+ Damoh                                                                                                                         96.9%
+ Datia                                                                                                                         54.4%
+ Dewas                                                                                                                         95.8%
+ Dhar                                                                                                                          77.5%
+ Dindori                                                                                                                      100.0%
+ Guna                                                                                                                          92.7%
+ Gwalior                                                                                                                       68.5%
+ Harda                                                                                                                         76.4%
+ Hoshangabad                                                                                                                    77.1%
+ Indore                                                                                                                        68.2%
+ Jabalpur                                                                                                                      86.5%
+ Jhabua                                                                                                                        68.8%
+ Katni                                                                                                                         89.4%
+ Khandwa                                                                                                                       89.9%
+ Khargone                                                                                                                      99.7%
+ Mandla                                                                                                                        98.2%
+ Mandsaur                                                                                                                      93.2%
+ Morena                                                                                                                        64.9%
+ Narsinghpur                                                                                                                   99.4%
+ Neemuch                                                                                                                        96.1%
+ Niwari                                                                                                                        99.2%
+ Panna                                                                                                                         70.6%
+ Raisen                                                                                                                         75.1%
+ Rajgarh                                                                                                                       97.7%
+ Ratlam                                                                                                                         82.1%
+ Rewa                                                                                                                          32.9%
+ Sagar                                                                                                                         65.5%
+ Satna                                                                                                                         53.2%
+ Sehore                                                                                                                         89.1%
+ Seoni                                                                                                                         94.2%
+ Shahdol                                                                                                                      100.0%
+ Shajapur                                                                                                                      69.5%
+ Sheopur                                                                                                                       73.4%
+ Shivpuri                                                                                                                      99.3%
+ Sidhi                                                                                                                         45.2%
+ Singrouli                                                                                                                     24.9%
+ Tikamgarh                                                                                                                     79.2%
+ Ujjain                                                                                                                        79.5%
+ Umaria                                                                                                                        80.9%
+ Vidisha                                                                                                                       89.0%
+
+5.2.3. Quantity of Water Supplied at Households (≥55 LPCD)
+As per the JJM operational guidelines, the quantity (in litre) of water supplied per person per day should meet the service level of 55
+LPCD.
+Adequacy levels: ≥ 55 LPCD (Meets the required service level)).
+Partially Adequate: 40–55 LPCD (Falls below the standard but still provides some level of service.
+Inadequate : < 40 LPCD (Does not meet basic water supply needs)
+To arrive at the quantity of water received by households, the flow rate was measured using the bucket method in one household
+per hamlet/ habitation in each village. The quantity of water supplied per minute was measured using a graduated bucket to
+
+
+                                                                                                                                Page 26
+capture the volume of water supplied and a stopwatch to measure time. Daily water quantity was calculated by multiplying flow
+rate to supply duration. If households in a village reported that the tap water was not supplied daily, then the LPCD was calculated
+using weekly estimate
+Quantity of water Supplied at Households
+The overall Adequate quantity (>55 LPCD) received at household level is 67.0%, 9.0% of the household receive Partially adequate
+quantity (> 40 LPCD -< 55 LPCD) whereas 24.0% of the household receive Inadequate quantity (<40 LPCD).
+
+
+
+
+                                             Quantity of water Supplied at Household
+                     Adequate quantity (>55        Partially adequate quantity (> 40 LPCD -< 55       Inadequate quantity (<40
+     District
+                            LPCD)                                     LPCD)                                   LPCD)
+ Agar                                    87.3%                                               5.7%                             7.0%
+ Alirajpur                              43.0%                                              12.8%                           44.2%
+ Anuppur                                85.5%                                              10.9%                              3.6%
+ Ashoknagar                             85.7%                                               14.3%                            0.0%
+ Balaghat                                83.4%                                               6.5%                            10.1%
+ Barwani                                88.9%                                                 2.1%                            8.9%
+ Betul                                  86.0%                                                6.5%                             7.5%
+ Bhind                                  82.5%                                                0.0%                           17.5%
+ Bhopal                                 74.0%                                               13.3%                           12.7%
+ Burhanpur                               65.4%                                               7.5%                           27.0%
+ Chhatarpur                              97.5%                                               0.0%                             2.5%
+ Chhindwara                             34.2%                                               17.4%                           48.3%
+ Damoh                                  80.8%                                               11.0%                             8.2%
+ Datia                                  66.7%                                                4.0%                          29.3%
+ Dewas                                  39.0%                                              15.6%                            45.4%
+ Dhar                                    57.3%                                              11.4%                           31.3%
+ Dindori                                 91.3%                                               4.8%                             3.8%
+ Guna                                   86.5%                                                0.0%                           13.5%
+ Gwalior                                 84.1%                                              13.4%                             2.4%
+ Harda                                   81.0%                                              11.3%                             7.7%
+ Hoshangabad                            98.4%                                                1.6%                            0.0%
+ Indore                                 53.7%                                              18.6%                            27.7%
+ Jabalpur                               88.0%                                                1.5%                           10.5%
+ Jhabua                                 63.3%                                              12.7%                           24.0%
+ Katni                                  44.0%                                                0.0%                          56.0%
+ Khandwa                                65.0%                                              12.4%                           22.6%
+ Khargone                               85.5%                                                7.2%                             7.2%
+ Mandla                                 85.0%                                                1.3%                           13.8%
+ Mandsaur                               40.5%                                              16.7%                           42.9%
+ Morena                                 96.0%                                                1.2%                             2.8%
+ Narsinghpur                             12.2%                                               0.0%                           87.8%
+
+
+                                                                                                                             Page 27
+                    Adequate quantity (>55        Partially adequate quantity (> 40 LPCD -< 55        Inadequate quantity (<40
+     District
+                           LPCD)                                     LPCD)                                    LPCD)
+ Neemuch                               64.8%                                               12.1%                           23.0%
+ Niwari                               100.0%                                               0.0%                              0.0%
+ Panna                                   7.8%                                              0.0%                            92.2%
+ Raisen                                95.8%                                                2.1%                              2.1%
+ Rajgarh                               64.3%                                              10.6%                             25.1%
+ Ratlam                                63.8%                                              15.0%                             21.3%
+ Rewa                                  90.5%                                               0.0%                              9.5%
+ Sagar                                  74.4%                                             16.0%                              9.6%
+ Satna                                  71.7%                                              11.7%                            16.7%
+ Sehore                                68.9%                                                9.4%                            21.7%
+ Seoni                                 96.2%                                                3.8%                             0.0%
+ Shahdol                                97.3%                                              0.0%                              2.7%
+ Shajapur                              43.5%                                               4.9%                             51.6%
+ Sheopur                               82.8%                                               6.5%                             10.8%
+ Shivpuri                               97.7%                                              2.3%                              0.0%
+ Sidhi                                  91.7%                                               8.3%                             0.0%
+ Singrouli                              87.5%                                             12.5%                              0.0%
+ Tikamgarh                              77.3%                                             13.6%                               9.1%
+ Ujjain                                34.3%                                               9.9%                             55.7%
+ Umaria                                 14.6%                                               1.2%                            84.1%
+ Vidisha                               70.6%                                              10.8%                             18.6%
+
+5.2.4. Quality of Water Supplied at Households
+Water samples were collected from two households per source or scheme, where respondents reported having working tap
+connections. Collected water samples from the households, were tested for three types of parameters: E-Coli, total coliform which
+were tested in the NABL-accredited labs, and on-site testing for pH was conducted.
+                                            Quality of Water supplied at Household.
+
+
+
+
+                                      Quality of Water supplied at Household District Wise
+                   District                                               Availability of potable water
+ Agar                                                                                                                       65.4%
+ Alirajpur                                                                                                                 100.0%
+ Anuppur                                                                                                                      0.0%
+ Ashoknagar                                                                                                                  21.9%
+ Balaghat                                                                                                                    91.7%
+ Barwani                                                                                                                   100.0%
+ Betul                                                                                                                      66.8%
+ Bhind                                                                                                                      56.6%
+ Bhopal                                                                                                                     56.9%
+ Burhanpur                                                                                                                  63.3%
+
+
+                                                                                                                             Page 28
+               District                                       Availability of potable water
+ Chhatarpur                                                                                     60.1%
+ Chhindwara                                                                                    64.2%
+ Damoh                                                                                         33.5%
+ Datia                                                                                          52.1%
+ Dewas                                                                                         58.5%
+ Dhar                                                                                          63.3%
+ Dindori                                                                                         0.0%
+ Guna                                                                                          79.9%
+ Gwalior                                                                                       20.9%
+ Harda                                                                                         93.8%
+ Hoshangabad                                                                                    61.8%
+ Indore                                                                                        33.0%
+ Jabalpur                                                                                      54.3%
+ Jhabua                                                                                       100.0%
+ Katni                                                                                         89.3%
+ Khandwa                                                                                       35.2%
+ Khargone                                                                                      89.0%
+ Mandla                                                                                        44.8%
+ Mandsaur                                                                                       71.1%
+ Morena                                                                                        25.2%
+ Narsinghpur                                                                                  100.0%
+ Neemuch                                                                                       93.6%
+ Niwari                                                                                        59.9%
+ Panna                                                                                           0.0%
+ Raisen                                                                                        73.9%
+ Rajgarh                                                                                       48.2%
+ Ratlam                                                                                        82.6%
+ Rewa                                                                                            0.0%
+ Sagar                                                                                         58.3%
+ Satna                                                                                          71.4%
+ Sehore                                                                                        82.6%
+ Seoni                                                                                          48.1%
+ Shahdol                                                                                       48.5%
+ Shajapur                                                                                      76.7%
+ Sheopur                                                                                       63.0%
+ Shivpuri                                                                                      36.4%
+ Sidhi                                                                                        100.0%
+ Singrouli                                                                                     56.7%
+ Tikamgarh                                                                                     68.0%
+ Ujjain                                                                                        35.3%
+ Umaria                                                                                          0.0%
+ Vidisha                                                                                       80.7%
+
+5.2.5. Regularity of Water Supplied at Households
+                                    Regular water supply as per schedule
+
+
+
+
+                                                                                                Page 29
+               Household receiving regular water supply District Wise
+              District                                                  Regular
+Agar                                                                              59.5%
+Alirajpur                                                                         25.8%
+Anuppur                                                                           90.4%
+Ashoknagar                                                                        54.5%
+Balaghat                                                                          90.7%
+Barwani                                                                           91.7%
+Betul                                                                             95.7%
+Bhind                                                                             25.0%
+Bhopal                                                                            80.4%
+Burhanpur                                                                         79.3%
+Chhatarpur                                                                        95.4%
+Chhindwara                                                                        73.7%
+Damoh                                                                             82.5%
+Datia                                                                              33.1%
+Dewas                                                                             94.7%
+Dhar                                                                              75.8%
+Dindori                                                                           98.9%
+Guna                                                                              70.4%
+Gwalior                                                                           59.9%
+Harda                                                                             73.8%
+Hoshangabad                                                                       67.3%
+Indore                                                                             59.1%
+Jabalpur                                                                          64.3%
+Jhabua                                                                            71.0%
+Katni                                                                             69.3%
+Khandwa                                                                           83.9%
+Khargone                                                                          91.2%
+Mandla                                                                            88.6%
+Mandsaur                                                                          76.5%
+Morena                                                                            61.0%
+Narsinghpur                                                                       76.6%
+Neemuch                                                                           77.6%
+Niwari                                                                            98.2%
+Panna                                                                              43.1%
+Raisen                                                                            75.2%
+Rajgarh                                                                           93.1%
+Ratlam                                                                            82.9%
+Rewa                                                                              29.5%
+Sagar                                                                             63.7%
+
+
+                                                                                  Page 30
+                             District                                                         Regular
+ Satna                                                                                                  46.6%
+ Sehore                                                                                                 85.8%
+ Seoni                                                                                                  95.2%
+ Shahdol                                                                                                89.4%
+ Shajapur                                                                                               69.3%
+ Sheopur                                                                                                68.8%
+ Shivpuri                                                                                               97.3%
+ Sidhi                                                                                                  44.5%
+ Singrouli                                                                                              33.4%
+ Tikamgarh                                                                                              78.8%
+ Ujjain                                                                                                 77.2%
+ Umaria                                                                                                 74.0%
+ Vidisha                                                                                                87.3%
+
+
+
+
+5.2.6. Functionality Status of Household Tap Connection
+                                Functionality Status of Household Tap Connection.
+
+
+
+
+                                 Functionality Status of Household Tap Connection
+             District                          Availability of functional household tap connections
+ Agar                                                                                                   59.5%
+ Alirajpur                                                                                              25.8%
+ Anuppur                                                                                                 0.0%
+ Ashoknagar                                                                                             21.9%
+ Balaghat                                                                                               83.4%
+
+
+                                                                                                         Page 31
+           District                                  Availability of functional household tap connections
+ Barwani                                                                                                              88.9%
+ Betul                                                                                                                66.8%
+ Bhind                                                                                                                25.0%
+ Bhopal                                                                                                               56.9%
+ Burhanpur                                                                                                            63.3%
+ Chhatarpur                                                                                                           60.1%
+ Chhindwara                                                                                                           34.2%
+ Damoh                                                                                                                33.5%
+ Datia                                                                                                                 33.1%
+ Dewas                                                                                                                39.0%
+ Dhar                                                                                                                 57.3%
+ Dindori                                                                                                               0.0%
+ Guna                                                                                                                 70.4%
+ Gwalior                                                                                                              20.9%
+ Harda                                                                                                                73.8%
+ Hoshangabad                                                                                                          61.8%
+ Indore                                                                                                               33.0%
+ Jabalpur                                                                                                             54.3%
+ Jhabua                                                                                                               63.3%
+ Katni                                                                                                                44.0%
+ Khandwa                                                                                                              35.2%
+ Khargone                                                                                                             85.5%
+ Mandla                                                                                                               44.8%
+ Mandsaur                                                                                                             40.5%
+ Morena                                                                                                               25.2%
+ Narsinghpur                                                                                                          12.2%
+ Neemuch                                                                                                              64.8%
+ Niwari                                                                                                               59.9%
+ Panna                                                                                                                 0.0%
+ Raisen                                                                                                               73.9%
+ Rajgarh                                                                                                              48.2%
+ Ratlam                                                                                                               63.8%
+ Rewa                                                                                                                  0.0%
+ Sagar                                                                                                                58.3%
+ Satna                                                                                                                46.6%
+ Sehore                                                                                                               68.9%
+ Seoni                                                                                                                 48.1%
+ Shahdol                                                                                                              48.5%
+ Shajapur                                                                                                             43.5%
+ Sheopur                                                                                                              63.0%
+ Shivpuri                                                                                                             36.4%
+ Sidhi                                                                                                                44.5%
+ Singrouli                                                                                                            33.4%
+ Tikamgarh                                                                                                            68.0%
+ Ujjain                                                                                                               34.3%
+ Umaria                                                                                                                0.0%
+ Vidisha                                                                                                              70.6%
+
+5.3. User Satisfaction on Quality, Quantity and Pressure
+5.3.1. User Satisfaction on Quantity of Water Supplied
+Respondent in the households were asked whether their daily household requirement of water is met or not. If the user’s daily
+requirement of water is met, the user is satisfied with quantity of water.
+Perception on Satisfaction with Quantity
+
+
+
+
+                                                                                                                       Page 32
+                         Perception on Satisfaction with Quantity District Wise
+              District                                             Satisfied with quantity
+Agar                                                                                          89.1%
+Alirajpur                                                                                    30.8%
+Anuppur                                                                                      96.2%
+Ashoknagar                                                                                   55.2%
+Balaghat                                                                                     92.0%
+Barwani                                                                                      61.6%
+Betul                                                                                        98.0%
+Bhind                                                                                        37.6%
+Bhopal                                                                                       71.0%
+Burhanpur                                                                                    65.9%
+Chhatarpur                                                                                   97.7%
+Chhindwara                                                                                   81.0%
+Damoh                                                                                        95.5%
+Datia                                                                                        40.5%
+Dewas                                                                                        93.2%
+Dhar                                                                                         76.6%
+Dindori                                                                                      99.3%
+Guna                                                                                          77.1%
+Gwalior                                                                                      62.5%
+Harda                                                                                        70.2%
+Hoshangabad                                                                                  72.9%
+Indore                                                                                       58.2%
+Jabalpur                                                                                     81.9%
+Jhabua                                                                                       78.5%
+Katni                                                                                        90.3%
+Khandwa                                                                                      60.4%
+Khargone                                                                                     69.3%
+Mandla                                                                                       93.9%
+Mandsaur                                                                                      77.1%
+Morena                                                                                       57.6%
+Narsinghpur                                                                                  84.9%
+Neemuch                                                                                      90.1%
+Niwari                                                                                        98.1%
+Panna                                                                                        82.6%
+Raisen                                                                                       79.7%
+Rajgarh                                                                                      95.4%
+Ratlam                                                                                       88.3%
+Rewa                                                                                         31.0%
+Sagar                                                                                        70.3%
+
+
+                                                                                              Page 33
+                       District                                                     Satisfied with quantity
+ Satna                                                                                                             51.6%
+ Sehore                                                                                                            87.5%
+ Seoni                                                                                                             97.8%
+ Shahdol                                                                                                           96.3%
+ Shajapur                                                                                                          70.6%
+ Sheopur                                                                                                           59.5%
+ Shivpuri                                                                                                          96.9%
+ Sidhi                                                                                                             56.4%
+ Singrouli                                                                                                         39.2%
+ Tikamgarh                                                                                                         86.0%
+ Ujjain                                                                                                            82.6%
+ Umaria                                                                                                            91.7%
+ Vidisha                                                                                                           95.5%
+
+5.3.2. User Satisfaction on Quality of Water Supplied
+Respondent in the households were asked whether they are satisfied with overall quality of water supplied or not. 96.3% of
+households reported satisfied with quality of water.
+Perception on Satisfaction with Quality
+
+
+
+
+                                          Perception on Satisfaction with Quality District Wise
+                        District                                                      Satisfied with quality
+ Agar                                                                                                              99.7%
+ Alirajpur                                                                                                         68.6%
+ Anuppur                                                                                                          100.0%
+ Ashoknagar                                                                                                        78.6%
+ Balaghat                                                                                                          99.4%
+ Barwani                                                                                                          100.0%
+ Betul                                                                                                            100.0%
+ Bhind                                                                                                             98.8%
+ Bhopal                                                                                                            94.2%
+ Burhanpur                                                                                                        100.0%
+ Chhatarpur                                                                                                        99.2%
+ Chhindwara                                                                                                         98.1%
+ Damoh                                                                                                             93.6%
+ Datia                                                                                                             76.9%
+ Dewas                                                                                                             98.4%
+ Dhar                                                                                                              96.4%
+ Dindori                                                                                                          100.0%
+ Guna                                                                                                              96.9%
+ Gwalior                                                                                                           94.9%
+ Harda                                                                                                             92.0%
+
+                                                                                                                    Page 34
+                        District                                                  Satisfied with quality
+ Hoshangabad                                                                                                            93.3%
+ Indore                                                                                                                  91.5%
+ Jabalpur                                                                                                               99.5%
+ Jhabua                                                                                                                 74.9%
+ Katni                                                                                                                  98.6%
+ Khandwa                                                                                                                 97.4%
+ Khargone                                                                                                              100.0%
+ Mandla                                                                                                                100.0%
+ Mandsaur                                                                                                               92.6%
+ Morena                                                                                                                 93.0%
+ Narsinghpur                                                                                                            96.3%
+ Neemuch                                                                                                                94.4%
+ Niwari                                                                                                                100.0%
+ Panna                                                                                                                 100.0%
+ Raisen                                                                                                                 97.2%
+ Rajgarh                                                                                                               100.0%
+ Ratlam                                                                                                                 96.2%
+ Rewa                                                                                                                   97.7%
+ Sagar                                                                                                                  97.7%
+ Satna                                                                                                                  92.4%
+ Sehore                                                                                                                 98.7%
+ Seoni                                                                                                                  99.7%
+ Shahdol                                                                                                                99.6%
+ Shajapur                                                                                                               98.5%
+ Sheopur                                                                                                                92.4%
+ Shivpuri                                                                                                               99.9%
+ Sidhi                                                                                                                  98.4%
+ Singrouli                                                                                                              95.4%
+ Tikamgarh                                                                                                               98.1%
+ Ujjain                                                                                                                 99.6%
+ Umaria                                                                                                                 99.9%
+ Vidisha                                                                                                                 94.1%
+
+5.3.3. User Satisfaction on Pressure of Water Supplied
+Respondent in the households who reported having tap connections were asked whether they are satisfied with overall pressure of
+water or not. 78.7% were satisfied with the overall pressure of water.
+Perception on satisfaction with Pressure
+
+
+
+
+                                      Perception on Satisfaction with Pressure District Wise
+                       District                                                 Satisfied with pressure
+ Agar                                                                                                                   53.0%
+
+                                                                                                                         Page 35
+                      District                                               Satisfied with pressure
+ Alirajpur                                                                                                            32.2%
+ Anuppur                                                                                                              94.8%
+ Ashoknagar                                                                                                           55.6%
+ Balaghat                                                                                                              89.1%
+ Barwani                                                                                                              93.9%
+ Betul                                                                                                               100.0%
+ Bhind                                                                                                                 40.1%
+ Bhopal                                                                                                               64.4%
+ Burhanpur                                                                                                            85.8%
+ Chhatarpur                                                                                                           97.0%
+ Chhindwara                                                                                                           70.5%
+ Damoh                                                                                                                94.3%
+ Datia                                                                                                                 41.5%
+ Dewas                                                                                                                90.9%
+ Dhar                                                                                                                 72.9%
+ Dindori                                                                                                              98.0%
+ Guna                                                                                                                 79.0%
+ Gwalior                                                                                                              54.3%
+ Harda                                                                                                                68.5%
+ Hoshangabad                                                                                                           71.7%
+ Indore                                                                                                               64.6%
+ Jabalpur                                                                                                             75.0%
+ Jhabua                                                                                                               78.3%
+ Katni                                                                                                                 78.1%
+ Khandwa                                                                                                               81.2%
+ Khargone                                                                                                             91.9%
+ Mandla                                                                                                               88.5%
+ Mandsaur                                                                                                             73.9%
+ Morena                                                                                                               63.7%
+ Narsinghpur                                                                                                          79.7%
+ Neemuch                                                                                                              77.6%
+ Niwari                                                                                                               99.7%
+ Panna                                                                                                                 81.8%
+ Raisen                                                                                                                81.1%
+ Rajgarh                                                                                                               94.1%
+ Ratlam                                                                                                               72.7%
+ Rewa                                                                                                                  32.1%
+ Sagar                                                                                                                 71.6%
+ Satna                                                                                                                46.6%
+ Sehore                                                                                                               84.2%
+ Seoni                                                                                                                97.0%
+ Shahdol                                                                                                              97.5%
+ Shajapur                                                                                                              71.2%
+ Sheopur                                                                                                              76.2%
+ Shivpuri                                                                                                             97.0%
+ Sidhi                                                                                                                57.9%
+ Singrouli                                                                                                            37.8%
+ Tikamgarh                                                                                                            88.5%
+ Ujjain                                                                                                               67.6%
+ Umaria                                                                                                               77.8%
+ Vidisha                                                                                                              92.5%
+
+5.4. Management of water service delivery at village level (O&M)
+Operation & maintenance is important for ensuring functionality of household tap connections. Management and O&M of the water
+supply scheme by the Gram Panchayat and/ or its sub-committee, i.e. VWSC/ Paani Samiti/ User Group, etc., recovery of user
+charges and full O&M recovery will form the cornerstone of the long-term sustainability of the scheme.
+5.4.1. Availability of VWSC/Paani Samiti
+
+                                                                                                                       Page 36
+43.5% of villages have VWSC/Paani Samiti present.
+
+
+
+
+                                         Availability of VWSC/Paani Samiti District Wise
+             District                                     Availability of VWSC/Paani Samiti in the village
+ Agar                                                                                                        66.2%
+ Alirajpur                                                                                                   59.9%
+ Anuppur                                                                                                      0.0%
+ Ashoknagar                                                                                                  65.2%
+ Balaghat                                                                                                    26.0%
+ Barwani                                                                                                     43.2%
+ Betul                                                                                                       16.8%
+ Bhind                                                                                                         4.4%
+ Bhopal                                                                                                      61.0%
+ Burhanpur                                                                                                   41.9%
+ Chhatarpur                                                                                                  30.3%
+ Chhindwara                                                                                                  23.8%
+ Damoh                                                                                                       34.6%
+ Datia                                                                                                        0.0%
+ Dewas                                                                                                       44.3%
+ Dhar                                                                                                        62.5%
+ Dindori                                                                                                     26.1%
+ Guna                                                                                                        63.3%
+ Gwalior                                                                                                     27.8%
+ Harda                                                                                                       56.8%
+ Hoshangabad                                                                                                 49.8%
+ Indore                                                                                                      37.0%
+ Jabalpur                                                                                                    30.2%
+ Jhabua                                                                                                      36.5%
+ Katni                                                                                                       22.5%
+ Khandwa                                                                                                     30.6%
+ Khargone                                                                                                    45.7%
+ Mandla                                                                                                      13.2%
+ Mandsaur                                                                                                    46.4%
+ Morena                                                                                                       21.1%
+ Narsinghpur                                                                                                 48.9%
+ Neemuch                                                                                                      65.1%
+ Niwari                                                                                                      37.9%
+ Panna                                                                                                       27.6%
+ Raisen                                                                                                      30.5%
+ Rajgarh                                                                                                     48.6%
+ Ratlam                                                                                                      64.2%
+ Rewa                                                                                                        81.3%
+
+                                                                                                              Page 37
+             District                                        Availability of VWSC/Paani Samiti in the village
+ Sagar                                                                                                             26.1%
+ Satna                                                                                                             74.4%
+ Sehore                                                                                                            95.5%
+ Seoni                                                                                                             26.0%
+ Shahdol                                                                                                           69.9%
+ Shajapur                                                                                                          60.6%
+ Sheopur                                                                                                           28.6%
+ Shivpuri                                                                                                           75.1%
+ Sidhi                                                                                                             95.6%
+ Singrouli                                                                                                         69.8%
+ Tikamgarh                                                                                                           8.5%
+ Ujjain                                                                                                            52.4%
+ Umaria                                                                                                              9.4%
+ Vidisha                                                                                                           45.3%
+
+5.4.2. Availability of Skilled manpower in the village for 0&M
+48.4% of skilled manpower in the village is available for O&M.
+
+
+
+
+                                            Availability of Skilled manpower in the village
+            District                                             Availability of Skilled Manpower District Wise
+ Agar                                                                                                               71.6%
+ Alirajpur                                                                                                          21.6%
+ Anuppur                                                                                                            91.3%
+ Ashoknagar                                                                                                        43.5%
+ Balaghat                                                                                                          44.4%
+ Barwani                                                                                                           60.5%
+ Betul                                                                                                              16.7%
+ Bhind                                                                                                               4.6%
+ Bhopal                                                                                                           100.0%
+ Burhanpur                                                                                                         45.6%
+ Chhatarpur                                                                                                        30.4%
+ Chhindwara                                                                                                        33.3%
+ Damoh                                                                                                              21.7%
+ Datia                                                                                                             40.9%
+ Dewas                                                                                                             86.9%
+ Dhar                                                                                                              27.5%
+ Dindori                                                                                                           56.5%
+ Guna                                                                                                              67.9%
+ Gwalior                                                                                                           23.4%
+ Harda                                                                                                            100.0%
+ Hoshangabad                                                                                                       90.8%
+
+                                                                                                                    Page 38
+               District                                     Availability of Skilled Manpower District Wise
+ Indore                                                                                                        25.3%
+ Jabalpur                                                                                                      52.2%
+ Jhabua                                                                                                        32.2%
+ Katni                                                                                                         59.0%
+ Khandwa                                                                                                       46.0%
+ Khargone                                                                                                      54.2%
+ Mandla                                                                                                         47.6%
+ Mandsaur                                                                                                      55.6%
+ Morena                                                                                                         44.1%
+ Narsinghpur                                                                                                   64.4%
+ Neemuch                                                                                                       60.8%
+ Niwari                                                                                                        13.0%
+ Panna                                                                                                         72.9%
+ Raisen                                                                                                        74.0%
+ Rajgarh                                                                                                        57.1%
+ Ratlam                                                                                                        51.0%
+ Rewa                                                                                                            9.4%
+ Sagar                                                                                                          17.4%
+ Satna                                                                                                           3.7%
+ Sehore                                                                                                       100.0%
+ Seoni                                                                                                          21.8%
+ Shahdol                                                                                                       78.3%
+ Shajapur                                                                                                       91.6%
+ Sheopur                                                                                                       75.4%
+ Shivpuri                                                                                                      82.8%
+ Sidhi                                                                                                          15.7%
+ Singrouli                                                                                                       4.7%
+ Tikamgarh                                                                                                       4.5%
+ Ujjain                                                                                                         56.1%
+ Umaria                                                                                                        63.7%
+ Vidisha                                                                                                       63.2%
+
+5.4.3. Availability of field test kits (FTKs)
+Availability of field test kits (FTK)
+
+
+
+
+                                        Availability of field test kits (FTKs) District Wise
+                            District                                                   Availability of FTKs
+ Agar                                                                                                          21.4%
+ Alirajpur                                                                                                     29.3%
+ Anuppur                                                                                                        4.3%
+ Ashoknagar                                                                                                    52.3%
+
+
+                                                                                                                Page 39
+                        District                                                  Availability of FTKs
+ Balaghat                                                                                                                3.6%
+ Barwani                                                                                                               51.9%
+ Betul                                                                                                                 12.5%
+ Bhind                                                                                                                  0.0%
+ Bhopal                                                                                                                 0.0%
+ Burhanpur                                                                                                              0.0%
+ Chhatarpur                                                                                                            51.9%
+ Chhindwara                                                                                                            14.3%
+ Damoh                                                                                                                 12.8%
+ Datia                                                                                                                  0.0%
+ Dewas                                                                                                                 22.4%
+ Dhar                                                                                                                  30.1%
+ Dindori                                                                                                               21.7%
+ Guna                                                                                                                  63.7%
+ Gwalior                                                                                                                0.0%
+ Harda                                                                                                                  0.0%
+ Hoshangabad                                                                                                           63.4%
+ Indore                                                                                                                14.7%
+ Jabalpur                                                                                                                4.3%
+ Jhabua                                                                                                                  8.5%
+ Katni                                                                                                                 23.7%
+ Khandwa                                                                                                                0.0%
+ Khargone                                                                                                                9.2%
+ Mandla                                                                                                                 17.5%
+ Mandsaur                                                                                                               17.5%
+ Morena                                                                                                                22.1%
+ Narsinghpur                                                                                                             9.0%
+ Neemuch                                                                                                               43.5%
+ Niwari                                                                                                                 0.0%
+ Panna                                                                                                                   9.3%
+ Raisen                                                                                                                 0.0%
+ Rajgarh                                                                                                               62.9%
+ Ratlam                                                                                                                37.2%
+ Rewa                                                                                                                   0.0%
+ Sagar                                                                                                                 30.4%
+ Satna                                                                                                                  0.0%
+ Sehore                                                                                                                65.5%
+ Seoni                                                                                                                 13.2%
+ Shahdol                                                                                                               39.2%
+ Shajapur                                                                                                                4.2%
+ Sheopur                                                                                                                  5.1%
+ Shivpuri                                                                                                              56.2%
+ Sidhi                                                                                                                  0.0%
+ Singrouli                                                                                                              0.0%
+ Tikamgarh                                                                                                              0.0%
+ Ujjain                                                                                                                  8.9%
+ Umaria                                                                                                                24.4%
+ Vidisha                                                                                                               54.7%
+
+5.4.4. Village levying water service delivery charges
+As per the JJM guidelines, in a gram Sabha resolution, the village decides on a user charge to be levied for the water service
+delivery.
+                                        Villages levying water service delivery Charges
+
+
+
+
+                                                                                                                        Page 40
+                    Villages levying water service delivery charges
+         District                    Villages levying water service delivery charges
+Agar                                                                                   82.8%
+Alirajpur                                                                              25.9%
+Anuppur                                                                                73.9%
+Ashoknagar                                                                             34.8%
+Balaghat                                                                               59.0%
+Barwani                                                                                 47.4%
+Betul                                                                                   91.7%
+Bhind                                                                                    4.6%
+Bhopal                                                                                 43.7%
+Burhanpur                                                                               18.8%
+Chhatarpur                                                                               9.1%
+Chhindwara                                                                              71.4%
+Damoh                                                                                  27.3%
+Datia                                                                                  27.3%
+Dewas                                                                                  55.8%
+Dhar                                                                                   47.3%
+Dindori                                                                                34.8%
+Guna                                                                                   45.4%
+Gwalior                                                                                48.8%
+Harda                                                                                  52.3%
+Hoshangabad                                                                            59.2%
+Indore                                                                                 52.0%
+Jabalpur                                                                               21.8%
+Jhabua                                                                                 38.4%
+Katni                                                                                  20.2%
+Khandwa                                                                                33.9%
+Khargone                                                                               30.4%
+Mandla                                                                                 82.8%
+Mandsaur                                                                               53.2%
+Morena                                                                                  17.9%
+Narsinghpur                                                                             31.3%
+Neemuch                                                                                69.6%
+Niwari                                                                                 30.9%
+Panna                                                                                   14.3%
+Raisen                                                                                 50.0%
+Rajgarh                                                                                40.0%
+Ratlam                                                                                 59.8%
+Rewa                                                                                     9.4%
+Sagar                                                                                   21.7%
+
+
+                                                                                        Page 41
+             District                                Villages levying water service delivery charges
+ Satna                                                                                                  25.6%
+ Sehore                                                                                                  61.6%
+ Seoni                                                                                                  47.8%
+ Shahdol                                                                                                52.4%
+ Shajapur                                                                                               42.9%
+ Sheopur                                                                                                 0.0%
+ Shivpuri                                                                                                78.1%
+ Sidhi                                                                                                    2.4%
+ Singrouli                                                                                               0.0%
+ Tikamgarh                                                                                              13.0%
+ Ujjain                                                                                                 54.9%
+ Umaria                                                                                                   9.8%
+ Vidisha                                                                                                50.0%
+
+5.4.5. Availability of Chlorination mechanism used at village level
+                                 Availability of Chlorination Mechanism in the village
+
+
+
+
+                                       Availability of Chlorination Mechanism
+               District                                    Availability of Chlorination Mechanism
+ Agar                                                                                                   70.5%
+ Alirajpur                                                                                              37.9%
+ Anuppur                                                                                               100.0%
+ Ashoknagar                                                                                             78.3%
+ Balaghat                                                                                                61.2%
+ Barwani                                                                                                64.8%
+ Betul                                                                                                   79.1%
+ Bhind                                                                                                   22.1%
+ Bhopal                                                                                                 39.4%
+ Burhanpur                                                                                                61.1%
+ Chhatarpur                                                                                            100.0%
+ Chhindwara                                                                                             42.9%
+ Damoh                                                                                                   91.1%
+ Datia                                                                                                  63.6%
+ Dewas                                                                                                  60.3%
+ Dhar                                                                                                    37.4%
+ Dindori                                                                                                78.3%
+ Guna                                                                                                   91.0%
+ Gwalior                                                                                                 19.2%
+ Harda                                                                                                   17.4%
+ Hoshangabad                                                                                            49.8%
+ Indore                                                                                                 34.4%
+
+
+                                                                                                         Page 42
+                District                                       Availability of Chlorination Mechanism
+ Jabalpur                                                                                                               78.4%
+ Jhabua                                                                                                                  19.6%
+ Katni                                                                                                                  55.9%
+ Khandwa                                                                                                                60.4%
+ Khargone                                                                                                               69.5%
+ Mandla                                                                                                                100.0%
+ Mandsaur                                                                                                               68.5%
+ Morena                                                                                                                  17.9%
+ Narsinghpur                                                                                                            84.6%
+ Neemuch                                                                                                                56.4%
+ Niwari                                                                                                                100.0%
+ Panna                                                                                                                  36.3%
+ Raisen                                                                                                                 69.7%
+ Rajgarh                                                                                                                80.0%
+ Ratlam                                                                                                                 40.2%
+ Rewa                                                                                                                   72.7%
+ Sagar                                                                                                                  69.6%
+ Satna                                                                                                                  47.5%
+ Sehore                                                                                                                 52.0%
+ Seoni                                                                                                                  86.8%
+ Shahdol                                                                                                                69.6%
+ Shajapur                                                                                                               39.0%
+ Sheopur                                                                                                                29.3%
+ Shivpuri                                                                                                                91.4%
+ Sidhi                                                                                                                  68.9%
+ Singrouli                                                                                                              64.5%
+ Tikamgarh                                                                                                              60.5%
+ Ujjain                                                                                                                 34.9%
+ Umaria                                                                                                                 60.7%
+ Vidisha                                                                                                                 81.6%
+
+5.4.6. Signage and IEC messages for water conservation
+53.4% of households reported seeing signage of Information, Education, and Communication (IEC) messages on water conservation.
+While the Jal Jeevan Mission focuses on infrastructure, IEC messages play a crucial role in promoting responsible water use and
+ensuring long-term water security.
+                                      Signage and IEC messages for water conservation
+
+
+
+
+                                Signage and IEC messages for water conservation District Wise
+             District                                 Signage and IEC messages for water conservation
+ Agar                                                                                                                   46.1%
+ Alirajpur                                                                                                               6.1%
+
+                                                                                                                         Page 43
+          District   Signage and IEC messages for water conservation
+Anuppur                                                                85.5%
+Ashoknagar                                                              51.1%
+Balaghat                                                               88.4%
+Barwani                                                                62.8%
+Betul                                                                  91.0%
+Bhind                                                                    1.8%
+Bhopal                                                                 15.5%
+Burhanpur                                                               67.1%
+Chhatarpur                                                             84.0%
+Chhindwara                                                             58.7%
+Damoh                                                                   77.1%
+Datia                                                                    8.3%
+Dewas                                                                  53.6%
+Dhar                                                                    19.4%
+Dindori                                                                83.7%
+Guna                                                                   75.8%
+Gwalior                                                                 13.4%
+Harda                                                                  30.4%
+Hoshangabad                                                            33.8%
+Indore                                                                   8.7%
+Jabalpur                                                               69.6%
+Jhabua                                                                 13.6%
+Katni                                                                  74.5%
+Khandwa                                                                55.7%
+Khargone                                                               64.6%
+Mandla                                                                 86.5%
+Mandsaur                                                               41.8%
+Morena                                                                   9.5%
+Narsinghpur                                                            76.5%
+Neemuch                                                                 36.1%
+Niwari                                                                 96.5%
+Panna                                                                  66.0%
+Raisen                                                                 63.7%
+Rajgarh                                                                92.6%
+Ratlam                                                                 46.5%
+Rewa                                                                   21.6%
+Sagar                                                                  23.5%
+Satna                                                                  18.0%
+Sehore                                                                 40.6%
+Seoni                                                                  71.7%
+Shahdol                                                                62.3%
+Shajapur                                                               25.3%
+Sheopur                                                                30.7%
+Shivpuri                                                               92.6%
+Sidhi                                                                   37.1%
+Singrouli                                                              19.8%
+Tikamgarh                                                              79.8%
+Ujjain                                                                 56.7%
+Umaria                                                                 84.4%
+Vidisha                                                                65.2%
+
+
+
+
+                                                                        Page 44
+Annexure 1: Approval of the Sampling plan by technical committee
+
+
+
+
+                                                                   Page 45
+Page 46
+Page 47
+Page 48
+Page 49
+Page 50
+                           Annexure 2: State wise sampled and estimated
+                  State                 Sampled Har Ghar Jal Household         Estimated Har Ghar Jal Household
+Andaman & Nicobar Islands                                               792                                     75,491
+Andhra Pradesh                                                        7,560                                27,73,473
+Arunachal Pradesh                                                     6,837                                  4,36,808
+Assam                                                                 8,372                                 16,97,524
+Bihar                                                               17,352                              1,70,38,709
+Chhattisgarh                                                          8,100                                  5,91,755
+Dadra & Nagar Haveli And Daman & Diu                                    588                                     98,127
+Goa                                                                     672                                     31,681
+Gujarat                                                             14,868                               1,07,36,378
+Haryana                                                              9,282                                  34,81,912
+Himachal Pradesh                                                       4,176                               25,91,079
+Jammu & Kashmir                                                      4,860                                   2,62,978
+Jharkhand                                                            6,660                                   8,34,976
+Karnataka                                                            8,928                                24,33,400
+Kerala                                                                1,264                                  5,68,397
+Ladakh                                                                  564                                    2,8575
+Lakshadweep                                                               48                                     5,858
+Madhya Pradesh                                                      15,094                                 38,34,887
+Maharashtra                                                         12,276                                  64,74,146
+Manipur                                                                1884                                    64,448
+Meghalaya                                                             3242                                   2,47,769
+Mizoram                                                               3072                                   1,59,902
+Nagaland                                                              3,936                                  2,66,445
+Odisha                                                               9,000                                 28,33,514
+Puducherry                                                              563                                  1,38,689
+Punjab                                                               8,688                                 40,14,040
+Rajasthan                                                            12,168                                13,49,202
+Sikkim                                                                1,080                                    25,720
+Tamil Nadu                                                          12,996                                 73,79,404
+Telangana                                                            11,844                                62,30,719
+Tripura                                                                 636                                     49,351
+Uttar Pradesh                                                      25,544                                 89,35,658
+Uttarakhand                                                           3,492                                10,26,860
+West Bengal                                                          6,252                                 15,82,085
+Total                                                             2,32,691                              8,85,80,962
+
+
+
+
+                                                                                                                Page 51
+Annexure 3: Questionnaire
+
+
+
+
+                            Page 52
+Page 53
+Page 54
+Page 55
+Page 56
+Page 57
+Page 58
+Page 59
+Page 60
+Page 61
+Page 62
+Page 63
+Page 64
+       Survey done by
+
+
+
+
+Ipsos Research Private Limited
+
+
+
+
+                                 Page 65
+

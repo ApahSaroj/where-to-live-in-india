@@ -922,7 +922,7 @@ function detail(r){
   if(r.air){
     items.push(['Air','Annual mean PM2.5 '+r.air.pm25+' µg/m³ ('+r.air.year+')', r.air.year===2024?'CPCB monitors, 2024, via Lok Sabha Q.1438 annexure II':'CPCB realtime monitor data for 2021, annual average of trend stations, CSE Urban Lab analysis',
       'City or urban agglomeration figure, applied to the district it sits in. One monitor network, not a population-weighted exposure. '+(r.district==='North West'?'This figure is for the whole National Capital Territory.':'')]);
-  } else items.push(['Air','No 2024 city figure obtained','CPCB annual averages','CPCB publishes city annual averages in scattered parliamentary annexes. No CPCB annual figure was obtained for this city. Eight urban agglomerations carry the official 2024 figure; the rest carry the 2021 CSE series.']);
+  } else items.push(['Air','No air monitor figure (2021 or 2024) for this district','CPCB annual averages','CPCB publishes city annual averages in scattered parliamentary annexes. No CPCB annual figure was obtained for this city. Eight urban agglomerations carry the official 2024 figure; the rest carry the 2021 CSE series.']);
   if(r.power){
     items.push(['Power', 'Rs '+r.power.rate.toFixed(2)+' a unit for a home using 200 units a month, and '+Math.round(r.power.nonfossil*100)+' per cent of the state\'s supply from non-fossil sources',
       'Domestic tariff for FY 2026-27 from the state regulator\'s order, carried through the company that sells electricity here'+(r.power.src==='state'?', falling back to the median of the state\'s companies because this district is not in the published mapping':'')+'; supply mix from the Central Electricity Authority plant accounts, via power.pras.fun',

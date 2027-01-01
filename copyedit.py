@@ -43,10 +43,23 @@ PREV_NEW = ('<td>index.html with SHA-256 '
             '4a692d5ebb0794814b49f9a78087d340a360ca1409e3ba3d54ba0f81180e5106</td>')
 
 
+SEC_OLD = 'The eighteen securities a person needs, as you set them out.'
+SEC_NEW = 'The eighteen securities a person needs.'
+
+SHRINK_OLD = 'Shrinking and smoothing: what was asked, and what could be run'
+SHRINK_NEW = 'Shrinking and smoothing: what the method does, and what it cannot'
+
+AIR_OLD = 'No 2024 city figure obtained'
+AIR_NEW = 'No air monitor figure (2021 or 2024) for this district'
+
+
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
     html = _one(html, RANK_OLD, RANK_NEW)
     html = _one(html, CAVEAT_ANCHOR, CAVEAT_ANCHOR + '\n  ' + PLAIN)
     html = _one(html, FOOT_OLD, FOOT_NEW)
     html = _one(html, PREV_OLD, PREV_NEW)
+    html = _one(html, SEC_OLD, SEC_NEW)
+    html = _one(html, SHRINK_OLD, SHRINK_NEW)
+    js = _one(js, AIR_OLD, AIR_NEW)
     return html, js, css
