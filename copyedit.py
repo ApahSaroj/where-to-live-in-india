@@ -1,3 +1,5 @@
+import re
+
 """Plain-English copy pass over the assembled page.
 
 Applied last, after every rewrite module, so each replacement is made against the
@@ -92,6 +94,90 @@ WATER_NOTE_NEW = ('Those districts are left out rather than read by eye. A city 
  'so its water score is the pressure part alone and reads 0.')
 
 
+# --- rc3 copy pass: one ascending section sequence, and plainer words on the
+# dek, the ledes and the section headings. No table, figure, number or claim is
+# touched here; only the chip text, one cross-reference and the sentences named.
+RENUMBER = [
+    ('intro', '01'), ('ask', '02'), ('s1', '03'), ('s2', '04'), ('s3', '05'),
+    ('s4', '06'), ('s5', '07'), ('s6', '08'), ('s7', '09'), ('s8', '10'),
+    ('econ', '11'), ('s9', '12'), ('limits', '13'), ('declarations', '15'),
+]
+
+DEK_OLD = ('Eight dimensions, every district. Answer four questions and the page returns one district, '
+           'with the districts the data cannot separate from it.')
+DEK_NEW = ('Eight dimensions, every district. Answer four questions and the page names one district, '
+           'and the others it cannot tell apart from it.')
+
+LEDE2_OLD = ("It ranks India's 709 districts using public government data, and groups together top districts "
+            "whose scores are too close to call.")
+LEDE2_NEW = ("It ranks India's 709 districts on eight measures taken from public government data, and puts "
+            "districts whose margins of error overlap into the same band instead of an order.")
+
+H_FALS_OLD = 'Falsification: do people move toward the places this ranks well'
+H_FALS_NEW = 'Do people move toward the places this ranks well'
+
+H_VALID_OLD = 'Validity: what each number stands for, and what it fails to capture'
+H_VALID_NEW = 'What each number stands for, and what it misses'
+
+XREF_OLD = 'Those weights are printed in section 04.'
+XREF_NEW = 'Those weights are printed in section 05.'
+
+
+# --- no fragment openers. Twenty-two paragraphs began with a bold fragment and
+# a full stop. Each is now an ordinary sentence carrying the same information.
+# Nothing here changes a number, a table, a claim or the glossary.
+FRAGMENTS = [
+ ('<b>What this measures.</b> Public living essentials:',
+  'This page measures public living essentials:'),
+ ('<b>In plain words.</b> A score comes with a margin of error',
+  'A score comes with a margin of error'),
+ ('<p class="lede" style="border-left:3px solid var(--ink);padding-left:14px;margin-top:6px"><b>Beta.</b> This is a test version.',
+  '<p class="lede" style="border-left:3px solid var(--ink);padding-left:14px;margin-top:6px">This is a test version.'),
+ ('<b>What would close it.</b> Closing this gap needs',
+  'Closing this gap needs'),
+ ('<b>What a reader can do here.</b> The weight controls',
+  'The weight controls'),
+ ('<b>Twenty-nine districts appeared twice.</b> Fourteen came',
+  'Twenty-nine districts appeared twice in the source frames. Fourteen came'),
+ ('<b>What a reader should not conclude.</b> A high score',
+  'A high score'),
+ ('<b>The water safety figure is a share of samples that were actually assayed.</b> Three contaminants',
+  'The water safety figure is a share of the samples that were actually assayed. Three contaminants'),
+ ('<b>A floor is graded, not applied to a point estimate.</b> Each dimension',
+  'A floor is graded rather than applied to a point estimate. Each dimension'),
+ ('<b>Districts are grouped into bands, never ranked.</b> The anchor',
+  'Districts are grouped into bands and never ranked. The anchor'),
+ ('<b>Who reads it.</b> A person deciding where to live in India. Second, a reviewer checking whether the work holds.',
+  'Two people read this page: someone deciding where to live in India, and a reviewer checking whether the work holds.'),
+ ('<b>What it must do.</b> Return one district, plus the districts the data cannot separate from it. Show the evidence behind every number. Let the reader change what matters. Work on a phone, signed out, with no account.',
+  'It has to return one district, plus the districts the data cannot separate from it. Every number has to show the evidence behind it, the reader has to be able to change what matters, and it has to work on a phone, signed out, with no account.'),
+ ('<b>What it must not claim.</b> That it knows where anyone should live. That a small gap in the ranking is real. That a missing dimension does not matter. That it carries official status.',
+  'It must not claim to know where anyone should live, or that a small gap in the ranking is real, or that a missing dimension does not matter, and it must not suggest it carries official status.'),
+ ('<b>The three questions it exists to answer.</b> Where does the data point, for the things you say matter? How much of that order survives a different view of what matters? What does the page not measure?',
+  'It exists to answer three questions. Where does the data point, for the things you say matter? How much of that order survives a different view of what matters? What does the page not measure?'),
+ ('<b>One static page.</b> The page is one HTML file and one script bundle.',
+  'The page is one HTML file and one script bundle.'),
+ ('<b>Data model.</b> One JSON object holds',
+  'One JSON object holds'),
+ ('<b>Pipeline.</b> The build verifies',
+  'The build verifies'),
+ ('<b>Parsers.</b> pdftotext in layout mode',
+  'Parsing uses pdftotext in layout mode'),
+ ('<b>Where numbers are computed.</b> Stored figures',
+  'Stored figures'),
+ ('<b>Verification.</b> Headless Chrome at 390',
+  'Verification runs headless Chrome at 390'),
+ ('<b>What the method added.</b> The tests were written',
+  'The tests were written'),
+ ('<b>What it did not add.</b> The design did not change.',
+  'The design did not change.'),
+]
+
+
+READING_OLD = '<section>\n  <div class="shead"><span class="snum">11</span><h2>Reading this page'
+READING_NEW = '<section>\n  <div class="shead"><span class="snum">14</span><h2>Reading this page'
+
+
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
     html = _one(html, RANK_OLD, RANK_NEW)
@@ -104,6 +190,19 @@ def apply(html, js, css):
     html = _one(html, ECON_OLD, ECON_NEW)
     html = _one(html, HERO_OLD, HERO_NEW)
     html = _one(html, WATER_NOTE_OLD, WATER_NOTE_NEW)
+    for _sid, _num in RENUMBER:
+        html = re.sub(r'(<section id="%s">\s*<div class="shead"><span class="snum">)[^<]*(</span>)' % _sid,
+                      lambda m, n=_num: m.group(1) + n + m.group(2), html, count=1)
+    html = _one(html, DEK_OLD, DEK_NEW)
+    html = _one(html, LEDE2_OLD, LEDE2_NEW)
+    html = _one(html, H_FALS_OLD, H_FALS_NEW)
+    html = _one(html, H_VALID_OLD, H_VALID_NEW)
+    html = _one(html, XREF_OLD, XREF_NEW)
+    html = _one(html, READING_OLD, READING_NEW)
+    for _a, _b in FRAGMENTS:
+        if html.count(_a) != 1:
+            raise SystemExit('copyedit: %d matches for %r' % (html.count(_a), _a[:60]))
+        html = html.replace(_a, _b)
     html = _one(html, SHRINK_OLD, SHRINK_NEW)
     if WATER_OLD in html:
         html = html.replace(WATER_OLD, WATER_NEW)
