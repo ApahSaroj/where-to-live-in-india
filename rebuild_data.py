@@ -39,7 +39,7 @@ def scale(v,lo,hi,inv):
     x=max(lo,min(hi,v)); s=(x-lo)/(hi-lo)*100
     return 100-s if inv else s
 
-def make_scorers(latent):
+def make_scorers(latent, DATA_ROWS):
     def dim_score(r,k):
         if k in ('health','shelter','livelihood','power'):
             grp=r.get(k)
@@ -72,14 +72,27 @@ def make_scorers(latent):
             if not c: return None
             return max(0,min(100,100-max(0,c['hot']-33)*6-max(0,12-c['cold'])*6))
         return None
+    # missing dimensions are carried at the middle of their measured range and
+    # never renormalised away; the bounds are the measured 5th to 95th percentile,
+    # the same rule the page uses for its interval
+    _bounds={}
+    def set_bounds(rows):
+        for k in DIMS:
+            v=sorted(x for x in (dim_score(r,k) for r in rows) if x is not None)
+            _bounds[k]=(v[int(len(v)*0.05)], v[int(len(v)*0.95)]) if v else (0.0,100.0)
+        return _bounds
+    set_bounds(DATA_ROWS)
     def composite(r,w):
-        num=0;den=0;used=0
+        num=0.0; used=0; missing=[]
         for k in DIMS:
             s=dim_score(r,k)
-            if s is None: continue
-            num+=w[k]*s; den+=w[k]; used+=1
-        return (num/den if den else None), used
-    return dim_score, composite
+            if s is None:
+                if w.get(k): missing.append(k); lo,hi=_bounds[k]; num+=w[k]*((lo+hi)/2.0)
+                continue
+            used+=1
+            if w.get(k): num+=w[k]*s
+        return (num if used else None), used
+    return dim_score, composite, set_bounds
 
 def kendall_tau_b(a,b):
     ks=list(a); con=dis=0
@@ -122,7 +135,7 @@ def hinge(v,q):
 
 def rebuild(DATA, report=False):
     D = DATA['districts']
-    dim_score, composite = make_scorers(DATA['latent'])
+    dim_score, composite, set_bounds = make_scorers(DATA['latent'], DATA['districts'])
 
     old_top = [r['district'] for r in sorted([r for r in D if r.get('score') is not None], key=lambda r:-r['score'])[:10]]
     old_counts = dict(DATA['counts'])
@@ -220,6 +233,11 @@ def rebuild(DATA, report=False):
         base['smooth']=None; base['smooth_shift']=None; base['n_neigh']=None
         dedup.append(base)
     merged = dedup
+    _BOUNDS = set_bounds(merged)
+    # the frame carried a misspelling; the seed is the register code, so the
+    # rename does not move this district's interval
+    for _r in merged:
+        if _r.get('district') == 'East Jantia Hills': _r['district'] = 'East Jaintia Hills'
     # a district that was in Andhra Pradesh or Jammu and Kashmir in 2011 and is in
     # Telangana or Ladakh in the register keeps the register's state
     for r in merged:
@@ -414,6 +432,7 @@ def rebuild(DATA, report=False):
     for r in merged: r.pop('_merged',None)
 
     out=dict(DATA)
+    out['missBounds']={k:[round(v[0],4),round(v[1],4)] for k,v in _BOUNDS.items()}
     out['checks']=checks
     out['districts']=merged
     out['counts']=c

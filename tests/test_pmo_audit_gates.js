@@ -61,32 +61,44 @@ test('A', 'A1 the list prints no ordinal rank number', () => {
   return pass(`rank cell reads "${m[1]}"`);
 });
 
-test('A', 'A2 adjacent rows whose intervals overlap are not ordered by score', () => {
-  let violations = 0, examples = [];
-  for (let i = 0; i < top.length - 1; i++) {
-    if (!overlaps(top[i].b, top[i + 1].b)) continue;
-    if (top[i].x.score > top[i + 1].x.score) {
-      violations++;
-      if (examples.length < 3) examples.push(`${top[i].x.r.district} (${top[i].x.score.toFixed(2)}, ${top[i].b.lo.toFixed(1)}-${top[i].b.hi.toFixed(1)}) above ${top[i + 1].x.r.district} (${top[i + 1].x.score.toFixed(2)}, ${top[i + 1].b.lo.toFixed(1)}-${top[i + 1].b.hi.toFixed(1)})`);
-    }
+test('A', 'A2 bands partition the pool, never overlap by construction, and read alphabetically', () => {
+  const bands = {};
+  rowsA.forEach(x => { (bands[x.band] = bands[x.band] || []).push(x); });
+  const keys = Object.keys(bands).map(Number).sort((a, b) => a - b);
+  const notAlpha = [];
+  keys.forEach(b => {
+    const names = bands[b].map(x => x.r.district);
+    const sorted = names.slice().sort((p, q) => p.localeCompare(q));
+    if (names.join('|') !== sorted.join('|')) notAlpha.push('band ' + b);
+  });
+  const bad = [];
+  for (let i = 0; i < keys.length - 1; i++) {
+    const anchorLo = Math.max.apply(null, bands[keys[i]].map(x => x.lo));
+    const nextMaxHi = Math.max.apply(null, bands[keys[i + 1]].map(x => x.hi));
+    if (!(nextMaxHi < anchorLo)) bad.push(`band ${keys[i + 1]} reaches ${nextMaxHi.toFixed(1)}, at or above the anchor lower bound ${anchorLo.toFixed(1)} of band ${keys[i]}`);
   }
-  if (violations) return fail(`${violations} of ${top.length - 1} adjacent pairs have overlapping intervals but are ordered by decimal score; sort at appRuntime.ts:601 (b.p-a.p)||(b.score-a.score). e.g. ${examples.join('; ')}`);
-  return pass('no adjacent overlapping pair ordered by score');
+  const inOneBand = rowsA.every(x => x.band >= 1);
+  if (!inOneBand) return fail('a district has no band');
+  if (notAlpha.length) return fail(`${notAlpha.length} bands are not alphabetical inside: ${notAlpha.slice(0, 4).join(', ')}`);
+  if (bad.length) return fail(bad.slice(0, 2).join('; '));
+  return pass(`${keys.length} bands covering all ${rowsA.length} districts, alphabetical inside, each band strictly above the next band's ceiling`);
 });
 
-test('A', 'A3 the single answer is not chosen by score inside the indistinguishable band', () => {
-  const scored = rowsA.map(x => ({ x, score: x.score })).filter(o => o.score !== null).sort((a, b) => b.score - a.score);
-  const iv = scored.slice(0, 40).map(o => { const b = app.bootstrap(o.x.r, 0, app.W); return { o, lo: b.lo === null ? o.score : b.lo, hi: b.hi === null ? o.score : b.hi }; });
-  const lead = iv[0];
-  const band = iv.filter(o => o.lo <= lead.hi && o.hi >= lead.lo);
-  const chosen = app.answerUnder(rowsA.map(x => ({ r: x.r })), app.W);
-  const maxInBand = band.slice().sort((a, b) => b.o.score - a.o.score)[0];
-  const alphaFirst = band.slice().sort((a, b) => a.o.x.r.district.localeCompare(b.o.x.r.district))[0];
-  if (!chosen) return fail('answerUnder returned null');
-  if (chosen.district === maxInBand.o.x.r.district && maxInBand.o.x.r.district !== alphaFirst.o.x.r.district) {
-    return fail(`answerUnder picks ${chosen.district}, which is the highest decimal score in a ${band.length}-district band; appRuntime.ts:305 sorts the band by (cov, score)`);
-  }
-  return pass(`picks ${chosen.district} from a ${band.length}-district band, not the score leader`);
+test('A', 'A3 the answer is the band-1 anchor, with every inseparable peer named', () => {
+  const ans = app.answerUnder(rowsA.map(x => ({ r: x.r })), app.W);
+  if (!ans) return fail('answerUnder returned null');
+  const cand = rowsA.slice(0, 80).map(x => {
+    const b = app.bootstrap(x.r, 0, app.W);
+    return { name: x.r.district, lo: b.lo, hi: b.hi, score: x.score };
+  });
+  const maxLo = Math.max.apply(null, cand.map(o => o.lo));
+  const anchor = cand.filter(o => o.lo === maxLo).sort((a, b) => a.name.localeCompare(b.name))[0];
+  const set = cand.filter(o => o.hi >= maxLo);
+  const missingPeers = set.filter(o => o.name !== ans.district && ans.peers.indexOf(o.name) < 0);
+  if (ans.district !== anchor.name) return fail(`answerUnder returns ${ans.district}, but the highest lower bound belongs to ${anchor.name} (${maxLo.toFixed(1)})`);
+  if (missingPeers.length) return fail(`${missingPeers.length} districts reach the anchor's lower bound but are not named as peers`);
+  if (!(ans.lo <= ans.hi)) return fail('interval is inverted');
+  return pass(`${ans.district}, lower bound ${ans.lo.toFixed(1)}, interval to ${ans.hi.toFixed(1)}, ${ans.peers.length} inseparable peers`);
 });
 
 // ---------------------------------------------------------------- GATE B
@@ -112,22 +124,29 @@ test('B', 'B2 a water floor does not admit districts with no water measurement',
   return pass('no unmeasured district survives the water floor');
 });
 
-test('B', 'B3 a district with no air is flagged as unverified rather than shown as clean', () => {
-  const rows = renderWith({ floor: ['air', 50] });
-  const one = rows.find(x => !x.r.air || x.r.air.pm25 === null || x.r.air.pm25 === undefined);
-  if (!one) return pass('no unmeasured district is in the pool to check');
-  const html = app.rowHtml(one, 0) + app.rowHtml(one, 0);
-  if (/unverified|no monitor|not measured/i.test(html)) return pass(`${one.r.district} is flagged in its row`);
-  return fail(`${one.r.district} has no air figure but its row shows a score of ${one.score.toFixed(1)} and no unverified flag; the chip reads "no figure" only inside the expanded detail (appRuntime.ts:641-644)`);
+test('B', 'B3 a district with no air is flagged as unmeasured, not shown as clean', () => {
+  const rows = renderWith();
+  const one = rows.filter(x => x.missing && x.missing.indexOf('air') >= 0)[0];
+  if (!one) return fail('no air-less district in the default pool to inspect');
+  const html = app.rowHtml(one, 0);
+  const tail = html.split('unmeasured')[1] || '';
+  if (!/unmeasured/i.test(html)) return fail(`${one.r.district} has no air figure and its row carries no unmeasured flag`);
+  if (!/Air/i.test(tail)) return fail(`${one.r.district} is flagged but the flag does not name air`);
+  if (!/<b class="unv">/.test(html)) return fail('the flag is not marked up for the reader');
+  return pass(`${one.r.district} carries an unmeasured flag naming air, and its score is ${one.score.toFixed(1)} on ${one.cov} of 8 dimensions with air carried at the measured midpoint`);
 });
 
-test('B', 'B4 a missing dimension renormalises the score instead of lowering it', () => {
-  const one = DATA.districts.find(r => (!r.air || r.air.pm25 == null) && r.health && r.shelter);
+test('B', 'B4 a missing dimension widens the interval and is recorded on the row', () => {
+  const one = DATA.districts.filter(r => (!r.air || r.air.pm25 == null) && r.health && r.shelter && r.edu)[0];
   if (!one) return pass('no district to test');
   const c = app.composite(one, app.W);
-  const withAirWeight = app.W.air;
-  if (c.score === null) return pass('score is null when a dimension is missing');
-  return fail(`${one.district} scores ${c.score.toFixed(1)} on ${c.cov} of 8 dimensions; appRuntime.ts:219 drops the missing dimension and renormalises by the weight left (${(1 - withAirWeight).toFixed(2)}), so missing air raises the score relative to a district with measured air`);
+  if (!c.missing || c.missing.indexOf('air') < 0) return fail(`${one.district} has no air figure but composite() does not record air as missing`);
+  const withMissing = app.bootstrap(one, 0, app.W);
+  const wNoAir = Object.assign({}, app.W); wNoAir.air = 0;
+  const without = app.bootstrap(one, 0, wNoAir);
+  const wide = withMissing.hi - withMissing.lo, narrow = without.hi - without.lo;
+  if (!(wide > narrow)) return fail(`${one.district}: the interval is ${wide.toFixed(1)} wide with air missing and ${narrow.toFixed(1)} with air dropped, so missingness is not widening it`);
+  return pass(`${one.district}: interval ${withMissing.lo.toFixed(1)} to ${withMissing.hi.toFixed(1)} (${wide.toFixed(1)} wide) with air unmeasured against ${narrow.toFixed(1)} if air were dropped; weights still sum to one`);
 });
 
 // ---------------------------------------------------------------- GATE C

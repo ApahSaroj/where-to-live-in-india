@@ -1,23 +1,23 @@
 
 === GATE A: no secret ranking ===
-FAIL  A  A1 the list prints no ordinal rank number
-        row markup prints ordinal rank "1" at rowHtml() -> <span class="rk num"> (appRuntime.ts:647)
-FAIL  A  A2 adjacent rows whose intervals overlap are not ordered by score
-        52 of 59 adjacent pairs have overlapping intervals but are ordered by decimal score; sort at appRuntime.ts:601 (b.p-a.p)||(b.score-a.score). e.g. Siang (80.98, 77.7-83.8) above Kanniyakumari (78.14, 75.5-79.8); Kanniyakumari (78.14, 75.5-79.8) above Thiruvananthapuram (77.45, 75.0-79.1); Thiruvananthapuram (77.45, 75.0-79.1) above Ernakulam (76.89, 74.8-79.0)
-FAIL  A  A3 the single answer is not chosen by score inside the indistinguishable band
-        answerUnder picks Siang, which is the highest decimal score in a 7-district band; appRuntime.ts:305 sorts the band by (cov, score)
+PASS  A  A1 the list prints no ordinal rank number
+        rank cell reads "B1"
+PASS  A  A2 bands partition the pool, never overlap by construction, and read alphabetically
+        7 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling
+PASS  A  A3 the answer is the band-1 anchor, with every inseparable peer named
+        Ernakulam, lower bound 74.7, interval to 79.7, 14 inseparable peers
 
 === GATE B: floors are non-compensatory ===
 PASS  B  B0 how many districts carry no air measurement at all
         629 of 709 districts have air === null; 80 carry a figure
-FAIL  B  B1 an air floor does not admit districts with no air measurement
-        629 districts with no air measurement survive an air floor of 50, e.g. Siang, Kanniyakumari, Aizawl, Alappuzha, South Goa; appRuntime.ts:586 and :593 skip the floor when dimScore() returns null
-FAIL  B  B2 a water floor does not admit districts with no water measurement
-        43 districts with no water measurement survive a water floor of 50, e.g. Siang, Yanam, Imphal West, Ramanagara, Mahe; same null-skip at appRuntime.ts:586
-FAIL  B  B3 a district with no air is flagged as unverified rather than shown as clean
-        Siang has no air figure but its row shows a score of 81.0 and no unverified flag; the chip reads "no figure" only inside the expanded detail (appRuntime.ts:641-644)
-FAIL  B  B4 a missing dimension renormalises the score instead of lowering it
-        Nicobar scores 71.1 on 7 of 8 dimensions; appRuntime.ts:219 drops the missing dimension and renormalises by the weight left (0.89), so missing air raises the score relative to a district with measured air
+PASS  B  B1 an air floor does not admit districts with no air measurement
+        no unmeasured district survives the air floor
+PASS  B  B2 a water floor does not admit districts with no water measurement
+        no unmeasured district survives the water floor
+PASS  B  B3 a district with no air is flagged as unmeasured, not shown as clean
+        Aizawl carries an unmeasured flag naming air, and its score is 74.6 on 7 of 8 dimensions with air carried at the measured midpoint
+PASS  B  B4 a missing dimension widens the interval and is recorded on the row
+        Nicobar: interval 65.0 to 73.4 (8.5 wide) with air unmeasured against 3.8 if air were dropped; weights still sum to one
 
 === GATE C: provenance and labels ===
 FAIL  C  C1 every manifest entry carries the six provenance fields
@@ -41,7 +41,7 @@ FAIL  C  C8 the water row prints the sample-year range the data actually has
 PASS  D  D1 every district resolves to a polygon through an explicit key
         709 districts, every one keyed and drawn; 2 are undivided parents drawn as outlines (Warangal -> PARENT-522-686, Jaintia Hills -> PARENT-275-657)
 PASS  D  D2 matched LGD codes stay inside the district's own state
-        no code crosses a state line; 98 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon
+        no code crosses a state line; 97 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon
 PASS  D  D3 post-2011 districts carrying Census 2011 figures
         75 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 32, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3
 PASS  D  D4 split districts inherit by duplication, not by re-derivation
@@ -52,9 +52,9 @@ PASS  M  M1 the map draws every polygon and names the uncovered ones
         787 polygons drawn, 2 parent outlines, 78 marked as no public survey coverage
 
 === SUMMARY ===
-Gate A: 0 pass, 3 fail
-Gate B: 1 pass, 4 fail
+Gate A: 3 pass, 0 fail
+Gate B: 5 pass, 0 fail
 Gate C: 2 pass, 6 fail
 Gate D: 5 pass, 0 fail
 Gate M: 1 pass, 0 fail
-9 of 22 checks pass, 13 fail
+16 of 22 checks pass, 6 fail

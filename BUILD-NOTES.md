@@ -47,3 +47,21 @@ described, in the same message as the claim.
   polygons titled, legend counts the uncovered.
 - Changing `src/lgd_codes.json` or `src/map_paths.json` requires updating their hashes
   in `src/manifest.json`, or the build refuses with a manifest mismatch.
+
+## Batch 2 on fix/pmo-audit-gates
+
+- The bootstrap seed is the canonical map key, not the display name: `districtSeed()`
+  hashes `wtl-v2|<mapkey>`, so renaming a district no longer moves its interval.
+  `East Jantia Hills` is corrected to `East Jaintia Hills` in `rebuild_data.py`.
+- `composite()` never renormalises. A weighted dimension with no measurement is
+  carried at the middle of its measured range, and `rebuild_data.py` writes the
+  measured 5th and 95th percentiles into `DATA.missBounds`, which the page uses, so
+  both sides compute the same number.
+- `bootstrap()` lets a missing dimension roam across those bounds inside each draw,
+  which widens the interval instead of dropping the dimension.
+- `floorClass()` grades a floor three ways on the dimension's own interval: pass when
+  the whole interval clears it, borderline when it straddles, unverified when the
+  dimension was never measured. Unverified and failing districts are both removed.
+- `bandRows()` partitions the pool into equivalence bands, alphabetical inside, and
+  `render()` uses it instead of sorting by score. Ordinal ranks are gone from the row
+  list, the answer, the state table and the map card.
