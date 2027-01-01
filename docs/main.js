@@ -776,14 +776,15 @@ function cardMap(r){
       const ofY = scoreY + 38;
       x.fillStyle = "#6c6557";
       x.font = "24px -apple-system,Helvetica,Arial,sans-serif";
-      x.fillText(prob === void 0 || prob === null ? "of 100 on these weights  \xB7  90 per cent interval " + lead.lo.toFixed(1) + " to " + lead.hi.toFixed(1) : "chance of being in the top tenth  \xB7  score " + score.toFixed(1) + ", interval " + lead.lo.toFixed(1) + " to " + lead.hi.toFixed(1), L, ofY);
+      x.fillText(prob === void 0 || prob === null ? "of 100 on these weights" : "chance it is in the top tenth of districts", L, ofY);
+      x.fillText("Score " + score.toFixed(1) + " of 100, likely between " + lead.lo.toFixed(1) + " and " + lead.hi.toFixed(1), L, ofY + 32);
       const wfont = "26px -apple-system,Helvetica,Arial,sans-serif";
       const wl = wrap(why, wfont, MAXW);
-      const lvl = level.length ? "Level with " + level.slice(0, 3).join(", ") + (level.length > 3 ? " and " + (level.length - 3) + " more" : "") : "Nothing else is level with it";
+      const lvl = level.length ? "Too close to separate: " + level.slice(0, 5).join(", ") + (level.length > 5 ? " and " + (level.length - 5) + " more" : "") : "No other district is close enough to be confused with it.";
       const lfont = '600 30px Georgia, "Times New Roman", serif';
       const ll = wrap(lvl, lfont, MAXW);
-      const slack = Math.max(0, H - 300 - 14 - 146 - (ofY + 76 + ll.length * 42 + 28 + wl.length * 36));
-      let ly = ofY + 66 + Math.min(slack * 0.45, 70);
+      const slack = Math.max(0, H - 300 - 14 - 146 - (ofY + 110 + ll.length * 42 + 28 + wl.length * 36));
+      let ly = ofY + 100 + Math.min(slack * 0.45, 70);
       x.fillStyle = "#16150f";
       x.font = lfont;
       ll.forEach((l) => {
