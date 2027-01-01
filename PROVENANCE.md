@@ -8,7 +8,17 @@ The page is not written as a template. It is built, and this file says how, so t
 2. `src/base_v35.html` (72 KB) is the working template the markup is replaced with. It carries about 50,000 characters of prose, roughly 85 per cent of what the finished page says.
 3. `make_source.py` assembles the page: it stamps the manifest digest and the seal, splices in the explain blocks, applies `render_patch.js` for the map, and then runs the editorial chain.
 4. The editorial chain is a sequence of ordered find-and-replace modules, applied in this order: `src/editorial.py` (93 KB, the largest), `src/rewrites.py`, `rewrites2.py`, `rewrites3.py`, `rewrites4.py`, `src/repair_blocks.py`, `src/bmad_section.py`, `src/rewrites5.py`, `fixes46.py`, and finally `copyedit.py`. Each replacement asserts that it matches exactly once, so a text edit that does not match stops the build rather than being skipped silently, and nothing can apply twice.
-5. `src/appData.ts`, `src/appRuntime.ts` and `src/app.css` are the outputs, and `docs/main.js` is the published bundle.
+5. `src/appData.ts`, `src/appRuntime.ts` and `src/app.css` are the outputs of the chain. `src/main.tsx` is the fourth source: it installs the error handler, decodes the markup into `#root` and calls `bootApp()`.
+6. `docs/main.js` is the build output of those sources, not a hand-maintained file. It is produced by `npx esbuild src/main.tsx --bundle --format=iife --target=es2020 --outfile=docs/main.js`. esbuild is pinned exactly in `package.json` and `package-lock.json` (0.24.2 at the time of writing), and `node_modules/` is ignored by git. Build it with `npm ci && npx esbuild ...` and it reproduces.
+
+## Why the bundle must never be hand-patched again
+
+Until 1 January 2027 `docs/main.js` was edited by hand. Each edit replaced the markup blob and the runtime strings and left the `const DATA` literal alone, so the published page kept the original export's scores while the markup it printed carried a seal spliced in from the rebuilt manifest. The page printed a fingerprint for data it was not running, and 621 of 709 district scores disagreed with `data/data_709.json`. The seal check could not catch it, because the seal is a literal string in the markup rather than a digest of the script's own data.
+
+Two rules follow, and they are not optional:
+
+- Never edit `docs/main.js`. Edit `src/` and rebuild.
+- Every deploy compares the served page's stored district scores against `data/data_709.json`, district by district, before anything cosmetic is checked. That comparison is the one that would have caught it.
 
 ## What this means for editing
 
