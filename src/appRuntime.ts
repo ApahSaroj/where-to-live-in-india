@@ -395,6 +395,7 @@ function basis(k,r){
   if(k==='climate') return r.climate?['IMD normals','1991-20']:['not obtained',''];
   if(k==='livelihood') return r.livelihood?['Census','2011']:['not obtained',''];
   if(k==='power') return r.power?['Discom tariff + CEA mix','2026-27']:['not obtained',''];
+  if(k==='water') return r.water?['CGWB extraction stage','2025']:['not obtained',''];
   return ['',''];
 }
 function chipValue(k,r){
@@ -405,6 +406,10 @@ function chipValue(k,r){
   if(k==='climate'&&r.climate) return r.climate.hot.toFixed(1)+'° / '+r.climate.cold.toFixed(1)+'°';
   if(k==='livelihood'&&r.livelihood) return r.livelihood.nonagri.toFixed(0)+'% non-farm';
   if(k==='power'&&r.power) return 'Rs '+r.power.rate.toFixed(2)+'/unit, '+Math.round(r.power.nonfossil*100)+'% non-fossil';
+  if(k==='water'&&r.water){
+    if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';
+    if(r.water.tap!==null&&r.water.tap!==undefined) return r.water.tap.toFixed(0)+'% tap';
+  }
   return 'n/a';
 }
 
@@ -943,10 +948,18 @@ function detail(r){
 }
 
 function updateUncertainty(rows){
+  const lede=document.getElementById('uncertainty-lede');
+  const bandBox=document.getElementById('band-table');
+  if(!rows.length){
+    if(lede) lede.innerHTML='No district survives these settings, so there is no band to describe. Loosen the floor, the coverage filter or the state and the bands return.';
+    if(bandBox) bandBox.innerHTML='';
+    return;
+  }
   const iv = rows.map(x=>({x, lo:x.lo, hi:x.hi}));
-  const top = iv[0];
   const first = rows.filter(x=>x.band===1);
-  document.getElementById('uncertainty-lede').innerHTML =
+  const band1 = iv.filter(o=>o.x.band===1);
+  const top = (band1.length?band1:iv).slice().sort((a,b)=>(b.lo-a.lo)||(b.x.score-a.x.score))[0];
+  if(lede) lede.innerHTML =
     'The first band holds <b>'+first.length+' of '+rows.length+
     '</b> districts. Its anchor is <b>'+top.x.r.district+'</b>, the district with the highest lower bound, at '+
     top.lo.toFixed(1)+'. Every district in the band reaches that lower bound with its own upper bound, so the data does not put any of them above another. '+
@@ -1288,6 +1301,13 @@ function mapDims(r){
   const rows=DIMS.map(d=>{ const s=dimScore(r,d.k,0); return s===null?'':'<tr><td>'+d.label+'</td><td class="n">'+s.toFixed(1)+'</td></tr>'; }).filter(x=>x).join('');
   return rows?'<table class="mapdims"><tbody>'+rows+'</tbody></table>':'';
 }
+function markSelected(code){
+  const svg=document.getElementById('mapsvg'); if(!svg) return;
+  window.__selKey=String(code);
+  svg.querySelectorAll('path.sel').forEach(p=>p.classList.remove('sel'));
+  const p=svg.querySelector('path[data-c="'+String(code).replace(/"/g,'')+'"]');
+  if(p) p.classList.add('sel');
+}
 function mapOpen(code){
   const box=document.getElementById('mapcard'); if(!box) return;
   const r=DATA.districts.filter(x=>String(x.mapkey!=null?x.mapkey:(x.lgd!=null?x.lgd:''))===String(code))[0];
@@ -1297,7 +1317,7 @@ function mapOpen(code){
   const rows=window.__rows||[];
   const bandNo=(rows.filter(x=>x.r===r)[0]||{}).band;
   const rank=(sc===null||!bandNo)?'':'band '+bandNo+' of '+(window.__bands||rows.length);
-  box.innerHTML='<div class="mhead"><h3>'+r.district+'<span>'+r.state+'</span></h3>'
+  box.innerHTML='<div class="mhead"><h3>'+r.district+'<span> &middot; '+r.state+'</span></h3>'
     +'<div class="mstats"><div><b>'+(sc===null?'none':sc.toFixed(1))+'</b><span>score</span></div>'
     +'<div><b>'+((b.lo===null)?'none':(b.lo.toFixed(0)+' to '+b.hi.toFixed(0)))+'</b><span>90 per cent interval</span></div>'
     +'<div><b>'+r.cov+'</b><span>of '+DIMS.length+' dimensions</span></div>'
@@ -1313,7 +1333,7 @@ function renderMap(){
     const kind=(MAP_PATHS.kinds&&MAP_PATHS.kinds[code])||'district';
     if(kind==='parent'){ h+='<path d="'+paths[code]+'" fill="none" stroke="#8a8578" stroke-width="0.8" stroke-dasharray="4 3" data-c="'+code+'" data-k="parent"><title>Undivided district boundary; its figures cover the successor districts</title></path>'; continue; }
     const sc0=scored[code];
-    h+='<path d="'+paths[code]+'" fill="'+mapFill(sc0)+'" stroke="#ffffff" stroke-width="0.35" data-c="'+code+'" data-k="'+(sc0===undefined?'nocoverage':'district')+'">'+(sc0===undefined?'<title>No public survey coverage</title>':'')+'</path>';
+    h+='<path d="'+paths[code]+'" fill="'+mapFill(sc0)+'" stroke="#ffffff" stroke-width="0.35" data-c="'+code+'" data-k="'+(sc0===undefined?'nocoverage':'district')+'"'+(window.__selKey===String(code)?' class="sel"':'')+'>'+(sc0===undefined?'<title>No public survey coverage</title>':'')+'</path>';
   }
   svg.innerHTML=h;
   const lg=document.getElementById('maplegend'); if(!lg) return;
@@ -1390,7 +1410,7 @@ function initNav(){
   const svg=document.getElementById('mapsvg');
   if(svg) svg.addEventListener('click',function(e){
     const p=e.target.closest?e.target.closest('path'):null;
-    if(p&&p.getAttribute('data-c')) mapOpen(p.getAttribute('data-c'));
+    if(p&&p.getAttribute('data-c')){ markSelected(p.getAttribute('data-c')); mapOpen(p.getAttribute('data-c')); }
   });
 })();
 renderManifest(); initNav();
@@ -1403,7 +1423,7 @@ document.getElementById('reset').addEventListener('click',()=>{
 renderStates(); renderWeights();
 function guard(name, fn){
   try { fn(); }
-  catch(e){ if(window.__wtlErr) window.__wtlErr(name+': '+((e&&e.stack)||e)); else throw e; }
+  catch(e){ if(window.__wtlErr) window.__wtlErr(name); else throw e; }
 }
 setTimeout(function(){
   const t0 = performance.now();

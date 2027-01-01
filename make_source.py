@@ -792,6 +792,8 @@ _reps = [
 ]
 for _a,_b in _reps:
     if _a in js: js = js.replace(_a,_b)
+import fixes46
+html, js, css = fixes46.apply(html, js, css)
 b64 = lambda s: base64.b64encode(s.encode('utf-8')).decode('ascii')
 os.makedirs('/downloads/wtl-app/src', exist_ok=True)
 css = rep(css, '.wgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}', '.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}')
