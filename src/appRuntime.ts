@@ -761,10 +761,6 @@ function drawCard(r, score, why, cov, years, level, lead, dims, npass, prob){
   const yl = wrap(years.join(' · '), '22px -apple-system,Helvetica,Arial,sans-serif', MAXW);
   let yb = footerRule + 84;
   yl.forEach(l=>{ x.fillText(l, L, yb); yb += 30; });
-  if(r.livelihood){
-    x.fillStyle = '#8a8272'; x.font = '19px -apple-system,Helvetica,Arial,sans-serif';
-    x.fillText('Work is the shape of work, not its pay: no district series measures wages.', L, yb + 4);
-  }
   x.fillStyle = '#6d2f27'; x.font = '600 20px -apple-system,Helvetica,Arial,sans-serif';
   x.fillText('MEASURED, NOT GUESSED  ·  EVERY NUMBER CARRIES ITS YEAR', L, H-108);
 }
@@ -850,7 +846,7 @@ function render(){
   paintRows(FIRST_ROWS);
   const tail = document.getElementById('rows-tail');
   if(tail) tail.innerHTML = '<p class="lede" style="margin:10px 0 0;font-size:12.5px">&#8225; School score covers the district as drawn today; districts created after this frame are not folded in. The same note is on the schooling chip in each row, and it is printed here because a touch screen cannot open a title tooltip.</p>' +
-    '<p class="lede" style="margin:10px 0 0;font-size:12.5px">† Work describes the shape of work, not its pay. No Indian district series measures wages or vacancies, so a high work score means the district has work outside farming that people take up, not that it pays well.</p>' +
+    '<p class="lede" style="margin:10px 0 0;font-size:12.5px">† The work score covers what work people do, not what it pays. No Indian district series measures wages or vacancies, so a high work score means the district has work outside farming that people take up, not that it pays well.</p>' +
     (thin.length ? '<p class="lede" style="margin:14px 0 0">Not ranked, fewer than three of the '+DATA.counts.ndims+' dimensions measured: <b>' +
       thin.map(x=>x.r.district+' ('+x.cov+')').join(', ') + '</b>. A district with one or two dimensions cannot be placed against one with four.</p>' : '');
 
@@ -1119,7 +1115,7 @@ function renderStatic(){
     ['Schooling (MoE PGI-D)','District score on the Ministry of Education school index','How well the school system a district reports is doing','How much schooling the adults in a district have had, and what a private school there is like. The index is built from data districts upload themselves, and the 53 report rows for districts created after this frame are not folded in'],
     ['Air','Annual mean PM2.5 at CPCB monitors','What a monitor in that city recorded across 2024','Exposure where people breathe, indoor air, and the eight cities with no published 2024 figure'],
     ['Climate','Hottest month mean daily maximum, coldest month mean daily minimum','The typical shape of the year at one observatory','Extremes, humidity, heat index, and the difference between a station and a district'],
-    ['Work and livelihood','Work participation rate, and the share of workers who are not cultivators or farm labourers','Whether the district economy has work outside farming, and whether people take it up','Wages, vacancies, job security, working conditions and informal employment. No Indian district series measures pay, so this describes the shape of work, not its value'],
+    ['Work and livelihood','Work participation rate, and the share of workers who are not cultivators or farm labourers','Whether the district economy has work outside farming, and whether people take it up','Wages, vacancies, job security, working conditions and informal employment. No Indian district series measures pay, so this describes what work people do, not what it pays'],
     ['Water','Stage of groundwater extraction, and the share of samples above a BIS safety limit','Whether the aquifer is being drawn down faster than it refills, and whether the water in it passes a safety limit','Supply hours, pressure, and whether a household actually receives a tap connection'],
     ['Power','Domestic tariff for 200 units a month, and the share of state supply that is non-fossil','What the electricity costs a household here and what it is made from','Reliability, outage hours, the fixed charge and the meter rent, rooftop solar, and any difference between districts in one state. The mix belongs to the state, not the district, and it is an estimate'],
   ];

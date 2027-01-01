@@ -204,3 +204,12 @@ EDITS.append(("js", "'The score is only as good as what the district reported. I
 EDITS.append(("js", "['Education','District score on the Ministry of Education school index'", "['Schooling (MoE PGI-D)','District score on the Ministry of Education school index'", 1))
 EDITS.append(("js", "{k:'edu', label:'Schools', w:0.15},", "{k:'edu', label:'Schooling', w:0.15},", 1))
 EDITS.append(("js", '           \'<span class="v">\'+chipValue(d.k,r)+\'</span>\'+', '           \'<span class="v">\'+chipValue(d.k,r)+\'</span>\'+(d.k===\'edu\'&&r.school_footprint===\'residual_current_boundary\'?\'<i class="bd" title="School score covers the district as drawn today; districts created after this frame are not folded in">&#8225;</i>\':\'\')+', 1))
+
+EDITS.append(("js", "Work is the shape of work, not its pay: no district series measures wages.",
+                    "The work score covers what work people do, not what it pays, because India has no district-level wage data.", 1))
+EDITS.append(("js", "Work describes the shape of work, not its pay.",
+                    "The work score covers what work people do, not what it pays.", 1))
+EDITS.append(("js", "so this describes the shape of work, not its value",
+                    "so this describes what work people do, not what it pays", 1))
+
+EDITS.append(("js", "  if(r.livelihood){\n    x.fillStyle = '#8a8272'; x.font = '19px -apple-system,Helvetica,Arial,sans-serif';\n    x.fillText('The work score covers what work people do, not what it pays, because India has no district-level wage data.', L, yb + 4);\n  }\n", "", 1))

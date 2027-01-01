@@ -237,6 +237,13 @@ DICTATED += [
   "Both tests were fixed before the results were read, and both are printed whichever way they came out. One asks whether the health dimension measures health. The other asks whether the eight dimensions are really eight separate things."),
 ]
 
+DICTATED += [
+ ("<b>Work describes the shape of work, not its pay.</b>",
+  "<b>The work score covers what work people do, not what it pays.</b>"),
+ ("Work counts the shape of work, not what it pays.",
+  "Work counts what work people do, not what it pays."),
+]
+
 
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
