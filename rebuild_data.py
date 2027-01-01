@@ -391,15 +391,14 @@ def rebuild(DATA, report=False):
             if c_rec:
                 r['climate'] = dict(c_rec)
 
-    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
-    # They remain available in DATA['parents'] for dashed map reference overlays, but are
-    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
-    parent_rows = [r for r in merged if r.get('parent_of')]
-    for pr in parent_rows:
-        pr['lgd'] = None
-        pr['score'] = None
-        pr['rank'] = None
-    merged = [r for r in merged if not r.get('parent_of')]
+    # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
+    clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
+    if os.path.exists(clim_path):
+        clim_map = json.load(open(clim_path, encoding='utf-8')).get('districts', {})
+        for r in merged:
+            c_rec = clim_map.get(str(r.get('lgd')))
+            if c_rec:
+                r['climate'] = dict(c_rec)
 
     # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
     clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
@@ -410,15 +409,14 @@ def rebuild(DATA, report=False):
             if c_rec:
                 r['climate'] = dict(c_rec)
 
-    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
-    # They remain available in DATA['parents'] for dashed map reference overlays, but are
-    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
-    parent_rows = [r for r in merged if r.get('parent_of')]
-    for pr in parent_rows:
-        pr['lgd'] = None
-        pr['score'] = None
-        pr['rank'] = None
-    merged = [r for r in merged if not r.get('parent_of')]
+    # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
+    clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
+    if os.path.exists(clim_path):
+        clim_map = json.load(open(clim_path, encoding='utf-8')).get('districts', {})
+        for r in merged:
+            c_rec = clim_map.get(str(r.get('lgd')))
+            if c_rec:
+                r['climate'] = dict(c_rec)
 
     # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
     clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
@@ -429,16 +427,6 @@ def rebuild(DATA, report=False):
             if c_rec:
                 r['climate'] = dict(c_rec)
 
-    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
-    # They remain available in DATA['parents'] for dashed map reference overlays, but are
-    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
-    parent_rows = [r for r in merged if r.get('parent_of')]
-    for pr in parent_rows:
-        pr['lgd'] = None
-        pr['score'] = None
-        pr['rank'] = None
-    merged = [r for r in merged if not r.get('parent_of')]
-
     # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
     clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
     if os.path.exists(clim_path):
@@ -447,54 +435,6 @@ def rebuild(DATA, report=False):
             c_rec = clim_map.get(str(r.get('lgd')))
             if c_rec:
                 r['climate'] = dict(c_rec)
-
-    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
-    # They remain available in DATA['parents'] for dashed map reference overlays, but are
-    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
-    parent_rows = [r for r in merged if r.get('parent_of')]
-    for pr in parent_rows:
-        pr['lgd'] = None
-        pr['score'] = None
-        pr['rank'] = None
-    merged = [r for r in merged if not r.get('parent_of')]
-
-    # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
-    clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
-    if os.path.exists(clim_path):
-        clim_map = json.load(open(clim_path, encoding='utf-8')).get('districts', {})
-        for r in merged:
-            c_rec = clim_map.get(str(r.get('lgd')))
-            if c_rec:
-                r['climate'] = dict(c_rec)
-
-    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
-    # They remain available in DATA['parents'] for dashed map reference overlays, but are
-    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
-    parent_rows = [r for r in merged if r.get('parent_of')]
-    for pr in parent_rows:
-        pr['lgd'] = None
-        pr['score'] = None
-        pr['rank'] = None
-    merged = [r for r in merged if not r.get('parent_of')]
-
-    # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
-    clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
-    if os.path.exists(clim_path):
-        clim_map = json.load(open(clim_path, encoding='utf-8')).get('districts', {})
-        for r in merged:
-            c_rec = clim_map.get(str(r.get('lgd')))
-            if c_rec:
-                r['climate'] = dict(c_rec)
-
-    # ---- separate undivided parent rows (Warangal, Jaintia Hills) from active districts
-    # They remain available in DATA['parents'] for dashed map reference overlays, but are
-    # never scored, banded, or allowed to collide with successor LGD codes (e.g. LGD 522).
-    parent_rows = [r for r in merged if r.get('parent_of')]
-    for pr in parent_rows:
-        pr['lgd'] = None
-        pr['score'] = None
-        pr['rank'] = None
-    merged = [r for r in merged if not r.get('parent_of')]
 
     # ---- climate: apply LGD-centroid matched IMD normals (fixes all 5 cross-state homonym collisions)
     clim_path = os.path.join(ROOT, 'src', 'climate_by_lgd.json')
@@ -716,12 +656,6 @@ def rebuild(DATA, report=False):
     out['missBounds']={k:[round(v[0],4),round(v[1],4)] for k,v in _BOUNDS.items()}
     out['checks']=checks
     out['districts']=merged
-    out['parents']=parent_rows
-    out['parents']=parent_rows
-    out['parents']=parent_rows
-    out['parents']=parent_rows
-    out['parents']=parent_rows
-    out['parents']=parent_rows
     out['parents']=parent_rows
     out['counts']=c
     out['sensitivity']=sens

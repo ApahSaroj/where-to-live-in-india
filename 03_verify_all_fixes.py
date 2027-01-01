@@ -206,5 +206,18 @@ _nogeo = sum(1 for s in WMO if s.get("lat") is None or s.get("lon") is None)
 check("P0-17", "src/wmo.json carries real coordinates for at least 350 stations", len(WMO) - _nogeo >= 350,
       f"stations={len(WMO)} geocoded={len(WMO) - _nogeo}")
 
+# ---- the published ranking carries the same banding rule as the page
+_pub = list(csv.DictReader(open("data/published_ranking_709.csv", encoding="utf-8")))
+_banded = [r for r in _pub if r.get("band")]
+_thin_banded = [r for r in _banded if int(r["dimensions_measured"]) < 6]
+check("P0-18", "published_ranking_709.csv keeps all 707 rows and bands only cov >= 6",
+      len(_pub) == len(DATA["districts"]) and len(_banded) == 638 and not _thin_banded,
+      f"rows={len(_pub)} banded={len(_banded)} banded_below_6={len(_thin_banded)}")
+
+_par = DATA.get("parents") or []
+check("P0-19", "DATA['parents'] carries the 2 undivided parent outlines",
+      len(_par) == 2 and {p["district"] for p in _par} == {"Warangal", "Jaintia Hills"},
+      f"parents={[(p.get('state'), p.get('district')) for p in _par]}")
+
 print(f"\nSUMMARY: {len(RESULTS) - len(failed)} of {len(RESULTS)} independent audit checks PASSED, {len(failed)} FAILED.")
 sys.exit(1 if failed else 0)

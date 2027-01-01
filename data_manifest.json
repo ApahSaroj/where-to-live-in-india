@@ -199,12 +199,12 @@
   }
  ],
  "payload": {
-  "bytes": 682334,
+  "bytes": 683656,
   "file": "data/data_709.json",
-  "sha256": "9be89518b2644da6b020d9364e6d431a8b6425ec11d5c8981a84c54e39ee064e"
+  "sha256": "6079caefc975ac4477091c2e28bc130e42bcd84d241aacf82761d16cb831797c"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "ece8f3b3c2e3cec35cb34e077ef96dadaba672c223637d7afa2b0f14e831f490",
+ "seal": "f6329dffdbdee963cb15aa6a9d0cae96868c85634dd2901f09f5c28b66d6269b",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }
