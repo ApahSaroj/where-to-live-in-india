@@ -34,7 +34,7 @@ python3 reproduce.py
 python3 make_source.py
 ```
 
-On a fresh clone of this tag: `fetch_inputs.py` verifies the archive and all 18 manifest entries with no FAIL line, `reproduce.py` prints the payload and seal above, and `make_source.py` prints `version block: 2c4d4db0981479c6`.
+On a fresh clone of this tag: `fetch_inputs.py` verifies the archive and all 19 manifest entries with no FAIL line, `reproduce.py` prints the payload and seal above, and `make_source.py` prints `version block: 2c4d4db0981479c6`.
 
 # v1.0-audit-rc3
 
