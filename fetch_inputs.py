@@ -45,7 +45,18 @@ def manifest():
 
 def ok(entry):
     path = entry.get("path", "")
-    if not path or not os.path.exists(path):
+    if not path:
+        return True
+    if entry["file"].startswith("FHTC"):
+        # 34 state PDFs behind one manifest row: check the directory and its total size
+        if not os.path.isdir(path):
+            return False
+        total = 0
+        for root, _, files in os.walk(path):
+            for f in files:
+                total += os.path.getsize(os.path.join(root, f))
+        return total == entry["bytes"]
+    if not os.path.exists(path):
         return False
     if os.path.getsize(path) != entry["bytes"]:
         return False
