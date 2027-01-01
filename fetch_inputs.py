@@ -1,33 +1,41 @@
 #!/usr/bin/env python3
 """Fetch the raw inputs this build was made from, then verify every hash.
 
-The 13 inputs are 365 MB, mostly the 316 MB of Jal Jeevan Mission state PDFs,
-so they are not in git. They ship as one release asset:
+The external inputs are 366 MB, mostly the 316 MB of Jal Jeevan Mission state
+PDFs, so they are not in git. They ship as one release asset:
 
     https://github.com/ApahSaroj/where-to-live-in-india/releases/download/v1.0-audit-rc1/raw-inputs-v1.0.tar.gz
 
-Usage, on a cold machine:
+Usage, on a cold machine, from the root of the clone:
 
     python3 fetch_inputs.py
     python3 reproduce.py
+    python3 make_source.py
 
-fetch_inputs.py downloads the archive once, unpacks it to /, and checks every
-input against the sha256 and byte count recorded in src/manifest.json. It skips
-any file that is already present and correct, so running it twice is safe.
+fetch_inputs.py downloads the archive once, checks it against the pinned digest,
+unpacks it into ./inputs beside this script, and verifies every manifest entry
+by SHA-256 and byte count. It skips anything already present and correct, so
+running it twice is safe. No path outside this clone is written to.
 """
 
 import hashlib
 import json
 import os
+import shutil
 import sys
 import tarfile
+import tempfile
 import urllib.request
 
 ASSET = ("https://github.com/ApahSaroj/where-to-live-in-india/releases/download/"
          "v1.0-audit-rc1/raw-inputs-v1.0.tar.gz")
 ASSET_SHA256 = "08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299"
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CACHE = "/tmp/raw-inputs-v1.0.tar.gz"
+INPUTS = os.path.join(ROOT, "inputs")
+CACHE = os.path.join(tempfile.gettempdir(), "raw-inputs-v1.0.tar.gz")
+
+sys.path.insert(0, os.path.join(ROOT, "src"))
+import paths
 
 
 def sha256_file(path):
@@ -44,7 +52,7 @@ def manifest():
 
 
 def ok(entry):
-    path = entry.get("path", "")
+    path = paths.resolve(entry)
     if not path:
         return True
     if entry["file"].startswith("FHTC"):
@@ -94,7 +102,7 @@ def main():
 
     print("%d of %d inputs missing or wrong:" % (len(missing), len(entries)))
     for e in missing:
-        print("  ", e["file"], "->", e.get("path"))
+        print("  ", e["file"], "->", paths.resolve(e))
 
     if os.path.exists(CACHE) and sha256_file(CACHE) != ASSET_SHA256:
         print("cached archive does not match the pinned digest; fetching again")
@@ -106,13 +114,27 @@ def main():
         print("archive sha256 %s does not match the pinned %s" % (got, ASSET_SHA256))
         os.remove(CACHE)
         return 1
-    print("archive", CACHE, "%.1f MB, sha256 verified" % (os.path.getsize(CACHE) / 1e6))
+    print("archive %.1f MB, sha256 verified" % (os.path.getsize(CACHE) / 1e6))
 
-    print("unpacking to / (paths are the absolute paths recorded in src/manifest.json)")
-    with tarfile.open(CACHE, "r:gz") as tf:
-        members = [m for m in tf.getmembers() if not m.name.startswith("/")]
-        tf.extractall("/", members=members)
-    print("unpacked", len(members), "members")
+    os.makedirs(INPUTS, exist_ok=True)
+    print("unpacking into", INPUTS)
+    with tempfile.TemporaryDirectory() as tmp:
+        with tarfile.open(CACHE, "r:gz") as tf:
+            members = [m for m in tf.getmembers() if not m.name.startswith("/")]
+            tf.extractall(tmp, members=members)
+        staged = os.path.join(tmp, "downloads")
+        if not os.path.isdir(staged):
+            staged = tmp
+        n = 0
+        for name in os.listdir(staged):
+            src_p, dst_p = os.path.join(staged, name), os.path.join(INPUTS, name)
+            if os.path.isdir(src_p):
+                shutil.copytree(src_p, dst_p, dirs_exist_ok=True)
+                n += sum(len(f) for _, _, f in os.walk(src_p))
+            else:
+                shutil.copy2(src_p, dst_p)
+                n += 1
+    print("unpacked", n, "files")
 
     bad = [e for e in entries if not ok(e)]
     for e in entries:

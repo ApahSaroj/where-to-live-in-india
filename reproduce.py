@@ -16,8 +16,10 @@ page is the one this script writes.
 """
 import hashlib, json, os, re, sys
 
-ROOT = '/downloads/wtl-app'
+ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
+sys.path.insert(0, os.path.join(ROOT, 'src'))
+import paths
 
 
 def sha256_bytes(b):
@@ -41,7 +43,7 @@ def fail(msg):
 man = json.load(open('src/manifest.json', encoding='utf-8'))
 inputs, bad = [], []
 for e in man['entries']:
-    path = e.get('path', '')
+    path = paths.resolve(e)
     if not path:
         continue
     if e['file'].startswith('FHTC'):
@@ -59,7 +61,7 @@ if bad:
 print('inputs verified:', len(inputs))
 
 # ---- 2. the district table, rebuilt the way the build rebuilds it
-src = open('/downloads/where-to-live-d65cb912.html', encoding='utf-8').read().split('\n')
+src = open(paths.export(), encoding='utf-8').read().split('\n')
 js = '\n'.join(src[361:1041])
 if not js.strip().startswith('const DATA'):
     fail('the cached app body does not start where it used to')

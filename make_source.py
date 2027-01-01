@@ -1,5 +1,9 @@
 import base64, os, re
-src = open('/downloads/where-to-live-d65cb912.html', encoding='utf-8').read().split('\n')
+import os as _os, sys as _sys
+ROOT = _os.path.dirname(_os.path.abspath(__file__))
+_sys.path.insert(0, _os.path.join(ROOT, 'src'))
+import paths as _paths
+src = open(_paths.export(), encoding='utf-8').read().split('\n')
 css  = '\n'.join(src[7:183])
 html = '\n'.join(src[186:359])
 js   = '\n'.join(src[361:1041])
@@ -14,7 +18,7 @@ def _sha(path):
     with open(path,'rb') as f:
         for b in iter(lambda: f.read(1<<20), b''): h.update(b)
     return h.hexdigest()
-_man=_json.load(open('/downloads/wtl-app/src/manifest.json'))
+_man=_json.load(open(ROOT + '/src/manifest.json'))
 _bad=[]
 for _e in _man['entries']:
     _p=_e.get('path','')
@@ -329,7 +333,7 @@ js = rep(js,
 html = rep(html, '<div class="rows" id="rows"></div>',
                  '<div class="rows" id="rows"><div id="rowlist"></div></div>\n<div id="rows-tail"></div>')
 
-_render_new = open('/downloads/wtl-app/render_patch.js', encoding='utf-8').read()
+_render_new = open(ROOT + '/render_patch.js', encoding='utf-8').read()
 _i = js.index("function render(){\n  recomputeW();")
 _j = js.index("function detail(r){", _i)
 js = js[:_i] + _render_new + js[_j:]
@@ -548,18 +552,18 @@ js = rep(js, "'+DIMS.length+' dimension scores, for the '+pc.n+' districts that 
 js = rep(js, "So the '+DIMS.length+' are not one thing, but they are not '+DIMS.length+' independent things either. '+NWc(big.length)+' of them are largely one axis", "So the '+NW(DIMS.length)+' are not one thing, but they are not '+NW(DIMS.length)+' independent things either. '+NWc(big.length)+' of them are largely one axis")
 
 # ---------- the plain-language layer: how to read it, the arithmetic, the sources ----------
-html = rep(html, "<footer>", open('/downloads/wtl-app/src/explain.html').read() + "\n<footer>")
-js = rep(js, "function renderWeights(){", open('/downloads/wtl-app/src/explain.js').read() + "\nfunction renderWeights(){")
+html = rep(html, "<footer>", open(ROOT + '/src/explain.html').read() + "\n<footer>")
+js = rep(js, "function renderWeights(){", open(ROOT + '/src/explain.js').read() + "\nfunction renderWeights(){")
 js = rep(js, "renderStatic(); renderCoverage(); renderSens(); renderMigration(); renderChecks();",
              "renderStatic(); renderCoverage(); renderSens(); renderMigration(); renderChecks(); renderWorked();")
 css = css + "\n@media (max-width:760px){\n  #sources thead{display:none}\n  #sources tr{display:block;border-top:1px solid var(--rule);padding:12px 0}\n  #sources td{display:block;border:none;padding:2px 0;width:auto!important}\n  #sources td:before{content:attr(data-l);display:block;font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-top:6px}\n}\n.readbox{border:1px solid var(--ink);padding:18px 20px;margin:26px 0 6px;background:#fff}\n.readbox b{display:block;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;margin-bottom:9px}\n.readbox p{margin:0;font-size:13.5px;line-height:1.62}\n.formula{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#f6f3ee;border-left:3px solid var(--ink);padding:10px 14px;margin:12px 0;overflow-x:auto}\n"
 
 # ---------- editorial pass ----------
 import sys
-sys.path.insert(0, '/downloads/wtl-app/src')
+sys.path.insert(0, ROOT + '/src')
 import editorial
 if SKIP_EDITS:
-    html = open('/downloads/wtl-app/src/base_v35.html', encoding='utf-8').read()
+    html = open(ROOT + '/src/base_v35.html', encoding='utf-8').read()
     print('markup from base_v35:', len(html))
 if not SKIP_EDITS:
     for kind, old, new, count in editorial.EDITS:
@@ -765,11 +769,11 @@ js = rep(js, old2, old2 + """  const stalePng = document.getElementById('card-pn
 """)
 
 import hashlib as _h, datetime as _dt, json as _json2
-_manraw = open('/downloads/wtl-app/src/manifest.json','rb').read()
+_manraw = open(ROOT + '/src/manifest.json','rb').read()
 _man_sha = _h.sha256(_json2.dumps(_json2.loads(_manraw)['entries'], sort_keys=True, separators=(',',':')).encode()).hexdigest()
 _prev = 'None: this is the first audit build.'
 try:
-    _pv = _json2.load(open('/downloads/wtl-app/src/prev.json'))
+    _pv = _json2.load(open(ROOT + '/src/prev.json'))
     _prev = _pv['revision'] + ' with SHA-256 ' + _pv['sha256']
 except Exception:
     pass
@@ -780,7 +784,7 @@ html = html.replace('{{VERSION}}', 'audit-1')
 html = html.replace('{{BUILD_DATE}}', _dt.datetime.now().strftime('%d %B %Y, %H:%M IST'))
 html = html.replace('{{MANIFEST_SHA}}', _man_sha)
 html = html.replace('{{PREV}}', _prev)
-_dm = _json2.load(open('/downloads/wtl-app/data_manifest.json'))
+_dm = _json2.load(open(ROOT + '/data_manifest.json'))
 html = html.replace('{{DATA_SEAL}}', _dm['seal'])
 assert '{{' not in html, 'an unstamped placeholder survived the build'
 print('version block:', _man_sha[:16], 'prev:', _prev[:40])
@@ -794,11 +798,13 @@ for _a,_b in _reps:
     if _a in js: js = js.replace(_a,_b)
 import fixes46
 html, js, css = fixes46.apply(html, js, css)
+import copyedit
+html, js, css = copyedit.apply(html, js, css)
 b64 = lambda s: base64.b64encode(s.encode('utf-8')).decode('ascii')
-os.makedirs('/downloads/wtl-app/src', exist_ok=True)
+os.makedirs(ROOT + '/src', exist_ok=True)
 css = rep(css, '.wgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}', '.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}')
-open('/downloads/wtl-app/src/app.css','w',encoding='utf-8').write(css.rstrip()+'\n')
-open('/downloads/wtl-app/src/appData.ts','w',encoding='utf-8').write(
+open(ROOT + '/src/app.css','w',encoding='utf-8').write(css.rstrip()+'\n')
+open(ROOT + '/src/appData.ts','w',encoding='utf-8').write(
 """// The where-to-live app's body markup, carried into the hosted page byte for byte.
 
 export const APP_HTML_B64 =
@@ -811,13 +817,13 @@ export function decode(b64: string): string {
     return new TextDecoder('utf-8').decode(bytes);
 }
 """)
-open('/downloads/wtl-app/src/appRuntime.ts','w',encoding='utf-8').write(
+open(ROOT + '/src/appRuntime.ts','w',encoding='utf-8').write(
 """// The where-to-live app's own script, unchanged except for the state picker and
 // the card fallback, and wrapped in a function so it runs once its markup is in
 // the document. No dynamic evaluation.
 
 export function bootApp(): void {
-""" + "const MAP_PATHS = " + open('/downloads/wtl-app/src/map_paths.json',encoding='utf-8').read() + ";\n" + "const MANIFEST = " + open('/downloads/wtl-app/src/manifest.json',encoding='utf-8').read() + ";\n" + js + """
+""" + "const MAP_PATHS = " + open(ROOT + '/src/map_paths.json',encoding='utf-8').read() + ";\n" + "const MANIFEST = " + open(ROOT + '/src/manifest.json',encoding='utf-8').read() + ";\n" + js + """
 }
 """)
-print('ok', os.path.getsize('/downloads/wtl-app/src/appData.ts'), os.path.getsize('/downloads/wtl-app/src/appRuntime.ts'), os.path.getsize('/downloads/wtl-app/src/app.css'))
+print('ok', os.path.getsize(ROOT + '/src/appData.ts'), os.path.getsize(ROOT + '/src/appRuntime.ts'), os.path.getsize(ROOT + '/src/app.css'))

@@ -1,9 +1,12 @@
 """Merge the duplicated district rows and re-derive everything the page prints
 from the district table: counts, the seven-weighting table, the stable top ten,
 the migration test and the spatial-panel totals."""
-import json, re, math, difflib
+import json, re, math, difflib, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import paths
 
-POWER = json.load(open('/tmp/power.json', encoding='utf-8'))
+ROOT = paths.ROOT
+POWER = json.load(open(os.path.join(ROOT, 'src', 'power.json'), encoding='utf-8'))
 POWER_ALIAS = {'nct delhi': 'delhi'}
 
 IND_SCALE = {'rate':(2,9,True), 'nonfossil':(0,1,False), 'stunt':(5,55,True),'underw':(5,45,True),'anaemia':(20,80,True),'inst':(40,100,False),
@@ -161,11 +164,11 @@ def rebuild(DATA, report=False):
         merged.append(base)
 
     # ---- water: the Central Ground Water Board's district assessment, 2025
-    WATER = json.load(open('/downloads/wtl-app/src/water.json', encoding='utf-8'))
+    WATER = json.load(open(os.path.join(ROOT,'src','water.json'), encoding='utf-8'))
     wmap = {(canon_state(x['state']), norm(x['district'])): x['stage'] for x in WATER if x.get('stage') is not None}
-    WQ = json.load(open('/downloads/wtl-app/src/water_quality.json', encoding='utf-8'))
-    TAP = json.load(open('/downloads/wtl-app/src/jjm_tap.json', encoding='utf-8'))
-    _L = json.load(open('/downloads/wtl-app/src/lgd_codes.json', encoding='utf-8'))
+    WQ = json.load(open(os.path.join(ROOT,'src','water_quality.json'), encoding='utf-8'))
+    TAP = json.load(open(os.path.join(ROOT,'src','jjm_tap.json'), encoding='utf-8'))
+    _L = json.load(open(os.path.join(ROOT,'src','lgd_codes.json'), encoding='utf-8'))
     _code = {(canon_state(m['state']), norm(m['district'])): m['lgd'] for m in _L['matched']}
     wsrc = 0
     for r in merged:
@@ -185,7 +188,7 @@ def rebuild(DATA, report=False):
                           'src': 'cgwb'}; wsrc += 1
 
     # ---- LGD codes: join on the official district code rather than the spelling
-    LGD = json.load(open('/downloads/wtl-app/src/lgd_codes.json', encoding='utf-8'))
+    LGD = json.load(open(os.path.join(ROOT,'src','lgd_codes.json'), encoding='utf-8'))
     code_by_key = {}
     state_by_code = {}
     for m in LGD['matched']:
@@ -241,7 +244,7 @@ def rebuild(DATA, report=False):
     # NFHS-5 attainment proxy. The raw score is the overall PGI-D points out of 600;
     # the page maps it onto 0 to 100 between the 1st and 99th percentile of the 784
     # report rows, and both sides read those bounds from DATA.pgid so they cannot drift.
-    PGID = json.load(open('/downloads/wtl-app/src/pgid.json', encoding='utf-8'))
+    PGID = json.load(open(os.path.join(ROOT,'src','pgid.json'), encoding='utf-8'))
     PG = PGID['districts']
     for r in merged:
         g = PG.get(str(r.get('lgd'))) or PG.get('name:' + r['district'])
@@ -352,7 +355,7 @@ def rebuild(DATA, report=False):
             r.pop('smooth',None); r.pop('smooth_shift',None); r.pop('n_neigh',None)
 
     # ---- spatial smoothing on real adjacency, from the LGD district boundaries
-    NB = json.load(open('/downloads/wtl-app/src/lgd_neighbours.json', encoding='utf-8'))
+    NB = json.load(open(os.path.join(ROOT,'src','lgd_neighbours.json'), encoding='utf-8'))
     byc = {r['lgd']: r for r in merged if r.get('lgd') is not None}
     cur = {r['lgd']: r['score'] for r in merged if r.get('lgd') is not None and r['score'] is not None}
     LAM = 0.35
@@ -508,7 +511,7 @@ def rebuild(DATA, report=False):
     return out
 
 if __name__=='__main__':
-    src=open('/downloads/where-to-live-d65cb912.html',encoding='utf-8').read().split('\n')
+    src=open(paths.export(),encoding='utf-8').read().split('\n')
     js='\n'.join(src[361:1041])
     DATA=json.loads(re.search(r'^const DATA = (\{.*\});$', js, re.M).group(1))
     rebuild(DATA, report=True)
