@@ -213,3 +213,11 @@ EDITS.append(("js", "so this describes the shape of work, not its value",
                     "so this describes what work people do, not what it pays", 1))
 
 EDITS.append(("js", "  if(r.livelihood){\n    x.fillStyle = '#8a8272'; x.font = '19px -apple-system,Helvetica,Arial,sans-serif';\n    x.fillText('The work score covers what work people do, not what it pays, because India has no district-level wage data.', L, yb + 4);\n  }\n", "", 1))
+
+# The card's coverage count and its source line must come from one list.
+EDITS.append(("js", '  if(r.power) y.push(\'power 2026-27\');\n  return y;\n}',
+                    '  if(r.power) y.push(\'power 2026-27\');\n  if(r.water) y.push(\'water 2024-25\');\n  return y;\n}', 1))
+EDITS.append(("js", "const cov = top.cov + ' of ' + DATA.counts.ndims + ' measured';",
+                    "const yearsList = yearsOf(top.r);\n  const cov = (yearsList.length === DATA.counts.ndims) ? 'All eight dimensions were measured for this district.' : ((WORDS[yearsList.length]||yearsList.length).replace(/^./, function(ch){ return ch.toUpperCase(); }) + ' of the eight dimensions were measured for this district.');", 1))
+EDITS.append(("js", "drawCard(top.r, top.score, why, cov, yearsOf(top.r), level, chosen, dimStrip, rows.length, top.p);",
+                    "drawCard(top.r, top.score, why, cov, yearsList, level, chosen, dimStrip, rows.length, top.p);", 1))

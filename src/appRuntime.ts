@@ -436,6 +436,7 @@ function yearsOf(r){
   if(r.climate) y.push('climate 1991-2020');
   if(r.livelihood) y.push('work 2011');
   if(r.power) y.push('power 2026-27');
+  if(r.water) y.push('water 2024-25');
   return y;
 }
 function sourceLine(r){
@@ -596,7 +597,8 @@ function renderResult(rows, removedFloor, removedCov){
   const bandNote = band.length>1 ? (band.length+' districts are inseparable on the intervals: none of them can be put above another. They are listed alphabetically; the one shown is the anchor, the district with the highest lower bound in the band.') : '';
   const stateBlock = STATE ? stateRanking(byScore) + stateStability(rows, top.r.district) : '';
   const why = whyLine(top.r);
-  const cov = top.cov + ' of ' + DATA.counts.ndims + ' measured';
+  const yearsList = yearsOf(top.r);
+  const cov = (yearsList.length === DATA.counts.ndims) ? 'All eight dimensions were measured for this district.' : ((WORDS[yearsList.length]||yearsList.length).replace(/^./, function(ch){ return ch.toUpperCase(); }) + ' of the eight dimensions were measured for this district.');
   const src = sourceLine(top.r);
   el.innerHTML =
     '<div class="answer">'+
@@ -626,7 +628,7 @@ function renderResult(rows, removedFloor, removedCov){
       '</div>'+
     '</div>';
   const dimStrip = DIMS.map(d=>({label:d.label, score:dimScore(top.r, d.k, 0)}));
-  drawCard(top.r, top.score, why, cov, yearsOf(top.r), level, chosen, dimStrip, rows.length, top.p);
+  drawCard(top.r, top.score, why, cov, yearsList, level, chosen, dimStrip, rows.length, top.p);
   document.getElementById('save').addEventListener('click', ()=>{
     const c = document.getElementById('card');
     c.toBlob(function(blob){
