@@ -11,7 +11,7 @@ assert css.strip().startswith(':root') and html.strip().startswith('<div class="
 SKIP_EDITS = True
 
 import sys, json
-sys.path.insert(0, '/downloads/wtl-app')
+sys.path.insert(0, ROOT)
 import hashlib, json as _json
 def _sha(path):
     h=hashlib.sha256()
