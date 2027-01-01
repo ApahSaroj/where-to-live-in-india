@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:08:20.877Z",
+ "generated": "2027-01-01T11:02:38.988Z",
  "results": [
   {
    "gate": "A",
@@ -179,7 +179,7 @@
    "gate": "R",
    "name": "R1 a cold rerun reproduces the payload and the manifest byte for byte, and the page prints the seal",
    "pass": true,
-   "detail": "two cold runs byte-identical, 707 districts, seal 01de96684a9ba4ba printed on the page"
+   "detail": "two cold runs byte-identical, 707 districts, seal f6329dffdbdee963 printed on the page"
   },
   {
    "gate": "R",

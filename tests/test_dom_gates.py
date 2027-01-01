@@ -136,29 +136,30 @@ try:
       });
       return JSON.stringify({rows:rows.length,bad:badRows,worst:worst});})()"""
     worst = {}
-    for w, h, mob in [(1440, 900, False), (1280, 800, False), (1024, 768, False), (390, 844, True)]:
-        load(c, w, h, mob)
+    if want(37):
+        for w, h, mob in [(1440, 900, False), (1280, 800, False), (1024, 768, False), (390, 844, True)]:
+            load(c, w, h, mob)
+            c.ev("document.getElementById('allsum').parentElement.open=true; 1")
+            time.sleep(0.9)
+            worst[w] = json.loads(c.ev(CHECK))
+        # the Aizawl row on its own, at 1440
+        load(c)
+        c.ev("""(()=>{const s=document.getElementById('state');s.value='Mizoram';s.dispatchEvent(new Event('change',{bubbles:true}));})()""")
+        time.sleep(1.2)
         c.ev("document.getElementById('allsum').parentElement.open=true; 1")
         time.sleep(0.9)
-        worst[w] = json.loads(c.ev(CHECK))
-    # the Aizawl row on its own, at 1440
-    load(c)
-    c.ev("""(()=>{const s=document.getElementById('state');s.value='Mizoram';s.dispatchEvent(new Event('change',{bubbles:true}));})()""")
-    time.sleep(1.2)
-    c.ev("document.getElementById('allsum').parentElement.open=true; 1")
-    time.sleep(0.9)
-    aiz = json.loads(c.ev("""(()=>{const row=Array.from(document.querySelectorAll('#rowlist .row')).filter(r=>r.querySelector('.place').textContent.trim().startsWith('Aizawl'))[0];
-      if(!row) return '{"rows":0,"bad":1,"worst":"Aizawl row not found"}';
-      const chips=Array.from(row.querySelectorAll('.chip'));const inner=Array.from(row.querySelectorAll('.chip .k,.chip .v,.chip .b'));
-      function R(e){const b=e.getBoundingClientRect();return {l:b.left,t:b.top,r:b.right,b:b.bottom};}
-      function hit(a,b){return a.l < b.r-1 && b.l < a.r-1 && a.t < b.b-1 && b.t < a.b-1;}
-      let bad=0,why='';
-      for(let i=0;i<chips.length;i++)for(let j=i+1;j<chips.length;j++){if(hit(R(chips[i]),R(chips[j]))){bad++;why='chip x chip';}}
-      for(let i=0;i<inner.length;i++){const box=R(inner[i].closest('.chip')),r=R(inner[i]);
-        if(r.l<box.l-1||r.r>box.r+1){bad++;why=why||('overflow: '+inner[i].className);}
-        for(let j=i+1;j<inner.length;j++){if(inner[i].closest('.chip')===inner[j].closest('.chip'))continue;if(hit(r,R(inner[j]))){bad++;why=why||('text x text: '+inner[i].className);}}}
-      return JSON.stringify({rows:1,bad:bad,worst:why,chips:chips.length});})()"""))
-    ok37 = all(v["bad"] == 0 and v["rows"] > 0 for v in worst.values()) and aiz["bad"] == 0
+        aiz = json.loads(c.ev("""(()=>{const row=Array.from(document.querySelectorAll('#rowlist .row')).filter(r=>r.querySelector('.place').textContent.trim().startsWith('Aizawl'))[0];
+          if(!row) return '{"rows":0,"bad":1,"worst":"Aizawl row not found"}';
+          const chips=Array.from(row.querySelectorAll('.chip'));const inner=Array.from(row.querySelectorAll('.chip .k,.chip .v,.chip .b'));
+          function R(e){const b=e.getBoundingClientRect();return {l:b.left,t:b.top,r:b.right,b:b.bottom};}
+          function hit(a,b){return a.l < b.r-1 && b.l < a.r-1 && a.t < b.b-1 && b.t < a.b-1;}
+          let bad=0,why='';
+          for(let i=0;i<chips.length;i++)for(let j=i+1;j<chips.length;j++){if(hit(R(chips[i]),R(chips[j]))){bad++;why='chip x chip';}}
+          for(let i=0;i<inner.length;i++){const box=R(inner[i].closest('.chip')),r=R(inner[i]);
+            if(r.l<box.l-1||r.r>box.r+1){bad++;why=why||('overflow: '+inner[i].className);}
+            for(let j=i+1;j<inner.length;j++){if(inner[i].closest('.chip')===inner[j].closest('.chip'))continue;if(hit(r,R(inner[j]))){bad++;why=why||('text x text: '+inner[i].className);}}}
+          return JSON.stringify({rows:1,bad:bad,worst:why,chips:chips.length});})()"""))
+        ok37 = all(v["bad"] == 0 and v["rows"] > 0 for v in worst.values()) and aiz["bad"] == 0
     if want(37): gate(37, ok37, json.dumps(worst) + " aizawl=" + json.dumps(aiz))
 
     # ---------- 38 ----------
@@ -166,26 +167,27 @@ try:
         return json.loads(c.ev("""(()=>{const t=document.getElementById('maplegend').innerText.replace(/\\n/g,' ');
           const m=t.match(/(\\d+) districts shaded.*?(\\d+) have no score.*?(\\d+) (?:is|are) drawn as.*?(\\d+) have no polygon/);
           return JSON.stringify({sum:m?[+m[1],+m[2],+m[3],+m[4]].reduce((a,b)=>a+b,0):null,shaded:m?+m[1]:null});})()"""))
-    sums = {}; shaded = {}; toggled = {}
-    load(c); d0 = legend(c); sums["default"] = d0["sum"]; shaded["default"] = d0["shaded"]
-    load(c)
-    c.ev("document.getElementById('allsum').parentElement.open=true; 1")
-    time.sleep(0.9)
-    r = rect(c, "#cov")
-    hit = c.ev("""(()=>{const e=document.elementFromPoint(%f,%f);return e?e.tagName+'#'+e.id:'';})()""" % (r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2))
-    click_xy(c, r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2); time.sleep(1.5)
-    a1 = legend(c); sums["all_eight"] = a1["sum"]; shaded["all_eight"] = a1["shaded"]
-    toggled["all_eight"] = bool(json.loads(c.ev("JSON.stringify({checked:document.getElementById('cov').checked})"))["checked"]) and hit == "INPUT#cov"
-    for dim in ("air", "water"):
+    sums = {}; shaded = {}; toggled = {}; hit = ""
+    if want(38):
+        load(c); d0 = legend(c); sums["default"] = d0["sum"]; shaded["default"] = d0["shaded"]
         load(c)
-        c.ev("""(()=>{const f=document.getElementById('fdim');f.value='%s';f.dispatchEvent(new Event('change',{bubbles:true}));})()""" % dim)
-        time.sleep(0.6)
-        r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
-        sums[dim + "_80"] = legend(c)["sum"]
+        c.ev("document.getElementById('allsum').parentElement.open=true; 1")
+        time.sleep(0.9)
+        r = rect(c, "#cov")
+        hit = c.ev("""(()=>{const e=document.elementFromPoint(%f,%f);return e?e.tagName+'#'+e.id:'';})()""" % (r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2))
+        click_xy(c, r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2); time.sleep(1.5)
+        a1 = legend(c); sums["all_eight"] = a1["sum"]; shaded["all_eight"] = a1["shaded"]
+        toggled["all_eight"] = bool(json.loads(c.ev("JSON.stringify({checked:document.getElementById('cov').checked})"))["checked"]) and hit == "INPUT#cov"
+        for dim in ("air", "water"):
+            load(c)
+            c.ev("""(()=>{const f=document.getElementById('fdim');f.value='%s';f.dispatchEvent(new Event('change',{bubbles:true}));})()""" % dim)
+            time.sleep(0.6)
+            r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
+            sums[dim + "_80"] = legend(c)["sum"]
     ok38 = (all(v == 707 for v in sums.values())
-            and shaded["default"] == 638
+            and shaded.get("default") == 638
             and toggled["all_eight"]
-            and isinstance(shaded["all_eight"], int) and shaded["all_eight"] < 100)
+            and isinstance(shaded.get("all_eight"), int) and shaded["all_eight"] < 100)
     if want(38):
         gate(38, ok38, json.dumps(sums) + " shaded=" + json.dumps(shaded) + " toggled=" + json.dumps(toggled) + " hit=" + hit)
 finally:
