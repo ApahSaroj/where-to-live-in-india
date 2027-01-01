@@ -555,6 +555,35 @@ function stateRanking(byScore){
        'Every district is scored on the same fixed 0 to 100 scales whether or not a state is chosen, so these scores compare across states as well as inside one.</p>';
   return h;
 }
+function cardMap(r){
+  if(typeof MAP_PATHS==='undefined' || !MAP_PATHS.paths) return '';
+  const paths=MAP_PATHS.paths;
+  const key=String(r.mapkey!=null?r.mapkey:(r.lgd!=null?r.lgd:''));
+  const d=paths[key];
+  if(!d) return '';
+  const nums=String(d).match(/-?\d+(?:\.\d+)?/g)||[];
+  if(nums.length<6) return '';
+  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+  for(let i=0;i+1<nums.length;i+=2){
+    const px=parseFloat(nums[i]), py=parseFloat(nums[i+1]);
+    if(px<x0) x0=px; if(px>x1) x1=px;
+    if(py<y0) y0=py; if(py>y1) y1=py;
+  }
+  if(!(x1>x0) || !(y1>y0)) return '';
+  const pad=Math.max(x1-x0, y1-y0)*0.08 + 2;
+  const vb=(x0-pad).toFixed(1)+' '+(y0-pad).toFixed(1)+' '+((x1-x0)+2*pad).toFixed(1)+' '+((y1-y0)+2*pad).toFixed(1);
+  let ctx='';
+  DATA.districts.forEach(function(x){
+    if(stateOf(x)!==r.state) return;
+    const k=String(x.mapkey!=null?x.mapkey:(x.lgd!=null?x.lgd:''));
+    if(k===key || !paths[k]) return;
+    ctx+='<path d="'+paths[k]+'" fill="none" stroke="#cfc7b4" stroke-width="1" vector-effect="non-scaling-stroke"/>';
+  });
+  return '<div class="a-map"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Outline of '+r.district+' inside '+r.state+'" style="width:210px;height:150px;display:block;margin:8px 0 2px">'
+    + ctx
+    + '<path d="'+d+'" fill="#6d2f27" stroke="#16150f" stroke-width="1" vector-effect="non-scaling-stroke"/>'
+    + '</svg></div>';
+}
 function renderResult(rows, removedFloor, removedCov){
   const el = document.getElementById('result');
   if(!rows.length){ el.innerHTML = '<div class="a-label">No answer</div><h3 class="a-name" style="font-size:34px">Nothing survives those settings</h3><p class="a-why">Every district failed the floor or the coverage filter. Loosen one of them.</p>'; return; }
@@ -573,7 +602,7 @@ function renderResult(rows, removedFloor, removedCov){
     '<div class="answer">'+
       '<div class="a-label">The answer</div>'+
       '<h3 class="a-name">'+top.r.district+'</h3>'+
-      '<div class="a-state">'+top.r.state+'</div>'+
+      '<div class="a-state">'+top.r.state+'</div>'+cardMap(top.r)+
       '<div class="a-row">'+
         '<div>'+
           '<div class="a-score"><b>'+Math.round(top.p*100)+'%</b> chance of being in the top tenth<span>Score '+top.score.toFixed(1)+' of 100 · this district 90 per cent interval '+chosen.lo.toFixed(1)+' to '+chosen.hi.toFixed(1)+' · band 1 of '+window.__bands+', '+band.length+' districts, the band spanning '+bandSpan.lo.toFixed(1)+' to '+bandSpan.hi.toFixed(1)+'</span></div>'+

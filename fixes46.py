@@ -10,6 +10,44 @@ HTML = []
 CSS = []
 
 # ---------- 1. no raw error banner with a CDN lease URL ----------
+# ---------- 47. outline map of the selected district inside the answer card ----------
+JS.append((
+"""function renderResult(rows, removedFloor, removedCov){""",
+"""function cardMap(r){
+  if(typeof MAP_PATHS==='undefined' || !MAP_PATHS.paths) return '';
+  const paths=MAP_PATHS.paths;
+  const key=String(r.mapkey!=null?r.mapkey:(r.lgd!=null?r.lgd:''));
+  const d=paths[key];
+  if(!d) return '';
+  const nums=String(d).match(/-?\d+(?:\.\d+)?/g)||[];
+  if(nums.length<6) return '';
+  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+  for(let i=0;i+1<nums.length;i+=2){
+    const px=parseFloat(nums[i]), py=parseFloat(nums[i+1]);
+    if(px<x0) x0=px; if(px>x1) x1=px;
+    if(py<y0) y0=py; if(py>y1) y1=py;
+  }
+  if(!(x1>x0) || !(y1>y0)) return '';
+  const pad=Math.max(x1-x0, y1-y0)*0.08 + 2;
+  const vb=(x0-pad).toFixed(1)+' '+(y0-pad).toFixed(1)+' '+((x1-x0)+2*pad).toFixed(1)+' '+((y1-y0)+2*pad).toFixed(1);
+  let ctx='';
+  DATA.districts.forEach(function(x){
+    if(stateOf(x)!==r.state) return;
+    const k=String(x.mapkey!=null?x.mapkey:(x.lgd!=null?x.lgd:''));
+    if(k===key || !paths[k]) return;
+    ctx+='<path d="'+paths[k]+'" fill="none" stroke="#cfc7b4" stroke-width="1" vector-effect="non-scaling-stroke"/>';
+  });
+  return '<div class="a-map"><svg viewBox="'+vb+'" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Outline of '+r.district+' inside '+r.state+'" style="width:210px;height:150px;display:block;margin:8px 0 2px">'
+    + ctx
+    + '<path d="'+d+'" fill="#6d2f27" stroke="#16150f" stroke-width="1" vector-effect="non-scaling-stroke"/>'
+    + '</svg></div>';
+}
+function renderResult(rows, removedFloor, removedCov){"""))
+
+JS.append((
+"""'<div class="a-state">'+top.r.state+'</div>'+""",
+"""'<div class="a-state">'+top.r.state+'</div>'+cardMap(top.r)+"""))
+
 JS.append((
 """  catch(e){ if(window.__wtlErr) window.__wtlErr(name+': '+((e&&e.stack)||e)); else throw e; }""",
 """  catch(e){ if(window.__wtlErr) window.__wtlErr(name); else throw e; }"""))
