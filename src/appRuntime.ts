@@ -430,11 +430,12 @@ function sourceLine(r){
   const y = [];
   if(r.health) y.push('health NFHS-5 2019-21');
   if(r.shelter) y.push('housing Census 2011');
-  if(r.edu) y.push('schools NFHS-5 2019-21 (proxy)');
+  if(r.edu) y.push('schools MoE PGI-D 2025-26');
   if(r.air) y.push(String(r.air.year)==='2024'?'air CPCB annexure 2024':'air CSE compilation of CPCB data 2021');
   if(r.climate) y.push('climate IMD '+r.climate.station+' 1991-2020');
   if(r.livelihood) y.push('work Census 2011');
   if(r.power) y.push('power discom tariff 2026-27 and CEA mix (mix estimated)');
+  if(r.water) y.push('water CGWB extraction stage 2025 and Census tap 2011');
   return y.join(' · ');
 }
 function whyLine(r){
@@ -520,7 +521,7 @@ function stateStability(rows, answered){
   if(names.length === 1){
     h += '<p class="a-why"><b>All '+WORDS[keys.length]+' weightings of what matters give the same district in '+STATE+': '+names[0]+'.</b> The answer does not depend on which priority you set.</p>';
   } else {
-    const parts = names.map(d=> '<b>'+d+'</b> under '+WORDS[groups[d].length]+' of the '+WORDS[keys.length]+' ('+groups[d].map(k=>LAB[k]).join(', ')+')');
+    const parts = names.map(d=> '<b>'+d+'</b> under '+WORDS[groups[d].length]+' of the '+WORDS[keys.length]+' ('+groups[d].map(k=>LAB[k]).filter(Boolean).join(', ')+')');
     h += '<p class="a-why"><b>The answer in '+STATE+' moves with what you say matters.</b> It is '+parts.join('; ')+
          '. Naming one district here would be one weighting\'s opinion of the state, not the state.</p>';
     if(answered && groups[answered]) h += '<p class="a-why">The district shown above, '+answered+', is the answer under '+WORDS[groups[answered].length]+' of the '+WORDS[keys.length]+'.</p>';
@@ -1042,7 +1043,7 @@ function renderCoverage(){
     ['Districts in the frame', c.frame, 'Every district in the NFHS-5 frame and the Census 2011 frame, union'],
     ['Health and nutrition', c.health, 'NFHS-5 district factsheet, 2019 to 2021'],
     ['Housing and sanitation', c.shelter, 'Census 2011 houselisting, district totals'],
-    ['Education (proxy)', c.edu, 'NFHS-5 women with 10 or more years of schooling'],
+    ['Schooling (MoE PGI-D)', c.edu, 'Ministry of Education PGI-D 2025-26, Annexure-1'],
     ['Air', c.air, 'CPCB monitors: 2024 for eight urban agglomerations, 2021 elsewhere'],
     ['Climate', c.climate, 'Nearest IMD observatory, 1991 to 2020 normals'],
     ['Work and livelihood', c.livelihood, 'Census 2011 work participation and non-farm share'],
@@ -1155,15 +1156,15 @@ function renderMigration(){
   h += '<tr><td>Disagreements</td><td class="n">'+m.disagree.length+'</td><td>Cases where the ranking and the migration record point opposite ways. Listed below.</td></tr>';
   h += '</tbody></table>';
   if(m.disagree.length){
-    h += '<table style="margin-top:22px"><thead><tr><th>District</th><th>Rank here</th><th>In-migrants, share of population</th><th>What disagrees</th></tr></thead><tbody>';
-    m.disagree.forEach(d=>{ h += '<tr><td>'+d.district+' <span style="color:var(--muted)">'+d.state+'</span></td><td class="n">'+d.rank+'</td><td class="n">'+d.rate+'%</td><td>'+d.why+'</td></tr>'; });
+    h += '<table style="margin-top:22px"><thead><tr><th>District</th><th>Band, score and interval</th><th>In-migrants, share of population</th><th>What disagrees</th></tr></thead><tbody>';
+    m.disagree.forEach(d=>{ const xr=(window.__rows||[]).filter(x=>x.r.district===d.district&&x.r.state===d.state)[0]; h += '<tr><td>'+d.district+' <span style="color:var(--muted)">'+d.state+'</span></td><td class="n">'+(xr?('B'+xr.band+' · '+xr.score.toFixed(1)+' · '+xr.lo.toFixed(1)+' to '+xr.hi.toFixed(1)):String(d.rank))+'</td><td class="n">'+d.rate+'%</td><td>'+d.why+'</td></tr>'; });
     h += '</tbody></table>';
   }
   if(!m.disagree.length){
     h += '<div class="note" style="margin-top:14px">Every one of the '+m.n_top+' top-twenty districts that carries a migration figure sits above the lower quartile ('+m.q1+' per cent), and every district in the bottom twenty that carries a migration figure sits below the upper quartile ('+m.q3+' per cent). That is agreement, not proof: the test can only contradict, never confirm. The districts nearest the line are below.</div>';
     if(m.near && m.near.length){
-      h += '<table style="margin-top:18px"><thead><tr><th>Nearest the line</th><th>Rank here</th><th>In-migration, share of population</th><th>Margin to the threshold</th></tr></thead><tbody>';
-      m.near.forEach(n=>{ h += '<tr><td>'+n.district+' <span style="color:var(--muted)">'+n.state+'</span></td><td class="n">'+n.rank+'</td><td class="n">'+n.rate+'%</td><td class="n">'+(n.margin>=0?'+':'')+n.margin+' points</td></tr>'; });
+      h += '<table style="margin-top:18px"><thead><tr><th>Nearest the line</th><th>Band, score and interval</th><th>In-migration, share of population</th><th>Margin to the threshold</th></tr></thead><tbody>';
+      m.near.forEach(n=>{ const xr=(window.__rows||[]).filter(x=>x.r.district===n.district&&x.r.state===n.state)[0]; h += '<tr><td>'+n.district+' <span style="color:var(--muted)">'+n.state+'</span></td><td class="n">'+(xr?('B'+xr.band+' · '+xr.score.toFixed(1)+' · '+xr.lo.toFixed(1)+' to '+xr.hi.toFixed(1)):String(n.rank))+'</td><td class="n">'+n.rate+'%</td><td class="n">'+(n.margin>=0?'+':'')+n.margin+' points</td></tr>'; });
       h += '</tbody></table>';
     }
   }
