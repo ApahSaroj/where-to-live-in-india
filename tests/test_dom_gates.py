@@ -165,20 +165,29 @@ try:
     def legend(c):
         return json.loads(c.ev("""(()=>{const t=document.getElementById('maplegend').innerText.replace(/\\n/g,' ');
           const m=t.match(/(\\d+) districts shaded.*?(\\d+) have no score.*?(\\d+) (?:is|are) drawn as.*?(\\d+) have no polygon/);
-          return JSON.stringify({sum:m?[+m[1],+m[2],+m[3],+m[4]].reduce((a,b)=>a+b,0):null});})()"""))
-    sums = {}
-    load(c); sums["default"] = legend(c)["sum"]
+          return JSON.stringify({sum:m?[+m[1],+m[2],+m[3],+m[4]].reduce((a,b)=>a+b,0):null,shaded:m?+m[1]:null});})()"""))
+    sums = {}; shaded = {}; toggled = {}
+    load(c); d0 = legend(c); sums["default"] = d0["sum"]; shaded["default"] = d0["shaded"]
     load(c)
     c.ev("document.getElementById('allsum').parentElement.open=true; 1")
-    r = rect(c, "#cov"); click_xy(c, r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2); time.sleep(1.5)
-    sums["all_eight"] = legend(c)["sum"]
+    time.sleep(0.9)
+    r = rect(c, "#cov")
+    hit = c.ev("""(()=>{const e=document.elementFromPoint(%f,%f);return e?e.tagName+'#'+e.id:'';})()""" % (r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2))
+    click_xy(c, r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2); time.sleep(1.5)
+    a1 = legend(c); sums["all_eight"] = a1["sum"]; shaded["all_eight"] = a1["shaded"]
+    toggled["all_eight"] = bool(json.loads(c.ev("JSON.stringify({checked:document.getElementById('cov').checked})"))["checked"]) and hit == "INPUT#cov"
     for dim in ("air", "water"):
         load(c)
         c.ev("""(()=>{const f=document.getElementById('fdim');f.value='%s';f.dispatchEvent(new Event('change',{bubbles:true}));})()""" % dim)
         time.sleep(0.6)
         r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
         sums[dim + "_80"] = legend(c)["sum"]
-    if want(38): gate(38, all(v == 707 for v in sums.values()), json.dumps(sums))
+    ok38 = (all(v == 707 for v in sums.values())
+            and shaded["default"] == 638
+            and toggled["all_eight"]
+            and isinstance(shaded["all_eight"], int) and shaded["all_eight"] < 100)
+    if want(38):
+        gate(38, ok38, json.dumps(sums) + " shaded=" + json.dumps(shaded) + " toggled=" + json.dumps(toggled) + " hit=" + hit)
 finally:
     c.close()
 
