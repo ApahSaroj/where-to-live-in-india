@@ -33,5 +33,5 @@ or a distance.
 
 ## If a rebuild is needed
 
-`python3 parse_imd_coords.py && python3 01_fix_water_and_climate.py && python3 reproduce.py && python3 make_source.py && npx esbuild src/main.tsx --bundle --format=iife --target=es2020 --outfile=docs/main.js && node /tmp/mkrank4.js`.
+`python3 parse_imd_coords.py && python3 01_fix_water_and_climate.py && python3 reproduce.py && python3 make_source.py && npx esbuild src/main.tsx --bundle --format=iife --target=es2020 --outfile=docs/main.js && node tools/make_published_csv.js`.
 Never hand-patch `docs/main.js`.

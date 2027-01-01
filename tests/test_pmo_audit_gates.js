@@ -133,7 +133,7 @@ test('B', 'B3 a district with no air is flagged as unmeasured, not shown as clea
   if (!/unmeasured/i.test(html)) return fail(`${one.r.district} has no air figure and its row carries no unmeasured flag`);
   if (!/Air/i.test(tail)) return fail(`${one.r.district} is flagged but the flag does not name air`);
   if (!/<b class="unv">/.test(html)) return fail('the flag is not marked up for the reader');
-  return pass(`${one.r.district} carries an unmeasured flag naming air, and its score is ${one.score.toFixed(1)} on ${one.cov} of 8 dimensions with air carried at the measured midpoint`);
+  return pass(`${one.r.district} is flagged as unmeasured, the flag names air, and its score is ${one.score.toFixed(1)} on ${one.cov} of 8 dimensions with air contributing nothing`);
 });
 
 test('B', 'B4 a missing dimension contributes nothing and is recorded on the row', () => {

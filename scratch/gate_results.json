@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:10:03.642Z",
+ "generated": "2027-01-01T11:16:30.699Z",
  "results": [
   {
    "gate": "A",
@@ -41,7 +41,7 @@
    "gate": "B",
    "name": "B3 a district with no air is flagged as unmeasured, not shown as clean",
    "pass": true,
-   "detail": "Alappuzha carries an unmeasured flag naming air, and its score is 73.5 on 7 of 8 dimensions with air carried at the measured midpoint"
+   "detail": "Alappuzha is flagged as unmeasured, the flag names air, and its score is 73.5 on 7 of 8 dimensions with air contributing nothing"
   },
   {
    "gate": "B",
