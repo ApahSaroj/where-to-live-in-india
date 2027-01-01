@@ -167,6 +167,33 @@ def rebuild(DATA, report=False):
         base['_merged']=[D[i]['state']+' / '+D[i]['district'] for i in idxs]
         merged.append(base)
 
+    # ---- health: eight districts whose NFHS-5 factsheet was joined one name off.
+    # The 2011 frame and the 2019-21 factsheets are matched by district name, and
+    # six Delhi districts in two three-cycles plus the Uttar Pradesh pair Mahoba
+    # and Mahrajganj took a neighbour's row. The values below are read from the
+    # factsheets in src/nfhs_districts.json, by district's own name, and they are
+    # applied here so that a rerun of this script keeps the correction: the payload
+    # alone would be silently undone by the next reproduce.
+    NFHS_FIX = {
+        ('NCT Delhi', 'North'):      {'inst': 89.7, 'stunt': 25.0, 'underw': 17.4, 'anaemia': 47.2},
+        ('NCT Delhi', 'North East'): {'inst': 89.2, 'stunt': 38.7, 'underw': 21.8, 'anaemia': 45.9},
+        ('NCT Delhi', 'North West'): {'inst': 94.0, 'stunt': 26.9, 'underw': 22.8, 'anaemia': 51.4},
+        ('NCT Delhi', 'South'):      {'inst': 82.0, 'stunt': 33.4, 'underw': 18.9, 'anaemia': 46.2},
+        ('NCT Delhi', 'South East'): {'inst': 96.1, 'stunt': 21.7, 'underw': 20.4, 'anaemia': 47.9},
+        ('NCT Delhi', 'South West'): {'inst': 92.5, 'stunt': 27.1, 'underw': 16.8, 'anaemia': 56.4},
+        ('Uttar Pradesh', 'Mahoba'):      {'inst': 96.3, 'stunt': 42.3, 'underw': 33.4, 'anaemia': 49.4},
+        ('Uttar Pradesh', 'Mahrajganj'):  {'inst': 93.3, 'stunt': 40.5, 'underw': 37.4, 'anaemia': 47.1},
+    }
+    NFHS_FIX = {(canon_state(s), norm(d)): v for (s, d), v in NFHS_FIX.items()}
+    fixed = 0
+    for r in merged:
+        fx = NFHS_FIX.get((canon_state(r['state']), norm(r['district'])))
+        if fx:
+            r['health'] = dict(fx)
+            fixed += 1
+    if report:
+        print('nfhs fix applied:', fixed)
+
     # ---- water: the Central Ground Water Board's district assessment, 2025
     WATER = json.load(open(os.path.join(ROOT,'src','water.json'), encoding='utf-8'))
     wmap = {(canon_state(x['state']), norm(x['district'])): x['stage'] for x in WATER if x.get('stage') is not None}

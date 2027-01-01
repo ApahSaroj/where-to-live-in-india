@@ -18,7 +18,7 @@
    },
    {
     "label": "Shelter first",
-    "max_shift": 201,
+    "max_shift": 202,
     "tau": 0.849,
     "top": [
      "Chandigarh",
@@ -29,7 +29,7 @@
    {
     "label": "Schools first",
     "max_shift": 355,
-    "tau": 0.788,
+    "tau": 0.789,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -39,7 +39,7 @@
    {
     "label": "Clean air first",
     "max_shift": 281,
-    "tau": 0.894,
+    "tau": 0.895,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -158,6 +158,11 @@
    "sha256": "25b756601053306a132bf85a049052feb771510ef99a12ea8c5188b83d580305"
   },
   {
+   "bytes": 115440,
+   "file": "src/nfhs_districts.json",
+   "sha256": "c13867eb9768e07dd2f0005adf892bd17ee2163a9477e181b094c2a40c481f53"
+  },
+  {
    "bytes": 160840,
    "file": "src/pgid.json",
    "sha256": "7b0d76abf3dd8508777bc194d1fa2092578990039b0fdbb5a77faed196a99379"
@@ -184,12 +189,12 @@
   }
  ],
  "payload": {
-  "bytes": 677221,
+  "bytes": 677213,
   "file": "data/data_709.json",
-  "sha256": "88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820"
+  "sha256": "681c1d9fec8424ffb8e19b0d1928e290994e49de5539b8481aba65a3d97ff079"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "e195e2192735ba0a32d999bd50da8dd14a3fe0f6cd3bcee2649447c5d563fcba",
+ "seal": "2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }

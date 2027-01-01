@@ -5,10 +5,10 @@ The release candidate that removed the midpoint stand-in. Supersedes `v1.0-audit
 ## Hashes
 
 ```
-payload sha256: 88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820
-manifest seal: e195e2192735ba0a32d999bd50da8dd14a3fe0f6cd3bcee2649447c5d563fcba
-input manifest, canonical entries: 29c4b651d013b8f5b8cbe18fe533fb9453926f38cffed8e2d223ad252988d985
-input manifest, hashed as bytes:   4d783d98b27cf0c0860d983f3232c4594c1b2ab8b2050f016fbad98b0f93adea
+payload sha256: 681c1d9fec8424ffb8e19b0d1928e290994e49de5539b8481aba65a3d97ff079
+manifest seal: 2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254
+input manifest, canonical entries: b3312755ec7150157bdd2edfae715014234a2990e216ec8b227fea218c3b41fb
+input manifest, hashed as bytes:   cabb0e54863e3eb9cbe006d81a01213b2a8e0bb3cf2ad633a91e5a6b7f132123
 raw-input archive: 08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299
 ```
 
@@ -20,6 +20,10 @@ raw-input archive: 08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4
 4. **Framing.** A hero line saying what the index measures and what it does not. A Census 2011 note on housing and work. Economics relabelled from "Fails" to "Not measured in this build", naming the district-level series that exist and were not obtained.
 5. **Packaging.** Every input listed in `src/manifest.json`, pinned with repo-relative paths, including `src/power.json`, which until now lived only in a temporary directory. Every input resolves inside the clone, and `fetch_inputs.py` unpacks into `./inputs` rather than writing to the filesystem root.
 
+## Health correction
+
+Eight districts carried a neighbour's NFHS-5 health figures, because the 2011 frame and the 2019-21 factsheets are joined by district name and six Delhi districts in two three-cycles plus Uttar Pradesh's Mahoba and Mahrajganj landed one row off. Delhi North, North East, North West, South, South East and South West, Mahoba and Mahrajganj now read their own factsheet: scores move from 59.2 to 62.1, 60.4 to 59.0, 61.4 to 60.1, 66.9 to 64.8, 59.0 to 60.2, 59.1 to 60.0, 29.0 to 29.4 and 33.2 to 32.8. The other 701 district records are unchanged except for rank and the spatial smoother, which follow from these eight. The correction is applied in `rebuild_data.py` as `NFHS_FIX` so a rerun keeps it, and the payload and seal move because of it.
+
 ## Cold reproduction
 
 ```
@@ -28,7 +32,7 @@ python3 reproduce.py
 python3 make_source.py
 ```
 
-A correct run ends with the payload and seal above, then the line it prints: `OK: 15 inputs verified, 709 districts, 709 with a score`.
+A correct run ends with the payload and seal above, then the line it prints: `OK: 16 inputs verified, 709 districts, 709 with a score`.
 
 ## Gates
 

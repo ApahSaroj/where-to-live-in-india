@@ -206,6 +206,18 @@
    "table_id": "derived from the Climatological Tables 1991-2020, monthly table",
    "reference_period": "1991-2020",
    "grain": "observatory, by IMD index number and station name; the district match is the one the page already carries"
+  },
+  {
+   "file": "src/nfhs_districts.json",
+   "path": "src/nfhs_districts.json",
+   "publisher": "Derived in this rebuild from the National Family Health Survey NFHS-5 2019-21 district factsheets, International Institute for Population Sciences for the Ministry of Health and Family Welfare, fetched from the DHS Program's publication server at https://dhsprogram.com/pubs/pdf/OF43/<STATE>_<District>.pdf. The page's source table cites http://rchiips.org/nfhs/districtfactsheet_NFHS-5.shtml, which returned 404 on every path on the retrieval date, so the factsheets were taken from the DHS Program's own server instead",
+   "retrieved": "2027-01-01",
+   "bytes": 115440,
+   "sha256": "c13867eb9768e07dd2f0005adf892bd17ee2163a9477e181b094c2a40c481f53",
+   "note": "The four health indicators read from 694 district factsheets, by indicator number rather than by word: 42 institutional births, 73 stunted, 76 underweight, 84 all women 15-49 anaemic, first printed column, which is NFHS-5. 665 of the 685 districts the build scores agreed exactly on all four. The eight that did not were a name join off by one: six Delhi districts in two three-cycles and the Uttar Pradesh pair Mahoba and Mahrajganj carried a neighbour's row. That is why the join rate matters more than the file count: a perfect file count would have hidden eight wrong districts. Those eight are corrected in rebuild_data.py's NFHS_FIX and nowhere else. 12 scored districts have no factsheet (Vidisha, Thoubal, Gurdaspur, Shahid Bhagat Singh Nagar, Sant Kabir Nagar, Udham Singh Nagar, Barddhaman, Kargil, Leh, and the three Dadra-Daman-Diu districts); Warangal and Jaintia Hills were not joined because the survey splits them. 20 Jammu and Kashmir districts have a factsheet but no health value in the build, and are left alone because adding districts to a dimension changes the model. The factsheets themselves are not committed: 694 files is 489 MB and the repository already carries 575 MB. data/nfhs_hashes.json records every file's URL, byte count and sha256, and data/nfhs_factsheets.sha256 lists the hashes in sha256sum form, so any reader can fetch the same bytes and check them. The factsheets are 2020-21 vintage and this frame is the 2011-2019 district set, so the match is by district name across vintages",
+   "table_id": "NFHS-5 district factsheets, indicators 42, 73, 76 and 84",
+   "reference_period": "2019-21",
+   "grain": "district, by name and state, joined to the frame's district name; no name was coerced to make a match"
   }
  ]
 }

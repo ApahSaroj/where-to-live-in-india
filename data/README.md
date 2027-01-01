@@ -52,5 +52,6 @@ Every entry is verified by `reproduce.py` against `src/manifest.json`. The table
 | `src/power.json` | 34,990 | `f721376810421640…` | Tariff orders published at power.pras.fun for FY 2026-27, and the Cent | committed in this repo |
 | `Climatological_Tables_1991-2020.pdf` | 29,722,760 | `09d721ef424f4ad2…` | India Meteorological Department, Climatological Tables of Observatories | committed in this repo, `data/raw/imd/` |
 | `src/wmo.json` | 241,378 | `9f6a076b493e904a…` | Derived in this rebuild from the IMD Climatological Tables 1991-2020 | committed in this repo |
+| `src/nfhs_districts.json` | 115,440 | `c13867eb9768e07d…` | Derived from the NFHS-5 district factsheets, IIPS for the Ministry of Health and Family Welfare, fetched from the DHS Program's publication server | committed in this repo; the 694 factsheets are not, see `data/nfhs_hashes.json` |
 
 The archive itself: `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes, sha256 `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299`, attached to the `v1.0-audit-rc1` release. `fetch_inputs.py` checks that hash before it unpacks anything.

@@ -1,0 +1,6942 @@
+{
+ "Andaman And Nicobar Islands|Nicobar": {
+  "file": "AN_Nicobar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 21.6,
+   "underw": 24.6,
+   "anaemia": 38.3
+  }
+ },
+ "Andaman And Nicobar Islands|North  AND Middle Andaman": {
+  "file": "AN_North_AND_Middle_Andaman.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 27.0,
+   "underw": 42.8,
+   "anaemia": 62.1
+  }
+ },
+ "Andaman And Nicobar Islands|South Andaman": {
+  "file": "AN_South_Andaman.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 21.1,
+   "underw": 17.4,
+   "anaemia": 57.7
+  }
+ },
+ "Andhra Pradesh|Anantapur": {
+  "file": "AP_Anantapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.7,
+   "stunt": 36.0,
+   "underw": 40.6,
+   "anaemia": 50.5
+  }
+ },
+ "Andhra Pradesh|Chittoor": {
+  "file": "AP_Chittoor.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 27.1,
+   "underw": 27.9,
+   "anaemia": 51.8
+  }
+ },
+ "Andhra Pradesh|East Godavari": {
+  "file": "AP_East_Godavari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.6,
+   "stunt": 23.1,
+   "underw": 22.4,
+   "anaemia": 63.0
+  }
+ },
+ "Andhra Pradesh|Guntur": {
+  "file": "AP_Guntur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.6,
+   "stunt": 23.8,
+   "underw": 26.9,
+   "anaemia": 59.5
+  }
+ },
+ "Andhra Pradesh|Krishna": {
+  "file": "AP_Krishna.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 29.8,
+   "underw": 21.1,
+   "anaemia": 60.3
+  }
+ },
+ "Andhra Pradesh|Kurnool": {
+  "file": "AP_Kurnool.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.5,
+   "stunt": 50.5,
+   "underw": 46.3,
+   "anaemia": 58.6
+  }
+ },
+ "Andhra Pradesh|Prakasam": {
+  "file": "AP_Prakasam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 22.6,
+   "underw": 24.7,
+   "anaemia": 60.4
+  }
+ },
+ "Andhra Pradesh|Sri Potti Sriramulu Nellore": {
+  "file": "AP_Sri_Potti_Sriramulu_Nellore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.0,
+   "stunt": 29.2,
+   "underw": 27.8,
+   "anaemia": 59.4
+  }
+ },
+ "Andhra Pradesh|Srikakulam": {
+  "file": "AP_Srikakulam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 19.7,
+   "underw": 21.4,
+   "anaemia": 62.6
+  }
+ },
+ "Andhra Pradesh|Visakhapatnam": {
+  "file": "AP_Visakhapatnam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.3,
+   "stunt": 31.0,
+   "underw": 33.5,
+   "anaemia": 58.0
+  }
+ },
+ "Andhra Pradesh|Vizianagaram": {
+  "file": "AP_Vizianagaram.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.0,
+   "stunt": 36.4,
+   "underw": 32.2,
+   "anaemia": 64.0
+  }
+ },
+ "Andhra Pradesh|West Godavari": {
+  "file": "AP_West_Godavari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.7,
+   "stunt": 31.4,
+   "underw": 22.5,
+   "anaemia": 63.0
+  }
+ },
+ "Andhra Pradesh|Y.S.R.": {
+  "file": "AP_Y.S.R..pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.4,
+   "stunt": 34.4,
+   "underw": 26.7,
+   "anaemia": 56.1
+  }
+ },
+ "Arunachal Pradesh|Anjaw": {
+  "file": "AR_Anjaw.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.0,
+   "stunt": 23.6,
+   "underw": 16.0,
+   "anaemia": 35.9
+  }
+ },
+ "Arunachal Pradesh|Changlang": {
+  "file": "AR_Changlang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.1,
+   "stunt": 26.3,
+   "underw": 25.0,
+   "anaemia": 57.2
+  }
+ },
+ "Arunachal Pradesh|Dibang Valley": {
+  "file": "AR_Dibang_Valley.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.5,
+   "stunt": 16.9,
+   "underw": 16.0,
+   "anaemia": 62.9
+  }
+ },
+ "Arunachal Pradesh|East Kameng": {
+  "file": "AR_East_Kameng.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.0,
+   "stunt": 35.7,
+   "underw": 14.2,
+   "anaemia": 26.2
+  }
+ },
+ "Arunachal Pradesh|East Siang": {
+  "file": "AR_East_Siang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.8,
+   "stunt": 24.6,
+   "underw": 10.3,
+   "anaemia": 35.2
+  }
+ },
+ "Arunachal Pradesh|Kra Daadi": {
+  "file": "AR_Kra_Daadi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.5,
+   "stunt": 28.8,
+   "underw": 14.5,
+   "anaemia": 22.6
+  }
+ },
+ "Arunachal Pradesh|Kurung Kumey": {
+  "file": "AR_Kurung_Kumey.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.2,
+   "stunt": 29.2,
+   "underw": 13.9,
+   "anaemia": 34.8
+  }
+ },
+ "Arunachal Pradesh|Lohit": {
+  "file": "AR_Lohit.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.2,
+   "stunt": 24.5,
+   "underw": 12.9,
+   "anaemia": 47.2
+  }
+ },
+ "Arunachal Pradesh|Longding": {
+  "file": "AR_Longding.pdf",
+  "http": 200,
+  "values": {
+   "inst": 64.5,
+   "stunt": 15.8,
+   "underw": 13.8,
+   "anaemia": 34.1
+  }
+ },
+ "Arunachal Pradesh|Lower Dibang Valley": {
+  "file": "AR_Lower_Dibang_Valley.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.1,
+   "stunt": 14.3,
+   "underw": 9.7,
+   "anaemia": 34.6
+  }
+ },
+ "Arunachal Pradesh|Lower Subansiri": {
+  "file": "AR_Lower_Subansiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.8,
+   "stunt": 30.7,
+   "underw": 8.1,
+   "anaemia": 40.5
+  }
+ },
+ "Arunachal Pradesh|Namsai": {
+  "file": "AR_Namsai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 63.6,
+   "stunt": 28.7,
+   "underw": 17.7,
+   "anaemia": 58.6
+  }
+ },
+ "Arunachal Pradesh|Papum Pare": {
+  "file": "AR_PapumPare.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.0,
+   "stunt": 29.7,
+   "underw": 15.6,
+   "anaemia": 38.4
+  }
+ },
+ "Arunachal Pradesh|Siang": {
+  "file": "AR_Siang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.1,
+   "stunt": 21.3,
+   "underw": 8.8,
+   "anaemia": 23.9
+  }
+ },
+ "Arunachal Pradesh|Tawang": {
+  "file": "AR_Tawang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.2,
+   "stunt": 30.4,
+   "underw": 9.0,
+   "anaemia": 59.1
+  }
+ },
+ "Arunachal Pradesh|Tirap": {
+  "file": "AR_Tirap.pdf",
+  "http": 200,
+  "values": {
+   "inst": 70.2,
+   "stunt": 38.6,
+   "underw": 16.0,
+   "anaemia": 32.0
+  }
+ },
+ "Arunachal Pradesh|Upper Siang": {
+  "file": "AR_Upper_Siang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.0,
+   "stunt": 30.4,
+   "underw": 12.0,
+   "anaemia": 29.2
+  }
+ },
+ "Arunachal Pradesh|Upper Subansiri": {
+  "file": "AR_Upper_Subansiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 77.0,
+   "stunt": 36.8,
+   "underw": 19.2,
+   "anaemia": 36.7
+  }
+ },
+ "Arunachal Pradesh|West Kameng": {
+  "file": "AR_West_Kameng.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.6,
+   "stunt": 24.2,
+   "underw": 13.4,
+   "anaemia": 37.4
+  }
+ },
+ "Arunachal Pradesh|West Siang": {
+  "file": "AR_West_Siang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.6,
+   "stunt": 24.5,
+   "underw": 16.2,
+   "anaemia": 30.5
+  }
+ },
+ "Assam|Baksa": {
+  "file": "AS_Baksa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.9,
+   "stunt": 41.2,
+   "underw": 34.0,
+   "anaemia": 73.6
+  }
+ },
+ "Assam|Barpeta": {
+  "file": "AS_Barpeta.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.6,
+   "stunt": 29.8,
+   "underw": 26.2,
+   "anaemia": 64.8
+  }
+ },
+ "Assam|Biswanath": {
+  "file": "AS_Biswanath.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.3,
+   "stunt": 42.7,
+   "underw": 41.0,
+   "anaemia": 64.4
+  }
+ },
+ "Assam|Bongaigaon": {
+  "file": "AS_Bongaigaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.5,
+   "stunt": 46.2,
+   "underw": 35.3,
+   "anaemia": 70.6
+  }
+ },
+ "Assam|Cachar": {
+  "file": "AS_Cachar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.2,
+   "stunt": 28.7,
+   "underw": 38.2,
+   "anaemia": 57.4
+  }
+ },
+ "Assam|Charaideo": {
+  "file": "AS_Charaideo.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.2,
+   "stunt": 39.0,
+   "underw": 34.8,
+   "anaemia": 72.3
+  }
+ },
+ "Assam|Chirang": {
+  "file": "AS_Chirang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.7,
+   "stunt": 42.7,
+   "underw": 39.7,
+   "anaemia": 65.2
+  }
+ },
+ "Assam|Darrang": {
+  "file": "AS_Darrang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.4,
+   "stunt": 42.0,
+   "underw": 33.1,
+   "anaemia": 70.4
+  }
+ },
+ "Assam|Dhemaji": {
+  "file": "AS_Dhemaji.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.3,
+   "stunt": 37.2,
+   "underw": 25.7,
+   "anaemia": 62.9
+  }
+ },
+ "Assam|Dhubri": {
+  "file": "AS_Dhubri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 64.2,
+   "stunt": 48.5,
+   "underw": 37.8,
+   "anaemia": 63.2
+  }
+ },
+ "Assam|Dibrugarh": {
+  "file": "AS_Dibrugarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.1,
+   "stunt": 27.3,
+   "underw": 32.0,
+   "anaemia": 70.8
+  }
+ },
+ "Assam|Dima Hasao": {
+  "file": "AS_Dima_Hasao.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.5,
+   "stunt": 30.6,
+   "underw": 21.7,
+   "anaemia": 60.5
+  }
+ },
+ "Assam|Goalpara": {
+  "file": "AS_Goalpara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.3,
+   "stunt": 38.9,
+   "underw": 35.4,
+   "anaemia": 64.9
+  }
+ },
+ "Assam|Golaghat": {
+  "file": "AS_Golaghat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.4,
+   "stunt": 26.3,
+   "underw": 25.5,
+   "anaemia": 77.2
+  }
+ },
+ "Assam|Hailakandi": {
+  "file": "AS_Hailakandi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.0,
+   "stunt": 42.9,
+   "underw": 42.4,
+   "anaemia": 61.4
+  }
+ },
+ "Assam|Hojai": {
+  "file": "AS_Hojai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.1,
+   "stunt": 39.3,
+   "underw": 28.4,
+   "anaemia": 56.3
+  }
+ },
+ "Assam|Jorhat": {
+  "file": "AS_Jorhat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 38.7,
+   "underw": 33.2,
+   "anaemia": 71.8
+  }
+ },
+ "Assam|Kamrup": {
+  "file": "AS_Kamrup.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.0,
+   "stunt": 22.6,
+   "underw": 19.7,
+   "anaemia": 71.5
+  }
+ },
+ "Assam|Kamrup Metropolitan": {
+  "file": "AS_Kamrup_Metropolitan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.1,
+   "stunt": 25.4,
+   "underw": 25.0,
+   "anaemia": 74.6
+  }
+ },
+ "Assam|Karbi Anglong": {
+  "file": "AS_Karbi_Anglong.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.9,
+   "stunt": 31.6,
+   "underw": 28.2,
+   "anaemia": 59.0
+  }
+ },
+ "Assam|Karimganj": {
+  "file": "AS_Karimganj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.4,
+   "stunt": 29.1,
+   "underw": 52.9,
+   "anaemia": 52.0
+  }
+ },
+ "Assam|Kokrajhar": {
+  "file": "AS_Kokrajhar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.9,
+   "stunt": 34.6,
+   "underw": 35.2,
+   "anaemia": 59.5
+  }
+ },
+ "Assam|Lakhimpur": {
+  "file": "AS_Lakhimpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.2,
+   "stunt": 38.5,
+   "underw": 34.4,
+   "anaemia": 65.4
+  }
+ },
+ "Assam|Majuli": {
+  "file": "AS_Majuli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.3,
+   "stunt": 35.4,
+   "underw": 22.2,
+   "anaemia": 67.8
+  }
+ },
+ "Assam|Morigaon": {
+  "file": "AS_Morigaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.3,
+   "stunt": 43.2,
+   "underw": 30.5,
+   "anaemia": 64.2
+  }
+ },
+ "Assam|Nagaon": {
+  "file": "AS_Nagaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.7,
+   "stunt": 38.9,
+   "underw": 32.4,
+   "anaemia": 61.0
+  }
+ },
+ "Assam|Nalbari": {
+  "file": "AS_Nalbari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 27.5,
+   "underw": 26.7,
+   "anaemia": 66.4
+  }
+ },
+ "Assam|Sivasagar": {
+  "file": "AS_Sivasagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.3,
+   "stunt": 26.1,
+   "underw": 25.9,
+   "anaemia": 67.6
+  }
+ },
+ "Assam|Sonitpur": {
+  "file": "AS_Sonitpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.5,
+   "stunt": 36.7,
+   "underw": 21.9,
+   "anaemia": 63.6
+  }
+ },
+ "Assam|South Salmara Mancachar": {
+  "file": "AS_South_Salmara_Mancachar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 71.7,
+   "stunt": 38.9,
+   "underw": 27.9,
+   "anaemia": 57.1
+  }
+ },
+ "Assam|Tinsukia": {
+  "file": "AS_Tinsukia.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.6,
+   "stunt": 32.8,
+   "underw": 32.2,
+   "anaemia": 72.8
+  }
+ },
+ "Assam|Udalguri": {
+  "file": "AS_Udalguri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.2,
+   "stunt": 33.8,
+   "underw": 32.5,
+   "anaemia": 81.5
+  }
+ },
+ "Assam|West Karbi Anglong": {
+  "file": "AS_West_Karbi_Anglong.pdf",
+  "http": 200,
+  "values": {
+   "inst": 72.5,
+   "stunt": 40.9,
+   "underw": 31.1,
+   "anaemia": 57.9
+  }
+ },
+ "Bihar|Araria": {
+  "file": "BR_Araria.pdf",
+  "http": 200,
+  "values": {
+   "inst": 66.2,
+   "stunt": 49.9,
+   "underw": 47.8,
+   "anaemia": 67.9
+  }
+ },
+ "Bihar|Arwal": {
+  "file": "BR_Arwal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.2,
+   "stunt": 45.6,
+   "underw": 52.9,
+   "anaemia": 66.9
+  }
+ },
+ "Bihar|Aurangabad": {
+  "file": "BR_Aurangabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 77.5,
+   "stunt": 41.2,
+   "underw": 48.7,
+   "anaemia": 60.5
+  }
+ },
+ "Bihar|Banka": {
+  "file": "BR_Banka.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.8,
+   "stunt": 46.7,
+   "underw": 45.8,
+   "anaemia": 65.9
+  }
+ },
+ "Bihar|Begusarai": {
+  "file": "BR_Begusarai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.0,
+   "stunt": 37.8,
+   "underw": 35.6,
+   "anaemia": 62.9
+  }
+ },
+ "Bihar|Bhagalpur": {
+  "file": "BR_Bhagalpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 77.2,
+   "stunt": 40.0,
+   "underw": 40.4,
+   "anaemia": 73.0
+  }
+ },
+ "Bihar|Bhojpur": {
+  "file": "BR_Bhojpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.9,
+   "stunt": 40.7,
+   "underw": 44.0,
+   "anaemia": 73.6
+  }
+ },
+ "Bihar|Buxer": {
+  "file": "BR_Buxar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.5,
+   "stunt": 39.6,
+   "underw": 45.3,
+   "anaemia": 66.2
+  }
+ },
+ "Bihar|Darbhanga": {
+  "file": "BR_Darbhanga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.9,
+   "stunt": 45.4,
+   "underw": 39.2,
+   "anaemia": 60.8
+  }
+ },
+ "Bihar|Gaya": {
+  "file": "BR_Gaya.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.6,
+   "stunt": 47.4,
+   "underw": 43.5,
+   "anaemia": 64.3
+  }
+ },
+ "Bihar|Gopalganj": {
+  "file": "BR_Gopalganj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.9,
+   "stunt": 34.2,
+   "underw": 29.2,
+   "anaemia": 53.8
+  }
+ },
+ "Bihar|Jamui": {
+  "file": "BR_Jamui.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.4,
+   "stunt": 43.0,
+   "underw": 37.5,
+   "anaemia": 75.2
+  }
+ },
+ "Bihar|Jehanabad": {
+  "file": "BR_Jehanabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.1,
+   "stunt": 41.3,
+   "underw": 51.7,
+   "anaemia": 68.1
+  }
+ },
+ "Bihar|Kaimur (Bhabua)": {
+  "file": "BR_Kaimur_(Bhabua).pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.3,
+   "stunt": 44.1,
+   "underw": 47.2,
+   "anaemia": 70.3
+  }
+ },
+ "Bihar|Katihar": {
+  "file": "BR_Katihar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 66.9,
+   "stunt": 43.9,
+   "underw": 48.1,
+   "anaemia": 68.4
+  }
+ },
+ "Bihar|Khagaria": {
+  "file": "BR_Khagaria.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.2,
+   "stunt": 34.8,
+   "underw": 36.4,
+   "anaemia": 59.5
+  }
+ },
+ "Bihar|Kishanganj": {
+  "file": "BR_Kishanganj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 54.6,
+   "stunt": 38.8,
+   "underw": 41.1,
+   "anaemia": 65.1
+  }
+ },
+ "Bihar|Lakhisarai": {
+  "file": "BR_Lakhisarai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.8,
+   "stunt": 42.7,
+   "underw": 45.1,
+   "anaemia": 72.6
+  }
+ },
+ "Bihar|Madhepura": {
+  "file": "BR_Madhepura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.0,
+   "stunt": 46.3,
+   "underw": 43.5,
+   "anaemia": 65.7
+  }
+ },
+ "Bihar|Madhubani": {
+  "file": "BR_Madhubani.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.7,
+   "stunt": 43.3,
+   "underw": 36.0,
+   "anaemia": 61.4
+  }
+ },
+ "Bihar|Munger": {
+  "file": "BR_Munger.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.2,
+   "stunt": 35.5,
+   "underw": 39.5,
+   "anaemia": 71.4
+  }
+ },
+ "Bihar|Muzaffarpur": {
+  "file": "BR_Muzaffarpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 72.5,
+   "stunt": 42.6,
+   "underw": 34.7,
+   "anaemia": 58.9
+  }
+ },
+ "Bihar|Nalanda": {
+  "file": "BR_Nalanda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.3,
+   "stunt": 42.6,
+   "underw": 46.7,
+   "anaemia": 71.0
+  }
+ },
+ "Bihar|Nawada": {
+  "file": "BR_Nawada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.9,
+   "stunt": 49.4,
+   "underw": 37.3,
+   "anaemia": 70.4
+  }
+ },
+ "Bihar|Pashchim Champaran": {
+  "file": "BR_Pashchim_Champaran.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.5,
+   "stunt": 43.5,
+   "underw": 30.3,
+   "anaemia": 50.6
+  }
+ },
+ "Bihar|Patna": {
+  "file": "BR_Patna.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.1,
+   "stunt": 34.5,
+   "underw": 39.6,
+   "anaemia": 67.1
+  }
+ },
+ "Bihar|Purba Champaran": {
+  "file": "BR_Purba_Champaran.pdf",
+  "http": 200,
+  "values": {
+   "inst": 61.5,
+   "stunt": 49.1,
+   "underw": 37.9,
+   "anaemia": 57.3
+  }
+ },
+ "Bihar|Purnia": {
+  "file": "BR_Purnia.pdf",
+  "http": 200,
+  "values": {
+   "inst": 68.9,
+   "stunt": 43.5,
+   "underw": 47.1,
+   "anaemia": 66.0
+  }
+ },
+ "Bihar|Rohtas": {
+  "file": "BR_Rohtas.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.1,
+   "stunt": 40.0,
+   "underw": 48.2,
+   "anaemia": 64.9
+  }
+ },
+ "Bihar|Saharsa": {
+  "file": "BR_Saharsa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 70.4,
+   "stunt": 47.8,
+   "underw": 42.7,
+   "anaemia": 65.3
+  }
+ },
+ "Bihar|Samastipur": {
+  "file": "BR_Samastipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.4,
+   "stunt": 44.0,
+   "underw": 42.8,
+   "anaemia": 60.5
+  }
+ },
+ "Bihar|Saran": {
+  "file": "BR_Saran.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.0,
+   "stunt": 39.7,
+   "underw": 45.0,
+   "anaemia": 62.8
+  }
+ },
+ "Bihar|Sheikhpura": {
+  "file": "BR_Sheikhpura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.2,
+   "stunt": 53.6,
+   "underw": 37.6,
+   "anaemia": 69.5
+  }
+ },
+ "Bihar|Sheohar": {
+  "file": "BR_Sheohar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.3,
+   "stunt": 34.4,
+   "underw": 42.2,
+   "anaemia": 61.6
+  }
+ },
+ "Bihar|Sitamarhi": {
+  "file": "BR_Sitamarhi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 64.4,
+   "stunt": 54.2,
+   "underw": 40.8,
+   "anaemia": 61.7
+  }
+ },
+ "Bihar|Siwan": {
+  "file": "BR_Siwan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.4,
+   "stunt": 36.7,
+   "underw": 30.8,
+   "anaemia": 53.1
+  }
+ },
+ "Bihar|Supaul": {
+  "file": "BR_Supaul.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.4,
+   "stunt": 42.3,
+   "underw": 45.0,
+   "anaemia": 60.7
+  }
+ },
+ "Bihar|Vaishali": {
+  "file": "BR_Vaishali.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.6,
+   "stunt": 38.3,
+   "underw": 38.4,
+   "anaemia": 63.1
+  }
+ },
+ "Chhattisgarh|Balod": {
+  "file": "CT_Balod.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 33.6,
+   "underw": 36.0,
+   "anaemia": 56.4
+  }
+ },
+ "Chhattisgarh|Baloda Bazar": {
+  "file": "CT_Baloda_Bazar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.1,
+   "stunt": 40.9,
+   "underw": 34.1,
+   "anaemia": 61.2
+  }
+ },
+ "Chhattisgarh|Balrampur": {
+  "file": "CT_Balrampur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.9,
+   "stunt": 35.1,
+   "underw": 38.8,
+   "anaemia": 63.4
+  }
+ },
+ "Chhattisgarh|Bastar": {
+  "file": "CT_Bastar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 63.5,
+   "stunt": 48.1,
+   "underw": 45.2,
+   "anaemia": 77.2
+  }
+ },
+ "Chhattisgarh|Bemetara": {
+  "file": "CT_Bemetara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.0,
+   "stunt": 38.4,
+   "underw": 27.6,
+   "anaemia": 47.0
+  }
+ },
+ "Chhattisgarh|Bijapur": {
+  "file": "CT_Bijapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 63.6,
+   "stunt": 53.8,
+   "underw": 46.1,
+   "anaemia": 72.1
+  }
+ },
+ "Chhattisgarh|Bilaspur": {
+  "file": "CT_Bilaspur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.4,
+   "stunt": 25.7,
+   "underw": 28.0,
+   "anaemia": 58.5
+  }
+ },
+ "Chhattisgarh|Dantewada": {
+  "file": "CT_Dantewada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.5,
+   "stunt": 45.6,
+   "underw": 45.8,
+   "anaemia": 76.0
+  }
+ },
+ "Chhattisgarh|Dhamtari": {
+  "file": "CT_Dhamtari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.3,
+   "stunt": 30.5,
+   "underw": 28.9,
+   "anaemia": 59.6
+  }
+ },
+ "Chhattisgarh|Durg": {
+  "file": "CT_Durg.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.7,
+   "stunt": 38.9,
+   "underw": 27.7,
+   "anaemia": 51.7
+  }
+ },
+ "Chhattisgarh|Gariyaband": {
+  "file": "CT_Gariyaband.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.6,
+   "stunt": 28.9,
+   "underw": 22.1,
+   "anaemia": 64.6
+  }
+ },
+ "Chhattisgarh|Janjgir - Champa": {
+  "file": "CT_Janjgir-Champa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.2,
+   "stunt": 32.5,
+   "underw": 30.2,
+   "anaemia": 66.3
+  }
+ },
+ "Chhattisgarh|Jashpur": {
+  "file": "CT_Jashpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.6,
+   "stunt": 35.8,
+   "underw": 33.6,
+   "anaemia": 61.5
+  }
+ },
+ "Chhattisgarh|Kabeerdham": {
+  "file": "CT_Kabeerdham.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 37.9,
+   "underw": 27.3,
+   "anaemia": 43.6
+  }
+ },
+ "Chhattisgarh|Kodagaon": {
+  "file": "CT_Kodagaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.7,
+   "stunt": 37.6,
+   "underw": 42.2,
+   "anaemia": 79.7
+  }
+ },
+ "Chhattisgarh|Korba": {
+  "file": "CT_Korba.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.4,
+   "stunt": 34.7,
+   "underw": 27.9,
+   "anaemia": 66.4
+  }
+ },
+ "Chhattisgarh|Koriya": {
+  "file": "CT_Koriya.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.8,
+   "stunt": 32.1,
+   "underw": 31.8,
+   "anaemia": 64.4
+  }
+ },
+ "Chhattisgarh|Mahasamund": {
+  "file": "CT_Mahasamund.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.9,
+   "stunt": 36.8,
+   "underw": 25.8,
+   "anaemia": 63.0
+  }
+ },
+ "Chhattisgarh|Mungeli": {
+  "file": "CT_Mungeli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.8,
+   "stunt": 30.1,
+   "underw": 30.6,
+   "anaemia": 54.5
+  }
+ },
+ "Chhattisgarh|Narayanpur": {
+  "file": "CT_Narayanpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.2,
+   "stunt": 43.7,
+   "underw": 39.5,
+   "anaemia": 72.0
+  }
+ },
+ "Chhattisgarh|Raigarh": {
+  "file": "CT_Raigarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.7,
+   "stunt": 39.1,
+   "underw": 28.0,
+   "anaemia": 62.2
+  }
+ },
+ "Chhattisgarh|Raipur": {
+  "file": "CT_Raipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.7,
+   "stunt": 32.2,
+   "underw": 32.3,
+   "anaemia": 59.1
+  }
+ },
+ "Chhattisgarh|Rajnandgaon": {
+  "file": "CT_Rajnandgaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.5,
+   "stunt": 27.6,
+   "underw": 31.0,
+   "anaemia": 58.3
+  }
+ },
+ "Chhattisgarh|Sukma": {
+  "file": "CT_Sukma.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.2,
+   "stunt": 41.8,
+   "underw": 37.4,
+   "anaemia": 78.4
+  }
+ },
+ "Chhattisgarh|Surajpur": {
+  "file": "CT_Surajpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.9,
+   "stunt": 27.6,
+   "underw": 32.3,
+   "anaemia": 60.7
+  }
+ },
+ "Chhattisgarh|Surguja": {
+  "file": "CT_Surguja.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.3,
+   "stunt": 29.4,
+   "underw": 30.6,
+   "anaemia": 58.3
+  }
+ },
+ "Chhattisgarh|Uttar Bastar Kanker": {
+  "file": "CT_Uttar_Bastar_Kanker.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.1,
+   "stunt": 24.8,
+   "underw": 36.1,
+   "anaemia": 65.2
+  }
+ },
+ "Dadra And Nagar Haveli And Daman And Diu": {
+  "file": "DD_Daman.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 30.0,
+   "underw": 29.3,
+   "anaemia": 60.8
+  }
+ },
+ "Goa|North Goa": {
+  "file": "GA_North_Goa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 24.2,
+   "underw": 25.8,
+   "anaemia": 40.0
+  }
+ },
+ "Goa|South Goa": {
+  "file": "GA_South_Goa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 28.3,
+   "underw": 21.0,
+   "anaemia": 37.6
+  }
+ },
+ "Gujarat|Ahmedabad": {
+  "file": "GJ_Ahmedabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.5,
+   "stunt": 35.5,
+   "underw": 34.0,
+   "anaemia": 63.7
+  }
+ },
+ "Gujarat|Amreli": {
+  "file": "GJ_Amreli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.1,
+   "stunt": 35.3,
+   "underw": 30.6,
+   "anaemia": 50.0
+  }
+ },
+ "Gujarat|Anand": {
+  "file": "GJ_Anand.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.0,
+   "stunt": 38.4,
+   "underw": 46.6,
+   "anaemia": 66.4
+  }
+ },
+ "Gujarat|Aravali": {
+  "file": "GJ_Aravali.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 47.1,
+   "underw": 47.2,
+   "anaemia": 77.3
+  }
+ },
+ "Gujarat|Banaskantha": {
+  "file": "GJ_Banaskantha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.9,
+   "stunt": 39.0,
+   "underw": 44.1,
+   "anaemia": 60.0
+  }
+ },
+ "Gujarat|Bharuch": {
+  "file": "GJ_Bharuch.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.1,
+   "stunt": 40.9,
+   "underw": 45.5,
+   "anaemia": 71.8
+  }
+ },
+ "Gujarat|Bhavnagar": {
+  "file": "GJ_Bhavnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.2,
+   "stunt": 32.6,
+   "underw": 39.5,
+   "anaemia": 49.4
+  }
+ },
+ "Gujarat|Botad": {
+  "file": "GJ_Botad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.5,
+   "stunt": 32.2,
+   "underw": 32.3,
+   "anaemia": 58.8
+  }
+ },
+ "Gujarat|Chhota Udaipur": {
+  "file": "GJ_Chhota_Udaipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.7,
+   "stunt": 48.6,
+   "underw": 48.1,
+   "anaemia": 78.9
+  }
+ },
+ "Gujarat|Devbhumi Dwarka": {
+  "file": "GJ_Devbhumi_Dwarka.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 30.2,
+   "underw": 36.2,
+   "anaemia": 48.8
+  }
+ },
+ "Gujarat|Dohad": {
+  "file": "GJ_Dahod.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.5,
+   "stunt": 55.3,
+   "underw": 53.0,
+   "anaemia": 75.1
+  }
+ },
+ "Gujarat|Gandhinagar": {
+  "file": "GJ_Gandhinagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 38.1,
+   "underw": 44.6,
+   "anaemia": 68.8
+  }
+ },
+ "Gujarat|Gir Somnath": {
+  "file": "GJ_Gir_Somnath.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.1,
+   "stunt": 44.4,
+   "underw": 30.3,
+   "anaemia": 49.9
+  }
+ },
+ "Gujarat|Jamnagar": {
+  "file": "GJ_Jamnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 28.4,
+   "underw": 28.9,
+   "anaemia": 50.2
+  }
+ },
+ "Gujarat|Junagadh": {
+  "file": "GJ_Junagadh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 37.3,
+   "underw": 26.4,
+   "anaemia": 58.8
+  }
+ },
+ "Gujarat|Kachchh": {
+  "file": "GJ_Kachchh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 37.5,
+   "underw": 33.4,
+   "anaemia": 57.5
+  }
+ },
+ "Gujarat|Kheda": {
+  "file": "GJ_Kheda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.2,
+   "stunt": 37.3,
+   "underw": 39.5,
+   "anaemia": 76.1
+  }
+ },
+ "Gujarat|Mahesana": {
+  "file": "GJ_Mahesana.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 31.0,
+   "underw": 41.4,
+   "anaemia": 69.3
+  }
+ },
+ "Gujarat|Mahisagar": {
+  "file": "GJ_Mahisagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.0,
+   "stunt": 43.4,
+   "underw": 49.0,
+   "anaemia": 72.5
+  }
+ },
+ "Gujarat|Morbi": {
+  "file": "GJ_Morbi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 32.9,
+   "underw": 32.3,
+   "anaemia": 50.7
+  }
+ },
+ "Gujarat|Narmada": {
+  "file": "GJ_Narmada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.7,
+   "stunt": 47.2,
+   "underw": 52.8,
+   "anaemia": 75.9
+  }
+ },
+ "Gujarat|Navsari": {
+  "file": "GJ_Navsari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.3,
+   "stunt": 36.8,
+   "underw": 43.6,
+   "anaemia": 68.7
+  }
+ },
+ "Gujarat|Panchmahal": {
+  "file": "GJ_Panchmahal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.4,
+   "stunt": 47.1,
+   "underw": 51.9,
+   "anaemia": 69.8
+  }
+ },
+ "Gujarat|Patan": {
+  "file": "GJ_Patan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.6,
+   "stunt": 50.5,
+   "underw": 42.3,
+   "anaemia": 59.8
+  }
+ },
+ "Gujarat|Porbandar": {
+  "file": "GJ_Porbandar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 18.2,
+   "underw": 25.5,
+   "anaemia": 47.6
+  }
+ },
+ "Gujarat|Rajkot": {
+  "file": "GJ_Rajkot.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.3,
+   "stunt": 38.9,
+   "underw": 37.0,
+   "anaemia": 60.5
+  }
+ },
+ "Gujarat|Sabarkantha": {
+  "file": "GJ_Sabarkantha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.4,
+   "stunt": 37.0,
+   "underw": 41.0,
+   "anaemia": 67.3
+  }
+ },
+ "Gujarat|Surat": {
+  "file": "GJ_Surat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 36.1,
+   "underw": 32.5,
+   "anaemia": 69.0
+  }
+ },
+ "Gujarat|Surendranagar": {
+  "file": "GJ_Surendranagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.6,
+   "stunt": 39.2,
+   "underw": 41.8,
+   "anaemia": 55.6
+  }
+ },
+ "Gujarat|Tapi": {
+  "file": "GJ_Tapi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.9,
+   "stunt": 41.7,
+   "underw": 51.8,
+   "anaemia": 77.4
+  }
+ },
+ "Gujarat|The Dangs": {
+  "file": "GJ_The_Dangs.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.5,
+   "stunt": 37.6,
+   "underw": 53.1,
+   "anaemia": 77.2
+  }
+ },
+ "Gujarat|Vadodara": {
+  "file": "GJ_Vadodara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.9,
+   "stunt": 42.3,
+   "underw": 39.9,
+   "anaemia": 72.3
+  }
+ },
+ "Gujarat|Valsad": {
+  "file": "GJ_Valsad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 37.8,
+   "underw": 34.8,
+   "anaemia": 75.7
+  }
+ },
+ "Haryana|Ambala": {
+  "file": "HR_Ambala.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 24.1,
+   "underw": 13.7,
+   "anaemia": 46.1
+  }
+ },
+ "Haryana|Bhiwani": {
+  "file": "HR_Bhiwani.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 29.0,
+   "underw": 20.6,
+   "anaemia": 66.4
+  }
+ },
+ "Haryana|Charkhi Dadri": {
+  "file": "HR_Charkhi_Dadri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 23.9,
+   "underw": 16.9,
+   "anaemia": 72.6
+  }
+ },
+ "Haryana|Faridabad": {
+  "file": "HR_Faridabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.5,
+   "stunt": 28.9,
+   "underw": 19.5,
+   "anaemia": 54.2
+  }
+ },
+ "Haryana|Fatehabad": {
+  "file": "HR_Fatehabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 24.6,
+   "underw": 26.6,
+   "anaemia": 62.3
+  }
+ },
+ "Haryana|Gurgaon": {
+  "file": "HR_Gurgaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.7,
+   "stunt": 22.1,
+   "underw": 22.2,
+   "anaemia": 67.5
+  }
+ },
+ "Haryana|Hisar": {
+  "file": "HR_Hisar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.2,
+   "stunt": 27.8,
+   "underw": 21.4,
+   "anaemia": 63.8
+  }
+ },
+ "Haryana|Jhajjar": {
+  "file": "HR_Jhajjar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.2,
+   "stunt": 15.6,
+   "underw": 9.7,
+   "anaemia": 60.1
+  }
+ },
+ "Haryana|Jind": {
+  "file": "HR_Jind.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.7,
+   "stunt": 25.5,
+   "underw": 22.9,
+   "anaemia": 59.6
+  }
+ },
+ "Haryana|Kaithal": {
+  "file": "HR_Kaithal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.2,
+   "stunt": 29.9,
+   "underw": 29.9,
+   "anaemia": 61.5
+  }
+ },
+ "Haryana|Karnal": {
+  "file": "HR_Karnal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.0,
+   "stunt": 29.2,
+   "underw": 20.5,
+   "anaemia": 61.9
+  }
+ },
+ "Haryana|Kurukshetra": {
+  "file": "HR_Kurukshetra.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.4,
+   "stunt": 24.9,
+   "underw": 22.5,
+   "anaemia": 57.1
+  }
+ },
+ "Haryana|Mahendragarh": {
+  "file": "HR_Mahendragarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 25.2,
+   "underw": 15.4,
+   "anaemia": 61.2
+  }
+ },
+ "Haryana|Mewat": {
+  "file": "HR_Mewat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.6,
+   "stunt": 44.4,
+   "underw": 37.3,
+   "anaemia": 60.6
+  }
+ },
+ "Haryana|Palwal": {
+  "file": "HR_Palwal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.3,
+   "stunt": 31.0,
+   "underw": 21.0,
+   "anaemia": 57.2
+  }
+ },
+ "Haryana|Panchkula": {
+  "file": "HR_Panchkula.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.0,
+   "stunt": 21.8,
+   "underw": 19.3,
+   "anaemia": 57.1
+  }
+ },
+ "Haryana|Panipat": {
+  "file": "HR_Panipat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 25.1,
+   "underw": 18.9,
+   "anaemia": 66.9
+  }
+ },
+ "Haryana|Rewari": {
+  "file": "HR_Rewari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.7,
+   "stunt": 25.9,
+   "underw": 20.5,
+   "anaemia": 61.8
+  }
+ },
+ "Haryana|Rohtak": {
+  "file": "HR_Rohtak.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 28.9,
+   "underw": 22.1,
+   "anaemia": 65.3
+  }
+ },
+ "Haryana|Sirsa": {
+  "file": "HR_Sirsa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.3,
+   "stunt": 25.0,
+   "underw": 23.4,
+   "anaemia": 61.9
+  }
+ },
+ "Haryana|Sonipat": {
+  "file": "HR_Sonipat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.7,
+   "stunt": 23.6,
+   "underw": 12.7,
+   "anaemia": 53.3
+  }
+ },
+ "Haryana|Yamunanagar": {
+  "file": "HR_Yamunanagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 27.7,
+   "underw": 23.1,
+   "anaemia": 56.6
+  }
+ },
+ "Himachal Pradesh|Bilaspur": {
+  "file": "HP_Bilaspur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 40.1,
+   "underw": 38.8,
+   "anaemia": 53.0
+  }
+ },
+ "Himachal Pradesh|Chamba": {
+  "file": "HP_Chamba.pdf",
+  "http": 200,
+  "values": {
+   "inst": 72.0,
+   "stunt": 42.6,
+   "underw": 26.0,
+   "anaemia": 43.7
+  }
+ },
+ "Himachal Pradesh|Hamirpur": {
+  "file": "HP_Hamirpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.6,
+   "stunt": 27.3,
+   "underw": 23.6,
+   "anaemia": 49.5
+  }
+ },
+ "Himachal Pradesh|Kangra": {
+  "file": "HP_Kangra.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.2,
+   "stunt": 28.0,
+   "underw": 32.0,
+   "anaemia": 63.4
+  }
+ },
+ "Himachal Pradesh|Kinnaur": {
+  "file": "HP_Kinnaur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.7,
+   "stunt": 32.2,
+   "underw": 18.9,
+   "anaemia": 51.7
+  }
+ },
+ "Himachal Pradesh|Kullu": {
+  "file": "HP_Kullu.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.0,
+   "stunt": 35.9,
+   "underw": 25.6,
+   "anaemia": 52.8
+  }
+ },
+ "Himachal Pradesh|Lahul and Spiti": {
+  "file": "HP_Lahul_and_Spiti.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.4,
+   "stunt": 28.5,
+   "underw": 18.4,
+   "anaemia": 82.1
+  }
+ },
+ "Himachal Pradesh|Mandi": {
+  "file": "HP_Mandi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.6,
+   "stunt": 31.3,
+   "underw": 21.3,
+   "anaemia": 48.9
+  }
+ },
+ "Himachal Pradesh|Shimla": {
+  "file": "HP_Shimla.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 27.1,
+   "underw": 14.9,
+   "anaemia": 46.5
+  }
+ },
+ "Himachal Pradesh|Sirmaur": {
+  "file": "HP_Sirmaur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.4,
+   "stunt": 28.6,
+   "underw": 24.2,
+   "anaemia": 50.1
+  }
+ },
+ "Himachal Pradesh|Solan": {
+  "file": "HP_Solan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.2,
+   "stunt": 32.3,
+   "underw": 26.7,
+   "anaemia": 47.5
+  }
+ },
+ "Himachal Pradesh|Una": {
+  "file": "HP_Una.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.7,
+   "stunt": 24.7,
+   "underw": 25.8,
+   "anaemia": 60.8
+  }
+ },
+ "Jammu And Kashmir|Anantnag": {
+  "file": "JK_Anantnag.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.5,
+   "stunt": 28.2,
+   "underw": 28.3,
+   "anaemia": 74.3
+  }
+ },
+ "Jammu And Kashmir|Badgam": {
+  "file": "JK_Badgam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 26.8,
+   "underw": 20.6,
+   "anaemia": 73.9
+  }
+ },
+ "Jammu And Kashmir|Bandipore": {
+  "file": "JK_Bandipore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.8,
+   "stunt": 25.2,
+   "underw": 16.8,
+   "anaemia": 73.7
+  }
+ },
+ "Jammu And Kashmir|Baramula": {
+  "file": "JK_Baramula.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.2,
+   "stunt": 23.2,
+   "underw": 17.3,
+   "anaemia": 72.5
+  }
+ },
+ "Jammu And Kashmir|Doda": {
+  "file": "JK_Doda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.5,
+   "stunt": 32.7,
+   "underw": 15.2,
+   "anaemia": 66.5
+  }
+ },
+ "Jammu And Kashmir|Ganderbal": {
+  "file": "JK_Ganderbal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.0,
+   "stunt": 18.5,
+   "underw": 20.1,
+   "anaemia": 77.2
+  }
+ },
+ "Jammu And Kashmir|Jammu": {
+  "file": "JK_Jammu.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 27.0,
+   "underw": 17.6,
+   "anaemia": 66.6
+  }
+ },
+ "Jammu And Kashmir|Kathua": {
+  "file": "JK_Kathua.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 21.8,
+   "underw": 25.9,
+   "anaemia": 53.6
+  }
+ },
+ "Jammu And Kashmir|Kishtwar": {
+  "file": "JK_Kishtwar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.6,
+   "stunt": 27.5,
+   "underw": 17.7,
+   "anaemia": 84.8
+  }
+ },
+ "Jammu And Kashmir|Kulgam": {
+  "file": "JK_Kulgam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 28.4,
+   "underw": 15.3,
+   "anaemia": 77.0
+  }
+ },
+ "Jammu And Kashmir|Kupwara": {
+  "file": "JK_Kupwara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 24.9,
+   "underw": 25.5,
+   "anaemia": 73.5
+  }
+ },
+ "Jammu And Kashmir|Pulwama": {
+  "file": "JK_Pulwama.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 22.4,
+   "underw": 20.2,
+   "anaemia": 73.2
+  }
+ },
+ "Jammu And Kashmir|Punch": {
+  "file": "JK_Punch.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.0,
+   "stunt": 25.9,
+   "underw": 18.8,
+   "anaemia": 54.1
+  }
+ },
+ "Jammu And Kashmir|Rajouri": {
+  "file": "JK_Rajouri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.8,
+   "stunt": 30.3,
+   "underw": 32.4,
+   "anaemia": 60.6
+  }
+ },
+ "Jammu And Kashmir|Ramban": {
+  "file": "JK_Ramban.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.4,
+   "stunt": 25.7,
+   "underw": 21.2,
+   "anaemia": 59.7
+  }
+ },
+ "Jammu And Kashmir|Reasi": {
+  "file": "JK_Reasi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.3,
+   "stunt": 17.7,
+   "underw": 11.7,
+   "anaemia": 62.9
+  }
+ },
+ "Jammu And Kashmir|Samba": {
+  "file": "JK_Samba.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 24.5,
+   "underw": 15.5,
+   "anaemia": 62.4
+  }
+ },
+ "Jammu And Kashmir|Shupiyan": {
+  "file": "JK_Shupiyan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 22.0,
+   "underw": 33.5,
+   "anaemia": 63.9
+  }
+ },
+ "Jammu And Kashmir|Srinagar": {
+  "file": "JK_Srinagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.2,
+   "stunt": 33.0,
+   "underw": 15.8,
+   "anaemia": 51.7
+  }
+ },
+ "Jammu And Kashmir|Udhampur": {
+  "file": "JK_Udhampur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.2,
+   "stunt": 37.3,
+   "underw": 31.9,
+   "anaemia": 56.5
+  }
+ },
+ "Jharkhand|Bokaro": {
+  "file": "JH_Bokaro.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.9,
+   "stunt": 36.2,
+   "underw": 32.3,
+   "anaemia": 68.8
+  }
+ },
+ "Jharkhand|Chatra": {
+  "file": "JH_Chatra.pdf",
+  "http": 200,
+  "values": {
+   "inst": 71.5,
+   "stunt": 42.2,
+   "underw": 39.8,
+   "anaemia": 56.0
+  }
+ },
+ "Jharkhand|Deoghar": {
+  "file": "JH_Deoghar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 61.3,
+   "stunt": 41.7,
+   "underw": 36.9,
+   "anaemia": 70.2
+  }
+ },
+ "Jharkhand|Dhanbad": {
+  "file": "JH_Dhanbad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.8,
+   "stunt": 27.0,
+   "underw": 25.1,
+   "anaemia": 63.8
+  }
+ },
+ "Jharkhand|Dumka": {
+  "file": "JH_Dumka.pdf",
+  "http": 200,
+  "values": {
+   "inst": 60.3,
+   "stunt": 38.2,
+   "underw": 44.9,
+   "anaemia": 73.4
+  }
+ },
+ "Jharkhand|Garhwa": {
+  "file": "JH_Garhwa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.0,
+   "stunt": 47.7,
+   "underw": 40.6,
+   "anaemia": 62.7
+  }
+ },
+ "Jharkhand|Giridih": {
+  "file": "JH_Giridih.pdf",
+  "http": 200,
+  "values": {
+   "inst": 70.7,
+   "stunt": 31.9,
+   "underw": 34.3,
+   "anaemia": 64.7
+  }
+ },
+ "Jharkhand|Godda": {
+  "file": "JH_Godda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 70.2,
+   "stunt": 39.4,
+   "underw": 40.7,
+   "anaemia": 66.3
+  }
+ },
+ "Jharkhand|Gumla": {
+  "file": "JH_Gumla.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.8,
+   "stunt": 40.2,
+   "underw": 38.7,
+   "anaemia": 59.5
+  }
+ },
+ "Jharkhand|Hazaribagh": {
+  "file": "JH_Hazaribagh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.0,
+   "stunt": 37.8,
+   "underw": 32.5,
+   "anaemia": 56.1
+  }
+ },
+ "Jharkhand|Jamtara": {
+  "file": "JH_Jamtara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.4,
+   "stunt": 41.9,
+   "underw": 46.2,
+   "anaemia": 77.7
+  }
+ },
+ "Jharkhand|Khunti": {
+  "file": "JH_Khunti.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.8,
+   "stunt": 38.5,
+   "underw": 44.0,
+   "anaemia": 70.0
+  }
+ },
+ "Jharkhand|Kodarma": {
+  "file": "JH_Kodarma.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.3,
+   "stunt": 34.6,
+   "underw": 31.7,
+   "anaemia": 64.9
+  }
+ },
+ "Jharkhand|Latehar": {
+  "file": "JH_Latehar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 70.3,
+   "stunt": 40.1,
+   "underw": 39.4,
+   "anaemia": 63.6
+  }
+ },
+ "Jharkhand|Lohardaga": {
+  "file": "JH_Lohardaga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.1,
+   "stunt": 40.7,
+   "underw": 43.4,
+   "anaemia": 61.7
+  }
+ },
+ "Jharkhand|Pakur": {
+  "file": "JH_Pakur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 64.6,
+   "stunt": 51.3,
+   "underw": 51.4,
+   "anaemia": 79.7
+  }
+ },
+ "Jharkhand|Palamu": {
+  "file": "JH_Palamu.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.9,
+   "stunt": 43.7,
+   "underw": 37.3,
+   "anaemia": 61.0
+  }
+ },
+ "Jharkhand|Pashchimi Singhbhum": {
+  "file": "JH_Pashchimi_Singhbhum.pdf",
+  "http": 200,
+  "values": {
+   "inst": 67.9,
+   "stunt": 60.6,
+   "underw": 62.4,
+   "anaemia": 72.6
+  }
+ },
+ "Jharkhand|Purbi Singhbhum": {
+  "file": "JH_Purbi_Singhbhum.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.0,
+   "stunt": 35.9,
+   "underw": 41.6,
+   "anaemia": 64.4
+  }
+ },
+ "Jharkhand|Ramgarh": {
+  "file": "JH_Ramgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.0,
+   "stunt": 35.3,
+   "underw": 35.3,
+   "anaemia": 62.3
+  }
+ },
+ "Jharkhand|Ranchi": {
+  "file": "JH_Ranchi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.3,
+   "stunt": 28.3,
+   "underw": 40.6,
+   "anaemia": 58.9
+  }
+ },
+ "Jharkhand|Sahibganj": {
+  "file": "JH_Sahibganj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 64.7,
+   "stunt": 49.1,
+   "underw": 44.8,
+   "anaemia": 71.5
+  }
+ },
+ "Jharkhand|Saraikela-Kharsawan": {
+  "file": "JH_Saraikela-Kharsawan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.8,
+   "stunt": 40.0,
+   "underw": 48.7,
+   "anaemia": 70.2
+  }
+ },
+ "Jharkhand|Simdega": {
+  "file": "JH_Simdega.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.7,
+   "stunt": 42.2,
+   "underw": 37.0,
+   "anaemia": 70.6
+  }
+ },
+ "Karnataka|Bagalkot": {
+  "file": "KA_Bagalkot.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.2,
+   "stunt": 48.3,
+   "underw": 42.3,
+   "anaemia": 48.0
+  }
+ },
+ "Karnataka|Bangalore": {
+  "file": "KA_Bangalore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.3,
+   "stunt": 31.3,
+   "underw": 28.1,
+   "anaemia": 35.5
+  }
+ },
+ "Karnataka|Bangalore Rural": {
+  "file": "KA_Bangalore_Rural.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 36.6,
+   "underw": 23.8,
+   "anaemia": 44.2
+  }
+ },
+ "Karnataka|Belgaum": {
+  "file": "KA_Belgaum.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.5,
+   "stunt": 32.8,
+   "underw": 36.9,
+   "anaemia": 52.9
+  }
+ },
+ "Karnataka|Bellary": {
+  "file": "KA_Bellary.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.7,
+   "stunt": 36.1,
+   "underw": 36.5,
+   "anaemia": 58.1
+  }
+ },
+ "Karnataka|Bidar": {
+  "file": "KA_Bidar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.0,
+   "stunt": 36.8,
+   "underw": 36.1,
+   "anaemia": 55.9
+  }
+ },
+ "Karnataka|Bijapur": {
+  "file": "KA_Bijapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 45.9,
+   "underw": 39.0,
+   "anaemia": 52.9
+  }
+ },
+ "Karnataka|Chamarajanagar": {
+  "file": "KA_Chamarajanagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 32.2,
+   "underw": 28.7,
+   "anaemia": 46.3
+  }
+ },
+ "Karnataka|Chikkaballapura": {
+  "file": "KA_Chikkaballapura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.0,
+   "stunt": 31.3,
+   "underw": 25.2,
+   "anaemia": 45.5
+  }
+ },
+ "Karnataka|Chikmagalur": {
+  "file": "KA_Chikmagalur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.4,
+   "stunt": 27.3,
+   "underw": 25.4,
+   "anaemia": 40.8
+  }
+ },
+ "Karnataka|Chitradurga": {
+  "file": "KA_Chitradurga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 36.0,
+   "underw": 32.4,
+   "anaemia": 44.6
+  }
+ },
+ "Karnataka|Dakshina Kannada": {
+  "file": "KA_Dakshina_Kannada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 25.1,
+   "underw": 26.4,
+   "anaemia": 38.8
+  }
+ },
+ "Karnataka|Davanagere": {
+  "file": "KA_Davanagere.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 38.4,
+   "underw": 32.8,
+   "anaemia": 51.7
+  }
+ },
+ "Karnataka|Dharwad": {
+  "file": "KA_Dharwad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.7,
+   "stunt": 45.2,
+   "underw": 40.4,
+   "anaemia": 52.1
+  }
+ },
+ "Karnataka|Gadag": {
+  "file": "KA_Gadag.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.2,
+   "stunt": 45.2,
+   "underw": 39.8,
+   "anaemia": 50.5
+  }
+ },
+ "Karnataka|Gulbarga": {
+  "file": "KA_Gulbarga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.7,
+   "stunt": 34.5,
+   "underw": 36.2,
+   "anaemia": 56.0
+  }
+ },
+ "Karnataka|Hassan": {
+  "file": "KA_Hassan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 27.1,
+   "underw": 23.8,
+   "anaemia": 42.2
+  }
+ },
+ "Karnataka|Haveri": {
+  "file": "KA_Haveri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.2,
+   "stunt": 29.9,
+   "underw": 35.0,
+   "anaemia": 50.8
+  }
+ },
+ "Karnataka|Kodagu": {
+  "file": "KA_Kodagu.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.4,
+   "stunt": 30.4,
+   "underw": 22.6,
+   "anaemia": 39.9
+  }
+ },
+ "Karnataka|Kolar": {
+  "file": "KA_Kolar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 31.1,
+   "underw": 15.7,
+   "anaemia": 43.6
+  }
+ },
+ "Karnataka|Koppal": {
+  "file": "KA_Koppal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.7,
+   "stunt": 49.1,
+   "underw": 45.8,
+   "anaemia": 54.8
+  }
+ },
+ "Karnataka|Mandya": {
+  "file": "KA_Mandya.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 24.3,
+   "underw": 16.7,
+   "anaemia": 47.0
+  }
+ },
+ "Karnataka|Mysore": {
+  "file": "KA_Mysore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 27.5,
+   "underw": 28.2,
+   "anaemia": 48.0
+  }
+ },
+ "Karnataka|Raichur": {
+  "file": "KA_Raichur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.9,
+   "stunt": 39.8,
+   "underw": 40.7,
+   "anaemia": 60.4
+  }
+ },
+ "Karnataka|Ramanagara": {
+  "file": "KA_Ramanagara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 15.6,
+   "underw": 19.8,
+   "anaemia": 45.5
+  }
+ },
+ "Karnataka|Shimoga": {
+  "file": "KA_Shimoga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.7,
+   "stunt": 29.0,
+   "underw": 34.4,
+   "anaemia": 41.9
+  }
+ },
+ "Karnataka|Tumkur": {
+  "file": "KA_Tumkur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 40.3,
+   "underw": 26.7,
+   "anaemia": 49.3
+  }
+ },
+ "Karnataka|Udupi": {
+  "file": "KA_Udupi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 23.1,
+   "underw": 21.0,
+   "anaemia": 47.3
+  }
+ },
+ "Karnataka|Uttara Kannada": {
+  "file": "KA_Uttara_Kannada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.3,
+   "stunt": 29.6,
+   "underw": 33.3,
+   "anaemia": 44.6
+  }
+ },
+ "Karnataka|Yadgir": {
+  "file": "KA_Yadgir.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.3,
+   "stunt": 57.6,
+   "underw": 45.2,
+   "anaemia": 57.3
+  }
+ },
+ "Kerala|Alappuzha": {
+  "file": "KL_Alappuzha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.4,
+   "stunt": 20.1,
+   "underw": 20.4,
+   "anaemia": 31.9
+  }
+ },
+ "Kerala|Ernakulam": {
+  "file": "KL_Ernakulam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.1,
+   "stunt": 22.0,
+   "underw": 19.4,
+   "anaemia": 31.7
+  }
+ },
+ "Kerala|Idukki": {
+  "file": "KL_Idukki.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 24.3,
+   "underw": 23.6,
+   "anaemia": 32.0
+  }
+ },
+ "Kerala|Kannur": {
+  "file": "KL_Kannur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 19.4,
+   "underw": 17.9,
+   "anaemia": 39.7
+  }
+ },
+ "Kerala|Kasaragod": {
+  "file": "KL_Kasaragod.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 25.3,
+   "underw": 21.4,
+   "anaemia": 35.4
+  }
+ },
+ "Kerala|Kollam": {
+  "file": "KL_Kollam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 15.5,
+   "underw": 17.0,
+   "anaemia": 36.0
+  }
+ },
+ "Kerala|Kottayam": {
+  "file": "KL_Kottayam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.7,
+   "stunt": 23.4,
+   "underw": 17.3,
+   "anaemia": 38.7
+  }
+ },
+ "Kerala|Kozhikode": {
+  "file": "KL_Kozhikode.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 21.3,
+   "underw": 18.9,
+   "anaemia": 29.8
+  }
+ },
+ "Kerala|Malappuram": {
+  "file": "KL_Malappuram.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 29.4,
+   "underw": 21.4,
+   "anaemia": 34.7
+  }
+ },
+ "Kerala|Palakkad": {
+  "file": "KL_Palakkad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 29.7,
+   "underw": 27.7,
+   "anaemia": 49.6
+  }
+ },
+ "Kerala|Pathanamthitta": {
+  "file": "KL_Pathanamthitta.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.1,
+   "stunt": 22.7,
+   "underw": 11.2,
+   "anaemia": 36.4
+  }
+ },
+ "Kerala|Thiruvananthapuram": {
+  "file": "KL_Thiruvananthapuram.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 19.5,
+   "underw": 15.2,
+   "anaemia": 33.0
+  }
+ },
+ "Kerala|Thrissur": {
+  "file": "KL_Thrissur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 22.0,
+   "underw": 17.3,
+   "anaemia": 44.4
+  }
+ },
+ "Kerala|Wayanad": {
+  "file": "KL_Wayanad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 31.3,
+   "underw": 22.5,
+   "anaemia": 26.9
+  }
+ },
+ "Madhya Pradesh|Agar Malwa": {
+  "file": "MP_Agar_Malwa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 40.3,
+   "underw": 35.7,
+   "anaemia": 59.2
+  }
+ },
+ "Madhya Pradesh|Alirajpur": {
+  "file": "MP_Alirajpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.2,
+   "stunt": 34.6,
+   "underw": 31.6,
+   "anaemia": 60.5
+  }
+ },
+ "Madhya Pradesh|Anuppur": {
+  "file": "MP_Anuppur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.8,
+   "stunt": 24.0,
+   "underw": 30.7,
+   "anaemia": 52.6
+  }
+ },
+ "Madhya Pradesh|Ashoknagar": {
+  "file": "MP_Ashoknagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.3,
+   "stunt": 32.6,
+   "underw": 31.1,
+   "anaemia": 46.1
+  }
+ },
+ "Madhya Pradesh|Balaghat": {
+  "file": "MP_Balaghat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.1,
+   "stunt": 41.9,
+   "underw": 44.9,
+   "anaemia": 60.6
+  }
+ },
+ "Madhya Pradesh|Barwani": {
+  "file": "MP_Barwani.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.1,
+   "stunt": 45.8,
+   "underw": 41.0,
+   "anaemia": 58.4
+  }
+ },
+ "Madhya Pradesh|Betul": {
+  "file": "MP_Betul.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.6,
+   "stunt": 30.8,
+   "underw": 31.4,
+   "anaemia": 56.2
+  }
+ },
+ "Madhya Pradesh|Bhind": {
+  "file": "MP_Bhind.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.5,
+   "stunt": 32.2,
+   "underw": 29.0,
+   "anaemia": 69.9
+  }
+ },
+ "Madhya Pradesh|Bhopal": {
+  "file": "MP_Bhopal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 19.9,
+   "underw": 29.1,
+   "anaemia": 53.5
+  }
+ },
+ "Madhya Pradesh|Burhanpur": {
+  "file": "MP_Burhanpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.7,
+   "stunt": 38.7,
+   "underw": 47.2,
+   "anaemia": 57.3
+  }
+ },
+ "Madhya Pradesh|Chhatarpur": {
+  "file": "MP_Chhatarpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.2,
+   "stunt": 45.1,
+   "underw": 34.6,
+   "anaemia": 63.5
+  }
+ },
+ "Madhya Pradesh|Chhindwara": {
+  "file": "MP_Chhindwara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 23.9,
+   "underw": 32.8,
+   "anaemia": 41.7
+  }
+ },
+ "Madhya Pradesh|Damoh": {
+  "file": "MP_Damoh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.0,
+   "stunt": 40.3,
+   "underw": 32.3,
+   "anaemia": 48.1
+  }
+ },
+ "Madhya Pradesh|Datia": {
+  "file": "MP_Datia.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.4,
+   "stunt": 36.8,
+   "underw": 29.4,
+   "anaemia": 58.6
+  }
+ },
+ "Madhya Pradesh|Dewas": {
+  "file": "MP_Dewas.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 36.8,
+   "underw": 30.7,
+   "anaemia": 51.3
+  }
+ },
+ "Madhya Pradesh|Dhar": {
+  "file": "MP_Dhar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.5,
+   "stunt": 28.8,
+   "underw": 35.9,
+   "anaemia": 50.2
+  }
+ },
+ "Madhya Pradesh|Dindori": {
+  "file": "MP_Dindori.pdf",
+  "http": 200,
+  "values": {
+   "inst": 77.6,
+   "stunt": 38.9,
+   "underw": 33.6,
+   "anaemia": 65.2
+  }
+ },
+ "Madhya Pradesh|Guna": {
+  "file": "MP_Guna.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.0,
+   "stunt": 31.9,
+   "underw": 25.1,
+   "anaemia": 49.8
+  }
+ },
+ "Madhya Pradesh|Gwalior": {
+  "file": "MP_Gwalior.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 40.1,
+   "underw": 33.0,
+   "anaemia": 62.5
+  }
+ },
+ "Madhya Pradesh|Harda": {
+  "file": "MP_Harda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.4,
+   "stunt": 38.8,
+   "underw": 34.7,
+   "anaemia": 62.6
+  }
+ },
+ "Madhya Pradesh|Hoshangabad": {
+  "file": "MP_Hoshangabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 34.8,
+   "underw": 27.2,
+   "anaemia": 51.9
+  }
+ },
+ "Madhya Pradesh|Indore": {
+  "file": "MP_Indore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 28.7,
+   "underw": 24.9,
+   "anaemia": 48.1
+  }
+ },
+ "Madhya Pradesh|Jabalpur": {
+  "file": "MP_Jabalpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.7,
+   "stunt": 18.0,
+   "underw": 31.3,
+   "anaemia": 48.9
+  }
+ },
+ "Madhya Pradesh|Jhabua": {
+  "file": "MP_Jhabua.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.9,
+   "stunt": 49.3,
+   "underw": 41.7,
+   "anaemia": 58.8
+  }
+ },
+ "Madhya Pradesh|Katni": {
+  "file": "MP_Katni.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 49.5,
+   "underw": 44.0,
+   "anaemia": 58.7
+  }
+ },
+ "Madhya Pradesh|Khandwa (East Nimar)": {
+  "file": "MP_Khandwa_(East_Nimar).pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.2,
+   "stunt": 38.4,
+   "underw": 35.3,
+   "anaemia": 64.8
+  }
+ },
+ "Madhya Pradesh|Khargone (West Nimar)": {
+  "file": "MP_Khargone_(West_Nimar).pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.8,
+   "stunt": 31.4,
+   "underw": 44.0,
+   "anaemia": 50.1
+  }
+ },
+ "Madhya Pradesh|Mandla": {
+  "file": "MP_Mandla.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.6,
+   "stunt": 32.1,
+   "underw": 33.0,
+   "anaemia": 60.6
+  }
+ },
+ "Madhya Pradesh|Mandsaur": {
+  "file": "MP_Mandsaur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.4,
+   "stunt": 30.9,
+   "underw": 22.9,
+   "anaemia": 56.7
+  }
+ },
+ "Madhya Pradesh|Morena": {
+  "file": "MP_Morena.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 40.0,
+   "underw": 29.6,
+   "anaemia": 67.5
+  }
+ },
+ "Madhya Pradesh|Narsimhapur": {
+  "file": "MP_Narsinghpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.4,
+   "stunt": 32.0,
+   "underw": 28.1,
+   "anaemia": 46.9
+  }
+ },
+ "Madhya Pradesh|Neemuch": {
+  "file": "MP_Neemuch.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.5,
+   "stunt": 33.0,
+   "underw": 27.7,
+   "anaemia": 50.3
+  }
+ },
+ "Madhya Pradesh|Panna": {
+  "file": "MP_Panna.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.0,
+   "stunt": 45.1,
+   "underw": 39.2,
+   "anaemia": 59.0
+  }
+ },
+ "Madhya Pradesh|Raisen": {
+  "file": "MP_Raisen.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.0,
+   "stunt": 30.4,
+   "underw": 25.4,
+   "anaemia": 56.9
+  }
+ },
+ "Madhya Pradesh|Rajgarh": {
+  "file": "MP_Rajgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 27.6,
+   "underw": 26.8,
+   "anaemia": 52.3
+  }
+ },
+ "Madhya Pradesh|Ratlam": {
+  "file": "MP_Ratlam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.2,
+   "stunt": 29.0,
+   "underw": 28.6,
+   "anaemia": 59.5
+  }
+ },
+ "Madhya Pradesh|Rewa": {
+  "file": "MP_Rewa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.4,
+   "stunt": 37.0,
+   "underw": 31.5,
+   "anaemia": 61.7
+  }
+ },
+ "Madhya Pradesh|Sagar": {
+  "file": "MP_Sagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.9,
+   "stunt": 42.7,
+   "underw": 35.8,
+   "anaemia": 49.8
+  }
+ },
+ "Madhya Pradesh|Satna": {
+  "file": "MP_Satna.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.5,
+   "stunt": 49.4,
+   "underw": 31.2,
+   "anaemia": 57.3
+  }
+ },
+ "Madhya Pradesh|Sehore": {
+  "file": "MP_Sehore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.7,
+   "stunt": 21.9,
+   "underw": 27.6,
+   "anaemia": 45.3
+  }
+ },
+ "Madhya Pradesh|Seoni": {
+  "file": "MP_Seoni.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 23.5,
+   "underw": 31.1,
+   "anaemia": 59.9
+  }
+ },
+ "Madhya Pradesh|Shahdol": {
+  "file": "MP_Shahdol.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.6,
+   "stunt": 44.0,
+   "underw": 39.2,
+   "anaemia": 56.4
+  }
+ },
+ "Madhya Pradesh|Shajapur": {
+  "file": "MP_Shajapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.1,
+   "stunt": 27.8,
+   "underw": 27.6,
+   "anaemia": 45.8
+  }
+ },
+ "Madhya Pradesh|Sheopur": {
+  "file": "MP_Sheopur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.2,
+   "stunt": 45.8,
+   "underw": 37.7,
+   "anaemia": 64.9
+  }
+ },
+ "Madhya Pradesh|Shivpuri": {
+  "file": "MP_Shivpuri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.5,
+   "stunt": 39.2,
+   "underw": 36.1,
+   "anaemia": 51.1
+  }
+ },
+ "Madhya Pradesh|Sidhi": {
+  "file": "MP_Sidhi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.8,
+   "stunt": 39.1,
+   "underw": 32.8,
+   "anaemia": 55.7
+  }
+ },
+ "Madhya Pradesh|Singrauli": {
+  "file": "MP_Singrauli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.9,
+   "stunt": 37.3,
+   "underw": 36.0,
+   "anaemia": 54.1
+  }
+ },
+ "Madhya Pradesh|Tikamgarh": {
+  "file": "MP_Tikamgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.8,
+   "stunt": 27.5,
+   "underw": 34.9,
+   "anaemia": 49.1
+  }
+ },
+ "Madhya Pradesh|Ujjain": {
+  "file": "MP_Ujjain.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 34.7,
+   "underw": 36.2,
+   "anaemia": 54.5
+  }
+ },
+ "Madhya Pradesh|Umaria": {
+  "file": "MP_Umaria.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 45.3,
+   "underw": 36.6,
+   "anaemia": 51.5
+  }
+ },
+ "Maharashtra|Ahmadnagar": {
+  "file": "MH_Ahmednagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 31.7,
+   "underw": 41.2,
+   "anaemia": 50.3
+  }
+ },
+ "Maharashtra|Akola": {
+  "file": "MH_Akola.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 31.8,
+   "underw": 30.8,
+   "anaemia": 52.6
+  }
+ },
+ "Maharashtra|Amravati": {
+  "file": "MH_Amravati.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.3,
+   "stunt": 29.0,
+   "underw": 38.0,
+   "anaemia": 53.4
+  }
+ },
+ "Maharashtra|Aurangabad": {
+  "file": "MH_Aurangabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 34.2,
+   "underw": 42.9,
+   "anaemia": 52.4
+  }
+ },
+ "Maharashtra|Bhandara": {
+  "file": "MH_Bhandara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 31.3,
+   "underw": 33.9,
+   "anaemia": 65.3
+  }
+ },
+ "Maharashtra|Bid": {
+  "file": "MH_Bid.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.0,
+   "stunt": 40.8,
+   "underw": 36.8,
+   "anaemia": 50.8
+  }
+ },
+ "Maharashtra|Buldana": {
+  "file": "MH_Buldhana.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.9,
+   "stunt": 45.0,
+   "underw": 47.2,
+   "anaemia": 57.8
+  }
+ },
+ "Maharashtra|Chandrapur": {
+  "file": "MH_Chandrapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 37.3,
+   "underw": 46.6,
+   "anaemia": 55.5
+  }
+ },
+ "Maharashtra|Dhule": {
+  "file": "MH_Dhule.pdf",
+  "http": 200,
+  "values": {
+   "inst": 77.2,
+   "stunt": 37.6,
+   "underw": 46.0,
+   "anaemia": 61.2
+  }
+ },
+ "Maharashtra|Gadchiroli": {
+  "file": "MH_Gadchiroli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 35.7,
+   "underw": 35.4,
+   "anaemia": 66.2
+  }
+ },
+ "Maharashtra|Gondiya": {
+  "file": "MH_Gondiya.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.1,
+   "stunt": 36.9,
+   "underw": 35.6,
+   "anaemia": 60.4
+  }
+ },
+ "Maharashtra|Hingoli": {
+  "file": "MH_Hingoli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.0,
+   "stunt": 37.4,
+   "underw": 38.9,
+   "anaemia": 51.3
+  }
+ },
+ "Maharashtra|Jalgaon": {
+  "file": "MH_Jalgaon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.5,
+   "stunt": 36.3,
+   "underw": 36.9,
+   "anaemia": 65.2
+  }
+ },
+ "Maharashtra|Jalna": {
+  "file": "MH_Jalna.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.8,
+   "stunt": 38.0,
+   "underw": 39.0,
+   "anaemia": 58.2
+  }
+ },
+ "Maharashtra|Kolhapur": {
+  "file": "MH_Kolhapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.2,
+   "stunt": 33.6,
+   "underw": 34.7,
+   "anaemia": 50.1
+  }
+ },
+ "Maharashtra|Latur": {
+  "file": "MH_Latur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.7,
+   "stunt": 43.2,
+   "underw": 33.9,
+   "anaemia": 50.7
+  }
+ },
+ "Maharashtra|Mumbai": {
+  "file": "MH_Mumbai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 26.6,
+   "underw": 29.6,
+   "anaemia": 45.9
+  }
+ },
+ "Maharashtra|Mumbai Suburban": {
+  "file": "MH_Mumbai_Suburban.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.1,
+   "stunt": 37.2,
+   "underw": 24.6,
+   "anaemia": 50.0
+  }
+ },
+ "Maharashtra|Nagpur": {
+  "file": "MH_Nagpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 27.6,
+   "underw": 33.9,
+   "anaemia": 53.6
+  }
+ },
+ "Maharashtra|Nanded": {
+  "file": "MH_Nanded.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 36.0,
+   "underw": 35.2,
+   "anaemia": 57.3
+  }
+ },
+ "Maharashtra|Nandurbar": {
+  "file": "MH_Nandurbar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.3,
+   "stunt": 45.8,
+   "underw": 57.2,
+   "anaemia": 64.2
+  }
+ },
+ "Maharashtra|Nashik": {
+  "file": "MH_Nashik.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.5,
+   "stunt": 42.2,
+   "underw": 44.8,
+   "anaemia": 56.2
+  }
+ },
+ "Maharashtra|Osmanabad": {
+  "file": "MH_Osmanabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.1,
+   "stunt": 37.2,
+   "underw": 32.5,
+   "anaemia": 49.1
+  }
+ },
+ "Maharashtra|Palghar": {
+  "file": "MH_Palghar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.2,
+   "stunt": 33.0,
+   "underw": 37.1,
+   "anaemia": 56.9
+  }
+ },
+ "Maharashtra|Parbhani": {
+  "file": "MH_Parbhani.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.6,
+   "stunt": 37.6,
+   "underw": 41.8,
+   "anaemia": 58.8
+  }
+ },
+ "Maharashtra|Pune": {
+  "file": "MH_Pune.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.0,
+   "stunt": 30.7,
+   "underw": 32.7,
+   "anaemia": 51.9
+  }
+ },
+ "Maharashtra|Raigarh": {
+  "file": "MH_Raigarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.6,
+   "stunt": 35.8,
+   "underw": 34.1,
+   "anaemia": 54.2
+  }
+ },
+ "Maharashtra|Ratnagiri": {
+  "file": "MH_Ratnagiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 31.7,
+   "underw": 29.5,
+   "anaemia": 43.4
+  }
+ },
+ "Maharashtra|Sangli": {
+  "file": "MH_Sangli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.0,
+   "stunt": 35.0,
+   "underw": 27.2,
+   "anaemia": 47.5
+  }
+ },
+ "Maharashtra|Satara": {
+  "file": "MH_Satara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 20.2,
+   "underw": 28.0,
+   "anaemia": 49.6
+  }
+ },
+ "Maharashtra|Sindhudurg": {
+  "file": "MH_Sindhudurg.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 30.8,
+   "underw": 32.0,
+   "anaemia": 41.2
+  }
+ },
+ "Maharashtra|Solapur": {
+  "file": "MH_Solapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.2,
+   "stunt": 36.3,
+   "underw": 32.9,
+   "anaemia": 54.5
+  }
+ },
+ "Maharashtra|Thane": {
+  "file": "MH_Thane.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.6,
+   "stunt": 40.8,
+   "underw": 30.8,
+   "anaemia": 58.8
+  }
+ },
+ "Maharashtra|Wardha": {
+  "file": "MH_Wardha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.8,
+   "stunt": 27.7,
+   "underw": 31.3,
+   "anaemia": 60.0
+  }
+ },
+ "Maharashtra|Washim": {
+  "file": "MH_Washim.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.9,
+   "stunt": 35.3,
+   "underw": 39.3,
+   "anaemia": 56.4
+  }
+ },
+ "Maharashtra|Yavatmal": {
+  "file": "MH_Yavatmal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.3,
+   "stunt": 36.6,
+   "underw": 39.4,
+   "anaemia": 58.4
+  }
+ },
+ "Manipur|Bishnupur": {
+  "file": "MN_Bishnupur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.5,
+   "stunt": 15.5,
+   "underw": 11.7,
+   "anaemia": 35.8
+  }
+ },
+ "Manipur|Chandel": {
+  "file": "MN_Chandel.pdf",
+  "http": 200,
+  "values": {
+   "inst": 55.5,
+   "stunt": 34.0,
+   "underw": 14.7,
+   "anaemia": 27.3
+  }
+ },
+ "Manipur|Churachandpur": {
+  "file": "MN_Churachandpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 72.9,
+   "stunt": 25.1,
+   "underw": 9.8,
+   "anaemia": 32.0
+  }
+ },
+ "Manipur|Imphal East": {
+  "file": "MN_Imphal_East.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 18.4,
+   "underw": 14.4,
+   "anaemia": 35.9
+  }
+ },
+ "Manipur|Imphal West": {
+  "file": "MN_Imphal_West.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.7,
+   "stunt": 15.6,
+   "underw": 10.2,
+   "anaemia": 26.8
+  }
+ },
+ "Manipur|Senapati": {
+  "file": "MN_Senapati.pdf",
+  "http": 200,
+  "values": {
+   "inst": 45.8,
+   "stunt": 27.3,
+   "underw": 12.9,
+   "anaemia": 27.4
+  }
+ },
+ "Manipur|Tamenglong": {
+  "file": "MN_Tamenglong.pdf",
+  "http": 200,
+  "values": {
+   "inst": 57.7,
+   "stunt": 27.1,
+   "underw": 19.3,
+   "anaemia": 27.3
+  }
+ },
+ "Manipur|Ukhrul": {
+  "file": "MN_Ukhrul.pdf",
+  "http": 200,
+  "values": {
+   "inst": 44.6,
+   "stunt": 27.1,
+   "underw": 16.0,
+   "anaemia": 21.9
+  }
+ },
+ "Meghalaya|East Garo Hills": {
+  "file": "ML_East_Garo_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.8,
+   "stunt": 39.7,
+   "underw": 26.5,
+   "anaemia": 50.9
+  }
+ },
+ "Meghalaya|East Jaintia Hills": {
+  "file": "ML_East_Jaintia_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 48.4,
+   "stunt": 49.8,
+   "underw": 23.6,
+   "anaemia": 43.9
+  }
+ },
+ "Meghalaya|East Khasi Hills": {
+  "file": "ML_East_Khasi_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 63.4,
+   "stunt": 44.6,
+   "underw": 23.8,
+   "anaemia": 48.2
+  }
+ },
+ "Meghalaya|North Garo Hills": {
+  "file": "ML_North_Garo_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 61.5,
+   "stunt": 35.6,
+   "underw": 15.8,
+   "anaemia": 58.4
+  }
+ },
+ "Meghalaya|Ribhoi": {
+  "file": "ML_Ribhoi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 56.9,
+   "stunt": 42.5,
+   "underw": 29.6,
+   "anaemia": 62.4
+  }
+ },
+ "Meghalaya|South Garo Hills": {
+  "file": "ML_South_Garo_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.3,
+   "stunt": 29.8,
+   "underw": 20.8,
+   "anaemia": 56.2
+  }
+ },
+ "Meghalaya|South West Garo Hills": {
+  "file": "ML_South_West_Garo_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.7,
+   "stunt": 32.2,
+   "underw": 26.4,
+   "anaemia": 62.5
+  }
+ },
+ "Meghalaya|South West Khasi Hills": {
+  "file": "ML_South_West_Khasi_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 41.7,
+   "stunt": 51.4,
+   "underw": 27.6,
+   "anaemia": 58.9
+  }
+ },
+ "Meghalaya|West Garo Hills": {
+  "file": "ML_West_Garo_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.6,
+   "stunt": 39.5,
+   "underw": 26.3,
+   "anaemia": 55.3
+  }
+ },
+ "Meghalaya|West Jaintia Hills": {
+  "file": "ML_West_Jaintia_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 42.2,
+   "stunt": 48.7,
+   "underw": 28.3,
+   "anaemia": 55.9
+  }
+ },
+ "Meghalaya|West Khasi Hills": {
+  "file": "ML_West_Khasi_Hills.pdf",
+  "http": 200,
+  "values": {
+   "inst": 41.7,
+   "stunt": 59.0,
+   "underw": 31.1,
+   "anaemia": 51.8
+  }
+ },
+ "Mizoram|Aizawl": {
+  "file": "MZ_Aizawl.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 25.3,
+   "underw": 9.6,
+   "anaemia": 31.7
+  }
+ },
+ "Mizoram|Champhai": {
+  "file": "MZ_Champhai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.7,
+   "stunt": 27.2,
+   "underw": 13.1,
+   "anaemia": 25.7
+  }
+ },
+ "Mizoram|Kolasib": {
+  "file": "MZ_Kolasib.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.4,
+   "stunt": 30.4,
+   "underw": 12.6,
+   "anaemia": 37.7
+  }
+ },
+ "Mizoram|Lawngtlai": {
+  "file": "MZ_Lawngtlai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 53.7,
+   "stunt": 32.7,
+   "underw": 16.9,
+   "anaemia": 48.5
+  }
+ },
+ "Mizoram|Lunglei": {
+  "file": "MZ_Lunglei.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.7,
+   "stunt": 26.5,
+   "underw": 11.1,
+   "anaemia": 34.9
+  }
+ },
+ "Mizoram|Mamit": {
+  "file": "MZ_Mamit.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.0,
+   "stunt": 26.4,
+   "underw": 13.9,
+   "anaemia": 34.9
+  }
+ },
+ "Mizoram|Saiha": {
+  "file": "MZ_Saiha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.8,
+   "stunt": 43.8,
+   "underw": 17.6,
+   "anaemia": 44.2
+  }
+ },
+ "Mizoram|Serchhip": {
+  "file": "MZ_Serchhip.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.2,
+   "stunt": 31.8,
+   "underw": 14.4,
+   "anaemia": 32.1
+  }
+ },
+ "NCT Delhi|Central": {
+  "file": "DL_Central.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 33.5,
+   "underw": 25.5,
+   "anaemia": 44.6
+  }
+ },
+ "NCT Delhi|East": {
+  "file": "DL_East.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.6,
+   "stunt": 35.2,
+   "underw": 29.9,
+   "anaemia": 42.5
+  }
+ },
+ "NCT Delhi|New Delhi": {
+  "file": "DL_New_Delhi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 27.4,
+   "underw": 20.7,
+   "anaemia": 56.0
+  }
+ },
+ "NCT Delhi|North": {
+  "file": "DL_North.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.7,
+   "stunt": 25.0,
+   "underw": 17.4,
+   "anaemia": 47.2
+  }
+ },
+ "NCT Delhi|North East": {
+  "file": "DL_North_East.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.2,
+   "stunt": 38.7,
+   "underw": 21.8,
+   "anaemia": 45.9
+  }
+ },
+ "NCT Delhi|North West": {
+  "file": "DL_North_West.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.0,
+   "stunt": 26.9,
+   "underw": 22.8,
+   "anaemia": 51.4
+  }
+ },
+ "NCT Delhi|Shahdara": {
+  "file": "DL_Shahdara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.8,
+   "stunt": 32.9,
+   "underw": 30.2,
+   "anaemia": 49.2
+  }
+ },
+ "NCT Delhi|South": {
+  "file": "DL_South.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.0,
+   "stunt": 33.4,
+   "underw": 18.9,
+   "anaemia": 46.2
+  }
+ },
+ "NCT Delhi|South East": {
+  "file": "DL_South_East.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.1,
+   "stunt": 21.7,
+   "underw": 20.4,
+   "anaemia": 47.9
+  }
+ },
+ "NCT Delhi|South West": {
+  "file": "DL_South_West.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.5,
+   "stunt": 27.1,
+   "underw": 16.8,
+   "anaemia": 56.4
+  }
+ },
+ "NCT Delhi|West": {
+  "file": "DL_West.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 36.1,
+   "underw": 19.0,
+   "anaemia": 57.2
+  }
+ },
+ "Nagaland|Dimapur": {
+  "file": "NL_Dimapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.7,
+   "stunt": 28.3,
+   "underw": 29.8,
+   "anaemia": 34.7
+  }
+ },
+ "Nagaland|Kiphire": {
+  "file": "NL_Kiphire.pdf",
+  "http": 200,
+  "values": {
+   "inst": 34.8,
+   "stunt": 36.9,
+   "underw": 25.0,
+   "anaemia": 31.4
+  }
+ },
+ "Nagaland|Kohima": {
+  "file": "NL_Kohima.pdf",
+  "http": 200,
+  "values": {
+   "inst": 66.9,
+   "stunt": 28.3,
+   "underw": 22.1,
+   "anaemia": 14.9
+  }
+ },
+ "Nagaland|Longleng": {
+  "file": "NL_Longleng.pdf",
+  "http": 200,
+  "values": {
+   "inst": 38.7,
+   "stunt": 34.1,
+   "underw": 25.7,
+   "anaemia": 34.6
+  }
+ },
+ "Nagaland|Mokokchung": {
+  "file": "NL_Mokokchung.pdf",
+  "http": 200,
+  "values": {
+   "inst": 51.5,
+   "stunt": 31.4,
+   "underw": 22.9,
+   "anaemia": 25.0
+  }
+ },
+ "Nagaland|Mon": {
+  "file": "NL_Mon.pdf",
+  "http": 200,
+  "values": {
+   "inst": 21.4,
+   "stunt": 35.5,
+   "underw": 23.3,
+   "anaemia": 30.2
+  }
+ },
+ "Nagaland|Peren": {
+  "file": "NL_Peren.pdf",
+  "http": 200,
+  "values": {
+   "inst": 43.5,
+   "stunt": 34.9,
+   "underw": 20.7,
+   "anaemia": 29.7
+  }
+ },
+ "Nagaland|Phek": {
+  "file": "NL_Phek.pdf",
+  "http": 200,
+  "values": {
+   "inst": 32.2,
+   "stunt": 28.0,
+   "underw": 15.6,
+   "anaemia": 30.0
+  }
+ },
+ "Nagaland|Tuensang": {
+  "file": "NL_Tuensang.pdf",
+  "http": 200,
+  "values": {
+   "inst": 34.8,
+   "stunt": 37.1,
+   "underw": 34.2,
+   "anaemia": 28.8
+  }
+ },
+ "Nagaland|Wokha": {
+  "file": "NL_Wokha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 43.6,
+   "stunt": 26.3,
+   "underw": 28.0,
+   "anaemia": 30.9
+  }
+ },
+ "Nagaland|Zunheboto": {
+  "file": "NL_Zunheboto.pdf",
+  "http": 200,
+  "values": {
+   "inst": 35.0,
+   "stunt": 44.0,
+   "underw": 44.5,
+   "anaemia": 31.1
+  }
+ },
+ "Odisha|Anugul": {
+  "file": "OR_Anugul.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.7,
+   "stunt": 28.1,
+   "underw": 30.5,
+   "anaemia": 75.8
+  }
+ },
+ "Odisha|Balangir": {
+  "file": "OR_Balangir.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 32.7,
+   "underw": 37.6,
+   "anaemia": 59.4
+  }
+ },
+ "Odisha|Baleshwar": {
+  "file": "OR_Baleshwar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.6,
+   "stunt": 24.4,
+   "underw": 22.6,
+   "anaemia": 61.8
+  }
+ },
+ "Odisha|Bargarh": {
+  "file": "OR_Bargarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 38.9,
+   "underw": 30.0,
+   "anaemia": 62.6
+  }
+ },
+ "Odisha|Baudh": {
+  "file": "OR_Baudh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.4,
+   "stunt": 37.0,
+   "underw": 38.6,
+   "anaemia": 54.1
+  }
+ },
+ "Odisha|Bhadrak": {
+  "file": "OR_Bhadrak.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.1,
+   "stunt": 32.3,
+   "underw": 28.9,
+   "anaemia": 64.0
+  }
+ },
+ "Odisha|Cuttack": {
+  "file": "OR_Cuttack.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 20.4,
+   "underw": 18.9,
+   "anaemia": 64.5
+  }
+ },
+ "Odisha|Debagarh": {
+  "file": "OR_Debagarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.2,
+   "stunt": 28.4,
+   "underw": 34.3,
+   "anaemia": 72.2
+  }
+ },
+ "Odisha|Dhenkanal": {
+  "file": "OR_Dhenkanal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 33.3,
+   "underw": 30.0,
+   "anaemia": 65.9
+  }
+ },
+ "Odisha|Gajapati": {
+  "file": "OR_Gajapati.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.4,
+   "stunt": 43.4,
+   "underw": 34.3,
+   "anaemia": 66.1
+  }
+ },
+ "Odisha|Ganjam": {
+  "file": "OR_Ganjam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.0,
+   "stunt": 23.9,
+   "underw": 18.9,
+   "anaemia": 56.7
+  }
+ },
+ "Odisha|Jagatsinghapur": {
+  "file": "OR_Jagatsinghapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 13.2,
+   "underw": 11.0,
+   "anaemia": 59.8
+  }
+ },
+ "Odisha|Jajapur": {
+  "file": "OR_Jajapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.8,
+   "stunt": 25.5,
+   "underw": 21.8,
+   "anaemia": 63.4
+  }
+ },
+ "Odisha|Jharsuguda": {
+  "file": "OR_Jharsuguda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.6,
+   "stunt": 27.1,
+   "underw": 26.9,
+   "anaemia": 67.8
+  }
+ },
+ "Odisha|Kalahandi": {
+  "file": "OR_Kalahandi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.8,
+   "stunt": 33.0,
+   "underw": 33.6,
+   "anaemia": 64.2
+  }
+ },
+ "Odisha|Kandhamal": {
+  "file": "OR_Kandhamal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.9,
+   "stunt": 34.2,
+   "underw": 35.2,
+   "anaemia": 48.9
+  }
+ },
+ "Odisha|Kendrapara": {
+  "file": "OR_Kendrapara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.7,
+   "stunt": 28.6,
+   "underw": 17.9,
+   "anaemia": 58.8
+  }
+ },
+ "Odisha|Kendujhar": {
+  "file": "OR_Kendujhar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.4,
+   "stunt": 36.2,
+   "underw": 37.1,
+   "anaemia": 69.2
+  }
+ },
+ "Odisha|Khordha": {
+  "file": "OR_Khordha.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 17.1,
+   "underw": 16.9,
+   "anaemia": 68.1
+  }
+ },
+ "Odisha|Koraput": {
+  "file": "OR_Koraput.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.1,
+   "stunt": 43.1,
+   "underw": 33.5,
+   "anaemia": 58.2
+  }
+ },
+ "Odisha|Malkangiri": {
+  "file": "OR_Malkangiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.7,
+   "stunt": 44.3,
+   "underw": 41.6,
+   "anaemia": 71.9
+  }
+ },
+ "Odisha|Mayurbhanj": {
+  "file": "OR_Mayurbhanj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 36.7,
+   "underw": 45.9,
+   "anaemia": 72.2
+  }
+ },
+ "Odisha|Nabarangapur": {
+  "file": "OR_Nabarangapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.6,
+   "stunt": 44.1,
+   "underw": 46.6,
+   "anaemia": 69.3
+  }
+ },
+ "Odisha|Nayagarh": {
+  "file": "OR_Nayagarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 20.0,
+   "underw": 20.2,
+   "anaemia": 62.5
+  }
+ },
+ "Odisha|Nuapada": {
+  "file": "OR_Nuapada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.8,
+   "stunt": 43.1,
+   "underw": 38.0,
+   "anaemia": 64.0
+  }
+ },
+ "Odisha|Puri": {
+  "file": "OR_Puri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 13.8,
+   "underw": 11.3,
+   "anaemia": 63.3
+  }
+ },
+ "Odisha|Rayagada": {
+  "file": "OR_Rayagada.pdf",
+  "http": 200,
+  "values": {
+   "inst": 68.9,
+   "stunt": 43.6,
+   "underw": 39.8,
+   "anaemia": 69.1
+  }
+ },
+ "Odisha|Sambalpur": {
+  "file": "OR_Sambalpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 40.7,
+   "underw": 36.3,
+   "anaemia": 66.7
+  }
+ },
+ "Odisha|Subarnapur": {
+  "file": "OR_Subarnapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.1,
+   "stunt": 29.6,
+   "underw": 34.5,
+   "anaemia": 58.8
+  }
+ },
+ "Odisha|Sundargarh": {
+  "file": "OR_Sundargarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.3,
+   "stunt": 32.9,
+   "underw": 34.7,
+   "anaemia": 69.8
+  }
+ },
+ "Puducherry|Karaikal": {
+  "file": "PY_Karaikal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 25.5,
+   "underw": 19.7,
+   "anaemia": 54.4
+  }
+ },
+ "Puducherry|Mahe": {
+  "file": "PY_Mahe.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 48.2,
+   "underw": 32.6,
+   "anaemia": 38.4
+  }
+ },
+ "Puducherry|Puducherry": {
+  "file": "PY_Puducherry.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 17.0,
+   "underw": 13.1,
+   "anaemia": 56.8
+  }
+ },
+ "Puducherry|Yanam": {
+  "file": "PY_Yanam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 25.0,
+   "underw": 18.7,
+   "anaemia": 43.1
+  }
+ },
+ "Punjab|Amritsar": {
+  "file": "PB_Amritsar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.9,
+   "stunt": 19.4,
+   "underw": 11.2,
+   "anaemia": 52.1
+  }
+ },
+ "Punjab|Barnala": {
+  "file": "PB_Barnala.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.7,
+   "stunt": 33.8,
+   "underw": 16.5,
+   "anaemia": 55.2
+  }
+ },
+ "Punjab|Bathinda": {
+  "file": "PB_Bathinda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.1,
+   "stunt": 23.0,
+   "underw": 23.8,
+   "anaemia": 59.7
+  }
+ },
+ "Punjab|Faridkot": {
+  "file": "PB_Faridkot.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.3,
+   "stunt": 28.1,
+   "underw": 20.7,
+   "anaemia": 63.2
+  }
+ },
+ "Punjab|Fatehgarh Sahib": {
+  "file": "PB_Fatehgarh_Sahib.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.6,
+   "stunt": 30.0,
+   "underw": 18.2,
+   "anaemia": 65.1
+  }
+ },
+ "Punjab|Fazilka": {
+  "file": "PB_Fazilka.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 35.9,
+   "underw": 20.2,
+   "anaemia": 66.9
+  }
+ },
+ "Punjab|Firozpur": {
+  "file": "PB_Firozpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.5,
+   "stunt": 30.0,
+   "underw": 22.0,
+   "anaemia": 61.5
+  }
+ },
+ "Punjab|Hoshiarpur": {
+  "file": "PB_Hoshiarpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 19.3,
+   "underw": 12.4,
+   "anaemia": 54.1
+  }
+ },
+ "Punjab|Jalandhar": {
+  "file": "PB_Jalandhar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.3,
+   "stunt": 24.8,
+   "underw": 16.7,
+   "anaemia": 57.0
+  }
+ },
+ "Punjab|Kapurthala": {
+  "file": "PB_Kapurthala.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.0,
+   "stunt": 24.6,
+   "underw": 19.2,
+   "anaemia": 54.5
+  }
+ },
+ "Punjab|Ludhiana": {
+  "file": "PB_Ludhiana.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.1,
+   "stunt": 22.1,
+   "underw": 12.4,
+   "anaemia": 64.3
+  }
+ },
+ "Punjab|Mansa": {
+  "file": "PB_Mansa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.8,
+   "stunt": 36.6,
+   "underw": 22.7,
+   "anaemia": 60.4
+  }
+ },
+ "Punjab|Moga": {
+  "file": "PB_Moga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.0,
+   "stunt": 22.0,
+   "underw": 16.8,
+   "anaemia": 54.4
+  }
+ },
+ "Punjab|Muktsar": {
+  "file": "PB_Muktsar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.4,
+   "stunt": 35.0,
+   "underw": 30.7,
+   "anaemia": 61.0
+  }
+ },
+ "Punjab|Pathankot": {
+  "file": "PB_Pathankot.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.8,
+   "stunt": 22.1,
+   "underw": 10.8,
+   "anaemia": 55.0
+  }
+ },
+ "Punjab|Patiala": {
+  "file": "PB_Patiala.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 20.3,
+   "underw": 16.9,
+   "anaemia": 65.3
+  }
+ },
+ "Punjab|Rupnagar": {
+  "file": "PB_Rupnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 15.1,
+   "underw": 15.3,
+   "anaemia": 64.5
+  }
+ },
+ "Punjab|Sahibzada Ajit Singh Nagar": {
+  "file": "PB_Sahibzada_Ajit_Singh_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 26.2,
+   "underw": 23.0,
+   "anaemia": 59.5
+  }
+ },
+ "Punjab|Sangrur": {
+  "file": "PB_Sangrur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.7,
+   "stunt": 23.4,
+   "underw": 18.1,
+   "anaemia": 52.6
+  }
+ },
+ "Punjab|Tarn Taran": {
+  "file": "PB_Tarn_Taran.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.0,
+   "stunt": 23.8,
+   "underw": 14.4,
+   "anaemia": 61.7
+  }
+ },
+ "Rajasthan|Ajmer": {
+  "file": "RJ_Ajmer.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.1,
+   "stunt": 22.3,
+   "underw": 23.1,
+   "anaemia": 52.7
+  }
+ },
+ "Rajasthan|Alwar": {
+  "file": "RJ_Alwar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.3,
+   "stunt": 33.9,
+   "underw": 24.0,
+   "anaemia": 53.2
+  }
+ },
+ "Rajasthan|Banswara": {
+  "file": "RJ_Banswara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 44.6,
+   "underw": 38.7,
+   "anaemia": 52.8
+  }
+ },
+ "Rajasthan|Baran": {
+  "file": "RJ_Baran.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 46.0,
+   "underw": 40.2,
+   "anaemia": 60.1
+  }
+ },
+ "Rajasthan|Barmer": {
+  "file": "RJ_Barmer.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.3,
+   "stunt": 39.1,
+   "underw": 31.7,
+   "anaemia": 49.4
+  }
+ },
+ "Rajasthan|Bharatpur": {
+  "file": "RJ_Bharatpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.1,
+   "stunt": 40.3,
+   "underw": 29.1,
+   "anaemia": 60.8
+  }
+ },
+ "Rajasthan|Bhilwara": {
+  "file": "RJ_Bhilwara.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.0,
+   "stunt": 22.6,
+   "underw": 23.5,
+   "anaemia": 50.4
+  }
+ },
+ "Rajasthan|Bikaner": {
+  "file": "RJ_Bikaner.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.0,
+   "stunt": 22.8,
+   "underw": 28.5,
+   "anaemia": 58.9
+  }
+ },
+ "Rajasthan|Bundi": {
+  "file": "RJ_Bundi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.3,
+   "stunt": 30.0,
+   "underw": 29.1,
+   "anaemia": 55.9
+  }
+ },
+ "Rajasthan|Chittaurgarh": {
+  "file": "RJ_Chittaurgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.8,
+   "stunt": 31.4,
+   "underw": 25.9,
+   "anaemia": 45.1
+  }
+ },
+ "Rajasthan|Churu": {
+  "file": "RJ_Churu.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.8,
+   "stunt": 27.1,
+   "underw": 23.4,
+   "anaemia": 52.9
+  }
+ },
+ "Rajasthan|Dausa": {
+  "file": "RJ_Dausa.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.2,
+   "stunt": 37.7,
+   "underw": 33.5,
+   "anaemia": 60.3
+  }
+ },
+ "Rajasthan|Dhaulpur": {
+  "file": "RJ_Dhaulpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.4,
+   "stunt": 45.7,
+   "underw": 31.3,
+   "anaemia": 68.5
+  }
+ },
+ "Rajasthan|Dungarpur": {
+  "file": "RJ_Dungarpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.1,
+   "stunt": 31.4,
+   "underw": 25.9,
+   "anaemia": 72.6
+  }
+ },
+ "Rajasthan|Ganganagar": {
+  "file": "RJ_Ganganagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 24.5,
+   "underw": 26.1,
+   "anaemia": 59.0
+  }
+ },
+ "Rajasthan|Hanumangarh": {
+  "file": "RJ_Hanumangarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.9,
+   "stunt": 24.2,
+   "underw": 21.3,
+   "anaemia": 60.3
+  }
+ },
+ "Rajasthan|Jaipur": {
+  "file": "RJ_Jaipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 25.0,
+   "underw": 20.8,
+   "anaemia": 54.1
+  }
+ },
+ "Rajasthan|Jaisalmer": {
+  "file": "RJ_Jaisalmer.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.0,
+   "stunt": 25.5,
+   "underw": 31.7,
+   "anaemia": 44.4
+  }
+ },
+ "Rajasthan|Jalor": {
+  "file": "RJ_Jalor.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.5,
+   "stunt": 44.3,
+   "underw": 36.5,
+   "anaemia": 59.9
+  }
+ },
+ "Rajasthan|Jhalawar": {
+  "file": "RJ_Jhalawar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 34.0,
+   "underw": 38.1,
+   "anaemia": 51.5
+  }
+ },
+ "Rajasthan|Jhunjhunun": {
+  "file": "RJ_Jhunjhunun.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 20.9,
+   "underw": 19.6,
+   "anaemia": 55.4
+  }
+ },
+ "Rajasthan|Jodhpur": {
+  "file": "RJ_Jodhpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.0,
+   "stunt": 32.6,
+   "underw": 25.4,
+   "anaemia": 43.4
+  }
+ },
+ "Rajasthan|Karauli": {
+  "file": "RJ_Karauli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.6,
+   "stunt": 37.6,
+   "underw": 37.3,
+   "anaemia": 61.5
+  }
+ },
+ "Rajasthan|Kota": {
+  "file": "RJ_Kota.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 29.5,
+   "underw": 26.4,
+   "anaemia": 51.8
+  }
+ },
+ "Rajasthan|Nagaur": {
+  "file": "RJ_Nagaur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.0,
+   "stunt": 31.5,
+   "underw": 26.2,
+   "anaemia": 45.3
+  }
+ },
+ "Rajasthan|Pali": {
+  "file": "RJ_Pali.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.8,
+   "stunt": 35.9,
+   "underw": 35.9,
+   "anaemia": 58.8
+  }
+ },
+ "Rajasthan|Pratapgarh": {
+  "file": "RJ_Pratapgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.4,
+   "stunt": 29.0,
+   "underw": 31.8,
+   "anaemia": 53.1
+  }
+ },
+ "Rajasthan|Rajsamand": {
+  "file": "RJ_Rajsamand.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.1,
+   "stunt": 30.3,
+   "underw": 23.7,
+   "anaemia": 58.4
+  }
+ },
+ "Rajasthan|Sawai Madhopur": {
+  "file": "RJ_Sawai_Madhopur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 26.9,
+   "underw": 24.2,
+   "anaemia": 57.5
+  }
+ },
+ "Rajasthan|Sikar": {
+  "file": "RJ_Sikar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.8,
+   "stunt": 23.1,
+   "underw": 18.3,
+   "anaemia": 44.0
+  }
+ },
+ "Rajasthan|Sirohi": {
+  "file": "RJ_Sirohi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.7,
+   "stunt": 30.7,
+   "underw": 31.2,
+   "anaemia": 64.0
+  }
+ },
+ "Rajasthan|Tonk": {
+  "file": "RJ_Tonk.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 33.1,
+   "underw": 28.2,
+   "anaemia": 52.8
+  }
+ },
+ "Rajasthan|Udaipur": {
+  "file": "RJ_Udaipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.1,
+   "stunt": 34.0,
+   "underw": 26.6,
+   "anaemia": 60.5
+  }
+ },
+ "Sikkim|East District": {
+  "file": "SK_East_District.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.8,
+   "stunt": 17.8,
+   "underw": 13.0,
+   "anaemia": 43.3
+  }
+ },
+ "Sikkim|North  District": {
+  "file": "SK_North_District.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 31.8,
+   "underw": 15.3,
+   "anaemia": 36.7
+  }
+ },
+ "Sikkim|South District": {
+  "file": "SK_South_District.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 24.8,
+   "underw": 7.2,
+   "anaemia": 39.8
+  }
+ },
+ "Sikkim|West District": {
+  "file": "SK_West_District.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.3,
+   "stunt": 25.2,
+   "underw": 19.3,
+   "anaemia": 42.7
+  }
+ },
+ "Tamil Nadu|Ariyalur": {
+  "file": "TN_Ariyalur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 25.3,
+   "underw": 20.1,
+   "anaemia": 62.4
+  }
+ },
+ "Tamil Nadu|Chennai": {
+  "file": "TN_Chennai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 20.4,
+   "underw": 21.9,
+   "anaemia": 50.3
+  }
+ },
+ "Tamil Nadu|Coimbatore": {
+  "file": "TN_Coimbatore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 23.0,
+   "underw": 18.5,
+   "anaemia": 48.9
+  }
+ },
+ "Tamil Nadu|Cuddalore": {
+  "file": "TN_Cuddalore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.2,
+   "stunt": 20.2,
+   "underw": 18.0,
+   "anaemia": 58.6
+  }
+ },
+ "Tamil Nadu|Dharmapuri": {
+  "file": "TN_Dharmapuri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 28.7,
+   "underw": 23.2,
+   "anaemia": 42.5
+  }
+ },
+ "Tamil Nadu|Dindigul": {
+  "file": "TN_Dindigul.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.0,
+   "stunt": 27.1,
+   "underw": 28.4,
+   "anaemia": 42.6
+  }
+ },
+ "Tamil Nadu|Erode": {
+  "file": "TN_Erode.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 19.4,
+   "underw": 26.9,
+   "anaemia": 55.4
+  }
+ },
+ "Tamil Nadu|Kancheepuram": {
+  "file": "TN_Kancheepuram.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 20.6,
+   "underw": 19.8,
+   "anaemia": 57.0
+  }
+ },
+ "Tamil Nadu|Kanniyakumari": {
+  "file": "TN_Kanniyakumari.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 17.3,
+   "underw": 14.5,
+   "anaemia": 45.6
+  }
+ },
+ "Tamil Nadu|Karur": {
+  "file": "TN_Karur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 33.6,
+   "underw": 36.3,
+   "anaemia": 65.0
+  }
+ },
+ "Tamil Nadu|Krishnagiri": {
+  "file": "TN_Krishnagiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 29.0,
+   "underw": 19.3,
+   "anaemia": 44.0
+  }
+ },
+ "Tamil Nadu|Madurai": {
+  "file": "TN_Madurai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 32.4,
+   "underw": 21.5,
+   "anaemia": 48.0
+  }
+ },
+ "Tamil Nadu|Nagapattinam": {
+  "file": "TN_Nagapattinam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.7,
+   "stunt": 32.3,
+   "underw": 24.3,
+   "anaemia": 62.6
+  }
+ },
+ "Tamil Nadu|Namakkal": {
+  "file": "TN_Namakkal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 25.2,
+   "underw": 15.7,
+   "anaemia": 51.9
+  }
+ },
+ "Tamil Nadu|Perambalur": {
+  "file": "TN_Perambalur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 29.1,
+   "underw": 22.3,
+   "anaemia": 66.1
+  }
+ },
+ "Tamil Nadu|Pudukkottai": {
+  "file": "TN_Pudukkottai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 32.2,
+   "underw": 21.6,
+   "anaemia": 62.5
+  }
+ },
+ "Tamil Nadu|Ramanathapuram": {
+  "file": "TN_Ramanathapuram.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 26.4,
+   "underw": 21.6,
+   "anaemia": 53.6
+  }
+ },
+ "Tamil Nadu|Salem": {
+  "file": "TN_Salem.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 23.6,
+   "underw": 20.8,
+   "anaemia": 46.3
+  }
+ },
+ "Tamil Nadu|Sivaganga": {
+  "file": "TN_Sivaganga.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 27.6,
+   "underw": 28.4,
+   "anaemia": 51.5
+  }
+ },
+ "Tamil Nadu|Thanjavur": {
+  "file": "TN_Thanjavur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 19.6,
+   "underw": 21.9,
+   "anaemia": 59.0
+  }
+ },
+ "Tamil Nadu|The Nilgiris": {
+  "file": "TN_The_Nilgiris.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 26.7,
+   "underw": 23.2,
+   "anaemia": 44.2
+  }
+ },
+ "Tamil Nadu|Theni": {
+  "file": "TN_Theni.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 20.2,
+   "underw": 18.8,
+   "anaemia": 41.2
+  }
+ },
+ "Tamil Nadu|Thiruvallur": {
+  "file": "TN_Thiruvallur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 18.1,
+   "underw": 20.6,
+   "anaemia": 56.8
+  }
+ },
+ "Tamil Nadu|Thiruvarur": {
+  "file": "TN_Thiruvarur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 19.8,
+   "underw": 21.5,
+   "anaemia": 58.2
+  }
+ },
+ "Tamil Nadu|Thoothukkudi": {
+  "file": "TN_Thoothukkudi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 20.3,
+   "underw": 21.0,
+   "anaemia": 55.9
+  }
+ },
+ "Tamil Nadu|Tiruchirappalli": {
+  "file": "TN_Tiruchirappalli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.6,
+   "stunt": 27.6,
+   "underw": 27.4,
+   "anaemia": 62.4
+  }
+ },
+ "Tamil Nadu|Tirunelveli": {
+  "file": "TN_Tirunelveli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 29.4,
+   "underw": 22.7,
+   "anaemia": 51.0
+  }
+ },
+ "Tamil Nadu|Tiruppur": {
+  "file": "TN_Tiruppur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 21.5,
+   "underw": 23.1,
+   "anaemia": 55.2
+  }
+ },
+ "Tamil Nadu|Tiruvannamalai": {
+  "file": "TN_Tiruvannamalai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.1,
+   "stunt": 30.6,
+   "underw": 25.0,
+   "anaemia": 56.6
+  }
+ },
+ "Tamil Nadu|Vellore": {
+  "file": "TN_Vellore.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 29.8,
+   "underw": 19.7,
+   "anaemia": 50.6
+  }
+ },
+ "Tamil Nadu|Viluppuram": {
+  "file": "TN_Viluppuram.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.1,
+   "stunt": 23.9,
+   "underw": 20.5,
+   "anaemia": 62.5
+  }
+ },
+ "Tamil Nadu|Virudhunagar": {
+  "file": "TN_Virudhunagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.8,
+   "stunt": 29.2,
+   "underw": 23.7,
+   "anaemia": 56.9
+  }
+ },
+ "Telangana|Adilabad": {
+  "file": "TG_Adilabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.1,
+   "stunt": 45.7,
+   "underw": 52.0,
+   "anaemia": 61.1
+  }
+ },
+ "Telangana|Bhadradri Kothagudem": {
+  "file": "TG_Bhadradri_Kothagudem.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.4,
+   "stunt": 28.4,
+   "underw": 25.3,
+   "anaemia": 68.7
+  }
+ },
+ "Telangana|Hyderabad": {
+  "file": "TG_Hyderabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 30.4,
+   "underw": 18.9,
+   "anaemia": 52.7
+  }
+ },
+ "Telangana|Jagitial": {
+  "file": "TG_Jagitial.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.4,
+   "stunt": 29.9,
+   "underw": 32.3,
+   "anaemia": 56.3
+  }
+ },
+ "Telangana|Jangoan": {
+  "file": "TG_Jangoan.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.6,
+   "stunt": 33.4,
+   "underw": 30.9,
+   "anaemia": 57.5
+  }
+ },
+ "Telangana|Jayashankar Bhupalapally": {
+  "file": "TG_Jayashankar_Bhupalapally.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.5,
+   "stunt": 32.5,
+   "underw": 36.7,
+   "anaemia": 65.9
+  }
+ },
+ "Telangana|Jogulamba Gadwal": {
+  "file": "TG_Jogulamba_Gadwal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.2,
+   "stunt": 49.7,
+   "underw": 41.7,
+   "anaemia": 64.6
+  }
+ },
+ "Telangana|Kamareddy": {
+  "file": "TG_Kamareddy.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.1,
+   "stunt": 33.4,
+   "underw": 43.9,
+   "anaemia": 58.9
+  }
+ },
+ "Telangana|Karimnagar": {
+  "file": "TG_Karimnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.4,
+   "stunt": 30.3,
+   "underw": 27.5,
+   "anaemia": 61.1
+  }
+ },
+ "Telangana|Khammam": {
+  "file": "TG_Khammam.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.9,
+   "stunt": 22.2,
+   "underw": 26.2,
+   "anaemia": 62.4
+  }
+ },
+ "Telangana|Komaram Bheem Asifabad": {
+  "file": "TG_Komaram_Bheem_Asifabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.0,
+   "stunt": 38.1,
+   "underw": 41.1,
+   "anaemia": 67.3
+  }
+ },
+ "Telangana|Mahabubabad": {
+  "file": "TG_Mahabubabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 33.0,
+   "underw": 26.3,
+   "anaemia": 62.8
+  }
+ },
+ "Telangana|Mahabubnagar": {
+  "file": "TG_Mahabubnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.1,
+   "stunt": 42.6,
+   "underw": 33.0,
+   "anaemia": 54.7
+  }
+ },
+ "Telangana|Mancherial": {
+  "file": "TG_Mancherial.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.1,
+   "stunt": 25.9,
+   "underw": 27.4,
+   "anaemia": 56.7
+  }
+ },
+ "Telangana|Medak": {
+  "file": "TG_Medak.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.9,
+   "stunt": 36.4,
+   "underw": 42.0,
+   "anaemia": 54.4
+  }
+ },
+ "Telangana|Medchal-Malkajgiri": {
+  "file": "TG_Medchal-Malkajgiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 33.4,
+   "underw": 25.0,
+   "anaemia": 56.8
+  }
+ },
+ "Telangana|Nagarkurnool": {
+  "file": "TG_Nagarkurnool.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.0,
+   "stunt": 35.1,
+   "underw": 30.9,
+   "anaemia": 54.0
+  }
+ },
+ "Telangana|Nalgonda": {
+  "file": "TG_Nalgonda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.3,
+   "stunt": 31.7,
+   "underw": 28.0,
+   "anaemia": 54.3
+  }
+ },
+ "Telangana|Nirmal": {
+  "file": "TG_Nirmal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.7,
+   "stunt": 31.7,
+   "underw": 33.4,
+   "anaemia": 57.7
+  }
+ },
+ "Telangana|Nizamabad": {
+  "file": "TG_Nizamabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.3,
+   "stunt": 30.5,
+   "underw": 38.4,
+   "anaemia": 57.0
+  }
+ },
+ "Telangana|Peddapalli": {
+  "file": "TG_Peddapalli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.5,
+   "stunt": 27.5,
+   "underw": 33.1,
+   "anaemia": 64.6
+  }
+ },
+ "Telangana|Rajanna Sircilla": {
+  "file": "TG_Rajanna_Sircilla.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.6,
+   "stunt": 22.4,
+   "underw": 26.1,
+   "anaemia": 56.0
+  }
+ },
+ "Telangana|Ranga Reddy": {
+  "file": "TG_Ranga_Reddy.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.2,
+   "stunt": 37.8,
+   "underw": 29.5,
+   "anaemia": 53.2
+  }
+ },
+ "Telangana|Sangareddy": {
+  "file": "TG_Sangareddy.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.0,
+   "stunt": 32.9,
+   "underw": 35.1,
+   "anaemia": 48.3
+  }
+ },
+ "Telangana|Siddipet": {
+  "file": "TG_Siddipet.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.7,
+   "stunt": 28.1,
+   "underw": 29.6,
+   "anaemia": 56.7
+  }
+ },
+ "Telangana|Suryapet": {
+  "file": "TG_Suryapet.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.9,
+   "stunt": 29.1,
+   "underw": 30.1,
+   "anaemia": 57.5
+  }
+ },
+ "Telangana|Vikarabad": {
+  "file": "TG_Vikarabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.0,
+   "stunt": 32.1,
+   "underw": 37.1,
+   "anaemia": 61.0
+  }
+ },
+ "Telangana|Wanaparthy": {
+  "file": "TG_Wanaparthy.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.0,
+   "stunt": 40.4,
+   "underw": 33.2,
+   "anaemia": 58.7
+  }
+ },
+ "Telangana|Warangal Rural": {
+  "file": "TG_Warangal_Rural.pdf",
+  "http": 200,
+  "values": {
+   "inst": 100.0,
+   "stunt": 36.1,
+   "underw": 37.9,
+   "anaemia": 59.3
+  }
+ },
+ "Telangana|Warangal Urban": {
+  "file": "TG_Warangal_Urban.pdf",
+  "http": 200,
+  "values": {
+   "inst": 99.7,
+   "stunt": 29.5,
+   "underw": 36.0,
+   "anaemia": 57.9
+  }
+ },
+ "Telangana|Yadadri Bhuvanagiri": {
+  "file": "TG_Yadadri_Bhuvanagiri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 38.3,
+   "underw": 27.2,
+   "anaemia": 53.8
+  }
+ },
+ "Tripura|Dhalai": {
+  "file": "TR_Dhalai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.3,
+   "stunt": 45.7,
+   "underw": 27.6,
+   "anaemia": 70.0
+  }
+ },
+ "Tripura|Gomati": {
+  "file": "TR_Gomati.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.2,
+   "stunt": 22.7,
+   "underw": 29.0,
+   "anaemia": 62.3
+  }
+ },
+ "Tripura|Khowai": {
+  "file": "TR_Khowai.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.7,
+   "stunt": 47.0,
+   "underw": 24.7,
+   "anaemia": 63.7
+  }
+ },
+ "Tripura|North Tripura": {
+  "file": "TR_North_Tripura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.4,
+   "stunt": 26.2,
+   "underw": 32.2,
+   "anaemia": 69.3
+  }
+ },
+ "Tripura|Sepahijala": {
+  "file": "TR_Sepahijala.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.7,
+   "stunt": 34.5,
+   "underw": 21.0,
+   "anaemia": 69.4
+  }
+ },
+ "Tripura|South Tripura": {
+  "file": "TR_South_Tripura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.7,
+   "stunt": 25.5,
+   "underw": 21.6,
+   "anaemia": 66.5
+  }
+ },
+ "Tripura|Unakoti": {
+  "file": "TR_Unakoti.pdf",
+  "http": 200,
+  "values": {
+   "inst": 71.5,
+   "stunt": 31.8,
+   "underw": 32.0,
+   "anaemia": 67.9
+  }
+ },
+ "Tripura|West Tripura": {
+  "file": "TR_West_Tripura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.3,
+   "stunt": 30.3,
+   "underw": 21.2,
+   "anaemia": 67.3
+  }
+ },
+ "Uttar Pradesh|Agra": {
+  "file": "UP_Agra.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.1,
+   "stunt": 35.9,
+   "underw": 26.2,
+   "anaemia": 59.4
+  }
+ },
+ "Uttar Pradesh|Aligarh": {
+  "file": "UP_Aligarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.6,
+   "stunt": 35.0,
+   "underw": 26.3,
+   "anaemia": 56.5
+  }
+ },
+ "Uttar Pradesh|Ambedkar Nagar": {
+  "file": "UP_Ambedkar_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.2,
+   "stunt": 31.1,
+   "underw": 29.2,
+   "anaemia": 52.7
+  }
+ },
+ "Uttar Pradesh|Amethi": {
+  "file": "UP_Amethi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.8,
+   "stunt": 35.8,
+   "underw": 33.1,
+   "anaemia": 46.1
+  }
+ },
+ "Uttar Pradesh|Auraiya": {
+  "file": "UP_Auraiya.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.1,
+   "stunt": 39.7,
+   "underw": 32.6,
+   "anaemia": 39.1
+  }
+ },
+ "Uttar Pradesh|Azamgarh": {
+  "file": "UP_Azamgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.2,
+   "stunt": 33.4,
+   "underw": 28.0,
+   "anaemia": 54.3
+  }
+ },
+ "Uttar Pradesh|Baghpat": {
+  "file": "UP_Baghpat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.9,
+   "stunt": 25.5,
+   "underw": 26.0,
+   "anaemia": 53.3
+  }
+ },
+ "Uttar Pradesh|Bahraich": {
+  "file": "UP_Bahraich.pdf",
+  "http": 200,
+  "values": {
+   "inst": 67.7,
+   "stunt": 52.1,
+   "underw": 38.0,
+   "anaemia": 48.8
+  }
+ },
+ "Uttar Pradesh|Ballia": {
+  "file": "UP_Ballia.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.0,
+   "stunt": 43.8,
+   "underw": 42.5,
+   "anaemia": 52.2
+  }
+ },
+ "Uttar Pradesh|Balrampur": {
+  "file": "UP_Balrampur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.7,
+   "stunt": 41.2,
+   "underw": 37.2,
+   "anaemia": 53.7
+  }
+ },
+ "Uttar Pradesh|Banda": {
+  "file": "UP_Banda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.8,
+   "stunt": 51.0,
+   "underw": 49.8,
+   "anaemia": 52.2
+  }
+ },
+ "Uttar Pradesh|Bara Banki": {
+  "file": "UP_BaraBanki.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.0,
+   "stunt": 41.9,
+   "underw": 31.9,
+   "anaemia": 55.3
+  }
+ },
+ "Uttar Pradesh|Bareilly": {
+  "file": "UP_Bareilly.pdf",
+  "http": 200,
+  "values": {
+   "inst": 75.1,
+   "stunt": 45.9,
+   "underw": 35.2,
+   "anaemia": 60.8
+  }
+ },
+ "Uttar Pradesh|Basti": {
+  "file": "UP_Basti.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.2,
+   "stunt": 35.9,
+   "underw": 39.2,
+   "anaemia": 39.9
+  }
+ },
+ "Uttar Pradesh|Bijnor": {
+  "file": "UP_Bijnor.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.7,
+   "stunt": 36.2,
+   "underw": 21.9,
+   "anaemia": 46.0
+  }
+ },
+ "Uttar Pradesh|Budaun": {
+  "file": "UP_Budaun.pdf",
+  "http": 200,
+  "values": {
+   "inst": 72.3,
+   "stunt": 51.8,
+   "underw": 43.0,
+   "anaemia": 55.3
+  }
+ },
+ "Uttar Pradesh|Bulandshahr": {
+  "file": "UP_Bulandshahr.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.5,
+   "stunt": 37.6,
+   "underw": 26.5,
+   "anaemia": 52.0
+  }
+ },
+ "Uttar Pradesh|Chandauli": {
+  "file": "UP_Chandauli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.2,
+   "stunt": 39.5,
+   "underw": 29.9,
+   "anaemia": 48.7
+  }
+ },
+ "Uttar Pradesh|Chitrakoot": {
+  "file": "UP_Chitrakoot.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.1,
+   "stunt": 47.5,
+   "underw": 41.8,
+   "anaemia": 46.6
+  }
+ },
+ "Uttar Pradesh|Deoria": {
+  "file": "UP_Deoria.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.4,
+   "stunt": 36.8,
+   "underw": 39.4,
+   "anaemia": 33.8
+  }
+ },
+ "Uttar Pradesh|Etah": {
+  "file": "UP_Etah.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.7,
+   "stunt": 48.8,
+   "underw": 30.6,
+   "anaemia": 55.4
+  }
+ },
+ "Uttar Pradesh|Etawah": {
+  "file": "UP_Etawah.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.2,
+   "stunt": 38.8,
+   "underw": 24.3,
+   "anaemia": 57.4
+  }
+ },
+ "Uttar Pradesh|Faizabad": {
+  "file": "UP_Faizabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.1,
+   "stunt": 30.6,
+   "underw": 27.5,
+   "anaemia": 52.3
+  }
+ },
+ "Uttar Pradesh|Farrukhabad": {
+  "file": "UP_Farrukhabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.3,
+   "stunt": 47.8,
+   "underw": 31.1,
+   "anaemia": 56.9
+  }
+ },
+ "Uttar Pradesh|Fatehpur": {
+  "file": "UP_Fatehpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.4,
+   "stunt": 51.1,
+   "underw": 38.0,
+   "anaemia": 63.0
+  }
+ },
+ "Uttar Pradesh|Firozabad": {
+  "file": "UP_Firozabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.1,
+   "stunt": 46.9,
+   "underw": 25.6,
+   "anaemia": 57.1
+  }
+ },
+ "Uttar Pradesh|Gautam Buddha Nagar": {
+  "file": "UP_Gautam_Buddha_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.6,
+   "stunt": 25.5,
+   "underw": 21.9,
+   "anaemia": 59.4
+  }
+ },
+ "Uttar Pradesh|Ghaziabad": {
+  "file": "UP_Ghaziabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.4,
+   "stunt": 28.2,
+   "underw": 23.4,
+   "anaemia": 55.2
+  }
+ },
+ "Uttar Pradesh|Ghazipur": {
+  "file": "UP_Ghazipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.3,
+   "stunt": 39.3,
+   "underw": 38.3,
+   "anaemia": 45.7
+  }
+ },
+ "Uttar Pradesh|Gonda": {
+  "file": "UP_Gonda.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.8,
+   "stunt": 45.9,
+   "underw": 28.0,
+   "anaemia": 49.3
+  }
+ },
+ "Uttar Pradesh|Gorakhpur": {
+  "file": "UP_Gorakhpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.6,
+   "stunt": 29.6,
+   "underw": 33.7,
+   "anaemia": 52.9
+  }
+ },
+ "Uttar Pradesh|Hamirpur": {
+  "file": "UP_Hamirpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.3,
+   "stunt": 48.0,
+   "underw": 36.3,
+   "anaemia": 46.1
+  }
+ },
+ "Uttar Pradesh|Hapur": {
+  "file": "UP_Hapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.3,
+   "stunt": 30.2,
+   "underw": 26.9,
+   "anaemia": 50.6
+  }
+ },
+ "Uttar Pradesh|Hardoi": {
+  "file": "UP_Hardoi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.9,
+   "stunt": 44.5,
+   "underw": 33.0,
+   "anaemia": 59.7
+  }
+ },
+ "Uttar Pradesh|Jalaun": {
+  "file": "UP_Jalaun.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.1,
+   "stunt": 45.1,
+   "underw": 36.1,
+   "anaemia": 44.2
+  }
+ },
+ "Uttar Pradesh|Jaunpur": {
+  "file": "UP_Jaunpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.8,
+   "stunt": 40.5,
+   "underw": 30.3,
+   "anaemia": 34.0
+  }
+ },
+ "Uttar Pradesh|Jhansi": {
+  "file": "UP_Jhansi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 92.9,
+   "stunt": 40.9,
+   "underw": 39.3,
+   "anaemia": 41.3
+  }
+ },
+ "Uttar Pradesh|Jyotiba Phule Nagar": {
+  "file": "UP_Jyotiba_Phule_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.1,
+   "stunt": 42.2,
+   "underw": 35.4,
+   "anaemia": 47.6
+  }
+ },
+ "Uttar Pradesh|Kannauj": {
+  "file": "UP_Kannauj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.4,
+   "stunt": 43.0,
+   "underw": 33.5,
+   "anaemia": 65.2
+  }
+ },
+ "Uttar Pradesh|Kanpur Dehat": {
+  "file": "UP_Kanpur_Dehat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.3,
+   "stunt": 44.1,
+   "underw": 32.8,
+   "anaemia": 54.9
+  }
+ },
+ "Uttar Pradesh|Kanpur Nagar": {
+  "file": "UP_Kanpur_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.6,
+   "stunt": 34.6,
+   "underw": 27.8,
+   "anaemia": 57.0
+  }
+ },
+ "Uttar Pradesh|Kanshiram Nagar": {
+  "file": "UP_Kanshiram_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.8,
+   "stunt": 45.1,
+   "underw": 35.5,
+   "anaemia": 64.6
+  }
+ },
+ "Uttar Pradesh|Kaushambi": {
+  "file": "UP_Kaushambi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 88.6,
+   "stunt": 40.2,
+   "underw": 36.8,
+   "anaemia": 54.4
+  }
+ },
+ "Uttar Pradesh|Kheri": {
+  "file": "UP_Kheri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.8,
+   "stunt": 47.6,
+   "underw": 36.3,
+   "anaemia": 53.0
+  }
+ },
+ "Uttar Pradesh|Kushinagar": {
+  "file": "UP_Kushinagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.4,
+   "stunt": 32.2,
+   "underw": 36.6,
+   "anaemia": 42.3
+  }
+ },
+ "Uttar Pradesh|Lalitpur": {
+  "file": "UP_Lalitpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.8,
+   "stunt": 46.6,
+   "underw": 34.8,
+   "anaemia": 38.1
+  }
+ },
+ "Uttar Pradesh|Lucknow": {
+  "file": "UP_Lucknow.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.3,
+   "stunt": 32.1,
+   "underw": 25.5,
+   "anaemia": 55.8
+  }
+ },
+ "Uttar Pradesh|Mahamaya Nagar": {
+  "file": "UP_Mahamaya_Nagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.3,
+   "stunt": 39.1,
+   "underw": 24.5,
+   "anaemia": 58.2
+  }
+ },
+ "Uttar Pradesh|Mahoba": {
+  "file": "UP_Mahoba.pdf",
+  "http": 200,
+  "values": {
+   "inst": 96.3,
+   "stunt": 42.3,
+   "underw": 33.4,
+   "anaemia": 49.4
+  }
+ },
+ "Uttar Pradesh|Mahrajganj": {
+  "file": "UP_Maharajganj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.3,
+   "stunt": 40.5,
+   "underw": 37.4,
+   "anaemia": 47.1
+  }
+ },
+ "Uttar Pradesh|Mainpuri": {
+  "file": "UP_Mainpuri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.7,
+   "stunt": 44.3,
+   "underw": 33.6,
+   "anaemia": 57.8
+  }
+ },
+ "Uttar Pradesh|Mathura": {
+  "file": "UP_Mathura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.5,
+   "stunt": 31.6,
+   "underw": 21.3,
+   "anaemia": 63.0
+  }
+ },
+ "Uttar Pradesh|Mau": {
+  "file": "UP_Mau.pdf",
+  "http": 200,
+  "values": {
+   "inst": 94.7,
+   "stunt": 25.4,
+   "underw": 30.3,
+   "anaemia": 44.3
+  }
+ },
+ "Uttar Pradesh|Meerut": {
+  "file": "UP_Meerut.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.6,
+   "stunt": 32.1,
+   "underw": 23.7,
+   "anaemia": 45.5
+  }
+ },
+ "Uttar Pradesh|Mirzapur": {
+  "file": "UP_Mirzapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.1,
+   "stunt": 43.4,
+   "underw": 27.6,
+   "anaemia": 42.1
+  }
+ },
+ "Uttar Pradesh|Moradabad": {
+  "file": "UP_Moradabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.3,
+   "stunt": 34.7,
+   "underw": 27.0,
+   "anaemia": 44.9
+  }
+ },
+ "Uttar Pradesh|Muzaffarnagar": {
+  "file": "UP_Muzaffarnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.0,
+   "stunt": 29.8,
+   "underw": 29.9,
+   "anaemia": 46.0
+  }
+ },
+ "Uttar Pradesh|Pilibhit": {
+  "file": "UP_Pilibhit.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.2,
+   "stunt": 38.9,
+   "underw": 39.4,
+   "anaemia": 52.0
+  }
+ },
+ "Uttar Pradesh|Pratapgarh": {
+  "file": "UP_Pratapgarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.8,
+   "stunt": 35.5,
+   "underw": 27.7,
+   "anaemia": 48.9
+  }
+ },
+ "Uttar Pradesh|Prayagraj": {
+  "file": "UP_Prayagraj.pdf",
+  "http": 200,
+  "values": {
+   "inst": 83.2,
+   "stunt": 37.9,
+   "underw": 32.6,
+   "anaemia": 46.4
+  }
+ },
+ "Uttar Pradesh|Rae Bareli": {
+  "file": "UP_Rae_Bareli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.5,
+   "stunt": 47.0,
+   "underw": 28.8,
+   "anaemia": 48.2
+  }
+ },
+ "Uttar Pradesh|Rampur": {
+  "file": "UP_Rampur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.0,
+   "stunt": 40.4,
+   "underw": 32.1,
+   "anaemia": 55.4
+  }
+ },
+ "Uttar Pradesh|Saharanpur": {
+  "file": "UP_Saharanpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.7,
+   "stunt": 28.8,
+   "underw": 26.7,
+   "anaemia": 41.4
+  }
+ },
+ "Uttar Pradesh|Sambhal": {
+  "file": "UP_Sambhal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 74.2,
+   "stunt": 51.6,
+   "underw": 29.8,
+   "anaemia": 51.3
+  }
+ },
+ "Uttar Pradesh|Sant Ravidas Nagar (Bhadohi)": {
+  "file": "UP_Sant_Ravidas_Nagar_(Bhadohi).pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.3,
+   "stunt": 42.7,
+   "underw": 26.5,
+   "anaemia": 43.8
+  }
+ },
+ "Uttar Pradesh|Shahjahanpur": {
+  "file": "UP_Shahjahanpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 63.3,
+   "stunt": 44.5,
+   "underw": 34.7,
+   "anaemia": 60.3
+  }
+ },
+ "Uttar Pradesh|Shamli": {
+  "file": "UP_Shamli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 78.3,
+   "stunt": 28.6,
+   "underw": 27.5,
+   "anaemia": 41.7
+  }
+ },
+ "Uttar Pradesh|Shrawasti": {
+  "file": "UP_Shravasti.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.4,
+   "stunt": 50.9,
+   "underw": 40.8,
+   "anaemia": 44.4
+  }
+ },
+ "Uttar Pradesh|Siddharthnagar": {
+  "file": "UP_Siddharthnagar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 69.7,
+   "stunt": 37.2,
+   "underw": 36.3,
+   "anaemia": 51.2
+  }
+ },
+ "Uttar Pradesh|Sitapur": {
+  "file": "UP_Sitapur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.8,
+   "stunt": 47.8,
+   "underw": 37.9,
+   "anaemia": 55.3
+  }
+ },
+ "Uttar Pradesh|Sonbhadra": {
+  "file": "UP_Sonbhadra.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.8,
+   "stunt": 38.3,
+   "underw": 46.5,
+   "anaemia": 44.5
+  }
+ },
+ "Uttar Pradesh|Sultanpur": {
+  "file": "UP_Sultanpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.0,
+   "stunt": 33.4,
+   "underw": 28.3,
+   "anaemia": 50.2
+  }
+ },
+ "Uttar Pradesh|Unnao": {
+  "file": "UP_Unnao.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.8,
+   "stunt": 39.2,
+   "underw": 29.3,
+   "anaemia": 48.9
+  }
+ },
+ "Uttar Pradesh|Varanasi": {
+  "file": "UP_Varanasi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.2,
+   "stunt": 37.4,
+   "underw": 39.0,
+   "anaemia": 37.6
+  }
+ },
+ "Uttarakhand|Almora": {
+  "file": "UT_Almora.pdf",
+  "http": 200,
+  "values": {
+   "inst": 80.1,
+   "stunt": 26.0,
+   "underw": 22.9,
+   "anaemia": 33.4
+  }
+ },
+ "Uttarakhand|Bageshwar": {
+  "file": "UT_Bageshwar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.0,
+   "stunt": 23.6,
+   "underw": 11.9,
+   "anaemia": 27.8
+  }
+ },
+ "Uttarakhand|Chamoli": {
+  "file": "UT_Chamoli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 73.9,
+   "stunt": 34.1,
+   "underw": 21.6,
+   "anaemia": 41.8
+  }
+ },
+ "Uttarakhand|Champawat": {
+  "file": "UT_Champawat.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.8,
+   "stunt": 24.9,
+   "underw": 15.3,
+   "anaemia": 32.5
+  }
+ },
+ "Uttarakhand|Dehradun": {
+  "file": "UT_Dehradun.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.7,
+   "stunt": 20.9,
+   "underw": 19.1,
+   "anaemia": 47.9
+  }
+ },
+ "Uttarakhand|Garhwal": {
+  "file": "UT_Pauri_Garhwal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.0,
+   "stunt": 30.0,
+   "underw": 18.8,
+   "anaemia": 40.3
+  }
+ },
+ "Uttarakhand|Hardwar": {
+  "file": "UT_Haridwar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 79.8,
+   "stunt": 31.1,
+   "underw": 27.0,
+   "anaemia": 43.8
+  }
+ },
+ "Uttarakhand|Nainital": {
+  "file": "UT_Nainital.pdf",
+  "http": 200,
+  "values": {
+   "inst": 81.2,
+   "stunt": 23.2,
+   "underw": 14.8,
+   "anaemia": 34.5
+  }
+ },
+ "Uttarakhand|Pithoragarh": {
+  "file": "UT_Pithoragarh.pdf",
+  "http": 200,
+  "values": {
+   "inst": 84.9,
+   "stunt": 25.6,
+   "underw": 20.6,
+   "anaemia": 25.5
+  }
+ },
+ "Uttarakhand|Rudraprayag": {
+  "file": "UT_Rudraprayag.pdf",
+  "http": 200,
+  "values": {
+   "inst": 86.6,
+   "stunt": 25.2,
+   "underw": 10.9,
+   "anaemia": 40.6
+  }
+ },
+ "Uttarakhand|Tehri Garhwal": {
+  "file": "UT_Tehri_Garhwal.pdf",
+  "http": 200,
+  "values": {
+   "inst": 82.2,
+   "stunt": 29.3,
+   "underw": 20.7,
+   "anaemia": 42.2
+  }
+ },
+ "Uttarakhand|Uttarkashi": {
+  "file": "UT_Uttarkashi.pdf",
+  "http": 200,
+  "values": {
+   "inst": 85.9,
+   "stunt": 34.1,
+   "underw": 23.5,
+   "anaemia": 60.9
+  }
+ },
+ "West Bengal|Bankura": {
+  "file": "WB_Bankura.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.3,
+   "stunt": 30.3,
+   "underw": 38.8,
+   "anaemia": 77.0
+  }
+ },
+ "West Bengal|Birbhum": {
+  "file": "WB_Birbhum.pdf",
+  "http": 200,
+  "values": {
+   "inst": 90.3,
+   "stunt": 37.0,
+   "underw": 41.8,
+   "anaemia": 77.7
+  }
+ },
+ "West Bengal|Dakshin Dinajpur": {
+  "file": "WB_Dakshin_Dinajpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.4,
+   "stunt": 31.9,
+   "underw": 30.2,
+   "anaemia": 82.0
+  }
+ },
+ "West Bengal|Darjeeling": {
+  "file": "WB_Darjeeling.pdf",
+  "http": 200,
+  "values": {
+   "inst": 98.4,
+   "stunt": 34.3,
+   "underw": 31.6,
+   "anaemia": 59.2
+  }
+ },
+ "West Bengal|Haora": {
+  "file": "WB_Haora.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.5,
+   "stunt": 27.5,
+   "underw": 27.3,
+   "anaemia": 65.3
+  }
+ },
+ "West Bengal|Hugli": {
+  "file": "WB_Hugli.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.0,
+   "stunt": 28.9,
+   "underw": 33.4,
+   "anaemia": 75.1
+  }
+ },
+ "West Bengal|Jalpaiguri": {
+  "file": "WB_Jalpaiguri.pdf",
+  "http": 200,
+  "values": {
+   "inst": 95.8,
+   "stunt": 28.9,
+   "underw": 25.4,
+   "anaemia": 71.4
+  }
+ },
+ "West Bengal|Koch Bihar": {
+  "file": "WB_Koch_Bihar.pdf",
+  "http": 200,
+  "values": {
+   "inst": 93.0,
+   "stunt": 28.7,
+   "underw": 22.5,
+   "anaemia": 74.8
+  }
+ },
+ "West Bengal|Kolkata": {
+  "file": "WB_Kolkata.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.5,
+   "stunt": 29.6,
+   "underw": 32.9,
+   "anaemia": 58.2
+  }
+ },
+ "West Bengal|Maldah": {
+  "file": "WB_Maldah.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.7,
+   "stunt": 40.5,
+   "underw": 35.3,
+   "anaemia": 73.6
+  }
+ },
+ "West Bengal|Murshidabad": {
+  "file": "WB_Murshidabad.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.0,
+   "stunt": 39.8,
+   "underw": 32.4,
+   "anaemia": 77.6
+  }
+ },
+ "West Bengal|Nadia": {
+  "file": "WB_Nadia.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.7,
+   "stunt": 26.1,
+   "underw": 25.1,
+   "anaemia": 73.4
+  }
+ },
+ "West Bengal|North Twenty Four Parganas": {
+  "file": "WB_North_Twenty_Four_Parganas.pdf",
+  "http": 200,
+  "values": {
+   "inst": 97.5,
+   "stunt": 32.4,
+   "underw": 23.6,
+   "anaemia": 65.3
+  }
+ },
+ "West Bengal|Paschim Barddhaman": {
+  "file": "WB_Paschim_Barddhaman.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.8,
+   "stunt": 39.7,
+   "underw": 41.0,
+   "anaemia": 65.8
+  }
+ },
+ "West Bengal|Paschim Medinipur": {
+  "file": "WB_Paschim_Medinipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 87.6,
+   "stunt": 31.1,
+   "underw": 40.0,
+   "anaemia": 81.5
+  }
+ },
+ "West Bengal|Purba Medinipur": {
+  "file": "WB_Purba_Medinipur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.5,
+   "stunt": 25.8,
+   "underw": 30.6,
+   "anaemia": 70.4
+  }
+ },
+ "West Bengal|Puruliya": {
+  "file": "WB_Puruliya.pdf",
+  "http": 200,
+  "values": {
+   "inst": 89.8,
+   "stunt": 36.9,
+   "underw": 46.3,
+   "anaemia": 76.7
+  }
+ },
+ "West Bengal|South Twenty Four Parganas": {
+  "file": "WB_South_Twenty_Four_Parganas.pdf",
+  "http": 200,
+  "values": {
+   "inst": 91.0,
+   "stunt": 36.7,
+   "underw": 32.2,
+   "anaemia": 61.6
+  }
+ },
+ "West Bengal|Uttar Dinajpur": {
+  "file": "WB_Uttar_Dinajpur.pdf",
+  "http": 200,
+  "values": {
+   "inst": 76.9,
+   "stunt": 44.8,
+   "underw": 32.0,
+   "anaemia": 72.4
+  }
+ }
+}
