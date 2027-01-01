@@ -190,15 +190,18 @@ def apply(html, js, css):
     html = _one(html, ECON_OLD, ECON_NEW)
     html = _one(html, HERO_OLD, HERO_NEW)
     html = _one(html, WATER_NOTE_OLD, WATER_NOTE_NEW)
-    for _sid, _num in RENUMBER:
-        html = re.sub(r'(<section id="%s">\s*<div class="shead"><span class="snum">)[^<]*(</span>)' % _sid,
-                      lambda m, n=_num: m.group(1) + n + m.group(2), html, count=1)
     html = _one(html, DEK_OLD, DEK_NEW)
     html = _one(html, LEDE2_OLD, LEDE2_NEW)
     html = _one(html, H_FALS_OLD, H_FALS_NEW)
     html = _one(html, H_VALID_OLD, H_VALID_NEW)
-    html = _one(html, XREF_OLD, XREF_NEW)
-    html = _one(html, READING_OLD, READING_NEW)
+    _n = [0]
+
+    def _renum(m):
+        _n[0] += 1
+        return m.group(1) + ('%02d' % _n[0]) + m.group(2)
+    html = re.sub(r'(<span class="snum">)[^<]*(</span>)', _renum, html)
+    if _n[0] != 18:
+        raise SystemExit('copyedit: expected 18 section chips, found %d' % _n[0])
     for _a, _b in FRAGMENTS:
         if html.count(_a) != 1:
             raise SystemExit('copyedit: %d matches for %r' % (html.count(_a), _a[:60]))
