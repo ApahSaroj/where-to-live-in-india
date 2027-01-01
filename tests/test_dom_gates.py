@@ -163,33 +163,50 @@ try:
     if want(37): gate(37, ok37, json.dumps(worst) + " aizawl=" + json.dumps(aiz))
 
     # ---------- 38 ----------
+    # Parts accounting AND the printed total AND the exact all-eight count.
+    # A null for shaded, pale or printed fails the gate; it is never read as zero.
     def legend(c):
         return json.loads(c.ev("""(()=>{const t=document.getElementById('maplegend').innerText.replace(/\\n/g,' ');
-          const m=t.match(/(\\d+) districts shaded in bands.*?Total active frame:\\s*(\\d+) districts/);
-          return JSON.stringify({sum:m?+m[2]:null,shaded:m?+m[1]:null});})()"""))
-    sums = {}; shaded = {}; toggled = {}; hit = ""
+          const mShaded=t.match(/(\\d+)\\s+districts shaded in bands/);
+          const mPale=t.match(/(\\d+)\\s+districts stay pale/);
+          const mNoPoly=t.match(/(\\d+)\\s+lack a boundary polygon/);
+          const mTotal=t.match(/Total active frame:\\s*(\\d+)\\s*districts/);
+          const shaded=mShaded?+mShaded[1]:null;
+          const pale=mPale?+mPale[1]:null;
+          const nopoly=mNoPoly?+mNoPoly[1]:0;
+          const printed=mTotal?+mTotal[1]:null;
+          const partsSum=(shaded!==null&&pale!==null)?(shaded+pale+nopoly):null;
+          return JSON.stringify({shaded:shaded,pale:pale,nopoly:nopoly,printed:printed,partsSum:partsSum,
+            sum:(partsSum!==null&&printed!==null&&partsSum===printed)?partsSum:null});})()"""))
+    rec = {}; toggled = {}; hit = ""
     if want(38):
-        load(c); d0 = legend(c); sums["default"] = d0["sum"]; shaded["default"] = d0["shaded"]
+        load(c); rec["default"] = legend(c)
         load(c)
         c.ev("document.getElementById('allsum').parentElement.open=true; 1")
         time.sleep(0.9)
         r = rect(c, "#cov")
         hit = c.ev("""(()=>{const e=document.elementFromPoint(%f,%f);return e?e.tagName+'#'+e.id:'';})()""" % (r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2))
         click_xy(c, r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2); time.sleep(1.5)
-        a1 = legend(c); sums["all_eight"] = a1["sum"]; shaded["all_eight"] = a1["shaded"]
+        rec["all_eight"] = legend(c)
         toggled["all_eight"] = bool(json.loads(c.ev("JSON.stringify({checked:document.getElementById('cov').checked})"))["checked"]) and hit == "INPUT#cov"
         for dim in ("air", "water"):
             load(c)
             c.ev("""(()=>{const f=document.getElementById('fdim');f.value='%s';f.dispatchEvent(new Event('change',{bubbles:true}));})()""" % dim)
             time.sleep(0.6)
             r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
-            sums[dim + "_80"] = legend(c)["sum"]
-    ok38 = (all(v == 707 for v in sums.values())
-            and shaded.get("default") == 638
+            rec[dim + "_80"] = legend(c)
+    def parts_ok(v):
+        return (v is not None and v.get("shaded") is not None and v.get("pale") is not None
+                and v.get("printed") is not None
+                and v["shaded"] + v["pale"] + v["nopoly"] == 707
+                and v["shaded"] + v["pale"] + v["nopoly"] == v["printed"])
+    ok38 = (len(rec) == 4 and all(parts_ok(v) for v in rec.values())
+            and rec["default"]["shaded"] == 638
+            and rec["all_eight"]["shaded"] == 77
             and toggled["all_eight"]
-            and shaded.get("all_eight") == 77)
+            and hit == "INPUT#cov")
     if want(38):
-        gate(38, ok38, json.dumps(sums) + " shaded=" + json.dumps(shaded) + " toggled=" + json.dumps(toggled) + " hit=" + hit)
+        gate(38, ok38, json.dumps(rec) + " toggled=" + json.dumps(toggled) + " hit=" + hit)
 finally:
     c.close()
 

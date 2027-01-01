@@ -1,0 +1,253 @@
+===================================================================
+v1.1.1 VISUAL, MOBILE-OVERFLOW AND GATE 38 ACCOUNTING PASS - RAW STDOUT
+branch: feat/v1.1-ux-editorial (from main 39fddf5), NOT pushed
+date: 01 January 2027 21:42 IST  Chrome 159.0.8154.58
+===================================================================
+
+### STEP 4 GATE (re-checked after every rebuild)
+$ git diff --stat data/ data_manifest.json src/manifest.json
+(no output above = data, data manifest and input manifest untouched)
+data seal: 05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418
+payload  : b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba
+
+### STEP 1: python3 05_fix_v1_1_visuals_and_gate38.py
+[UPDATED] v1_1_design.css   (appended the v1.1.1 block: #idx non-sticky, hash/cov wrap,
+                             .table-scroll, peer table kept as a scrollable table on mobile)
+[UPDATED] docs/app.css
+
+### STEP 1b: one further CSS fix, mine, for the two jump-bar tabs that still overflowed 390
+Added to v1_1_design.css:
+/* v1.1.1a: the jump bar wraps on mobile so no tab sits outside a 390px viewport */
+@media (max-width: 780px) {
+  #idx {
+    flex-wrap: wrap;
+    max-width: 100%;
+    row-gap: 6px;
+  }
+  #idx a {
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: nowrap;
+  }
+}
+
+### STEP 1c: rebuild
+version block: 2c4d4db0981479c6 prev: index.html of filerevision-01MB6XB8NHHP9
+fixes46 applied: js 26, html 20, css 7
+ok 102873 1226537 35605
+cp src/app.css docs/app.css
+
+⚡ Done in 39ms
+
+### STEP 2: gate 38, strengthened - parser and assertions now in tests/test_dom_gates.py
+    # ---------- 38 ----------
+    # Parts accounting AND the printed total AND the exact all-eight count.
+    # A null for shaded, pale or printed fails the gate; it is never read as zero.
+    def legend(c):
+        return json.loads(c.ev("""(()=>{const t=document.getElementById('maplegend').innerText.replace(/\\n/g,' ');
+          const mShaded=t.match(/(\\d+)\\s+districts shaded in bands/);
+          const mPale=t.match(/(\\d+)\\s+districts stay pale/);
+          const mNoPoly=t.match(/(\\d+)\\s+lack a boundary polygon/);
+          const mTotal=t.match(/Total active frame:\\s*(\\d+)\\s*districts/);
+          const shaded=mShaded?+mShaded[1]:null;
+          const pale=mPale?+mPale[1]:null;
+          const nopoly=mNoPoly?+mNoPoly[1]:0;
+          const printed=mTotal?+mTotal[1]:null;
+          const partsSum=(shaded!==null&&pale!==null)?(shaded+pale+nopoly):null;
+          return JSON.stringify({shaded:shaded,pale:pale,nopoly:nopoly,printed:printed,partsSum:partsSum,
+            sum:(partsSum!==null&&printed!==null&&partsSum===printed)?partsSum:null});})()"""))
+    rec = {}; toggled = {}; hit = ""
+    if want(38):
+        load(c); rec["default"] = legend(c)
+        load(c)
+        c.ev("document.getElementById('allsum').parentElement.open=true; 1")
+        time.sleep(0.9)
+        r = rect(c, "#cov")
+        hit = c.ev("""(()=>{const e=document.elementFromPoint(%f,%f);return e?e.tagName+'#'+e.id:'';})()""" % (r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2))
+        click_xy(c, r["vx"] + r["w"] / 2, r["vy"] + r["h"] / 2); time.sleep(1.5)
+        rec["all_eight"] = legend(c)
+        toggled["all_eight"] = bool(json.loads(c.ev("JSON.stringify({checked:document.getElementById('cov').checked})"))["checked"]) and hit == "INPUT#cov"
+        for dim in ("air", "water"):
+            load(c)
+            c.ev("""(()=>{const f=document.getElementById('fdim');f.value='%s';f.dispatchEvent(new Event('change',{bubbles:true}));})()""" % dim)
+            time.sleep(0.6)
+            r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
+            rec[dim + "_80"] = legend(c)
+    def parts_ok(v):
+        return (v is not None and v.get("shaded") is not None and v.get("pale") is not None
+                and v.get("printed") is not None
+                and v["shaded"] + v["pale"] + v["nopoly"] == 707
+                and v["shaded"] + v["pale"] + v["nopoly"] == v["printed"])
+    ok38 = (len(rec) == 4 and all(parts_ok(v) for v in rec.values())
+            and rec["default"]["shaded"] == 638
+            and rec["all_eight"]["shaded"] == 77
+            and toggled["all_eight"]
+            and hit == "INPUT#cov")
+    if want(38):
+        gate(38, ok38, json.dumps(rec) + " toggled=" + json.dumps(toggled) + " hit=" + hit)
+
+### STEP 3: hard geometry check, headless Chrome, docs/ served from the branch
+=== 390x844 ===
+peers height: 547
+overflow: {"innerWidth":390,"docScrollWidth":390,"bodyScrollWidth":390,"count":124,"countOutsideScroller":0,"outside":[],"scrollers":["table","thead","tr","th","tbody","td"],"worst":[{"path":"table.peer-tbl","right":842.6,"w":812,"sw":812,"inScroller":true},{"path":"thead","right":842.6,"w":812,"sw":812,"inScroller":true},{"path":"tr","right":842.6,"w":812,"sw":812,"inScroller":true}]}
+=== 1440x900 ===
+score: {"cardTop":20,"scoreTop":57,"delta":37,"scoreText":"76.9","scoreH":57,"atTop":"b","atMid":"b","insideCard":true,"topHitOk":true,"idxOverlaps":false}
+docScrollWidth: 1440 innerWidth: 1440
+
+Reading the 390 line: innerWidth 390 and documentElement.scrollWidth 390, so the page no
+longer overflows. 124 elements still have a right edge past 390.5 and every one of them is
+a descendant of .table-scroll - the Band 1 peer table, deliberately a horizontal scroller so
+11 columns stay readable instead of stacking. countOutsideScroller is 0: nothing outside that
+scroller crosses the viewport edge. The two elements that did before this pass were the
+'What's Missing' (right 488) and 'Method & Seal' (right 597) tabs in nav#idx; the wrap fix
+above brought them in.
+
+### STEP 4: the three suites
+### python3 03_verify_all_fixes.py
+PASS [P0-1] Unique non-null LGD keys (no undivided parents in active frame): active=707, parents=2, dup_or_null_lgds={}
+PASS [P0-2] Zero cross-state homonym climate station collisions: collisions=[] | sample={'aurangabad': [('Bihar', 'DEHRI', 34.0), ('Maharashtra', 'AURANGABAD (CHIKALTHANA)', 60.4)], 'bijapur': [('Chhattisgarh', 'BHADRACHALAM', 51.4), ('Karnataka', 'GULBARGA', 53.2)], 'bilaspur': [('Chhattisgarh', 'BILASPUR', 41.2), ('Himachal Pradesh', 'SUNDERNAGAR', 37.0)], 'raigarh': [('Chhattisgarh', 'SUNDERGARH', 37.0), ('Maharashtra', 'BHIRA', 59.8)], 'hamirpur': [('Himachal Pradesh', 'UNA', 14.2), ('Uttar Pradesh', 'HAMIRPUR', 21.4)]}
+PASS [P0-3] NWDP 2019->2020 clones deduplicated: deduplicated=7618 raw=174635 kept=167017
+PASS [P0-4] BIS IS 10500 Amendment 1 Iron limit = 1.0 mg/L: limits={'arsenic': 0.01, 'iron': 1.0, 'uranium': 0.03}
+PASS [P0-5] Zero empty water objects in data_709.json: empty_water_count=0 []
+PASS [P0-6] Jammu & Kashmir NFHS-5 health coverage populated: 20/20 J&K districts carry health data
+PASS [P0-7] latent.health.n matches actual health coverage: latent.health.n=705 vs actual=705
+PASS [P0-8] Zero score drift between data_709.json and districts_709.csv: csv_rows=707 json_rows=707 diffs=0 []
+PASS [P0-9] districts_709.csv separates Census 2011 tap and JJM 2024 tap: columns_present=['ind_tap_census2011', 'ind_water_within_bis_pct', 'ind_tap_jjm2024']
+PASS [P1-1] Zero districts with cov < 6 receive national rank: thin_ranked=0 []
+PASS [P1-2] Water dimScore uses independent jitter draws: checked independent js/jq/jt draws in src/appRuntime.ts
+PASS [P1-3] Water chip renders safety-only districts (no n/a bug): checked chipValue() and basis() in src/appRuntime.ts
+PASS [P1-4] Zero live prose contradictions in compiled src/appData.ts: stale_phrases_found=[]
+PASS [P1-5] data_manifest.json seals src/power.json and src/climate_by_lgd.json: sealed_count=18
+PASS [P2-1] package.json has no avoid-ai-writing-detector: package.json={'devDependencies': {'esbuild': '0.24.2'}}
+PASS [P0-10] published_ranking_709.csv matches data_709.json scores: pub_rows=707 diffs=0 []
+PASS [P0-11] Live page footer carries exact data_manifest.json seal: seal=05b04ba82896de86... in_html=True
+PASS [P0-12] Himachal Pradesh Una is on UNA (42077), not GUNA (42559): una=UNA/42077 km=13
+PASS [P0-13] Himachal Pradesh Hamirpur is on a Himachal observatory under 70 km, not GUNA: hamirpur=UNA/42077 km=33
+PASS [P0-14] Madhya Pradesh Guna is on GUNA (42559) under 40 km: guna=GUNA/42559 km=18
+PASS [P0-15] No cross-state homonym shares one station: shared={}
+PASS [P0-16] Every assigned station is within 200 km: n=707 max_km=163
+PASS [P0-17] every station in src/wmo.json carries real coordinates from the IMD PDF: stations=405 geocoded=405
+PASS [P0-20] every district in data_709.json matches its climate_by_lgd.json station and km: no_entry=0 [] drift=0 []
+PASS [P0-21] every station named in climate_by_lgd.json exists in src/wmo.json with coordinates: referenced=359 ungeocoded_refs=[]
+PASS [P0-18] published_ranking_709.csv keeps all 707 rows and bands only cov >= 6: rows=707 banded=638 banded_below_6=0
+PASS [P0-19] DATA['parents'] carries the 2 undivided parent outlines: parents=[('Telangana', 'Warangal'), ('Meghalaya', 'Jaintia Hills')]
+
+SUMMARY: 27 of 27 independent audit checks PASSED, 0 FAILED.
+
+### node tests/test_pmo_audit_gates.js
+
+=== GATE A: no secret ranking ===
+PASS  A  A1 the list prints no ordinal rank number
+        rank cell reads "B1"
+PASS  A  A2 bands partition the pool, never overlap by construction, and read alphabetically
+        11 bands covering all 638 districts, alphabetical inside, each band strictly above the next band's ceiling
+PASS  A  A3 the answer is the band-1 anchor, with every inseparable peer named
+        Ernakulam, lower bound 74.3, interval to 79.3, 6 inseparable peers
+
+=== GATE B: floors are non-compensatory ===
+PASS  B  B0 how many districts carry no air measurement at all
+        627 of 707 districts have air === null; 80 carry a figure
+PASS  B  B1 an air floor does not admit districts with no air measurement
+        no unmeasured district survives the air floor
+PASS  B  B2 a water floor does not admit districts with no water measurement
+        no unmeasured district survives the water floor
+PASS  B  B3 a district with no air is flagged as unmeasured, not shown as clean
+        Alappuzha is flagged as unmeasured, the flag names air, and its score is 73.5 on 7 of 8 dimensions with air contributing nothing
+PASS  B  B4 a missing dimension contributes nothing and is recorded on the row
+        Nicobar: air is recorded missing, the score is 65.81 whether air is weighted-but-unmeasured or dropped, and it sits inside its own interval 63.0 to 67.2
+
+=== GATE C: provenance and labels ===
+PASS  C  C1 every manifest entry carries the six provenance fields
+        all six fields present on every entry
+PASS  C  C2 sha256 and access date are well formed
+        19 entries, all hashes 64 hex, all dates ISO
+PASS  C  C3 the air series has a manifest entry with a raw file hash
+        1 entries cover air
+PASS  C  C4 air rows are attributed to the right publisher per vintage
+        76 districts attributed to the CSE compilation of CPCB data, 4 to the CPCB annexure; years present {"2021":76,"2024":4}
+PASS  C  C5 the Jal Jeevan row says the coverage is rural only
+        4 Jal Jeevan rows, all name rural
+PASS  C  C6 the power rows say tariff, and never claim outage hours
+        5 rows name tariff, none claim outage hours
+PASS  C  C7 the water rows name the BIS limit class they use
+        both classes named
+PASS  C  C8 the water row prints the sample-year range the data actually has
+        row prints 2000 to 2025, matching the cache
+PASS  C  C9 the method prose states the arithmetic the code actually runs
+        draw count, missing-dimension rule, floor grades, band rule and seed all stated and matching the runtime
+PASS  C  C10 the page logs what it tried and did not use
+        the log names every dataset that was tried and left out, with the PLFS counts and the NFHS-6 blockers
+PASS  C  C11 the page claims only the contaminants the extract actually carries
+        three contaminants named, fluoride and nitrate declared unmeasured, denominator and 2023 end stated, 268 cells quarantined in the data
+PASS  C  C12 a district with no assay shows no safety rate, never zero per cent
+        174 zero-assay districts carry no safety rate and read "no contaminant assayed"; e.g. Chandigarh
+PASS  C  C13 the schooling source is complete in the manifest and matches the bytes on disk
+        pgid.pdf and src/pgid.json carry all six provenance fields, the hash matches the file, 784 rows parsed, overall out of 600
+PASS  C  C14 the page carries the Ministry caveat that districts report this data themselves
+        caveat on the source row, in the method note and on the district card; e.g. Alappuzha at 402 of 600
+PASS  C  C15 every rolled-up child is listed and no report row is counted twice
+        706 districts, 27 rolled-up rows all listed with their own score, 728 joined + 53 held out + 3 excluded = 784
+
+=== GATE D: LGD join and split districts ===
+PASS  D  D1 every district resolves to a polygon through an explicit key
+        707 districts, every one keyed and drawn; 0 are undivided parents drawn as outlines ()
+PASS  D  D2 matched LGD codes stay inside the district's own state
+        no code crosses a state line; 97 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon
+PASS  D  D3 post-2011 districts carrying Census 2011 figures
+        74 districts have a boundary whose year_stat is later than 2011, and 9 of them carry Census 2011 housing or work figures; by state: Telangana 31, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3
+PASS  D  D4 split districts inherit by duplication, not by re-derivation
+        no duplicated Census rows
+PASS  D  D5 no two boundary polygons share one map key
+        785 register polygons with distinct keys, plus 2 parent outlines (PARENT-522-686, PARENT-275-657); the 2 code-0 rows (Muzaffarabad, Mirpur) each have their own key
+PASS  M  M1 the map draws every polygon and names the uncovered ones
+        787 polygons drawn, 2 parent outlines, 78 marked as no public survey coverage
+
+=== GATE R: reproducibility and the data seal ===
+PASS  R  R1 a cold rerun reproduces the payload and the manifest byte for byte, and the page prints the seal
+        two cold runs byte-identical, 707 districts, seal 05b04ba82896de86 printed on the page
+PASS  R  R2 no document states a count that disagrees with src/manifest.json
+        manifest lists 19 inputs, 18 of them sealed; 9 stated counts across 6 documents, all agree
+
+=== SUMMARY ===
+Gate A: 3 pass, 0 fail
+Gate B: 5 pass, 0 fail
+Gate C: 15 pass, 0 fail
+Gate D: 5 pass, 0 fail
+Gate M: 1 pass, 0 fail
+Gate R: 2 pass, 0 fail
+31 of 31 checks pass, 0 fail
+
+===================================================================
+### tests/test_dom_gates.py gates 33-40. Run in three parts because one pass exceeds
+### this shell's 2-minute command limit; every gate ran, once.
+===================================================================
+### tests/test_dom_gates.py 33,34,35,36,39
+PASS gate 33 {}
+PASS gate 39 recomputed 05b04ba82896de86 stored 05b04ba82896de86 footer 05b04ba82896de86
+PASS gate 34 ["Ernakulam", "74.3."] vs result Ernakulam
+PASS gate 35 ["Patna", "31.8."] vs result Patna
+PASS gate 36 exceptions=0 undefined=0 pre=0 lede='No district survives these settings, so there is no band to '
+
+5 of 5 gates pass
+
+### tests/test_dom_gates.py 37
+PASS gate 37 {"1440": {"rows": 25, "bad": 0, "worst": ""}, "1280": {"rows": 25, "bad": 0, "worst": ""}, "1024": {"rows": 25, "bad": 0, "worst": ""}, "390": {"rows": 25, "bad": 0, "worst": ""}} aizawl={"rows": 1, "bad": 0, "worst": "", "chips": 8}
+
+1 of 1 gates pass
+
+### tests/test_dom_gates.py 38,40
+PASS gate 38 {"default": {"shaded": 638, "pale": 69, "nopoly": 0, "printed": 707, "partsSum": 707, "sum": 707}, "all_eight": {"shaded": 77, "pale": 630, "nopoly": 0, "printed": 707, "partsSum": 707, "sum": 707}, "air_80": {"shaded": 33, "pale": 674, "nopoly": 0, "printed": 707, "partsSum": 707, "sum": 707}, "water_80": {"shaded": 255, "pale": 452, "nopoly": 0, "printed": 707, "partsSum": 707, "sum": 707}} toggled={"all_eight": true} hit=INPUT#cov
+PASS gate 40 31 of 31 checks pass
+
+2 of 2 gates pass
+
+### Gate 38 detail, all four settings:
+default   shaded 638 + pale 69 + nopoly 0 = 707 = printed 707
+all_eight shaded  77 + pale 630 + nopoly 0 = 707 = printed 707
+air_80    shaded  33 + pale 674 + nopoly 0 = 707 = printed 707
+water_80  shaded 255 + pale 452 + nopoly 0 = 707 = printed 707
+A null for shaded, pale or printed fails the gate; it is never read as zero.
+
+### Harness note: tests/test_dom_gates.py imports a CDP helper from /downloads/audit45/cdp.py,
+which does not exist in this environment. A minimal CDP driver was written for this run at
+/tmp/audit45/cdp.py; the gate logic is untouched apart from gate 38 above.

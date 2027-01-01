@@ -819,3 +819,175 @@ tbody tr:hover {
   .chips { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
   .chip { padding: 5px 6px; }
 }
+
+/* ============================================================================
+   v1.1.1 Visual & Mobile Overflow Fixes (preserves all data & seal)
+   1. Prevent sticky #idx from occluding Decision Card top / score digits
+   2. Fix 478px horizontal overflow at 390px viewport (hashes, .cov, grid min-w)
+   3. Keep Band-1 .peer-tbl horizontally scrollable on mobile (~340px vs 4587px)
+   ============================================================================ */
+
+/* 1. Non-sticky jump bar: never clips Decision Card score or Band pills */
+#idx {
+  position: static !important;
+  top: auto !important;
+  z-index: auto !important;
+  margin: 0 0 8px;
+}
+
+.dc-card {
+  padding: 30px 30px 26px;
+  scroll-margin-top: 20px;
+  max-width: 100%;
+  overflow-x: clip;
+}
+.dc-top {
+  padding-top: 2px;
+}
+.dc-top > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.dc-scorebox .a-score {
+  margin: 0;
+  padding-top: 2px;
+}
+.dc-scorebox .a-score b {
+  display: inline-block;
+  line-height: 1.15;
+  padding-top: 2px;
+}
+
+/* 2. Kill every 390px horizontal overflow culprit (64-char hashes, nowrap, grid items) */
+html, body, #root, .wrap {
+  max-width: 100%;
+}
+.wrap > *, section, .dc-body > *, .dc-aside, .dc-peers, .row > *, .ask > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.decl td.n,
+#hashes td,
+#manifest-table td,
+footer code,
+.hash,
+section code {
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-all !important;
+}
+.cov, .p10 {
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+.dbar-raw {
+  overflow-wrap: anywhere;
+}
+.table-scroll {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* 3. Keep Band-1 .peer-tbl compact & horizontally scrollable on mobile (never 4,587px vertical stack) */
+@media (max-width: 780px) {
+  .dc-card {
+    padding: 20px 14px;
+  }
+  .dc-scorebox {
+    min-width: 0;
+    width: 100%;
+    text-align: left;
+  }
+  .dc-scorebox .a-score b {
+    font-size: 42px;
+  }
+  .search-bar input {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+  .dbar {
+    grid-template-columns: 72px minmax(0, 1fr) 58px;
+    gap: 6px 8px;
+  }
+  th {
+    white-space: normal;
+  }
+  /* Override legacy docs/app.css mobile table hacks + stackWideTables() for .peer-tbl */
+  .table-scroll table.peer-tbl {
+    display: table !important;
+    width: max-content !important;
+    min-width: 100% !important;
+    max-width: none !important;
+    overflow: visible !important;
+    border-collapse: collapse;
+  }
+  .table-scroll table.peer-tbl thead {
+    display: table-header-group !important;
+    width: auto !important;
+  }
+  .table-scroll table.peer-tbl tbody {
+    display: table-row-group !important;
+    width: auto !important;
+  }
+  .table-scroll table.peer-tbl tr {
+    display: table-row !important;
+    border-top: 0 !important;
+    padding: 0 !important;
+  }
+  .table-scroll table.peer-tbl th,
+  .table-scroll table.peer-tbl td {
+    display: table-cell !important;
+    width: auto !important;
+    max-width: none !important;
+    white-space: nowrap !important;
+    padding: 7px 8px 7px 0 !important;
+    border-bottom: 1px solid var(--rule-soft) !important;
+    font-size: 12px !important;
+    vertical-align: middle !important;
+  }
+  .table-scroll table.peer-tbl td:before {
+    content: none !important;
+    display: none !important;
+  }
+  .table-scroll table.peer-tbl th:first-child,
+  .table-scroll table.peer-tbl td:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: var(--surface);
+    padding-right: 10px !important;
+    box-shadow: 2px 0 6px -2px rgba(24, 22, 17, 0.08);
+  }
+  .table-scroll table.peer-tbl tr.is-anchor td:first-child {
+    background: var(--surface-alt);
+  }
+  /* Ensure non-stacked 2-3 column tables also fit 390px cleanly */
+  table:not(.peer-tbl):not([data-stack]) {
+    width: 100% !important;
+    max-width: 100% !important;
+    table-layout: auto;
+  }
+  table:not(.peer-tbl):not([data-stack]) td,
+  table:not(.peer-tbl):not([data-stack]) th {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+/* v1.1.1a: the jump bar wraps on mobile so no tab sits outside a 390px viewport */
+@media (max-width: 780px) {
+  #idx {
+    flex-wrap: wrap;
+    max-width: 100%;
+    row-gap: 6px;
+  }
+  #idx a {
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: nowrap;
+  }
+}
