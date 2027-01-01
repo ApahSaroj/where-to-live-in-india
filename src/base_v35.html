@@ -346,8 +346,8 @@
       <tr><td>Composite score</td><td>The weighted average of the dimensions a district has, divided by the weights it has, so a missing dimension is left out rather than counted as zero.</td></tr>
       <tr><td>Floor</td><td>A minimum you set on one dimension; districts below it are removed from the list rather than down-weighted, so the order among those left is unchanged.</td></tr>
       <tr><td>Percentile</td><td>The share of districts a place beats on one measure, from 0 to 100; the 90th percentile beats 90 per cent of them.</td></tr>
-      <tr><td>Top-tenth probability</td><td>The share of 120 random re-draws in which the district landed in the best tenth of the country.</td></tr>
-      <tr><td>Bootstrap</td><td>Re-drawing the data many times with small random nudges to see how much the answer moves: 200 draws for the intervals, 120 for the probability.</td></tr>
+      <tr><td>Top-tenth probability</td><td>The share of 200 random re-draws in which the district landed in the best tenth of the country. It comes from the same 200 draws as the interval, not a second run.</td></tr>
+      <tr><td>Bootstrap</td><td>Re-drawing the data many times with small random nudges to see how much the answer moves: 200 draws, read twice, once for the interval and once for the probability.</td></tr>
       <tr><td>Kendall's tau</td><td>A rank correlation between two orderings, from -1 to 1, where 1 means the two orders are identical and 0 means they are unrelated.</td></tr>
       <tr><td>Spearman's rho</td><td>The same idea for a single measure, used in the health check; 1 means two rankings agree exactly.</td></tr>
       <tr><td>First component (PCA)</td><td>The strongest single pattern shared by the dimension scores; the share of variance it takes says how far the dimensions move together.</td></tr>

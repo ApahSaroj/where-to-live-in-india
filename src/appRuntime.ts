@@ -284,26 +284,44 @@ function bandRows(rows){
   }
   return { rows: out, bands: n };
 }
-function posteriorTop(rows){
-  const D = 120, probs = new Array(rows.length).fill(0);
-  const seeds = rows.map(x=>districtSeed(x.r));
+function simulate(rows){
+  // One pass per district. The draws are the ones the interval has always used:
+  // the district's own seed, DRAWS sequential draws, a normal nudge on every
+  // measured dimension and a uniform draw across the measured 5th to 95th
+  // percentile on every missing one. The same draws are then read twice: sorted
+  // per district for the interval, and ranked across districts draw by draw for
+  // the chance of a top-tenth place. Nothing is simulated twice.
+  const n = rows.length, D = DRAWS;
   const J = {health:2.5,edu:2.0,air:15.0,climate:1.0,shelter:0,livelihood:3.0,power:1.0,water:5.0};
-  for(let d=0; d<D; d++){
-    const vals = new Array(rows.length);
-    for(let i=0;i<rows.length;i++){
-      _seed = (seeds[i] ^ Math.imul(d+1, 2654435761)) >>> 0;
+  const vals = new Array(n);
+  for(let i=0;i<n;i++){
+    _seed = districtSeed(rows[i].r);
+    const v = new Array(D);
+    for(let d=0; d<D; d++){
       let num=0;
       DIMS.forEach(dd=>{ const wd=W[dd.k]||0; if(!wd) return;
         const s=dimScore(rows[i].r, dd.k, gauss()*J[dd.k]);
         if(s===null){ const b=MISS_BOUNDS[dd.k]; num += wd*(b.lo + (b.hi-b.lo)*rnd()); }
         else num += wd*s; });
-      vals[i] = num;
+      v[d]=num;
     }
-    const sorted = vals.slice().sort((a,b)=>a-b);
-    const thr = sorted[Math.max(0,Math.floor(sorted.length*0.9)-1)];
-    for(let i=0;i<vals.length;i++) if(vals[i] >= thr) probs[i]++;
+    vals[i]=v;
   }
-  return probs.map(p=>p/D);
+  const probs = new Array(n).fill(0);
+  for(let d=0; d<D; d++){
+    const col = new Array(n);
+    for(let i=0;i<n;i++) col[i]=vals[i][d];
+    const sorted = col.slice().sort((a,b)=>a-b);
+    const thr = sorted[Math.max(0,Math.floor(n*0.9)-1)];
+    for(let i=0;i<n;i++) if(vals[i][d] >= thr) probs[i]++;
+  }
+  const lo = new Array(n), hi = new Array(n);
+  for(let i=0;i<n;i++){
+    const s = vals[i].slice().sort((a,b)=>a-b);
+    lo[i] = s[Math.floor(D*0.05)];
+    hi[i] = s[Math.floor(D*0.95)];
+  }
+  return {probs: probs.map(p=>p/D), lo:lo, hi:hi};
 }
 
 function composite(r,w,jitter){
@@ -738,9 +756,9 @@ function render(){
   const thin = rows.filter(x=>x.cov<3);
   const ranked = rows.filter(x=>x.cov>=3);
   rows.length = 0; ranked.forEach(x=>rows.push(x));
-  const post = posteriorTop(rows);
-  rows.forEach((x,i)=>{ x.p = post[i]; });
-  const ivs = rows.map(x=>{ const b=bootstrap(x.r); return {r:x.r, x:x, score:x.score, cov:x.cov, missing:x.missing, p:x.p, lo:(b.lo===null?0:b.lo), hi:(b.hi===null?100:b.hi)}; });
+  const sim = simulate(rows);
+  rows.forEach((x,i)=>{ x.p = sim.probs[i]; });
+  const ivs = rows.map((x,i)=>({r:x.r, x:x, score:x.score, cov:x.cov, missing:x.missing, p:x.p, lo:sim.lo[i], hi:sim.hi[i]}));
   const banded = bandRows(ivs);
   rows.length = 0;
   banded.rows.forEach(o=>{ o.x.band = o.band; o.x.anchor = o.anchor; o.x.lo = o.lo; o.x.hi = o.hi; rows.push(o.x); });
@@ -778,8 +796,7 @@ function bootOf(x){
 }
 function rowHtml(x, i){
   const r = x.r;
-  const boot = bootOf(x);
-  const lo = boot.lo===null?x.score:boot.lo, hi = boot.hi===null?x.score:boot.hi;
+  const lo = (x.lo===undefined)?x.score:x.lo, hi = (x.hi===undefined)?x.score:x.hi;
   const left = Math.max(0,Math.min(100,lo)), right = Math.max(0,Math.min(100,hi));
   const chips = DIMS.map(d=>{
     const b = basis(d.k,r);
@@ -912,7 +929,7 @@ function updateUncertainty(rows){
   });
   const pv = rows.map(x=>x.p).filter(v=>v!==undefined);
   const at100 = pv.filter(v=>v>=0.999).length, at0 = pv.filter(v=>v<=0.001).length;
-  const note = 'The probability is one draw in 120, so it lands at 100 per cent for '+at100+' districts and at zero for '+at0+'. The informative band is the '+(pv.length-at100-at0)+' districts in between, which is where the answer screen is worth reading closely and the rank is worth ignoring.';
+  const note = 'The probability is one draw in '+DRAWS+', so it lands at 100 per cent for '+at100+' districts and at zero for '+at0+'. The informative band is the '+(pv.length-at100-at0)+' districts in between, which is where the answer screen is worth reading closely and the rank is worth ignoring.';
   document.getElementById('band-table').innerHTML = t+'</tbody></table>' +
     '<p class="lede" style="margin-top:14px" id="prob-note">'+note+'</p>' +
     '<p class="lede" style="margin-top:14px">Intervals come from 200 bootstrap draws with the weights as set above, perturbing each dimension by the error widths in the appendix. They measure sampling and measurement error only. They do not include the gap between the 2011 census housing figure and the 2021 or 2024 air reading, which is larger.</p>';

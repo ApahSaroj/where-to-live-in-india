@@ -103,7 +103,7 @@ function loadApp() {
   const ctx = vm.createContext(sandbox);
   const expose = `
 globalThis.__api = {
-  render, recomputeW, dimScore, composite, bootstrap, answerUnder, rowHtml, posteriorTop,
+  render, recomputeW, dimScore, composite, bootstrap, answerUnder, rowHtml, simulate,
   renderResult, renderMap, paintRows, stateTable, DATA, DIMS, MANIFEST, PRESETS, MAP_PATHS,
   get W(){return W}, setW(w){Object.assign(W,w)},
   get PRIO(){return PRIO}, setPrio(p){PRIO=p; recomputeW()},
