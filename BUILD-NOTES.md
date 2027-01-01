@@ -118,3 +118,20 @@ described, in the same message as the claim.
 - Rajasthan's eight new districts are folded into their published parents: Balotra and Phalodi into Jodhpur, Didwana-Kuchaman and Beawar into Ajmer, Deeg into Bharatpur, Khairthal-Tijara and Kotputli-Behror into Jaipur, Salumbar into Udaipur. Five parents move and no band changes.
 - Mumbai II is mapped to Mumbai (LGD 482): the report names its other Mumbai row Mumbai (Suburban) in full, and the pairing makes Maharashtra 36 report rows to 36 frame rows. Mumbai now carries a school score.
 - Held out falls from 61 to 53, joined rises to 728, and the accounting still balances to 784.
+
+## Bucket 3 on fix/pmo-audit-gates
+
+- `reproduce.py` verifies the SHA-256 of every cached input against `src/manifest.json`,
+  rebuilds the district table from those cached files with the seeds pinned to the
+  register code, writes the canonical payload to `data/data_709.json`, and writes
+  `data_manifest.json` with a top-level SHA-256 seal over everything else in it.
+  Nothing in it carries a timestamp, so two cold runs produce identical bytes.
+- The seal is printed in the Version table and in the page footer, and the paragraph
+  under the Version table states the command and its boundary: it reproduces the
+  scored tables, the intervals, the sensitivity table and the bands, not the compiled
+  page.
+- Gate R1 runs the command twice, compares both files byte for byte, checks the payload
+  hash against the manifest, and checks that the built page body carries that seal and
+  no unfilled placeholder.
+- The footer names the Ministry of Education PGI-D 2025-26 among the sources.
+- `pgid.pdf` carries its upstream URL and the result of the byte comparison against it.

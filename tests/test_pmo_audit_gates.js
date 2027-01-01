@@ -474,6 +474,34 @@ test('M', 'M1 the map draws every polygon and names the uncovered ones', () => {
   return pass(`${drawn} polygons drawn, ${Object.keys(kinds).length} parent outlines, ${uncovered.length} marked as no public survey coverage`);
 });
 
+// ---------------------------------------------------------------- GATE R
+console.log('\n=== GATE R: reproducibility and the data seal ===');
+test('R', 'R1 a cold rerun reproduces the payload and the manifest byte for byte, and the page prints the seal', () => {
+  const { execFileSync } = require('child_process');
+  const crypto = require('crypto');
+  const run = () => execFileSync('python3', ['reproduce.py'], { cwd: ROOT, stdio: 'pipe' });
+  const mf = path.join(ROOT, 'data_manifest.json');
+  const pl = path.join(ROOT, 'data/data_709.json');
+  run();
+  const m1 = fs.readFileSync(mf), p1 = fs.readFileSync(pl);
+  run();
+  const m2 = fs.readFileSync(mf), p2 = fs.readFileSync(pl);
+  if (!m1.equals(m2)) return fail('a second cold run produced a different data_manifest.json');
+  if (!p1.equals(p2)) return fail('a second cold run produced a different data/data_709.json');
+  const dm = JSON.parse(m2.toString());
+  if (!/^[0-9a-f]{64}$/.test(dm.seal || '')) return fail('the manifest carries no sha256 seal');
+  const payloadSha = crypto.createHash('sha256').update(p2).digest('hex');
+  if (payloadSha !== dm.payload.sha256) return fail('the payload hash in the manifest does not match data/data_709.json');
+  const app = fs.readFileSync(path.join(ROOT, 'src/appData.ts'), 'utf8');
+  const m = app.match(/APP_HTML_B64 =\s*'([^']+)'/);
+  if (!m) return fail('src/appData.ts carries no page body');
+  const html = Buffer.from(m[1], 'base64').toString('utf8');
+  if (!html.includes(dm.seal)) return fail('the page does not print the data manifest seal');
+  if (/\{\{[A-Z_]+\}\}/.test(html)) return fail('the built page still carries an unfilled placeholder');
+  if (!/python3 reproduce\.py/.test(html)) return fail('the page does not state the reproduce command');
+  return pass(`two cold runs byte-identical, ${dm.checks.districts} districts, seal ${dm.seal.slice(0, 16)} printed on the page`);
+});
+
 // ---------------------------------------------------------------- summary
 const byGate = {};
 results.forEach(r => { byGate[r.gate] = byGate[r.gate] || { pass: 0, fail: 0 }; byGate[r.gate][r.pass ? 'pass' : 'fail']++; });

@@ -1,0 +1,185 @@
+{
+ "checks": {
+  "bands": [],
+  "districts": 709,
+  "migration_n": 583,
+  "migration_rho": 0.644,
+  "pca_pc1_share": 39.8,
+  "sensitivity": [
+   {
+    "label": "Health first",
+    "max_shift": 152,
+    "tau": 0.858,
+    "top": [
+     "Thiruvananthapuram",
+     "Ernakulam",
+     "Kollam"
+    ]
+   },
+   {
+    "label": "Shelter first",
+    "max_shift": 180,
+    "tau": 0.857,
+    "top": [
+     "Ernakulam",
+     "Thiruvananthapuram",
+     "Chandigarh"
+    ]
+   },
+   {
+    "label": "Schools first",
+    "max_shift": 251,
+    "tau": 0.798,
+    "top": [
+     "Ernakulam",
+     "Thiruvananthapuram",
+     "Kollam"
+    ]
+   },
+   {
+    "label": "Clean air first",
+    "max_shift": 300,
+    "tau": 0.89,
+    "top": [
+     "Ernakulam",
+     "Thiruvananthapuram",
+     "Kozhikode"
+    ]
+   },
+   {
+    "label": "Climate first",
+    "max_shift": 367,
+    "tau": 0.665,
+    "top": [
+     "Thiruvananthapuram",
+     "Ernakulam",
+     "Dakshina Kannada"
+    ]
+   },
+   {
+    "label": "Work first",
+    "max_shift": 264,
+    "tau": 0.846,
+    "top": [
+     "Daman",
+     "Ernakulam",
+     "Dakshina Kannada"
+    ]
+   },
+   {
+    "label": "Power first",
+    "max_shift": 433,
+    "tau": 0.745,
+    "top": [
+     "Chandigarh",
+     "Ernakulam",
+     "Thiruvananthapuram"
+    ]
+   },
+   {
+    "label": "Water first",
+    "max_shift": 515,
+    "tau": 0.597,
+    "top": [
+     "Ernakulam",
+     "Kanniyakumari",
+     "North Goa"
+    ]
+   },
+   {
+    "label": "Equal weights",
+    "max_shift": 111,
+    "tau": 0.902,
+    "top": [
+     "Ernakulam",
+     "Thiruvananthapuram",
+     "Thrissur"
+    ]
+   }
+  ],
+  "spatial_n": 708,
+  "stable_top": [
+   "Ernakulam",
+   "Thiruvananthapuram",
+   "Alappuzha"
+  ],
+  "with_score": 709
+ },
+ "does_not_reproduce": "the compiled page: markup, styles and script are built by make_source.py",
+ "inputs": [
+  {
+   "bytes": 34454472,
+   "file": "LGD_Districts.parquet",
+   "sha256": "3482b2d53e42a62b80fa36b156995ddee8a33e6c73c8c2b2764084234967571a"
+  },
+  {
+   "bytes": 10954273,
+   "file": "cgwb2025.pdf",
+   "sha256": "f2453ccf635761707926610e5d96300ae0ab1abf748a860bc3b3a998a32f7b8a"
+  },
+  {
+   "bytes": 15442,
+   "file": "gw_quality_by_code.csv",
+   "sha256": "8007c0dbce641ef7b6503b1fee54ca84fab156938b2f6d3d4cb5c26b217b5b3d"
+  },
+  {
+   "bytes": 3133920,
+   "file": "pgid.pdf",
+   "sha256": "79fe716cdab29eab15945b5274042b5388d144e9f6dca5a84a102ec867d85281"
+  },
+  {
+   "bytes": 9527,
+   "file": "src/air.json",
+   "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5"
+  },
+  {
+   "bytes": 5501,
+   "file": "src/jjm_tap.json",
+   "sha256": "8fc5c7a435f3fb5d11e1801097198460700a873a4fbf5dcf9bd1ae46059b16d0"
+  },
+  {
+   "bytes": 111849,
+   "file": "src/lgd_codes.json",
+   "sha256": "35a1e3a9b3634deadbc58267e4d7f0b07df3efa1d680b90ed8067929c566941b"
+  },
+  {
+   "bytes": 27613,
+   "file": "src/lgd_neighbours.json",
+   "sha256": "97d388d06d7b2db0ebd515bfc0119059da2a6a64174b325c3843c815e8652a87"
+  },
+  {
+   "bytes": 408687,
+   "file": "src/map_paths.json",
+   "sha256": "25b756601053306a132bf85a049052feb771510ef99a12ea8c5188b83d580305"
+  },
+  {
+   "bytes": 160840,
+   "file": "src/pgid.json",
+   "sha256": "a850e8c07a6c8b95ef328edd567b43685daa6b89a74f69086c068b38a8625d2e"
+  },
+  {
+   "bytes": 46539,
+   "file": "src/water.json",
+   "sha256": "2868fdea25994524f24a2fbf8c196f102167cc02b356c5e2e450e9467917abf3"
+  },
+  {
+   "bytes": 86734,
+   "file": "src/water_quality.json",
+   "sha256": "29bc6281ec9b24876dc4188df02f013ff9e42d47773544993e93b40256115c16"
+  },
+  {
+   "bytes": 545408,
+   "file": "where-to-live-d65cb912.html",
+   "sha256": "29f567ef39a032f2b5c1b7f4d77ac295e2582b9833948b92060fd876f748753e"
+  }
+ ],
+ "payload": {
+  "bytes": 677217,
+  "file": "data/data_709.json",
+  "sha256": "d777bbfc6fe02b49daf539a00a0e6993024b3fc600b1e67bcff4a718a9795e9a"
+ },
+ "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
+ "schema": "wtl-data-manifest/1",
+ "seal": "c839ac9c929b411ebf9786c6835136d2e4b00f925f3f7197c40302d23b2ea069",
+ "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
+}

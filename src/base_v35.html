@@ -21,13 +21,15 @@
   <h3>Version</h3>
   <table class="decl">
     <tbody>
-      <tr><td class="dt">Version identifier</td><td>audit-1</td></tr>
-      <tr><td class="dt">Build date</td><td>01 January 2027, 02:39 IST</td></tr>
-      <tr><td class="dt">Digest of the input manifest</td><td class="n">dc10b34f0219f28b39243fe4cc9bea22937713529a45788cef557b8fc7ff0178</td></tr>
-      <tr><td class="dt">Previously published revision</td><td>index.html of filerevision-01MB6XB8NHHP9WWAP5RPTZCRA1 (generation 33) with SHA-256 4a692d5ebb0794814b49f9a78087d340a360ca1409e3ba3d54ba0f81180e5106</td></tr>
+      <tr><td class="dt">Version identifier</td><td>{{VERSION}}</td></tr>
+      <tr><td class="dt">Build date</td><td>{{BUILD_DATE}}</td></tr>
+      <tr><td class="dt">Digest of the input manifest</td><td class="n">{{MANIFEST_SHA}}</td></tr>
+      <tr><td class="dt">Digest of the scored data</td><td class="n">{{DATA_SEAL}}</td></tr>
+      <tr><td class="dt">Previously published revision</td><td>{{PREV}}</td></tr>
       <tr><td class="dt">This file's own hash</td><td>A file cannot contain the hash of its own final bytes. The digest above is of the input manifest, which is what fixes every number on the page; the published revision identifier is the host's record of the exact bytes, and a reviewer can hash the downloaded file and compare it with that record.</td></tr>
     </tbody>
   </table>
+  <p class="lede" style="margin-top:10px">To check the numbers, run <code>python3 reproduce.py</code> from the build directory. It verifies the SHA-256 of every cached input against the input manifest, rebuilds the scored district tables, the intervals and the sensitivity and equivalence checks from those cached files with a fixed seed, and writes <code>data_manifest.json</code>, whose SHA-256 is printed in the row above. It reproduces the scored data and the statistics, not the compiled page layout: the markup, the styles and the script that draws them are built separately.</p>
 </section>
 <section id="limits">
   <div class="shead"><span class="snum">0</span><h2>Limitations</h2></div>
@@ -432,7 +434,8 @@
 </section>
 
 <footer>
-  <span>Gunngun Studio &nbsp;·&nbsp; built from NFHS-5, Census 2011, CPCB 2024, IMD 1991 to 2020 normals and state tariff orders through power.pras.fun</span>
+  <span>Gunngun Studio &nbsp;·&nbsp; built from NFHS-5, Census 2011, the Ministry of Education PGI-D 2025-26, CPCB 2024, IMD 1991 to 2020 normals and state tariff orders through power.pras.fun</span>
   <span>No composite headline score. No imputed cells.</span>
+  <span>Data seal <code>{{DATA_SEAL}}</code></span>
 </footer>
 </div>

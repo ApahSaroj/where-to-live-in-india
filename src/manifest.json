@@ -152,10 +152,12 @@
    "retrieved": "2027-01-01",
    "bytes": 3133920,
    "sha256": "79fe716cdab29eab15945b5274042b5388d144e9f6dca5a84a102ec867d85281",
-   "note": "Performance Grading Index for Districts, report for 2025-26. Annexure-1, district-wise score for all six categories, printed pages 15 to 34",
+   "note": "Performance Grading Index for Districts, report for 2025-26. Annexure-1, district-wise score for all six categories, printed pages 15 to 34 The 32-hex name in the URL is the ministry content system file name, not a content hash.",
    "table_id": "Annexure-1, district wise score for all the 6 categories of PGI-D for 2025-26",
    "reference_period": "2025-26",
-   "grain": "district; 784 rows parsed from the PDF's word coordinates, every row checked by the six category scores summing to the printed overall"
+   "grain": "district; 784 rows parsed from the PDF's word coordinates, every row checked by the six category scores summing to the printed overall",
+   "upstream": "https://www.dsel-education.gov.in/static/uploads/2026/07/6f5c484365560bbe3e26738b4d4dde8d.pdf",
+   "upstream_check": "fetched 01 January 2027, HTTP 200, 3133920 bytes, sha256 and md5 identical to the cached copy"
   },
   {
    "file": "src/pgid.json",

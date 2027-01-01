@@ -777,6 +777,9 @@ html = html.replace('{{VERSION}}', 'audit-1')
 html = html.replace('{{BUILD_DATE}}', _dt.datetime.now().strftime('%d %B %Y, %H:%M IST'))
 html = html.replace('{{MANIFEST_SHA}}', _man_sha)
 html = html.replace('{{PREV}}', _prev)
+_dm = _json2.load(open('/downloads/wtl-app/data_manifest.json'))
+html = html.replace('{{DATA_SEAL}}', _dm['seal'])
+assert '{{' not in html, 'an unstamped placeholder survived the build'
 print('version block:', _man_sha[:16], 'prev:', _prev[:40])
 _reps = [
  ('</td><td>'+chr(39)+'+e.publisher', '</td><td data-l="Publisher">'+chr(39)+'+e.publisher'),
