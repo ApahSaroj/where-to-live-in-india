@@ -25,6 +25,7 @@ import urllib.request
 
 ASSET = ("https://github.com/ApahSaroj/where-to-live-in-india/releases/download/"
          "v1.0-audit-rc1/raw-inputs-v1.0.tar.gz")
+ASSET_SHA256 = "08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CACHE = "/tmp/raw-inputs-v1.0.tar.gz"
 
@@ -81,9 +82,17 @@ def main():
     for e in missing:
         print("  ", e["file"], "->", e.get("path"))
 
-    if not os.path.exists(CACHE) or os.path.getsize(CACHE) == 0:
+    if os.path.exists(CACHE) and sha256_file(CACHE) != ASSET_SHA256:
+        print("cached archive does not match the pinned digest; fetching again")
+        os.remove(CACHE)
+    if not os.path.exists(CACHE):
         download(ASSET, CACHE)
-    print("archive", CACHE, "%.1f MB" % (os.path.getsize(CACHE) / 1e6))
+    got = sha256_file(CACHE)
+    if got != ASSET_SHA256:
+        print("archive sha256 %s does not match the pinned %s" % (got, ASSET_SHA256))
+        os.remove(CACHE)
+        return 1
+    print("archive", CACHE, "%.1f MB, sha256 verified" % (os.path.getsize(CACHE) / 1e6))
 
     print("unpacking to / (paths are the absolute paths recorded in src/manifest.json)")
     with tarfile.open(CACHE, "r:gz") as tf:
