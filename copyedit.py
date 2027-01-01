@@ -105,8 +105,8 @@ RENUMBER = [
 
 DEK_OLD = ('Eight dimensions, every district. Answer four questions and the page returns one district, '
            'with the districts the data cannot separate from it.')
-DEK_NEW = ('Eight dimensions, every district. Answer four questions and the page names one district, '
-           'and the others it cannot tell apart from it.')
+DEK_NEW = ('Tell it what matters to you and it names a district, '
+           'along with the others the data cannot tell apart from it.')
 
 LEDE2_OLD = ("It ranks India's 709 districts using public government data, and groups together top districts "
             "whose scores are too close to call.")
@@ -178,6 +178,19 @@ READING_OLD = '<section>\n  <div class="shead"><span class="snum">11</span><h2>R
 READING_NEW = '<section>\n  <div class="shead"><span class="snum">14</span><h2>Reading this page'
 
 
+# --- five replacements dictated by the user, applied verbatim.
+DICTATED = [
+ ("It ranks India's 709 districts on eight measures taken from public government data, and puts districts whose margins of error overlap into the same band instead of an order.",
+  "All 709 districts, scored on eight measures taken from public government data. Where two districts' margins of error overlap, they go in the same band rather than in an order."),
+ ("Most rankings of where to live have no evidence behind them. This one shows the evidence, and lets you decide what matters by setting the weights yourself.",
+  "Every figure comes from a published government source and is cited on the row where it appears. The weights are yours to set, so you decide how much health counts against climate."),
+ ("And anyone can re-run the raw government files on their own computer and get the exact same numbers, verified by a digital fingerprint printed at the foot of the page.",
+  "Anyone can re-run the raw government files and get exactly the same numbers; a digital fingerprint at the foot of the page proves it."),
+ ("This covers every district in the country, not a shortlist of cities. It scores eight dimensions. Seven are official measurements made at district level. The eighth, power, is carried down from the company that bills the district and from the state supply mix. It is marked as carried down. Every number shows its year and its source on the row. Nothing is filled in to cover a gap. Coverage differs by dimension, and it is shown before anything is ranked.",
+  "This covers every district in the country, not a shortlist of cities. Seven of the eight dimensions are official measurements made at district level. The eighth, power, is carried down from the company that bills the district and from the state supply mix, and each row says so. Every number carries its year and its source, nothing is filled in to cover a gap, and coverage is shown before anything is ranked."),
+]
+
+
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
     html = _one(html, RANK_OLD, RANK_NEW)
@@ -202,6 +215,10 @@ def apply(html, js, css):
     html = re.sub(r'(<span class="snum">)[^<]*(</span>)', _renum, html)
     if _n[0] != 18:
         raise SystemExit('copyedit: expected 18 section chips, found %d' % _n[0])
+    for _a, _b in DICTATED:
+        if html.count(_a) != 1:
+            raise SystemExit('copyedit: %d matches for dictated %r' % (html.count(_a), _a[:50]))
+        html = html.replace(_a, _b)
     for _a, _b in FRAGMENTS:
         if html.count(_a) != 1:
             raise SystemExit('copyedit: %d matches for %r' % (html.count(_a), _a[:60]))
