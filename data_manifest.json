@@ -155,7 +155,7 @@
   {
    "bytes": 160840,
    "file": "src/pgid.json",
-   "sha256": "a850e8c07a6c8b95ef328edd567b43685daa6b89a74f69086c068b38a8625d2e"
+   "sha256": "7b0d76abf3dd8508777bc194d1fa2092578990039b0fdbb5a77faed196a99379"
   },
   {
    "bytes": 46539,
@@ -176,10 +176,10 @@
  "payload": {
   "bytes": 677217,
   "file": "data/data_709.json",
-  "sha256": "d777bbfc6fe02b49daf539a00a0e6993024b3fc600b1e67bcff4a718a9795e9a"
+  "sha256": "e3c560c9aadd481f0f7ecb4455c5471b3a2013dcab46562dd95daea0ac8902f8"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "c839ac9c929b411ebf9786c6835136d2e4b00f925f3f7197c40302d23b2ea069",
+ "seal": "dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }

@@ -90,12 +90,15 @@ JS.append((
 CSS.append((
 """.chips{display:flex;gap:0;flex-wrap:wrap}
 .chip{flex:1 1 0;min-width:62px;padding:0 8px 0 0}""",
-""".chips{display:flex;gap:0 10px;flex-wrap:wrap}
-.chip{flex:0 1 auto;min-width:max-content;padding:0}"""))
+""".chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px 12px}
+.chip{flex:none;min-width:0;padding:0}"""))
+CSS.append((
+""".chip .v{font-family:var(--mono);font-size:11.5px;display:block;margin-top:1px;white-space:nowrap}""",
+""".chip .v{font-family:var(--mono);font-size:11.5px;display:block;margin-top:1px;white-space:normal;overflow-wrap:break-word}"""))
 
 CSS.append((
 """.chip{min-width:64px;flex:1 1 30%}""",
-""".chip{min-width:max-content;flex:0 1 auto}"""))
+""".chip{min-width:0;flex:none}"""))
 
 HTML.append((
 """#mapsvg path:hover{stroke:#111;stroke-width:0.9}""",
@@ -217,6 +220,40 @@ JS.append((
 """and it carries all seven dimensions, so nothing is left out of the arithmetic below.""",
 """and it carries all eight dimensions, so nothing is left out of the arithmetic below."""))
 
+
+# ---------- 47: one Band row, true water sources, section numbering, appendix evidence ----------
+HTML.append((
+"""<tr><td>Band</td><td>The group of districts whose intervals overlap the leader's; the answer at the top is the best-covered district in that band, not simply the highest score.</td></tr>""",
+""""""))
+
+HTML.append((
+"""<td data-l="Evidence">Thiruvananthapuram, 77.5, interval shown</td>""",
+"""<td data-l="Evidence">Ernakulam, 76.9, interval 74.7 to 78.7</td>"""))
+
+HTML.append((
+"""<td data-l="Evidence">706 shaded, three named</td>""",
+"""<td data-l="Evidence">709 shaded, no district left without a polygon</td>"""))
+
+HTML.append((
+"""<td data-l="Evidence">11 rows, 11 hashes</td>""",
+"""<td data-l="Evidence">13 rows, 13 hashes</td>"""))
+
+JS.append((
+"""  if(r.water) y.push('water CGWB extraction stage 2025 and Census tap 2011');""",
+"""  if(r.water) y.push('water CGWB extraction stage 2025, CGWB NWDP assays and JJM rural tap 2024');"""))
+
+JS.append((
+"""Those limits are set out in sections 05 to 07.""",
+"""Those limits are set out in sections 09 to 14."""))
+
+# ---------- 47: the chips get their own row so nothing paints over the coverage line ----------
+CSS.append((
+""".row{display:grid;grid-template-columns:34px minmax(170px,1fr) 124px 1.3fr;gap:16px;""",
+""".row{display:grid;grid-template-columns:34px minmax(170px,1fr) 124px 1.3fr;gap:16px;"""))
+CSS.append((
+""".chip .v{font-family:var(--mono);font-size:11.5px;display:block;margin-top:1px;white-space:normal;overflow-wrap:break-word}""",
+""".chip .v{font-family:var(--mono);font-size:11.5px;display:block;margin-top:1px;white-space:normal;overflow-wrap:break-word}
+@media(min-width:861px){.row .scorecell{grid-column:3/-1}.row .chips{grid-column:2/-1;margin-top:8px}}"""))
 
 def apply(html, js, css):
     for ent in JS:

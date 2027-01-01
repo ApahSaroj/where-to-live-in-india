@@ -165,11 +165,11 @@
    "publisher": "Derived from the Ministry of Education PGI-D 2025-26 report, Annexure-1",
    "retrieved": "2027-01-01",
    "bytes": 160840,
-   "sha256": "a850e8c07a6c8b95ef328edd567b43685daa6b89a74f69086c068b38a8625d2e",
+   "sha256": "7b0d76abf3dd8508777bc194d1fa2092578990039b0fdbb5a77faed196a99379",
    "note": "Per-district school-system score, overall points out of 600, joined to this frame by LGD code",
    "table_id": "PGI-D 2025-26 Annexure-1, joined to the 709-row frame",
    "reference_period": "2025-26",
-   "grain": "district; 784 report rows into 706 frame rows, children and Delhi blocks averaged into their parent and listed"
+   "grain": "district; 784 report rows into 707 frame rows, children and Delhi blocks averaged into their parent and listed"
   }
  ]
 }

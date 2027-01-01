@@ -15,6 +15,10 @@ from cdp import CDP
 
 ROOT = "/downloads/wtl-app"
 PREV = sys.argv[1] if len(sys.argv) > 1 else open("/tmp/prev46.txt").read().strip()
+ONLY = set(int(x) for x in sys.argv[2].split(",")) if len(sys.argv) > 2 else None
+
+def want(n):
+    return ONLY is None or n in ONLY
 RESULTS = []
 
 
@@ -59,13 +63,15 @@ forbidden = ["120 times", "seeded from the district name", "NFHS-5 women with 10
              "Mumbai and Shahdara", "61 report rows", "seven dimensions", "No composite headline score",
              "Weights renormalise over the dimensions", "python3 build.py"]
 hits = {f: page.count(f) for f in forbidden if page.count(f)}
-gate(33, not hits, json.dumps(hits))
+if want(33): gate(33, not hits, json.dumps(hits))
 
 import hashlib
 _man = json.load(open(ROOT + "/data_manifest.json"))
 _body = {k: v for k, v in _man.items() if k != "seal"}
 _got = hashlib.sha256(json.dumps(_body, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
-gate(39, _got == "c839ac9c929b411ebf9786c6835136d2e4b00f925f3f7197c40302d23b2ea069", "seal " + _got[:16])
+_stored = _man.get("seal", "")
+_footer = re.search(r"Data seal <code>([0-9a-f]{64})</code>", html)
+if want(39): gate(39, _got == _stored and bool(_footer) and _footer.group(1) == _stored, "recomputed %s stored %s footer %s" % (_got[:16], _stored[:16], (_footer.group(1)[:16] if _footer else "none")))
 
 c = CDP()
 try:
@@ -73,7 +79,7 @@ try:
     load(c)
     a = anchors(c)
     lo = re.search(r"interval ([0-9.]+) to", a["span"] or "")
-    gate(34, a["lede"] and a["lede"][0] == a["name"] == "Ernakulam" and a["lede"][1].rstrip(".") == (lo.group(1) if lo else ""),
+    if want(34): gate(34, a["lede"] and a["lede"][0] == a["name"] == "Ernakulam" and a["lede"][1].rstrip(".") == (lo.group(1) if lo else ""),
          json.dumps(a["lede"]) + " vs result " + a["name"])
 
     # ---------- 35 ----------
@@ -85,7 +91,7 @@ try:
     time.sleep(1.5)
     a = anchors(c)
     lo = re.search(r"interval ([0-9.]+) to", a["span"] or "")
-    gate(35, a["lede"] and a["lede"][0] == a["name"] == "Patna" and a["lede"][1].rstrip(".") == (lo.group(1) if lo else ""),
+    if want(35): gate(35, a["lede"] and a["lede"][0] == a["name"] == "Patna" and a["lede"][1].rstrip(".") == (lo.group(1) if lo else ""),
          json.dumps(a["lede"]) + " vs result " + a["name"])
 
     # ---------- 36 ----------
@@ -104,19 +110,56 @@ try:
         lede:document.getElementById('uncertainty-lede').innerText.slice(0,90),
         pre:document.querySelectorAll('pre').length,
         answer:(document.querySelector('#result .a-name')||{}).innerText||''})"""))
-    gate(36, exc == 0 and st["undef"] == 0 and st["pre"] == 0 and "No district survives" in st["lede"],
+    if want(36): gate(36, exc == 0 and st["undef"] == 0 and st["pre"] == 0 and "No district survives" in st["lede"],
          "exceptions=%d undefined=%d pre=%d lede=%r" % (exc, st["undef"], st["pre"], st["lede"][:60]))
 
     # ---------- 37 ----------
+    CHECK = """(()=>{function R(e){const b=e.getBoundingClientRect();return {l:b.left,t:b.top,r:b.right,b:b.bottom};}
+      function hit(a,b){return a.l < b.r-1 && b.l < a.r-1 && a.t < b.b-1 && b.t < a.b-1;}
+      const rows=Array.from(document.querySelectorAll('#rowlist .row'));let badRows=0, worst='';
+      rows.forEach((row,ri)=>{
+        const chips=Array.from(row.querySelectorAll('.chip'));
+        const inner=Array.from(row.querySelectorAll('.chip .k,.chip .v,.chip .b'));
+        let bad=false, why='';
+        for(let i=0;i<chips.length;i++)for(let j=i+1;j<chips.length;j++){
+          if(hit(R(chips[i]),R(chips[j]))){bad=true;why='chip '+i+' x chip '+j;}
+        }
+        for(let i=0;i<inner.length;i++){
+          const owner=inner[i].closest('.chip'); const box=R(owner); const r=R(inner[i]);
+          if(r.l < box.l-1 || r.r > box.r+1){bad=true;why=why||('overflow out of chip: '+inner[i].className);}
+          for(let j=i+1;j<inner.length;j++){
+            if(inner[i].closest('.chip')===inner[j].closest('.chip'))continue;
+            if(hit(r,R(inner[j]))){bad=true;why=why||('text '+inner[i].className+' x '+inner[j].className);}
+          }
+        }
+        if(bad){badRows++; if(!worst) worst='row '+ri+' '+row.querySelector('.place').textContent.trim()+': '+why;}
+      });
+      return JSON.stringify({rows:rows.length,bad:badRows,worst:worst});})()"""
     worst = {}
     for w, h, mob in [(1440, 900, False), (1280, 800, False), (1024, 768, False), (390, 844, True)]:
         load(c, w, h, mob)
         c.ev("document.getElementById('allsum').parentElement.open=true; 1")
         time.sleep(0.9)
-        worst[w] = json.loads(c.ev("""(()=>{const rows=Array.from(document.querySelectorAll('#rowlist .row'));let bad=0;
-          rows.forEach(r=>{if(Array.from(r.querySelectorAll('.chip')).some(ch=>ch.scrollWidth>ch.clientWidth+1))bad++;});
-          return JSON.stringify({rows:rows.length,bad:bad});})()"""))
-    gate(37, all(v["bad"] == 0 and v["rows"] > 0 for v in worst.values()), json.dumps(worst))
+        worst[w] = json.loads(c.ev(CHECK))
+    # the Aizawl row on its own, at 1440
+    load(c)
+    c.ev("""(()=>{const s=document.getElementById('state');s.value='Mizoram';s.dispatchEvent(new Event('change',{bubbles:true}));})()""")
+    time.sleep(1.2)
+    c.ev("document.getElementById('allsum').parentElement.open=true; 1")
+    time.sleep(0.9)
+    aiz = json.loads(c.ev("""(()=>{const row=Array.from(document.querySelectorAll('#rowlist .row')).filter(r=>r.querySelector('.place').textContent.trim().startsWith('Aizawl'))[0];
+      if(!row) return '{"rows":0,"bad":1,"worst":"Aizawl row not found"}';
+      const chips=Array.from(row.querySelectorAll('.chip'));const inner=Array.from(row.querySelectorAll('.chip .k,.chip .v,.chip .b'));
+      function R(e){const b=e.getBoundingClientRect();return {l:b.left,t:b.top,r:b.right,b:b.bottom};}
+      function hit(a,b){return a.l < b.r-1 && b.l < a.r-1 && a.t < b.b-1 && b.t < a.b-1;}
+      let bad=0,why='';
+      for(let i=0;i<chips.length;i++)for(let j=i+1;j<chips.length;j++){if(hit(R(chips[i]),R(chips[j]))){bad++;why='chip x chip';}}
+      for(let i=0;i<inner.length;i++){const box=R(inner[i].closest('.chip')),r=R(inner[i]);
+        if(r.l<box.l-1||r.r>box.r+1){bad++;why=why||('overflow: '+inner[i].className);}
+        for(let j=i+1;j<inner.length;j++){if(inner[i].closest('.chip')===inner[j].closest('.chip'))continue;if(hit(r,R(inner[j]))){bad++;why=why||('text x text: '+inner[i].className);}}}
+      return JSON.stringify({rows:1,bad:bad,worst:why,chips:chips.length});})()"""))
+    ok37 = all(v["bad"] == 0 and v["rows"] > 0 for v in worst.values()) and aiz["bad"] == 0
+    if want(37): gate(37, ok37, json.dumps(worst) + " aizawl=" + json.dumps(aiz))
 
     # ---------- 38 ----------
     def legend(c):
@@ -135,14 +178,14 @@ try:
         time.sleep(0.6)
         r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
         sums[dim + "_80"] = legend(c)["sum"]
-    gate(38, all(v == 709 for v in sums.values()), json.dumps(sums))
+    if want(38): gate(38, all(v == 709 for v in sums.values()), json.dumps(sums))
 finally:
     c.close()
 
 # ---------- 40 ----------
 out = subprocess.run(["node", "tests/test_pmo_audit_gates.js"], cwd=ROOT, capture_output=True, text=True).stdout
 m = re.search(r"(\d+) of (\d+) checks pass", out)
-gate(40, bool(m) and m.group(1) == m.group(2), m.group(0) if m else out[-120:])
+if want(40): gate(40, bool(m) and m.group(1) == m.group(2), m.group(0) if m else out[-120:])
 
 bad = [n for n, ok, _ in RESULTS if not ok]
 print("\n%d of %d gates pass" % (len(RESULTS) - len(bad), len(RESULTS)))
