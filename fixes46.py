@@ -213,6 +213,11 @@ CSS.append((
 """  #validity table th:nth-child(4),#validity table td:nth-child(4){display:none}""",
 """  #validity table th:nth-child(4),#validity table td:nth-child(4){display:table-cell}"""))
 
+JS.append((
+"""and it carries all seven dimensions, so nothing is left out of the arithmetic below.""",
+"""and it carries all eight dimensions, so nothing is left out of the arithmetic below."""))
+
+
 def apply(html, js, css):
     for ent in JS:
         old, new = ent[0], ent[1]; want = ent[2] if len(ent) > 2 else 1

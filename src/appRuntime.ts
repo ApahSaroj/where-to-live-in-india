@@ -1234,7 +1234,7 @@ function renderWorked(){
   const iv = bootstrap(r, 200, w);
   el.innerHTML =
     '<h4 style="font-size:13px;margin:26px 0 8px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)">One district, worked end to end</h4>'+
-    '<p class="lede" style="margin-bottom:12px">'+r.district+' ('+r.state+') is the district this page answers with under the published weights, and it carries all seven dimensions, so nothing is left out of the arithmetic below. Every figure here comes from the same tables the ranking uses.</p>'+
+    '<p class="lede" style="margin-bottom:12px">'+r.district+' ('+r.state+') is the district this page answers with under the published weights, and it carries all eight dimensions, so nothing is left out of the arithmetic below. Every figure here comes from the same tables the ranking uses.</p>'+
     '<table><thead><tr><th style="width:70px">Dimension</th><th>Raw figure &rarr; 0-100</th><th style="width:46px">Score</th><th style="width:46px">Wt</th><th style="width:58px">Wt &times; score</th></tr></thead><tbody>'+rows+'</tbody></table>'+
     '<p class="formula">score = ('+parts.join(' + ')+') &divide; ('+weights.join(' + ')+') = '+sum.toFixed(1)+' &divide; '+wsum.toFixed(2)+' = <b>'+total.toFixed(1)+'</b></p>'+
     '<p>Running the same calculation 200 times, nudging each dimension by its error width, puts this district between <b>'+iv.lo.toFixed(1)+'</b> and <b>'+iv.hi.toFixed(1)+'</b> on 90 per cent of draws. That range is what the page prints under the score, and it is why two districts whose ranges overlap are described as level rather than ordered.</p>'+
