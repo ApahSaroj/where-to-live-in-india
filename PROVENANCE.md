@@ -4,7 +4,7 @@ The page is not written as a template. It is built, and this file says how, so t
 
 ## The chain
 
-1. `src/standalone_export.html` (545 KB) is the original standalone build of the app. It is the only record of the runtime, and two scripts read it: `make_source.py` takes its stylesheet (lines 7 to 183), its markup (186 to 359) and its script (361 to 1041), and `reproduce.py` takes the same script slice to recover the `const DATA` the rebuild starts from. A committed copy lives at `src/standalone_export.html`; the build reads `inputs/where-to-live-d65cb912.html`, which is the same bytes and is hash-pinned in the manifest.
+1. `src/standalone_export.html` (545 KB) is the original standalone build of the app. It is the only record of the runtime, and two scripts read it: `make_source.py` takes its stylesheet (lines 7 to 183), its markup (186 to 359) and its script (361 to 1041), and `reproduce.py` takes the same script slice to recover the `const DATA` the rebuild starts from. A committed copy lives at `src/standalone_export.html`, which is the path the manifest pins and the one `paths.resolve` falls back to; the manifest keeps the original file name in its `file` label.
 2. `src/base_v35.html` (72 KB) is the working template the markup is replaced with. It carries about 50,000 characters of prose, roughly 85 per cent of what the finished page says.
 3. `make_source.py` assembles the page: it stamps the manifest digest and the seal, splices in the explain blocks, applies `render_patch.js` for the map, and then runs the editorial chain.
 4. The editorial chain is a sequence of ordered find-and-replace modules, applied in this order: `src/editorial.py` (93 KB, the largest), `src/rewrites.py`, `rewrites2.py`, `rewrites3.py`, `rewrites4.py`, `src/repair_blocks.py`, `src/bmad_section.py`, `src/rewrites5.py`, `fixes46.py`, and finally `copyedit.py`. Each replacement asserts that it matches exactly once, so a text edit that does not match stops the build rather than being skipped silently, and nothing can apply twice.
@@ -32,3 +32,5 @@ That is a known weakness, not a design. Replacing the chain with templates and M
 - `tests/test_dom_gates.py` runs 8 whole-document gates against a served copy in headless Chrome.
 
 Both are described in `README.md`, and both pass on the committed build.
+
+How each publisher was reached, and what stopped the routes that did not work, is recorded in [SOURCE-ACCESS.md](SOURCE-ACCESS.md).
