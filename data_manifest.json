@@ -69,7 +69,7 @@
    {
     "label": "Power first",
     "max_shift": 357,
-    "tau": 0.758,
+    "tau": 0.759,
     "top": [
      "Chandigarh",
      "Ernakulam",
@@ -138,9 +138,9 @@
    "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5"
   },
   {
-   "bytes": 127687,
+   "bytes": 128330,
    "file": "src/climate_by_lgd.json",
-   "sha256": "3ed24680904d71c07c9c881c2ca162fa2d918283a7ccc41505fd706d805d7591"
+   "sha256": "4fc461b252c07b8a4e132afb492e6e0c41b2836e4f249c2553fba603907e124d"
   },
   {
    "bytes": 5501,
@@ -188,9 +188,9 @@
    "sha256": "44c3b4e994109e03f9ebc8b744ec4b058ad1e81cf8a5d824716c577ff86570c2"
   },
   {
-   "bytes": 253125,
+   "bytes": 253022,
    "file": "src/wmo.json",
-   "sha256": "66449266e7ce1a394a32837325cd1d6728e1a0b1ff3c8a42206289b470f13a4f"
+   "sha256": "705faa804fc3dd486c97341ea7a16edcdd519b8cffe3d9544ce78ff02e5752b9"
   },
   {
    "bytes": 545408,
@@ -199,12 +199,12 @@
   }
  ],
  "payload": {
-  "bytes": 683656,
+  "bytes": 683648,
   "file": "data/data_709.json",
-  "sha256": "6079caefc975ac4477091c2e28bc130e42bcd84d241aacf82761d16cb831797c"
+  "sha256": "b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "f6329dffdbdee963cb15aa6a9d0cae96868c85634dd2901f09f5c28b66d6269b",
+ "seal": "05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }

@@ -4051,14 +4051,14 @@
    "station": "VALSAD"
   },
   "464": {
-   "cold": 15.4,
+   "cold": 12.2,
    "cold_month": 0,
-   "hot": 34.1,
+   "hot": 33.9,
    "hot_month": 9,
-   "km": 62,
-   "rain": 877.2,
-   "sid": "42909",
-   "station": "VERAVAL"
+   "km": 52,
+   "rain": 848.0,
+   "sid": "42914",
+   "station": "DIU"
   },
   "465": {
    "cold": 17.1,
@@ -5041,14 +5041,14 @@
    "station": "BELGAUM"
   },
   "553": {
-   "cold": 20.1,
+   "cold": 23.9,
    "cold_month": 0,
-   "hot": 33.6,
-   "hot_month": 11,
-   "km": 154,
-   "rain": 3732.5,
-   "sid": "43226",
-   "station": "HONAVAR"
+   "hot": 34.0,
+   "hot_month": 3,
+   "km": 108,
+   "rain": 1609.9,
+   "sid": "43311",
+   "station": "AMINIDIVI"
   },
   "554": {
    "cold": 22.5,
@@ -5590,6 +5590,26 @@
    "sid": "43189",
    "station": "KAKINADA"
   },
+  "602": {
+   "cold": 21.9,
+   "cold_month": 1,
+   "hot": 33.6,
+   "hot_month": 3,
+   "km": 15,
+   "rain": 2660.7,
+   "sid": "43364",
+   "station": "HUTBAY"
+  },
+  "603": {
+   "cold": 24.3,
+   "cold_month": 0,
+   "hot": 32.8,
+   "hot_month": 3,
+   "km": 114,
+   "rain": 2411.6,
+   "sid": "43382",
+   "station": "NANCOWRY"
+  },
   "604": {
    "cold": 6.9,
    "cold_month": 0,
@@ -5900,6 +5920,16 @@
    "sid": "43295",
    "station": "BENGALURU"
   },
+  "632": {
+   "cold": 22.2,
+   "cold_month": 0,
+   "hot": 32.7,
+   "hot_month": 3,
+   "km": 35,
+   "rain": 3185.3,
+   "sid": "43309",
+   "station": "MAYABUNDER"
+  },
   "633": {
    "cold": 7.3,
    "cold_month": 0,
@@ -5931,14 +5961,14 @@
    "station": "RAICHUR"
   },
   "636": {
-   "cold": 14.6,
+   "cold": 17.0,
    "cold_month": 11,
-   "hot": 42.2,
+   "hot": 41.1,
    "hot_month": 4,
-   "km": 138,
-   "rain": 1047.5,
-   "sid": "43086",
-   "station": "RAMAGUNDAM"
+   "km": 124,
+   "rain": 1129.2,
+   "sid": "",
+   "station": "BHADRACHALAM"
   },
   "637": {
    "cold": 11.3,
@@ -6001,14 +6031,14 @@
    "station": "NANDURBAR"
   },
   "642": {
-   "cold": 11.3,
+   "cold": 17.0,
    "cold_month": 11,
-   "hot": 37.9,
+   "hot": 41.1,
    "hot_month": 4,
-   "km": 117,
-   "rain": 1507.9,
-   "sid": "43041",
-   "station": "JAGDALPUR"
+   "km": 82,
+   "rain": 1129.2,
+   "sid": "",
+   "station": "BHADRACHALAM"
   },
   "643": {
    "cold": 11.3,
@@ -6531,14 +6561,14 @@
    "station": "NARNAUL"
   },
   "690": {
-   "cold": 17.2,
+   "cold": 17.0,
    "cold_month": 11,
-   "hot": 40.1,
+   "hot": 41.1,
    "hot_month": 4,
-   "km": 68,
-   "rain": 899.5,
-   "sid": "43137",
-   "station": "KHAMMAM"
+   "km": 34,
+   "rain": 1129.2,
+   "sid": "",
+   "station": "BHADRACHALAM"
   },
   "691": {
    "cold": 13.4,
@@ -7031,14 +7061,14 @@
    "station": "PENDRA ROAD"
   },
   "735": {
-   "cold": 22.3,
+   "cold": 20.6,
    "cold_month": 0,
-   "hot": 36.6,
+   "hot": 37.1,
    "hot_month": 5,
-   "km": 34,
-   "rain": 1468.0,
-   "sid": "43346",
-   "station": "KARAIKAL"
+   "km": 28,
+   "rain": 1398.0,
+   "sid": "43331",
+   "station": "PUDUCHERRY"
   },
   "736": {
    "cold": 7.3,
@@ -7690,6 +7720,16 @@
    "sid": "42559",
    "station": "GUNA"
   },
+  "9": {
+   "cold": -13.1,
+   "cold_month": 0,
+   "hot": 28.5,
+   "hot_month": 6,
+   "km": 88,
+   "rain": 34.9,
+   "sid": "42034",
+   "station": "LEH"
+  },
   "90": {
    "cold": 10.2,
    "cold_month": 0,
@@ -7792,10 +7832,10 @@
   }
  },
  "meta": {
-  "districts_matched": 779,
+  "districts_matched": 783,
   "join_rule": "nearest IMD observatory to LGD district polygon representative_point() within 200 km; keyed strictly by LGD code (zero name-only matching)",
   "max_distance_km": 200.0,
   "source": "IMD Climatological Tables 1991-2020 (src/wmo.json) matched to LGD_Districts.parquet representative centroids",
-  "stations_pool": 391
+  "stations_pool": 404
  }
 }

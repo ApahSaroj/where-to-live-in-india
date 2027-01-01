@@ -9,7 +9,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 8,261,Mizoram,Aizawl,66.7,64.3402,69.1078,B2,1,7,False
 9,534,Karnataka,Dakshina Kannada,70.2,67.5821,71.7658,B2,1,8,False
 10,463,Dadra And Nagar Haveli And Daman And Diu,Daman,67.7,65.3629,70.0956,B2,1,7,False
-11,464,Dadra And Nagar Haveli And Daman And Diu,Diu,68.1,65.6131,70.1655,B2,1,7,False
+11,464,Dadra And Nagar Haveli And Daman And Diu,Diu,68.3,64.6058,70.3224,B2,1,7,False
 12,225,Sikkim,East District,69,65.9778,71.492,B2,1,7,False
 13,575,Tamil Nadu,Kanniyakumari,71,68.3363,72.6523,B2,1,7,True
 14,557,Kerala,Kannur,69.5,66.5856,71.8054,B2,1,7,False
@@ -24,7 +24,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 23,262,Mizoram,Champhai,65.4,62.816,67.8796,B3,1,7,False
 24,568,Tamil Nadu,Chennai,63,60.6987,65.3536,B3,0.965,8,False
 25,569,Tamil Nadu,Coimbatore,64.5,61.989,67.1589,B3,1,7,False
-26,465,Dadra And Nagar Haveli And Daman And Diu,Dadra AND Nagar Haveli,61.8,59.3216,63.8827,B3,0.8,7,False
+26,465,Dadra And Nagar Haveli And Daman And Diu,Dadra AND Nagar Haveli,61.8,59.3216,63.8827,B3,0.805,7,False
 27,49,Uttarakhand,Dehradun,60.5,56.7509,63.8969,B3,0.5,7,False
 28,78,NCT Delhi,East,59.2,55.4685,63.2901,B3,0.34,7,False
 29,232,Arunachal Pradesh,East Siang,62.1,59.575,63.7634,B3,0.855,7,False
@@ -37,7 +37,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 36,480,Maharashtra,Kolhapur,61.4,59.2018,63.7802,B3,0.77,7,False
 37,510,Andhra Pradesh,Krishna,63.3,60.9437,65.9776,B3,0.985,7,False
 38,577,Tamil Nadu,Krishnagiri,61.8,58.8646,63.9439,B3,0.77,7,False
-39,553,Lakshadweep,Lakshadweep,62.2,60.3115,63.9883,B3,0.94,6,False
+39,553,Lakshadweep,Lakshadweep,61.7,59.8383,63.6456,B3,0.885,6,False
 40,235,Arunachal Pradesh,Lower Dibang Valley,61.2,58.4618,63.3583,B3,0.62,7,False
 41,246,Nagaland,Mokokchung,60.9,57.1871,63.2808,B3,0.545,7,False
 42,482,Maharashtra,Mumbai,62.5,60.0982,65.1467,B3,0.935,7,False
@@ -60,11 +60,11 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 59,242,Arunachal Pradesh,West Kameng,63.7,59.8596,66.4517,B3,0.93,7,False
 60,601,Puducherry,Yanam,60.7,58.0726,63.7045,B3,0.61,6,False
 61,27,Punjab,Amritsar,55.4,52.1681,59.4004,B4,0.02,8,False
-62,525,Karnataka,Bangalore,59.1,56.2208,60.996,B4,0.15,7,False
+62,525,Karnataka,Bangalore,59.1,56.2208,60.996,B4,0.155,7,False
 63,252,Manipur,Bishnupur,56,53.5729,58.6636,B4,0.005,7,False
 64,77,NCT Delhi,Central,55.9,52.5309,59.5401,B4,0.015,7,False
 65,16,Himachal Pradesh,Chamba,60.3,57.6384,62.861,B4,0.455,7,False
-66,532,Karnataka,Chikmagalur,60.7,58.1427,62.2961,B4,0.52,7,False
+66,532,Karnataka,Chikmagalur,60.7,58.1427,62.2961,B4,0.525,7,False
 67,503,Andhra Pradesh,Chittoor,59.5,57.2646,62.3522,B4,0.335,8,False
 68,570,Tamil Nadu,Cuddalore,57.3,54.5967,59.9058,B4,0.02,7,False
 69,350,Odisha,Cuttack,56.5,53.3088,59.1033,B4,0.01,7,False
@@ -74,9 +74,9 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 73,505,Andhra Pradesh,East Godavari,59.4,56.7559,61.7893,B4,0.245,7,False
 74,573,Tamil Nadu,Erode,59.9,57.0162,62.5347,B4,0.395,7,False
 75,354,Odisha,Ganjam,59.1,56.013,61.517,B4,0.13,7,False
-76,506,Andhra Pradesh,Guntur,58.7,56.178,60.9523,B4,0.095,7,False
+76,506,Andhra Pradesh,Guntur,58.7,56.178,60.9523,B4,0.1,7,False
 77,17,Himachal Pradesh,Hamirpur,59.4,55.8297,62.4328,B4,0.285,7,False
-78,539,Karnataka,Hassan,60,57.3018,61.6049,B4,0.325,7,False
+78,539,Karnataka,Hassan,60,57.3018,61.6049,B4,0.33,7,False
 79,507,Telangana,Hyderabad,58,55.5667,60.8174,B4,0.065,7,False
 80,255,Manipur,Imphal East,58.2,55.492,60.7871,B4,0.1,7,False
 81,355,Odisha,Jagatsinghapur,61,58.6145,62.9675,B4,0.64,7,False
@@ -84,7 +84,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 83,574,Tamil Nadu,Kancheepuram,59.6,56.8218,62.252,B4,0.3,7,False
 84,18,Himachal Pradesh,Kangra,57.6,54.2478,61.8166,B4,0.11,7,False
 85,509,Telangana,Khammam,57.2,53.7885,59.8191,B4,0.02,7,False
-86,362,Odisha,Khordha,59.5,56.929,62.1794,B4,0.315,7,False
+86,362,Odisha,Khordha,59.5,56.929,62.1794,B4,0.32,7,False
 87,263,Mizoram,Kolasib,58.6,55.8429,61.3113,B4,0.105,7,False
 88,315,West Bengal,Kolkata,57.3,54.5451,60.1134,B4,0.025,7,False
 89,20,Himachal Pradesh,Kullu,57,53.5473,59.0987,B4,0.01,7,False
@@ -95,7 +95,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 94,578,Tamil Nadu,Madurai,58.2,55.5505,60.9433,B4,0.095,7,False
 95,599,Puducherry,Mahe,59.1,56.6218,62.0246,B4,0.265,6,False
 96,22,Himachal Pradesh,Mandi,59.2,55.3983,62.3647,B4,0.275,7,False
-97,544,Karnataka,Mandya,58.5,55.4804,61.1958,B4,0.125,7,False
+97,544,Karnataka,Mandya,58.5,55.4804,61.1958,B4,0.13,7,False
 98,483,Maharashtra,Mumbai Suburban,59.1,56.6294,61.821,B4,0.21,7,False
 99,579,Tamil Nadu,Nagapattinam,56.1,53.3552,58.7071,B4,0.01,7,False
 100,298,Assam,Nalbari,57.2,54.7776,59.1831,B4,0.005,7,False
@@ -109,7 +109,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 108,369,Odisha,Puri,58.4,55.7927,60.5214,B4,0.05,7,False
 109,583,Tamil Nadu,Ramanathapuram,58,55.5351,60.6608,B4,0.09,7,False
 110,518,Telangana,Ranga Reddy,57.3,54.8147,60.2225,B4,0.03,7,False
-111,492,Maharashtra,Ratnagiri,59.6,57.4491,61.9443,B4,0.355,7,False
+111,492,Maharashtra,Ratnagiri,59.6,57.4491,61.9443,B4,0.36,7,False
 112,42,Punjab,Rupnagar,56.9,53.1529,60.5999,B4,0.06,7,False
 113,608,Punjab,Sahibzada Ajit Singh Nagar,57.8,54.2001,62.4612,B4,0.155,7,False
 114,40,Punjab,Shahid Bhagat Singh Nagar,58.5,54.1478,61.8993,B4,0.215,6,False
@@ -121,14 +121,14 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 120,83,NCT Delhi,South,59.1,55.0982,62.7878,B4,0.36,7,False
 121,519,Andhra Pradesh,Srikakulam,58.4,55.6198,60.9813,B4,0.1,7,False
 122,13,Jammu And Kashmir,Srinagar,57.5,54.465,59.7892,B4,0.02,8,False
-123,459,Gujarat,Surat,60.5,57.3238,62.8841,B4,0.475,8,False
+123,459,Gujarat,Surat,60.5,57.3238,62.8841,B4,0.48,8,False
 124,587,Tamil Nadu,The Nilgiris,59.9,56.9801,62.5633,B4,0.43,7,False
 125,588,Tamil Nadu,Theni,58.5,55.5162,61.3124,B4,0.095,7,False
-126,589,Tamil Nadu,Thiruvallur,60.3,57.7449,62.9626,B4,0.485,7,False
+126,589,Tamil Nadu,Thiruvallur,60.3,57.7449,62.9626,B4,0.49,7,False
 127,594,Tamil Nadu,Thoothukkudi,59.1,56.6568,61.7707,B4,0.2,7,False
 128,591,Tamil Nadu,Tiruchirappalli,58.5,55.7417,61.1349,B4,0.14,7,False
 129,592,Tamil Nadu,Tirunelveli,59.9,57.0542,62.5814,B4,0.39,7,False
-130,634,Tamil Nadu,Tiruppur,58.9,56.3949,61.3355,B4,0.15,7,False
+130,634,Tamil Nadu,Tiruppur,58.9,56.3949,61.3355,B4,0.155,7,False
 131,240,Arunachal Pradesh,Upper Siang,56.6,54.4529,59.0154,B4,0.005,6,False
 132,550,Karnataka,Uttara Kannada,56.9,54.2287,59.594,B4,0.03,7,False
 133,520,Andhra Pradesh,Visakhapatnam,59.9,57.4071,62.6531,B4,0.41,7,False
@@ -191,7 +191,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 190,514,Telangana,Nalgonda,53.1,50.5594,55.4693,B5,0,7,False
 191,453,Gujarat,Navsari,53.7,51.2212,56.1394,B5,0,7,False
 192,516,Telangana,Nizamabad,52.7,49.8151,55.2182,B5,0,7,False
-193,632,Andaman And Nicobar Islands,North  AND Middle Andaman,52.7,50.0736,55.2063,B5,0,7,False
+193,632,Andaman And Nicobar Islands,North  AND Middle Andaman,53.3,50.9231,55.3334,B5,0,7,False
 194,71,Haryana,Panipat,51,47.653,54.8427,B5,0,8,False
 195,41,Punjab,Patiala,54.8,50.3143,58.3123,B5,0,8,False
 196,248,Nagaland,Phek,53.6,50.8152,56.3171,B5,0,7,False
@@ -496,7 +496,7 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 495,192,Bihar,Bhagalpur,32.8,29.2662,36.9885,B9,0,7,False
 496,91,Rajasthan,Bharatpur,35.6,32.0886,39.344,B9,0,7,False
 497,395,Madhya Pradesh,Bhind,33.3,30.9565,35.9796,B9,0,7,False
-498,636,Chhattisgarh,Bijapur,34.7,32.3908,37.4865,B9,0,7,False
+498,636,Chhattisgarh,Bijapur,35.7,33.429,38.5247,B9,0,7,False
 499,134,Uttar Pradesh,Bulandshahr,34.5,31.1872,37.9888,B9,0,8,False
 500,94,Rajasthan,Bundi,35.3,31.9951,38.4793,B9,0,7,False
 501,397,Madhya Pradesh,Burhanpur,35.3,31.7286,38.5323,B9,0,7,False
@@ -666,12 +666,12 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 665,681,Telangana,Jagitial,52.7,49.4995,56.0591,,0,5,False
 666,522,Telangana,Warangal Rural,52.6,49.2342,54.9871,,0,5,False
 667,680,Telangana,Nirmal,52.4,48.8696,55.6013,,0,5,False
-668,690,Telangana,Bhadradri Kothagudem,52,48.6995,55.1796,,0,5,False
-669,691,Telangana,Sangareddy,51.8,48.1647,54.9065,,0,5,False
-670,646,Chhattisgarh,Balod,51.4,46.7066,54.8582,,0,5,False
-671,666,Arunachal Pradesh,Longding,51.2,46.3165,54.6188,,0,4,False
-672,676,Gujarat,Botad,51.1,48.1674,54.9089,,0,5,False
-673,710,Assam,West Karbi Anglong,50.9,46.0543,55.4281,,0,5,False
+668,691,Telangana,Sangareddy,51.8,48.1647,54.9065,,0,5,False
+669,646,Chhattisgarh,Balod,51.4,46.7066,54.8582,,0,5,False
+670,666,Arunachal Pradesh,Longding,51.2,46.3165,54.6188,,0,4,False
+671,676,Gujarat,Botad,51.1,48.1674,54.9089,,0,5,False
+672,710,Assam,West Karbi Anglong,50.9,46.0543,55.4281,,0,5,False
+673,690,Telangana,Bhadradri Kothagudem,50.7,47.387,53.8671,,0,5,False
 674,693,Telangana,Wanaparthy,50.7,47.3462,53.6481,,0,5,False
 675,688,Telangana,Mahabubabad,50.1,46.6033,52.7092,,0,5,False
 676,651,Punjab,Fazilka,49.9,45.6456,54.0971,,0,5,False
@@ -693,13 +693,13 @@ display_order,lgd,state,district,score_default,interval_low,interval_high,band,t
 692,705,Assam,Biswanath,44.7,41.2938,47.8166,,0,5,False
 693,658,Meghalaya,South West Khasi Hills,44.4,41.318,47.7279,,0,5,False
 694,643,Chhattisgarh,Kodagaon,43.9,38.6982,48.2502,,0,5,False
-695,642,Chhattisgarh,Sukma,43.3,38.5319,47.6691,,0,5,False
-696,671,NCT Delhi,Shahdara,43.1,36.8684,49.9803,,0,4,False
-697,644,Chhattisgarh,Baloda Bazar,42.7,37.4671,46.5856,,0,5,False
-698,672,Gujarat,Aravali,41.9,39.2798,44.7087,,0,5,False
-699,656,Meghalaya,North Garo Hills,41,38.1785,44.1446,,0,5,False
-700,660,Uttar Pradesh,Shamli,40.4,34.7472,45.1843,,0,5,False
-701,661,Uttar Pradesh,Hapur,40.1,34.7353,46.0111,,0,5,False
+695,671,NCT Delhi,Shahdara,43.1,36.8684,49.9803,,0,4,False
+696,644,Chhattisgarh,Baloda Bazar,42.7,37.4671,46.5856,,0,5,False
+697,672,Gujarat,Aravali,41.9,39.2798,44.7087,,0,5,False
+698,656,Meghalaya,North Garo Hills,41,38.1785,44.1446,,0,5,False
+699,660,Uttar Pradesh,Shamli,40.4,34.7472,45.1843,,0,5,False
+700,661,Uttar Pradesh,Hapur,40.1,34.7353,46.0111,,0,5,False
+701,642,Chhattisgarh,Sukma,40,36.8533,43.4691,,0,5,False
 702,668,Gujarat,Chhota Udaipur,39.5,36.7212,43.0916,,0,5,False
 703,640,Uttar Pradesh,Amethi,38.7,33.3194,44.0387,,0,5,False
 704,275,Meghalaya,West Jaintia Hills,37.9,35.1208,41.3185,,0,5,False

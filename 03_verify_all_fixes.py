@@ -203,8 +203,25 @@ _kms = [c.get("km") for c in ((r.get("climate") or {}) for r in DATA["districts"
 check("P0-16", "Every assigned station is within 200 km", bool(_kms) and max(_kms) <= 200,
       f"n={len(_kms)} max_km={max(_kms) if _kms else None}")
 _nogeo = sum(1 for s in WMO if s.get("lat") is None or s.get("lon") is None)
-check("P0-17", "src/wmo.json carries real coordinates for at least 350 stations", len(WMO) - _nogeo >= 350,
+check("P0-17", "every station in src/wmo.json carries real coordinates from the IMD PDF", _nogeo == 0 and len(WMO) >= 350,
       f"stations={len(WMO)} geocoded={len(WMO) - _nogeo}")
+
+_clim = json.load(open(os.path.join(ROOT, "src", "climate_by_lgd.json"), encoding="utf-8"))["districts"]
+_d709 = json.load(open(os.path.join(ROOT, "data", "data_709.json"), encoding="utf-8"))["districts"]
+_nomatch = [(r["state"], r["district"]) for r in _d709
+            if str(r.get("lgd")) not in _clim]
+_drift = [(r["district"], (r.get("climate") or {}).get("station"), (r.get("climate") or {}).get("km"),
+           _clim[str(r["lgd"])]["station"], _clim[str(r["lgd"])]["km"])
+          for r in _d709 if str(r.get("lgd")) in _clim
+          and ((r.get("climate") or {}).get("station") != _clim[str(r["lgd"])]["station"]
+               or (r.get("climate") or {}).get("km") != _clim[str(r["lgd"])]["km"])]
+check("P0-20", "every district in data_709.json matches its climate_by_lgd.json station and km",
+      not _nomatch and not _drift, f"no_entry={len(_nomatch)} {_nomatch[:3]} drift={len(_drift)} {_drift[:3]}")
+
+_stations_geo = {s["station"] for s in WMO if s.get("lat") and s.get("lon")}
+_bad_ref = sorted({v["station"] for v in _clim.values()} - _stations_geo)
+check("P0-21", "every station named in climate_by_lgd.json exists in src/wmo.json with coordinates",
+      not _bad_ref, f"referenced={len({v['station'] for v in _clim.values()})} ungeocoded_refs={_bad_ref[:5]}")
 
 # ---- the published ranking carries the same banding rule as the page
 _pub = list(csv.DictReader(open("data/published_ranking_709.csv", encoding="utf-8")))
