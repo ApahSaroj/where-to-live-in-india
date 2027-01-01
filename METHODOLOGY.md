@@ -60,7 +60,7 @@ Three parts, renormalised over whichever parts a district has:
 
 Census 2011 tap coverage is not part of the water score. It is an indicator inside **housing**, where it describes the household's main water source in 2011. The two are different questions and are kept apart deliberately.
 
-There is one inconsistency to resolve in the page text, recorded here rather than hidden: the worked example in the answer block names iron, arsenic and uranium as the contaminants this extract assays, while the dimension note names nitrate, fluoride, arsenic, iron and uranium. The sample table carries 26 chemical parameters and the exceedance share is computed across the set the extract retains. The dimension note is the accurate one; the worked example understates it.
+Three contaminants carry data: iron, arsenic and uranium. The nitrate and fluoride columns exist in the source files and are empty on all 174,635 rows, so no exceedance share can be computed for them and they are not claimed. The limits applied are the BIS IS 10500:2012 ceilings: iron 0.3 mg/L, arsenic 0.01 mg/L, uranium 0.03 mg/L. A sample with no assay is not evidence of safety, so a district's rate is computed only over samples that actually carry a result.
 
 ### The composite
 

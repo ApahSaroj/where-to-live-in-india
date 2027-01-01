@@ -53,6 +53,10 @@ AIR_OLD = 'No 2024 city figure obtained'
 AIR_NEW = 'No air monitor figure (2021 or 2024) for this district'
 
 
+WATER_OLD = 'the BIS permissible limit for at least one of nitrate, fluoride, arsenic, iron or uranium'
+WATER_NEW = 'the BIS permissible limit for at least one of iron, arsenic or uranium'
+
+
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
     html = _one(html, RANK_OLD, RANK_NEW)
@@ -61,5 +65,7 @@ def apply(html, js, css):
     html = _one(html, PREV_OLD, PREV_NEW)
     html = _one(html, SEC_OLD, SEC_NEW)
     html = _one(html, SHRINK_OLD, SHRINK_NEW)
+    if WATER_OLD in html:
+        html = html.replace(WATER_OLD, WATER_NEW)
     js = _one(js, AIR_OLD, AIR_NEW)
     return html, js, css
