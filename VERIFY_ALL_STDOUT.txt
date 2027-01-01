@@ -1,6 +1,7 @@
-VERIFY ALL - raw stdout, branch fix/forensic-audit-v1, HEAD 2773aee
+VERIFY ALL - raw stdout for branch fix/forensic-audit-v1
+tree: 961e26b (this log file is committed immediately after; no code changed between the runs and that commit)
 page built from src via npx esbuild src/main.tsx --bundle --format=iife --target=es2020 --outfile=docs/main.js
-generated 2027-01-01T16:40:05+05:30
+generated 2027-01-01T16:46:33+05:30
 
 === 03_verify_all_fixes.py ===
 PASS [P0-1] Unique non-null LGD keys (no undivided parents in active frame): active=707, parents=2, dup_or_null_lgds={}
@@ -38,6 +39,22 @@ Gate D: 5 pass, 0 fail
 Gate M: 1 pass, 0 fail
 Gate R: 2 pass, 0 fail
 31 of 31 checks pass, 0 fail
+
+=== reproduce.py run 1 ===
+districts rebuilt: 707
+payload sha256: b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba
+manifest seal: 05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418
+OK: 18 inputs verified, 707 districts, 707 with a score
+
+=== reproduce.py run 2 ===
+districts rebuilt: 707
+payload sha256: b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba
+manifest seal: 05b04ba82896de86225d2d85b88b8a2f89022cacddb57a7e444d5fda22782418
+OK: 18 inputs verified, 707 districts, 707 with a score
+
+=== byte comparison of the two runs ===
+data/data_709.json: identical (b75aaae6ed258ac42e6209de2a51e43728c4611220e2c2210947df92daf7bdba)
+src/manifest.json: identical
 
 The DOM suite's heavy blocks are not guarded by its gate-list argument, so it is run in three invocations.
 Every gate's own PASS line is below; nothing is summarised.
