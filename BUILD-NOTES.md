@@ -1,0 +1,49 @@
+# Build path, as of generation 43
+
+make_source.py builds the page. Read this before editing anything.
+
+## Where the markup comes from
+
+The markup is src/base_v35.html, the exact markup of generation 35. SKIP_EDITS defaults to True.
+With SKIP_EDITS on, the html half of src/editorial.py is bypassed; only its js entries still run.
+That chain is what broke during the readability pass, so it is kept out of the path.
+
+## What runs after it
+
+1. src/repair_blocks.py restores blocks the old chain used to produce.
+2. src/rewrites.py, rewrites2.py, rewrites3.py, rewrites4.py, rewrites5.py apply the prose
+   rewrites. Each asserts it matches exactly once, so a miss stops the build.
+3. The layout pass labels and stacks tables with more than three columns, and appends the
+   style block.
+4. The fold pass puts the method statement and the method appendix behind summary lines.
+5. src/intro_block.py adds the introduction and the beta notice, and the section order is
+   rebuilt from an explicit list: ask, s1, mapsec, s2 to s8, econ, s9, limits, reading,
+   methodstatement, bmad, declarations.
+6. src/bmad_section.py holds the appendix. It is generated from the published page, not typed,
+   so regenerate it if the tickets change.
+7. The runtime gets MAP_PATHS, MANIFEST and the stackWideTables helper with a mutation
+   observer, so tables built at render time are labelled too.
+
+## Verification
+
+Workspace box: /tmp/bmad_tests.js is the seventeen-ticket suite, /tmp/t17_stack.js the wide
+table test, /tmp/measure.py the sentence length and Flesch measurement, /tmp/vcheck.js the
+harness that runs them signed out, /tmp/vshot6.js and /tmp/vshot8.js element screenshots.
+
+Rule in force: no claim of passing without running the suite against the revision being
+described, in the same message as the claim.
+
+## Batch 1 on fix/pmo-audit-gates
+
+- `src/make_map.py` keys polygons by LGD code where it is greater than zero and by
+  `X-<state>-<name>` where it is zero, so the two code-0 districts no longer collide.
+  It also adds `PARENT-522-686` and `PARENT-275-657`, the union outlines of the two
+  undivided districts, listed in `src/map_paths.json` under `kinds`.
+- `src/lgd_codes.json` carries the alias entries for Warangal Urban (686) and Warangal
+  Rural (522) and a `parent` list for the two undivided rows.
+- `rebuild_data.py` writes `mapkey` and `parent_of` on every row and keeps parents out
+  of the code dedup.
+- `src/editorial.py` holds the renderMap change: parent outlines dashed, uncovered
+  polygons titled, legend counts the uncovered.
+- Changing `src/lgd_codes.json` or `src/map_paths.json` requires updating their hashes
+  in `src/manifest.json`, or the build refuses with a manifest mismatch.

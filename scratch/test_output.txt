@@ -13,7 +13,7 @@ PASS  B  B0 how many districts carry no air measurement at all
 FAIL  B  B1 an air floor does not admit districts with no air measurement
         629 districts with no air measurement survive an air floor of 50, e.g. Siang, Kanniyakumari, Aizawl, Alappuzha, South Goa; appRuntime.ts:586 and :593 skip the floor when dimScore() returns null
 FAIL  B  B2 a water floor does not admit districts with no water measurement
-        44 districts with no water measurement survive a water floor of 50, e.g. Siang, Yanam, Imphal West, Ramanagara, Mahe; same null-skip at appRuntime.ts:586
+        43 districts with no water measurement survive a water floor of 50, e.g. Siang, Yanam, Imphal West, Ramanagara, Mahe; same null-skip at appRuntime.ts:586
 FAIL  B  B3 a district with no air is flagged as unverified rather than shown as clean
         Siang has no air figure but its row shows a score of 81.0 and no unverified flag; the chip reads "no figure" only inside the expanded detail (appRuntime.ts:641-644)
 FAIL  B  B4 a missing dimension renormalises the score instead of lowering it
@@ -38,20 +38,23 @@ FAIL  C  C8 the water row prints the sample-year range the data actually has
         the row prints "1961 to 2025"; the cached 174,635 samples run 2000 to 2025 (base_v35.html, ground water quality row)
 
 === GATE D: LGD join and split districts ===
-FAIL  D  D1 every district in the data carries an LGD code that exists in the boundary file
-        3 districts have no LGD code (Jaintia Hills, Warangal Rural, Warangal Urban), 0 carry a code absent from the boundary file
+PASS  D  D1 every district resolves to a polygon through an explicit key
+        709 districts, every one keyed and drawn; 2 are undivided parents drawn as outlines (Warangal -> PARENT-522-686, Jaintia Hills -> PARENT-275-657)
 PASS  D  D2 matched LGD codes stay inside the district's own state
-        no code crosses a state line; 96 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon
+        no code crosses a state line; 98 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon
 PASS  D  D3 post-2011 districts carrying Census 2011 figures
-        73 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 30, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3
+        75 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 32, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3
 PASS  D  D4 split districts inherit by duplication, not by re-derivation
         no duplicated Census rows
-FAIL  D  D5 no two boundary polygons collide on one map key
-        785 boundary rows produce 784 map paths; 2 rows carry dist_lgd 0 (Muzaffarabad, Mirpur) so they share one key and only the last survives, which removes one claimed polygon from the national outline (make_map.py: shapes[int(l)] = geom)
+PASS  D  D5 no two boundary polygons share one map key
+        785 register polygons with distinct keys, plus 2 parent outlines (PARENT-522-686, PARENT-275-657); the 2 code-0 rows (Muzaffarabad, Mirpur) each have their own key
+PASS  M  M1 the map draws every polygon and names the uncovered ones
+        787 polygons drawn, 2 parent outlines, 78 marked as no public survey coverage
 
 === SUMMARY ===
 Gate A: 0 pass, 3 fail
 Gate B: 1 pass, 4 fail
 Gate C: 2 pass, 6 fail
-Gate D: 3 pass, 2 fail
-6 of 21 checks pass, 15 fail
+Gate D: 5 pass, 0 fail
+Gate M: 1 pass, 0 fail
+9 of 22 checks pass, 13 fail

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T21:51:14.377Z",
+ "generated": "2027-01-01T00:47:26.636Z",
  "results": [
   {
    "gate": "A",
@@ -35,7 +35,7 @@
    "gate": "B",
    "name": "B2 a water floor does not admit districts with no water measurement",
    "pass": false,
-   "detail": "44 districts with no water measurement survive a water floor of 50, e.g. Siang, Yanam, Imphal West, Ramanagara, Mahe; same null-skip at appRuntime.ts:586"
+   "detail": "43 districts with no water measurement survive a water floor of 50, e.g. Siang, Yanam, Imphal West, Ramanagara, Mahe; same null-skip at appRuntime.ts:586"
   },
   {
    "gate": "B",
@@ -99,21 +99,21 @@
   },
   {
    "gate": "D",
-   "name": "D1 every district in the data carries an LGD code that exists in the boundary file",
-   "pass": false,
-   "detail": "3 districts have no LGD code (Jaintia Hills, Warangal Rural, Warangal Urban), 0 carry a code absent from the boundary file"
+   "name": "D1 every district resolves to a polygon through an explicit key",
+   "pass": true,
+   "detail": "709 districts, every one keyed and drawn; 2 are undivided parents drawn as outlines (Warangal -> PARENT-522-686, Jaintia Hills -> PARENT-275-657)"
   },
   {
    "gate": "D",
    "name": "D2 matched LGD codes stay inside the district's own state",
    "pass": true,
-   "detail": "no code crosses a state line; 96 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon"
+   "detail": "no code crosses a state line; 98 districts carry a different spelling or a post-2011 rename in the register, e.g. Nicobar -> Nicobars, South Andaman -> South Andamans, Sri Potti Sriramulu Nellore -> Spsr Nellore, Visakhapatnam -> Visakhapatanam, Kamrup Metropolitan -> Kamrup Metro, Morigaon -> Marigaon"
   },
   {
    "gate": "D",
    "name": "D3 post-2011 districts carrying Census 2011 figures",
    "pass": true,
-   "detail": "73 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 30, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3"
+   "detail": "75 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 32, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3"
   },
   {
    "gate": "D",
@@ -123,9 +123,15 @@
   },
   {
    "gate": "D",
-   "name": "D5 no two boundary polygons collide on one map key",
-   "pass": false,
-   "detail": "785 boundary rows produce 784 map paths; 2 rows carry dist_lgd 0 (Muzaffarabad, Mirpur) so they share one key and only the last survives, which removes one claimed polygon from the national outline (make_map.py: shapes[int(l)] = geom)"
+   "name": "D5 no two boundary polygons share one map key",
+   "pass": true,
+   "detail": "785 register polygons with distinct keys, plus 2 parent outlines (PARENT-522-686, PARENT-275-657); the 2 code-0 rows (Muzaffarabad, Mirpur) each have their own key"
+  },
+  {
+   "gate": "M",
+   "name": "M1 the map draws every polygon and names the uncovered ones",
+   "pass": true,
+   "detail": "787 polygons drawn, 2 parent outlines, 78 marked as no public survey coverage"
   }
  ]
 }

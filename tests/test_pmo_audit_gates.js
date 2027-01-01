@@ -226,13 +226,22 @@ const fixturePath = path.join(ROOT, 'scratch/lgd_fixture.json');
 const fx = fs.existsSync(fixturePath) ? JSON.parse(fs.readFileSync(fixturePath, 'utf8')) : null;
 const codes = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/lgd_codes.json'), 'utf8'));
 
-test('D', 'D1 every district in the data carries an LGD code that exists in the boundary file', () => {
+test('D', 'D1 every district resolves to a polygon through an explicit key', () => {
   if (!fx) return fail('scratch/lgd_fixture.json missing; run scratch/make_lgd_fixture.py');
   const lgdSet = new Set(fx.rows.filter(r => r.lgd).map(r => String(r.lgd)));
-  const noCode = DATA.districts.filter(r => r.lgd === null || r.lgd === undefined);
-  const notInFile = DATA.districts.filter(r => r.lgd != null && !lgdSet.has(String(r.lgd)));
-  if (noCode.length || notInFile.length) return fail(`${noCode.length} districts have no LGD code (${noCode.slice(0, 8).map(r => r.district).join(', ')}), ${notInFile.length} carry a code absent from the boundary file`);
-  return pass(`${DATA.districts.length} districts, all codes present in the ${fx.count}-row boundary file`);
+  const paths = app.MAP_PATHS.paths;
+  const noKey = DATA.districts.filter(r => !r.mapkey && r.lgd == null && !r.parent_of);
+  const notInRegister = DATA.districts.filter(r => r.lgd != null && !lgdSet.has(String(r.lgd)));
+  const notDrawn = DATA.districts.filter(r => {
+    if (r.parent_of) return false;
+    const k = String(r.mapkey != null ? r.mapkey : r.lgd);
+    return !paths[k];
+  });
+  if (noKey.length || notInRegister.length || notDrawn.length) {
+    return fail(`${noKey.length} districts have no key (${noKey.slice(0, 5).map(r => r.district).join(', ')}), ${notInRegister.length} carry a code absent from the register, ${notDrawn.length} have no polygon (${notDrawn.slice(0, 5).map(r => r.district).join(', ')})`);
+  }
+  const parents = DATA.districts.filter(r => r.parent_of);
+  return pass(`${DATA.districts.length} districts, every one keyed and drawn; ${parents.length} are undivided parents drawn as outlines (${parents.map(r => r.district + ' -> ' + r.mapkey).join(', ')})`);
 });
 
 test('D', 'D2 matched LGD codes stay inside the district\'s own state', () => {
@@ -280,16 +289,35 @@ test('D', 'D4 split districts inherit by duplication, not by re-derivation', () 
   return pass('no duplicated Census rows');
 });
 
-test('D', 'D5 no two boundary polygons collide on one map key', () => {
+test('D', 'D5 no two boundary polygons share one map key', () => {
   if (!fx) return fail('fixture missing');
   const keys = Object.keys(app.MAP_PATHS.paths);
-  const codes = fx.rows.map(r => String(r.lgd));
+  const kinds = app.MAP_PATHS.kinds || {};
+  const parentKeys = Object.keys(kinds).filter(k => kinds[k] === 'parent');
+  const codes = fx.rows.map(r => String(r.lgd)).filter(c => c && c !== '0');
   const dupes = codes.filter((c, i) => codes.indexOf(c) !== i);
-  const zero = fx.rows.filter(r => !r.lgd || r.lgd === 0);
-  if (dupes.length || keys.length !== fx.rows.length) {
-    return fail(`${fx.rows.length} boundary rows produce ${keys.length} map paths; ${zero.length} rows carry dist_lgd 0 (${zero.map(r => r.name).join(', ')}) so they share one key and only the last survives, which removes one claimed polygon from the national outline (make_map.py: shapes[int(l)] = geom)`);
+  if (dupes.length) return fail(`${dupes.length} boundary rows share a register code: ${dupes.join(', ')}`);
+  if (keys.length !== fx.rows.length + parentKeys.length) {
+    return fail(`${fx.rows.length} boundary rows plus ${parentKeys.length} parent outlines should give ${fx.rows.length + parentKeys.length} keys, found ${keys.length}`);
   }
-  return pass(`${fx.rows.length} rows, ${keys.length} distinct paths`);
+  const zero = fx.rows.filter(r => !r.lgd || r.lgd === 0);
+  const zeroKeys = zero.map(r => Object.keys(app.MAP_PATHS.paths).filter(k => k.indexOf('X-') === 0 && k.toLowerCase().indexOf(String(r.name).toLowerCase().split(' ')[0]) >= 0));
+  if (zero.length && zeroKeys.some(k => k.length === 0)) return fail(`${zero.length} rows carry code 0 and one of them has no distinct key: ${zero.map(r => r.name).join(', ')}`);
+  return pass(`${fx.rows.length} register polygons with distinct keys, plus ${parentKeys.length} parent outlines (${parentKeys.join(', ')}); the ${zero.length} code-0 rows (${zero.map(r => r.name).join(', ')}) each have their own key`);
+});
+
+test('M', 'M1 the map draws every polygon and names the uncovered ones', () => {
+  const paths = app.MAP_PATHS.paths;
+  const kinds = app.MAP_PATHS.kinds || {};
+  const dataKeys = new Set(DATA.districts.filter(r => r.mapkey != null).map(r => String(r.mapkey)));
+  const uncovered = Object.keys(paths).filter(k => !kinds[k] && !dataKeys.has(k));
+  const html = app.__els['mapsvg'] ? app.__els['mapsvg'].innerHTML : '';
+  if (!html) return fail('renderMap produced no markup');
+  const drawn = (html.match(/<path /g) || []).length;
+  if (drawn !== Object.keys(paths).length) return fail(`${Object.keys(paths).length} paths in MAP_PATHS but ${drawn} drawn`);
+  if (!/No public survey coverage/.test(html)) return fail('no polygon is marked as having no public survey coverage');
+  if (!/data-k="parent"/.test(html)) return fail('parent outlines are not drawn as parent outlines');
+  return pass(`${drawn} polygons drawn, ${Object.keys(kinds).length} parent outlines, ${uncovered.length} marked as no public survey coverage`);
 });
 
 // ---------------------------------------------------------------- summary

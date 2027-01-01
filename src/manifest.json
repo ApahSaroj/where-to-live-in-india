@@ -1,0 +1,104 @@
+{
+ "generated": "2027-01-01T02:07:00",
+ "entries": [
+  {
+   "file": "cgwb2025.pdf",
+   "path": "/downloads/cgwb2025.pdf",
+   "publisher": "Central Ground Water Board, National Compilation on Dynamic Ground Water Resources of India 2025",
+   "retrieved": "2027-01-01",
+   "bytes": 10954273,
+   "sha256": "f2453ccf635761707926610e5d96300ae0ab1abf748a860bc3b3a998a32f7b8a",
+   "note": "Stage of extraction, Annexure II"
+  },
+  {
+   "file": "gw_quality_by_code.csv",
+   "path": "/downloads/gw_quality_by_code.csv",
+   "publisher": "Derived from the National Water Data Portal CGWB water-quality collection (62 state files)",
+   "retrieved": "2027-01-01",
+   "bytes": 15442,
+   "sha256": "8007c0dbce641ef7b6503b1fee54ca84fab156938b2f6d3d4cb5c26b217b5b3d",
+   "note": "Per-district sample counts and exceedance shares"
+  },
+  {
+   "file": "LGD_Districts.parquet",
+   "path": "/downloads/LGD_Districts.parquet",
+   "publisher": "Local Government Directory district boundaries, published by ramSeraph, CC0, attribute Datameet",
+   "retrieved": "2027-01-01",
+   "bytes": 34454472,
+   "sha256": "3482b2d53e42a62b80fa36b156995ddee8a33e6c73c8c2b2764084234967571a",
+   "note": "District polygons, simplified for the map"
+  },
+  {
+   "file": "FHTC state reports (34 files)",
+   "path": "/downloads/jjm/",
+   "publisher": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti, Jal Jeevan Mission",
+   "retrieved": "2027-01-01",
+   "bytes": 316297750,
+   "sha256": "60568c237a297d93078bae27f7439de631a10bb16f671779d58958a0ce3fbd0b",
+   "note": "Combined hash over the sorted per-file hashes"
+  },
+  {
+   "file": "where-to-live-d65cb912.html",
+   "path": "/downloads/where-to-live-d65cb912.html",
+   "publisher": "The user's own build of the app",
+   "retrieved": "2026-12-31",
+   "bytes": 545408,
+   "sha256": "29f567ef39a032f2b5c1b7f4d77ac295e2582b9833948b92060fd876f748753e",
+   "note": "Base markup and script"
+  },
+  {
+   "file": "src/water.json",
+   "path": "/downloads/wtl-app/src/water.json",
+   "publisher": "Derived in this build",
+   "retrieved": "2027-01-01",
+   "bytes": 46539,
+   "sha256": "2868fdea25994524f24a2fbf8c196f102167cc02b356c5e2e450e9467917abf3",
+   "note": "Derived from cgwb2025.pdf"
+  },
+  {
+   "file": "src/water_quality.json",
+   "path": "/downloads/wtl-app/src/water_quality.json",
+   "publisher": "Derived in this build",
+   "retrieved": "2027-01-01",
+   "bytes": 20119,
+   "sha256": "43cb1b3ae4294c4d6d3483742717b2931864bb1cfac809b99bfaac648dcfbb5d",
+   "note": "Derived from gw_quality_by_code.csv"
+  },
+  {
+   "file": "src/jjm_tap.json",
+   "path": "/downloads/wtl-app/src/jjm_tap.json",
+   "publisher": "Derived in this build",
+   "retrieved": "2027-01-01",
+   "bytes": 5501,
+   "sha256": "8fc5c7a435f3fb5d11e1801097198460700a873a4fbf5dcf9bd1ae46059b16d0",
+   "note": "Derived from the FHTC state reports"
+  },
+  {
+   "file": "src/lgd_codes.json",
+   "path": "/downloads/wtl-app/src/lgd_codes.json",
+   "publisher": "Derived in this build",
+   "retrieved": "2027-01-01",
+   "bytes": 111849,
+   "sha256": "35a1e3a9b3634deadbc58267e4d7f0b07df3efa1d680b90ed8067929c566941b",
+   "note": "District to LGD code match"
+  },
+  {
+   "file": "src/lgd_neighbours.json",
+   "path": "/downloads/wtl-app/src/lgd_neighbours.json",
+   "publisher": "Derived in this build",
+   "retrieved": "2027-01-01",
+   "bytes": 27613,
+   "sha256": "97d388d06d7b2db0ebd515bfc0119059da2a6a64174b325c3843c815e8652a87",
+   "note": "Adjacency from the LGD boundaries"
+  },
+  {
+   "file": "src/map_paths.json",
+   "path": "/downloads/wtl-app/src/map_paths.json",
+   "publisher": "Derived in this build",
+   "retrieved": "2027-01-01",
+   "bytes": 408687,
+   "sha256": "25b756601053306a132bf85a049052feb771510ef99a12ea8c5188b83d580305",
+   "note": "Simplified polygons"
+  }
+ ]
+}
