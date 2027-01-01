@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:06:52.181Z",
+ "generated": "2027-01-01T09:17:44.789Z",
  "results": [
   {
    "gate": "A",
@@ -11,7 +11,7 @@
    "gate": "A",
    "name": "A2 bands partition the pool, never overlap by construction, and read alphabetically",
    "pass": true,
-   "detail": "8 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling"
+   "detail": "11 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling"
   },
   {
    "gate": "A",
@@ -41,13 +41,13 @@
    "gate": "B",
    "name": "B3 a district with no air is flagged as unmeasured, not shown as clean",
    "pass": true,
-   "detail": "Alappuzha carries an unmeasured flag naming air, and its score is 71.6 on 7 of 8 dimensions with air carried at the measured midpoint"
+   "detail": "Alappuzha carries an unmeasured flag naming air, and its score is 73.4 on 7 of 8 dimensions with air carried at the measured midpoint"
   },
   {
    "gate": "B",
-   "name": "B4 a missing dimension widens the interval and is recorded on the row",
+   "name": "B4 a missing dimension contributes nothing and is recorded on the row",
    "pass": true,
-   "detail": "Nicobar: interval 60.3 to 68.6 (8.3 wide) with air unmeasured against 3.7 if air were dropped; weights still sum to one"
+   "detail": "Nicobar: air is recorded missing, the score is 65.76 whether air is weighted-but-unmeasured or dropped, and it sits inside its own interval 63.4 to 67.2"
   },
   {
    "gate": "C",

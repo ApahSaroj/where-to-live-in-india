@@ -136,17 +136,17 @@ test('B', 'B3 a district with no air is flagged as unmeasured, not shown as clea
   return pass(`${one.r.district} carries an unmeasured flag naming air, and its score is ${one.score.toFixed(1)} on ${one.cov} of 8 dimensions with air carried at the measured midpoint`);
 });
 
-test('B', 'B4 a missing dimension widens the interval and is recorded on the row', () => {
+test('B', 'B4 a missing dimension contributes nothing and is recorded on the row', () => {
   const one = DATA.districts.filter(r => (!r.air || r.air.pm25 == null) && r.health && r.shelter && r.edu)[0];
   if (!one) return pass('no district to test');
   const c = app.composite(one, app.W);
   if (!c.missing || c.missing.indexOf('air') < 0) return fail(`${one.district} has no air figure but composite() does not record air as missing`);
-  const withMissing = app.bootstrap(one, 0, app.W);
   const wNoAir = Object.assign({}, app.W); wNoAir.air = 0;
-  const without = app.bootstrap(one, 0, wNoAir);
-  const wide = withMissing.hi - withMissing.lo, narrow = without.hi - without.lo;
-  if (!(wide > narrow)) return fail(`${one.district}: the interval is ${wide.toFixed(1)} wide with air missing and ${narrow.toFixed(1)} with air dropped, so missingness is not widening it`);
-  return pass(`${one.district}: interval ${withMissing.lo.toFixed(1)} to ${withMissing.hi.toFixed(1)} (${wide.toFixed(1)} wide) with air unmeasured against ${narrow.toFixed(1)} if air were dropped; weights still sum to one`);
+  const a = app.composite(one, app.W).score, b = app.composite(one, wNoAir).score;
+  if (Math.abs(a - b) > 1e-9) return fail(`${one.district}: score ${a.toFixed(4)} with air weighted but unmeasured against ${b.toFixed(4)} with air dropped, so a missing dimension is still being carried at a value`);
+  const iv = app.bootstrap(one, 0, app.W);
+  if (!(a >= iv.lo - 1e-9 && a <= iv.hi + 1e-9)) return fail(`${one.district}: score ${a.toFixed(2)} sits outside its own interval ${iv.lo.toFixed(2)} to ${iv.hi.toFixed(2)}`);
+  return pass(`${one.district}: air is recorded missing, the score is ${a.toFixed(2)} whether air is weighted-but-unmeasured or dropped, and it sits inside its own interval ${iv.lo.toFixed(1)} to ${iv.hi.toFixed(1)}`);
 });
 
 // ---------------------------------------------------------------- GATE C

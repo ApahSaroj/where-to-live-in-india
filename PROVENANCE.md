@@ -18,7 +18,7 @@ Until 1 January 2027 `docs/main.js` was edited by hand. Each edit replaced the m
 Two rules follow, and they are not optional:
 
 - Never edit `docs/main.js`. Edit `src/` and rebuild.
-- Every deploy compares the served page's stored district scores against `data/data_709.json`, district by district, before anything cosmetic is checked. That comparison is the one that would have caught it.
+- Every deploy compares the rendered text of each row against `data/data_709.json`, district by district, all 709, before the seal string, the row count or anything cosmetic is checked. Not `window.__rows[i].r.score`, which is the payload copied into the row and therefore the payload compared with itself: the number the reader sees. That comparison is the one that would have caught it, and on 1 January 2027 it caught the same fault a second time, when the page printed a runtime score the seal did not cover for 621 districts. `COMPOSITE-RULE.md` records that fault and its fix.
 
 ## What this means for editing
 

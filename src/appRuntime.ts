@@ -372,12 +372,12 @@ function simulate(rows){
     _seed = districtSeed(rows[i].r);
     const v = new Array(D);
     for(let d=0; d<D; d++){
-      let num=0;
+      let num=0, den=0;
       DIMS.forEach(dd=>{ const wd=W[dd.k]||0; if(!wd) return;
         const s=dimScore(rows[i].r, dd.k, gauss()*J[dd.k]);
-        if(s===null){ const b=MISS_BOUNDS[dd.k]; num += wd*(b.lo + (b.hi-b.lo)*rnd()); }
-        else num += wd*s; });
-      v[d]=num;
+        if(s===null) return;
+        num += wd*s; den += wd; });
+      v[d]= den ? num/den : 0;
     }
     vals[i]=v;
   }
@@ -399,17 +399,17 @@ function simulate(rows){
 }
 
 function composite(r,w,jitter){
-  let num=0, used=0; const missing=[];
+  let num=0, den=0, used=0; const missing=[];
   DIMS.forEach(d=>{ const wd=w[d.k]||0;
     const s=dimScore(r,d.k,jitter);
     if(s===null){
-      if(wd>0){ missing.push(d.k); const b=MISS_BOUNDS[d.k]; num += wd*((b.lo+b.hi)/2); }
+      if(wd>0) missing.push(d.k);
       return;
     }
     used++;
-    if(wd>0) num += wd*s;
+    if(wd>0){ num += wd*s; den += wd; }
   });
-  return {score:(used?num:null), cov:used, missing:missing};
+  return {score:(den?num/den:null), cov:used, missing:missing};
 }
 let _seed = 20261231;
 function hashStr(s){ let h=2166136261; for(let i=0;i<s.length;i++){ h^=s.charCodeAt(i); h=Math.imul(h,16777619);} return h>>>0; }
@@ -421,12 +421,12 @@ function bootstrap(r,draws,warg){
   _seed = districtSeed(r);
   const out=[]; const J={health:2.5,edu:2.0,air:15.0,climate:1.0,shelter:0,livelihood:3.0,power:1.0,water:5.0};
   for(let i=0;i<DRAWS;i++){
-    let num=0;
+    let num=0, den=0;
     DIMS.forEach(d=>{ const wd=WX[d.k]||0; if(!wd) return;
       const s=dimScore(r,d.k, gauss()*J[d.k]);
-      if(s===null){ const b=MISS_BOUNDS[d.k]; num += wd*(b.lo + (b.hi-b.lo)*rnd()); }
-      else num += wd*s; });
-    out.push(num);
+      if(s===null) return;
+      num += wd*s; den += wd; });
+    if(den) out.push(num/den);
   }
   out.sort((a,b)=>a-b);
   return out.length ? {lo:out[Math.floor(out.length*0.05)], hi:out[Math.floor(out.length*0.95)]} : {lo:null,hi:null};
