@@ -1,0 +1,61 @@
+MIT License
+
+Copyright (c) 2027 ApahSaroj and Gunngun Studio
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Data and third-party notices
+
+This repository contains code under the MIT licence above, and data derived
+from public sources under their own terms. The MIT licence does not extend to
+the derived data.
+
+**Government open data, GODL-India.** The district indicators are derived from
+Indian government publications released under the Government Open Data Licence
+- India (GODL-India): the National Family Health Survey 5 district factsheets
+(2019 to 2021), the Census of India 2011 houselisting and housing tables, the
+Central Ground Water Board 2025 groundwater assessment and its water quality
+analyses published through the National Water Data Portal, India Meteorological
+Department station normals 1991 to 2020, CPCB annual PM2.5 averages and the
+annexure to Lok Sabha unstarred question 1438 (answered 9 February 2026), the
+Ministry of Education Performance Grading Index for Districts 2025-26,
+Annexure-1, and the Jal Jeevan Mission functionality assessment 2024.
+GODL-India permits reproduction, adaptation and commercial use with
+attribution; the attribution is printed on the page's Sources and Standards
+tables.
+
+**District boundaries: CC0.** The district polygons are built from the Datameet
+India district boundary releases and ramSeraph's boundary archive, both
+released under CC0 1.0 Universal (public domain dedication). The 2011 parent
+outlines drawn on the map come from the same releases. No boundary file is
+redistributed here beyond the derived `src/map_paths.json`.
+
+**Water safety thresholds: BIS IS 10500:2012.** The iron (0.3 mg/L), arsenic
+(0.01 mg/L) and uranium (0.03 mg/L, Amendment 3 of February 2021) ceilings used
+to score the water dimension are from the Bureau of Indian Standards drinking
+water specification IS 10500:2012, a standard published by BIS. The thresholds
+are cited as facts of the standard, not redistributed; anyone reusing this work
+should consult BIS for the current text.
+
+**Method.** The composite construction follows the OECD, European Union and
+European Commission Joint Research Centre *Handbook on Constructing Composite
+Indicators: Methodology and User Guide* (2008), which is referenced on the
+page's Sources table and is not redistributed here.
