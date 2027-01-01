@@ -5,10 +5,10 @@ The release candidate that removed the midpoint stand-in. Supersedes `v1.0-audit
 ## Hashes
 
 ```
-payload sha256: 681c1d9fec8424ffb8e19b0d1928e290994e49de5539b8481aba65a3d97ff079
-manifest seal: 2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254
-input manifest, canonical entries: b3312755ec7150157bdd2edfae715014234a2990e216ec8b227fea218c3b41fb
-input manifest, hashed as bytes:   cabb0e54863e3eb9cbe006d81a01213b2a8e0bb3cf2ad633a91e5a6b7f132123
+payload sha256: decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca
+manifest seal: 01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420
+input manifest, canonical entries: bbcf38690421212e8e5cecf7f4e1ed3d5dfe770981b28de30f7308c7a70546b4
+input manifest, hashed as bytes:   333a29babbbf5da9bcae5835e43c4138990483053a6a99e78943305764095ca5
 raw-input archive: 08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299
 ```
 
@@ -36,7 +36,7 @@ python3 reproduce.py
 python3 make_source.py
 ```
 
-A correct run ends with the payload and seal above, then the line it prints: `OK: 16 inputs verified, 709 districts, 709 with a score`.
+A correct run ends with the payload and seal above, then the line it prints: `OK: 18 inputs verified, 707 districts, 707 with a score`.
 
 ## Gates
 

@@ -1,15 +1,15 @@
 {
  "checks": {
   "bands": [],
-  "districts": 709,
-  "migration_n": 583,
-  "migration_rho": 0.659,
+  "districts": 707,
+  "migration_n": 581,
+  "migration_rho": 0.655,
   "pca_pc1_share": 39.8,
   "sensitivity": [
    {
     "label": "Health first",
-    "max_shift": 179,
-    "tau": 0.852,
+    "max_shift": 141,
+    "tau": 0.862,
     "top": [
      "Thiruvananthapuram",
      "Ernakulam",
@@ -18,8 +18,8 @@
    },
    {
     "label": "Shelter first",
-    "max_shift": 202,
-    "tau": 0.849,
+    "max_shift": 174,
+    "tau": 0.865,
     "top": [
      "Chandigarh",
      "Ernakulam",
@@ -28,8 +28,8 @@
    },
    {
     "label": "Schools first",
-    "max_shift": 355,
-    "tau": 0.789,
+    "max_shift": 220,
+    "tau": 0.805,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -38,8 +38,8 @@
    },
    {
     "label": "Clean air first",
-    "max_shift": 281,
-    "tau": 0.895,
+    "max_shift": 243,
+    "tau": 0.897,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -48,18 +48,18 @@
    },
    {
     "label": "Climate first",
-    "max_shift": 336,
-    "tau": 0.675,
+    "max_shift": 312,
+    "tau": 0.668,
     "top": [
-     "Siang",
      "Thiruvananthapuram",
-     "Kanniyakumari"
+     "Kanniyakumari",
+     "Alappuzha"
     ]
    },
    {
     "label": "Work first",
-    "max_shift": 310,
-    "tau": 0.84,
+    "max_shift": 209,
+    "tau": 0.849,
     "top": [
      "Daman",
      "Ernakulam",
@@ -68,18 +68,18 @@
    },
    {
     "label": "Power first",
-    "max_shift": 434,
-    "tau": 0.736,
+    "max_shift": 383,
+    "tau": 0.751,
     "top": [
      "Chandigarh",
      "Ernakulam",
-     "Thiruvananthapuram"
+     "Leh(Ladakh)"
     ]
    },
    {
     "label": "Water first",
-    "max_shift": 482,
-    "tau": 0.58,
+    "max_shift": 522,
+    "tau": 0.613,
     "top": [
      "Kanniyakumari",
      "Ernakulam",
@@ -88,22 +88,22 @@
    },
    {
     "label": "Equal weights",
-    "max_shift": 136,
-    "tau": 0.898,
+    "max_shift": 116,
+    "tau": 0.907,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
-     "Alappuzha"
+     "Kozhikode"
     ]
    }
   ],
-  "spatial_n": 708,
+  "spatial_n": 707,
   "stable_top": [
    "Ernakulam",
    "Thiruvananthapuram",
    "Alappuzha"
   ],
-  "with_score": 709
+  "with_score": 707
  },
  "does_not_reproduce": "the compiled page: markup, styles and script are built by make_source.py",
  "inputs": [
@@ -123,9 +123,9 @@
    "sha256": "f2453ccf635761707926610e5d96300ae0ab1abf748a860bc3b3a998a32f7b8a"
   },
   {
-   "bytes": 15442,
+   "bytes": 23355,
    "file": "gw_quality_by_code.csv",
-   "sha256": "8007c0dbce641ef7b6503b1fee54ca84fab156938b2f6d3d4cb5c26b217b5b3d"
+   "sha256": "4fac8d0103140be887a3c81fc15c8000932c9c2f791f11d974c9168d94b6bb99"
   },
   {
    "bytes": 3133920,
@@ -136,6 +136,11 @@
    "bytes": 9527,
    "file": "src/air.json",
    "sha256": "f25a2faa83e7b2375b25321e8d7944cf8cc7808c6fa87098b1a8d025341b46d5"
+  },
+  {
+   "bytes": 128292,
+   "file": "src/climate_by_lgd.json",
+   "sha256": "736b55e1645d0c661bab2eda9c75c30cacd1b52e3dbc38e2cf006bc2d9639b1b"
   },
   {
    "bytes": 5501,
@@ -168,14 +173,19 @@
    "sha256": "7b0d76abf3dd8508777bc194d1fa2092578990039b0fdbb5a77faed196a99379"
   },
   {
+   "bytes": 34990,
+   "file": "src/power.json",
+   "sha256": "f721376810421640abac730aa7d16c034ceb1fedcf11616e75778437c5517094"
+  },
+  {
    "bytes": 46539,
    "file": "src/water.json",
    "sha256": "2868fdea25994524f24a2fbf8c196f102167cc02b356c5e2e450e9467917abf3"
   },
   {
-   "bytes": 86734,
+   "bytes": 98836,
    "file": "src/water_quality.json",
-   "sha256": "29bc6281ec9b24876dc4188df02f013ff9e42d47773544993e93b40256115c16"
+   "sha256": "44c3b4e994109e03f9ebc8b744ec4b058ad1e81cf8a5d824716c577ff86570c2"
   },
   {
    "bytes": 241378,
@@ -189,12 +199,12 @@
   }
  ],
  "payload": {
-  "bytes": 677213,
+  "bytes": 682212,
   "file": "data/data_709.json",
-  "sha256": "681c1d9fec8424ffb8e19b0d1928e290994e49de5539b8481aba65a3d97ff079"
+  "sha256": "decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254",
+ "seal": "01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }

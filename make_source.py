@@ -233,10 +233,10 @@ function stateTable(rows){
   DATA.districts.forEach(r=>{ allStates[stateOf(r)] = 1; });
   const absent = Object.keys(allStates).filter(s=>!by[s]).sort();
   let h = '<p class="lede" style="margin:10px 0 14px">Ranked by the median district, not the best one: a state of seventy-five districts is not carried by one lucky district the way a state of four can be. Every figure is on the same 0 to 100 scale as the answer above, under your weights and your floor.</p>';
-  h += '<table class="a-rank" style="max-width:100%"><thead><tr><th>Rank</th><th>State or union territory</th><th>Best district</th><th>Best</th><th>Median</th><th>Spread</th><th>Ranked</th></tr></thead><tbody>';
-  list.forEach((o,i)=>{
+  h += '<table class="a-rank" style="max-width:100%"><thead><tr><th>State or union territory</th><th>Lead district</th><th>Lead</th><th>Median</th><th>Spread</th><th>Banded</th></tr></thead><tbody>';
+  list.forEach((o)=>{
     const on = STATE && o.s === STATE;
-    h += '<tr'+(on?' style="background:#f1ece0;font-weight:600"':'')+'><td class="n">'+(i+1)+'</td><td>'+o.s+'</td><td>'+o.best.r.district+'</td>'+
+    h += '<tr'+(on?' style="background:#f1ece0;font-weight:600"':'')+'><td>'+o.s+'</td><td>'+o.best.r.district+'</td>'+
          '<td class="n">'+o.best.score.toFixed(1)+'</td><td class="n">'+o.med.toFixed(1)+'</td><td class="n">'+o.spread.toFixed(1)+'</td><td class="n">'+o.n+'</td></tr>';
   });
   h += '</tbody></table>';

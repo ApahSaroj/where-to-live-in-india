@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T09:17:44.789Z",
+ "generated": "2027-01-01T10:08:20.877Z",
  "results": [
   {
    "gate": "A",
@@ -11,19 +11,19 @@
    "gate": "A",
    "name": "A2 bands partition the pool, never overlap by construction, and read alphabetically",
    "pass": true,
-   "detail": "11 bands covering all 709 districts, alphabetical inside, each band strictly above the next band's ceiling"
+   "detail": "11 bands covering all 638 districts, alphabetical inside, each band strictly above the next band's ceiling"
   },
   {
    "gate": "A",
    "name": "A3 the answer is the band-1 anchor, with every inseparable peer named",
    "pass": true,
-   "detail": "Ernakulam, lower bound 74.7, interval to 78.7, 5 inseparable peers"
+   "detail": "Ernakulam, lower bound 74.3, interval to 79.3, 6 inseparable peers"
   },
   {
    "gate": "B",
    "name": "B0 how many districts carry no air measurement at all",
    "pass": true,
-   "detail": "629 of 709 districts have air === null; 80 carry a figure"
+   "detail": "627 of 707 districts have air === null; 80 carry a figure"
   },
   {
    "gate": "B",
@@ -41,13 +41,13 @@
    "gate": "B",
    "name": "B3 a district with no air is flagged as unmeasured, not shown as clean",
    "pass": true,
-   "detail": "Alappuzha carries an unmeasured flag naming air, and its score is 73.4 on 7 of 8 dimensions with air carried at the measured midpoint"
+   "detail": "Alappuzha carries an unmeasured flag naming air, and its score is 73.5 on 7 of 8 dimensions with air carried at the measured midpoint"
   },
   {
    "gate": "B",
    "name": "B4 a missing dimension contributes nothing and is recorded on the row",
    "pass": true,
-   "detail": "Nicobar: air is recorded missing, the score is 65.76 whether air is weighted-but-unmeasured or dropped, and it sits inside its own interval 63.4 to 67.2"
+   "detail": "Nicobar: air is recorded missing, the score is 65.81 whether air is weighted-but-unmeasured or dropped, and it sits inside its own interval 63.0 to 67.2"
   },
   {
    "gate": "C",
@@ -59,7 +59,7 @@
    "gate": "C",
    "name": "C2 sha256 and access date are well formed",
    "pass": true,
-   "detail": "18 entries, all hashes 64 hex, all dates ISO"
+   "detail": "19 entries, all hashes 64 hex, all dates ISO"
   },
   {
    "gate": "C",
@@ -119,7 +119,7 @@
    "gate": "C",
    "name": "C12 a district with no assay shows no safety rate, never zero per cent",
    "pass": true,
-   "detail": "202 zero-assay districts carry no safety rate and read \"no contaminant assayed\"; e.g. Aizawl"
+   "detail": "174 zero-assay districts carry no safety rate and read \"no contaminant assayed\"; e.g. Chandigarh"
   },
   {
    "gate": "C",
@@ -143,7 +143,7 @@
    "gate": "D",
    "name": "D1 every district resolves to a polygon through an explicit key",
    "pass": true,
-   "detail": "709 districts, every one keyed and drawn; 2 are undivided parents drawn as outlines (Warangal -> PARENT-522-686, Jaintia Hills -> PARENT-275-657)"
+   "detail": "707 districts, every one keyed and drawn; 0 are undivided parents drawn as outlines ()"
   },
   {
    "gate": "D",
@@ -155,7 +155,7 @@
    "gate": "D",
    "name": "D3 post-2011 districts carrying Census 2011 figures",
    "pass": true,
-   "detail": "75 districts have a boundary whose year_stat is later than 2011, and 10 of them carry Census 2011 housing or work figures; by state: Telangana 32, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3"
+   "detail": "74 districts have a boundary whose year_stat is later than 2011, and 9 of them carry Census 2011 housing or work figures; by state: Telangana 31, Chhattisgarh 8, Gujarat 7, Assam 6, Arunachal Pradesh 4, Meghalaya 4, Tripura 4, Uttar Pradesh 3"
   },
   {
    "gate": "D",
@@ -179,13 +179,13 @@
    "gate": "R",
    "name": "R1 a cold rerun reproduces the payload and the manifest byte for byte, and the page prints the seal",
    "pass": true,
-   "detail": "two cold runs byte-identical, 709 districts, seal 2ddaf2a5d111f8c7 printed on the page"
+   "detail": "two cold runs byte-identical, 707 districts, seal 01de96684a9ba4ba printed on the page"
   },
   {
    "gate": "R",
    "name": "R2 no document states a count that disagrees with src/manifest.json",
    "pass": true,
-   "detail": "manifest lists 18 inputs, 16 of them sealed; 8 stated counts across 6 documents, all agree"
+   "detail": "manifest lists 19 inputs, 18 of them sealed; 8 stated counts across 6 documents, all agree"
   }
  ]
 }

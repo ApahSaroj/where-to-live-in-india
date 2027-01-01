@@ -147,6 +147,181 @@ with open('data/districts_709.csv', 'w', encoding='utf-8', newline='') as _fh:
             _v(wt.get('stage')), _v(wt.get('safety')), _v(wt.get('tap')), _v(wt.get('src')),
         ])
 
+# ---- 3b. regenerate flat CSV mirror deterministically so it can never drift from data_709.json
+import csv as _csv
+csv_cols = [
+    'lgd', 'state', 'district', 'score_default', 'score_smoothed', 'rank_default',
+    'dimensions_measured', 'population_2011', 'school_footprint',
+    'dim_health', 'dim_shelter', 'dim_edu', 'dim_air', 'dim_climate',
+    'dim_livelihood', 'dim_power', 'dim_water',
+    'ind_stunt', 'ind_underw', 'ind_anaemia', 'ind_inst',
+    'ind_latrine', 'ind_tap_census2011', 'ind_water_in', 'ind_elec',
+    'ind_wpr', 'ind_nonagri', 'ind_rate', 'ind_nonfossil',
+    'ind_stage', 'ind_water_within_bis_pct', 'ind_tap_jjm2024', 'water_source',
+]
+def _v(x):
+    return '' if x is None else x
+with open('data/districts_709.csv', 'w', encoding='utf-8', newline='') as _fh:
+    _w = _csv.writer(_fh)
+    _w.writerow(csv_cols)
+    for r in sorted(out['districts'], key=lambda x: (x['state'], x['district'])):
+        h = r.get('health') or {}
+        sh = r.get('shelter') or {}
+        lv = r.get('livelihood') or {}
+        pw = r.get('power') or {}
+        wt = r.get('water') or {}
+        dm = r.get('dims') or {}
+        _w.writerow([
+            _v(r.get('lgd')), r['state'], r['district'], _v(r.get('score')), _v(r.get('smooth')), _v(r.get('rank')),
+            _v(r.get('cov')), _v(r.get('pop')), _v(r.get('school_footprint')),
+            _v(dm.get('health')), _v(dm.get('shelter')), _v(dm.get('edu')), _v(dm.get('air')),
+            _v(dm.get('climate')), _v(dm.get('livelihood')), _v(dm.get('power')), _v(dm.get('water')),
+            _v(h.get('stunt')), _v(h.get('underw')), _v(h.get('anaemia')), _v(h.get('inst')),
+            _v(sh.get('latrine')), _v(sh.get('tap')), _v(sh.get('water_in')), _v(sh.get('elec')),
+            _v(lv.get('wpr')), _v(lv.get('nonagri')), _v(pw.get('rate')), _v(pw.get('nonfossil')),
+            _v(wt.get('stage')), _v(wt.get('safety')), _v(wt.get('tap')), _v(wt.get('src')),
+        ])
+
+# ---- 3b. regenerate flat CSV mirror deterministically so it can never drift from data_709.json
+import csv as _csv
+csv_cols = [
+    'lgd', 'state', 'district', 'score_default', 'score_smoothed', 'rank_default',
+    'dimensions_measured', 'population_2011', 'school_footprint',
+    'dim_health', 'dim_shelter', 'dim_edu', 'dim_air', 'dim_climate',
+    'dim_livelihood', 'dim_power', 'dim_water',
+    'ind_stunt', 'ind_underw', 'ind_anaemia', 'ind_inst',
+    'ind_latrine', 'ind_tap_census2011', 'ind_water_in', 'ind_elec',
+    'ind_wpr', 'ind_nonagri', 'ind_rate', 'ind_nonfossil',
+    'ind_stage', 'ind_water_within_bis_pct', 'ind_tap_jjm2024', 'water_source',
+]
+def _v(x):
+    return '' if x is None else x
+with open('data/districts_709.csv', 'w', encoding='utf-8', newline='') as _fh:
+    _w = _csv.writer(_fh)
+    _w.writerow(csv_cols)
+    for r in sorted(out['districts'], key=lambda x: (x['state'], x['district'])):
+        h = r.get('health') or {}
+        sh = r.get('shelter') or {}
+        lv = r.get('livelihood') or {}
+        pw = r.get('power') or {}
+        wt = r.get('water') or {}
+        dm = r.get('dims') or {}
+        _w.writerow([
+            _v(r.get('lgd')), r['state'], r['district'], _v(r.get('score')), _v(r.get('smooth')), _v(r.get('rank')),
+            _v(r.get('cov')), _v(r.get('pop')), _v(r.get('school_footprint')),
+            _v(dm.get('health')), _v(dm.get('shelter')), _v(dm.get('edu')), _v(dm.get('air')),
+            _v(dm.get('climate')), _v(dm.get('livelihood')), _v(dm.get('power')), _v(dm.get('water')),
+            _v(h.get('stunt')), _v(h.get('underw')), _v(h.get('anaemia')), _v(h.get('inst')),
+            _v(sh.get('latrine')), _v(sh.get('tap')), _v(sh.get('water_in')), _v(sh.get('elec')),
+            _v(lv.get('wpr')), _v(lv.get('nonagri')), _v(pw.get('rate')), _v(pw.get('nonfossil')),
+            _v(wt.get('stage')), _v(wt.get('safety')), _v(wt.get('tap')), _v(wt.get('src')),
+        ])
+
+# ---- 3b. regenerate flat CSV mirror deterministically so it can never drift from data_709.json
+import csv as _csv
+csv_cols = [
+    'lgd', 'state', 'district', 'score_default', 'score_smoothed', 'rank_default',
+    'dimensions_measured', 'population_2011', 'school_footprint',
+    'dim_health', 'dim_shelter', 'dim_edu', 'dim_air', 'dim_climate',
+    'dim_livelihood', 'dim_power', 'dim_water',
+    'ind_stunt', 'ind_underw', 'ind_anaemia', 'ind_inst',
+    'ind_latrine', 'ind_tap_census2011', 'ind_water_in', 'ind_elec',
+    'ind_wpr', 'ind_nonagri', 'ind_rate', 'ind_nonfossil',
+    'ind_stage', 'ind_water_within_bis_pct', 'ind_tap_jjm2024', 'water_source',
+]
+def _v(x):
+    return '' if x is None else x
+with open('data/districts_709.csv', 'w', encoding='utf-8', newline='') as _fh:
+    _w = _csv.writer(_fh)
+    _w.writerow(csv_cols)
+    for r in sorted(out['districts'], key=lambda x: (x['state'], x['district'])):
+        h = r.get('health') or {}
+        sh = r.get('shelter') or {}
+        lv = r.get('livelihood') or {}
+        pw = r.get('power') or {}
+        wt = r.get('water') or {}
+        dm = r.get('dims') or {}
+        _w.writerow([
+            _v(r.get('lgd')), r['state'], r['district'], _v(r.get('score')), _v(r.get('smooth')), _v(r.get('rank')),
+            _v(r.get('cov')), _v(r.get('pop')), _v(r.get('school_footprint')),
+            _v(dm.get('health')), _v(dm.get('shelter')), _v(dm.get('edu')), _v(dm.get('air')),
+            _v(dm.get('climate')), _v(dm.get('livelihood')), _v(dm.get('power')), _v(dm.get('water')),
+            _v(h.get('stunt')), _v(h.get('underw')), _v(h.get('anaemia')), _v(h.get('inst')),
+            _v(sh.get('latrine')), _v(sh.get('tap')), _v(sh.get('water_in')), _v(sh.get('elec')),
+            _v(lv.get('wpr')), _v(lv.get('nonagri')), _v(pw.get('rate')), _v(pw.get('nonfossil')),
+            _v(wt.get('stage')), _v(wt.get('safety')), _v(wt.get('tap')), _v(wt.get('src')),
+        ])
+
+# ---- 3b. regenerate flat CSV mirror deterministically so it can never drift from data_709.json
+import csv as _csv
+csv_cols = [
+    'lgd', 'state', 'district', 'score_default', 'score_smoothed', 'rank_default',
+    'dimensions_measured', 'population_2011', 'school_footprint',
+    'dim_health', 'dim_shelter', 'dim_edu', 'dim_air', 'dim_climate',
+    'dim_livelihood', 'dim_power', 'dim_water',
+    'ind_stunt', 'ind_underw', 'ind_anaemia', 'ind_inst',
+    'ind_latrine', 'ind_tap_census2011', 'ind_water_in', 'ind_elec',
+    'ind_wpr', 'ind_nonagri', 'ind_rate', 'ind_nonfossil',
+    'ind_stage', 'ind_water_within_bis_pct', 'ind_tap_jjm2024', 'water_source',
+]
+def _v(x):
+    return '' if x is None else x
+with open('data/districts_709.csv', 'w', encoding='utf-8', newline='') as _fh:
+    _w = _csv.writer(_fh)
+    _w.writerow(csv_cols)
+    for r in sorted(out['districts'], key=lambda x: (x['state'], x['district'])):
+        h = r.get('health') or {}
+        sh = r.get('shelter') or {}
+        lv = r.get('livelihood') or {}
+        pw = r.get('power') or {}
+        wt = r.get('water') or {}
+        dm = r.get('dims') or {}
+        _w.writerow([
+            _v(r.get('lgd')), r['state'], r['district'], _v(r.get('score')), _v(r.get('smooth')), _v(r.get('rank')),
+            _v(r.get('cov')), _v(r.get('pop')), _v(r.get('school_footprint')),
+            _v(dm.get('health')), _v(dm.get('shelter')), _v(dm.get('edu')), _v(dm.get('air')),
+            _v(dm.get('climate')), _v(dm.get('livelihood')), _v(dm.get('power')), _v(dm.get('water')),
+            _v(h.get('stunt')), _v(h.get('underw')), _v(h.get('anaemia')), _v(h.get('inst')),
+            _v(sh.get('latrine')), _v(sh.get('tap')), _v(sh.get('water_in')), _v(sh.get('elec')),
+            _v(lv.get('wpr')), _v(lv.get('nonagri')), _v(pw.get('rate')), _v(pw.get('nonfossil')),
+            _v(wt.get('stage')), _v(wt.get('safety')), _v(wt.get('tap')), _v(wt.get('src')),
+        ])
+
+# ---- 3b. regenerate flat CSV mirror deterministically so it can never drift from data_709.json
+import csv as _csv
+csv_cols = [
+    'lgd', 'state', 'district', 'score_default', 'score_smoothed', 'rank_default',
+    'dimensions_measured', 'population_2011', 'school_footprint',
+    'dim_health', 'dim_shelter', 'dim_edu', 'dim_air', 'dim_climate',
+    'dim_livelihood', 'dim_power', 'dim_water',
+    'ind_stunt', 'ind_underw', 'ind_anaemia', 'ind_inst',
+    'ind_latrine', 'ind_tap_census2011', 'ind_water_in', 'ind_elec',
+    'ind_wpr', 'ind_nonagri', 'ind_rate', 'ind_nonfossil',
+    'ind_stage', 'ind_water_within_bis_pct', 'ind_tap_jjm2024', 'water_source',
+]
+def _v(x):
+    return '' if x is None else x
+with open('data/districts_709.csv', 'w', encoding='utf-8', newline='') as _fh:
+    _w = _csv.writer(_fh)
+    _w.writerow(csv_cols)
+    for r in sorted(out['districts'], key=lambda x: (x['state'], x['district'])):
+        h = r.get('health') or {}
+        sh = r.get('shelter') or {}
+        lv = r.get('livelihood') or {}
+        pw = r.get('power') or {}
+        wt = r.get('water') or {}
+        dm = r.get('dims') or {}
+        _w.writerow([
+            _v(r.get('lgd')), r['state'], r['district'], _v(r.get('score')), _v(r.get('smooth')), _v(r.get('rank')),
+            _v(r.get('cov')), _v(r.get('pop')), _v(r.get('school_footprint')),
+            _v(dm.get('health')), _v(dm.get('shelter')), _v(dm.get('edu')), _v(dm.get('air')),
+            _v(dm.get('climate')), _v(dm.get('livelihood')), _v(dm.get('power')), _v(dm.get('water')),
+            _v(h.get('stunt')), _v(h.get('underw')), _v(h.get('anaemia')), _v(h.get('inst')),
+            _v(sh.get('latrine')), _v(sh.get('tap')), _v(sh.get('water_in')), _v(sh.get('elec')),
+            _v(lv.get('wpr')), _v(lv.get('nonagri')), _v(pw.get('rate')), _v(pw.get('nonfossil')),
+            _v(wt.get('stage')), _v(wt.get('safety')), _v(wt.get('tap')), _v(wt.get('src')),
+        ])
+
 sens = [{'label': s['label'], 'tau': s['tau'], 'max_shift': s['max_shift'], 'top': s['top'][:3]}
         for s in out['sensitivity']]
 bands = sorted({r.get('band') for r in out['districts'] if r.get('band') is not None})

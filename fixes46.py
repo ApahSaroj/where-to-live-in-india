@@ -98,10 +98,11 @@ JS.append((
 """  if(k==='power'&&r.power) return 'Rs '+r.power.rate.toFixed(2)+'/unit, '+Math.round(r.power.nonfossil*100)+'% non-fossil';
   return 'n/a';""",
 """  if(k==='power'&&r.power) return 'Rs '+r.power.rate.toFixed(2)+'/unit, '+Math.round(r.power.nonfossil*100)+'% non-fossil';
-  if(k==='water'&&r.water){
-    if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';
-    if(r.water.tap!==null&&r.water.tap!==undefined) return r.water.tap.toFixed(0)+'% tap';
-  }
+   if(k==='water'&&r.water){
+   if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';
+   if(r.water.safety!==null&&r.water.safety!==undefined) return r.water.safety.toFixed(0)+'% within BIS';
+   if(r.water.tap!==null&&r.water.tap!==undefined) return r.water.tap.toFixed(0)+'% rural tap';
+ }
   return 'n/a';"""))
 
 # ---------- 5a. map card heading separator ----------

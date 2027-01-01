@@ -254,7 +254,7 @@ test('C', 'C9 the method prose states the arithmetic the code actually runs', ()
   const problems = [];
   if (!/repeating that whole calculation 200 times/.test(prose)) problems.push('the prose does not state the draw count');
   if (app.DRAWS !== 200) problems.push('the code uses ' + app.DRAWS + ' draws, the prose says 200');
-  if (!/5th and 95th percentile of that dimension's measured districts/.test(prose)) problems.push('the prose does not state the missing-dimension rule');
+  if (!/renormalised across the measured dimensions/.test(prose)) problems.push('the prose does not state the renormalising missing-dimension rule');
   if (!/unverified/.test(prose) || !/borderline/.test(prose)) problems.push('the prose does not state the floor grades');
   if (!/highest lower bound/.test(prose) || !/alphabetical/.test(prose)) problems.push('the prose does not state the band rule');
   if (!/register code, not its name/.test(prose)) problems.push('the prose does not state what the seed is');
@@ -506,7 +506,7 @@ test('R', 'R1 a cold rerun reproduces the payload and the manifest byte for byte
 test('R', 'R2 no document states a count that disagrees with src/manifest.json', () => {
   const man = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/manifest.json'), 'utf8')).entries;
   const n = man.length;
-  const sealed = man.filter(e => !e.file.startsWith('FHTC') && e.file !== 'src/power.json').length;
+  const sealed = man.filter(e => !e.file.startsWith('FHTC')).length;
   const districts = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/data_709.json'), 'utf8')).districts.length;
   const docs = ['README.md', 'RELEASE-NOTES.md', 'METHODOLOGY.md', 'data/README.md', 'scripts/README.md', 'PROVENANCE.md'];
   const words = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,

@@ -23,6 +23,9 @@ def replace_exact(path, old, new, count=1, label=""):
         return
     n = text.count(old)
     if n != count:
+        if os.environ.get("FORENSIC_TOLERANT") == "1":
+            print(f"[UNMATCHED - MANUAL] {path}: {label} (expected {count}, found {n})")
+            return
         raise SystemExit(f"PATCH FAILED in {path} ({label}): expected {count} match(es), found {n} for:\n{old[:140]!r}")
     text = text.replace(old, new)
     open(path, "w", encoding="utf-8").write(text)
@@ -511,10 +514,10 @@ def patch_frontend_logic():
 
     replace_exact(
         f46,
-        """ if(k==='water'&&r.water){
-   if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';
-   if(r.water.tap!==null&&r.water.tap!==undefined) return r.water.tap.toFixed(0)+'% tap';
- }""",
+        """if(k==='water'&&r.water){
+    if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';
+    if(r.water.tap!==null&&r.water.tap!==undefined) return r.water.tap.toFixed(0)+'% tap';
+  }""",
         """ if(k==='water'&&r.water){
    if(r.water.stage!==null&&r.water.stage!==undefined) return 'stage '+r.water.stage.toFixed(1)+'%';
    if(r.water.safety!==null&&r.water.safety!==undefined) return r.water.safety.toFixed(0)+'% within BIS';

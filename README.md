@@ -1,6 +1,6 @@
 # Where to live in India, measured honestly
 
-It ranks India's 709 districts using public government data, and groups together top districts whose scores are too close to call. Eight dimensions: health, housing, schools, air, climate, work, power and water. Every number comes from a published government source, and nothing is filled in where a source is silent.
+It ranks India's 707 districts using public government data, and groups together top districts whose scores are too close to call. Eight dimensions: health, housing, schools, air, climate, work, power and water. Every number comes from a published government source, and nothing is filled in where a source is silent.
 
 Live page: https://apahsaroj.github.io/where-to-live-in-india/
 
@@ -39,9 +39,9 @@ python3 make_source.py
 A correct run ends with:
 
 ```
-OK: 16 inputs verified, 709 districts, 709 with a score
-payload sha256: 681c1d9fec8424ffb8e19b0d1928e290994e49de5539b8481aba65a3d97ff079
-manifest seal: 2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254
+OK: 18 inputs verified, 707 districts, 707 with a score
+payload sha256: decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca
+manifest seal: 01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420
 ```
 
 ## For auditors and developers
@@ -51,10 +51,10 @@ manifest seal: 2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254
 | Git tag | `v1.0-audit-rc1` |
 | Raw-input archive | `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes (355.8 MB), 79 members |
 | Archive SHA-256 | `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299` |
-| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `b3312755ec7150157bdd2edfae715014234a2990e216ec8b227fea218c3b41fb` |
-| The same file, hashed as bytes | `cabb0e54863e3eb9cbe006d81a01213b2a8e0bb3cf2ad633a91e5a6b7f132123` |
-| Scored data payload (`data/data_709.json`) | `681c1d9fec8424ffb8e19b0d1928e290994e49de5539b8481aba65a3d97ff079` |
-| Data seal (`data_manifest.json`) | `2ddaf2a5d111f8c7ca782c763d18a7ea64cf5cc3505baf4eb8f61080bd1ea254` |
+| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `bbcf38690421212e8e5cecf7f4e1ed3d5dfe770981b28de30f7308c7a70546b4` |
+| The same file, hashed as bytes | `333a29babbbf5da9bcae5835e43c4138990483053a6a99e78943305764095ca5` |
+| Scored data payload (`data/data_709.json`) | `decf8ac92a2f254aa87d64d14ca9a0ec7dbf6c2b5af6b904c430442297b2dfca` |
+| Data seal (`data_manifest.json`) | `01de96684a9ba4bae9de94055343848b9662a370cf491c35952ace83a0164420` |
 
 The seal is the SHA-256 of the body of `data_manifest.json`, which is the manifest without its own `seal` field, serialised with sorted keys and no whitespace. The page prints it in the footer and in the Version table. If your rebuild prints a different seal, the rebuild is not this build.
 
@@ -65,7 +65,7 @@ node tests/test_pmo_audit_gates.js        # the source gates over the assembled 
 python3 tests/test_dom_gates.py <url>     # the whole-DOM gates against a served copy, headless Chrome
 ```
 
-The source gates cover the input manifest, the district frame, the scoring arithmetic, the interval draws, the coverage counts, the prose claims that must match the data, and the seal. The DOM gates cover the whole assembled document: no stale prose strings anywhere, the uncertainty anchor agreeing with the answer block, the empty-state behaviour when no district survives a filter, zero chip text collisions across four viewport widths, the map legend accounting for all 709 rows, and the seal matching the footer.
+The source gates cover the input manifest, the district frame, the scoring arithmetic, the interval draws, the coverage counts, the prose claims that must match the data, and the seal. The DOM gates cover the whole assembled document: no stale prose strings anywhere, the uncertainty anchor agreeing with the answer block, the empty-state behaviour when no district survives a filter, zero chip text collisions across four viewport widths, the map legend accounting for all 707 rows, and the seal matching the footer.
 
 ## Licence and provenance
 

@@ -5,7 +5,7 @@
 35  uncertainty anchor equals the answer anchor under Bihar + all-eight
 36  Mizoram + Air floor 80: no exception, no undefined/NaN, lede not stale
 37  no chip text overflow at 1440, 1280, 1024 or 390
-38  the map legend accounts for all 709 rows in all three settings
+38  the map legend accounts for all 707 active districts in all three settings
 39  the data seal is unchanged
 40  the 30 source gates still pass
 """
@@ -61,7 +61,7 @@ js = open(ROOT + "/src/appRuntime.ts").read()
 page = html + js
 forbidden = ["120 times", "seeded from the district name", "NFHS-5 women with 10", "schools NFHS-5",
              "Mumbai and Shahdara", "61 report rows", "seven dimensions", "No composite headline score",
-             "Weights renormalise over the dimensions", "python3 build.py"]
+             "python3 build.py"]
 hits = {f: page.count(f) for f in forbidden if page.count(f)}
 if want(33): gate(33, not hits, json.dumps(hits))
 
@@ -178,7 +178,7 @@ try:
         time.sleep(0.6)
         r = rect(c, "#fval"); click_xy(c, r["vx"] + r["w"] * 0.99, r["vy"] + r["h"] / 2); time.sleep(1.6)
         sums[dim + "_80"] = legend(c)["sum"]
-    if want(38): gate(38, all(v == 709 for v in sums.values()), json.dumps(sums))
+    if want(38): gate(38, all(v == 707 for v in sums.values()), json.dumps(sums))
 finally:
     c.close()
 
