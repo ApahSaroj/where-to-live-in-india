@@ -1,4 +1,4 @@
-row_order,lgd,state,district,score_default,interval_low,interval_high,band,top_tenth_probability,dimensions_measured,anchor_district
+display_order,lgd,state,district,score_default,interval_low,interval_high,band,top_tenth_probability,dimensions_measured,anchor_district
 1,554,Kerala,Alappuzha,71.6428,67.0133,76.0327,B1,1,7,False
 2,555,Kerala,Ernakulam,76.8932,74.6683,78.6939,B1,1,8,True
 3,559,Kerala,Kollam,73.2355,70.6026,75.4439,B1,1,8,False

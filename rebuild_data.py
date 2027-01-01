@@ -86,15 +86,19 @@ def make_scorers(latent, DATA_ROWS):
         return _bounds
     set_bounds(DATA_ROWS)
     def composite(r,w):
-        num=0.0; used=0; missing=[]
+        # Renormalised over the dimensions the district actually has. A missing
+        # dimension contributes nothing, not a midpoint and not a zero, so the
+        # score is a weighted mean of measured dimensions only and "no imputed
+        # cells" is literally true.
+        num=0.0; used=0; missing=[]; wsum=0.0
         for k in DIMS:
             s=dim_score(r,k)
             if s is None:
-                if w.get(k): missing.append(k); lo,hi=_bounds[k]; num+=w[k]*((lo+hi)/2.0)
+                if w.get(k): missing.append(k)
                 continue
             used+=1
-            if w.get(k): num+=w[k]*s
-        return (num if used else None), used
+            if w.get(k): num+=w[k]*s; wsum+=w[k]
+        return ((num/wsum) if wsum else None), used
     return dim_score, composite, set_bounds
 
 def kendall_tau_b(a,b):

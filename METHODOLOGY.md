@@ -64,13 +64,13 @@ Three contaminants carry data: iron, arsenic and uranium. The nitrate and fluori
 
 ### The composite
 
-The composite is the weighted mean of the dimension scores a district has, renormalised over the dimensions present. The published default weights are in `BASE` in `rebuild_data.py`: health 0.18, housing 0.15, schooling 0.15, climate 0.14, air 0.11, work 0.10, power 0.09, water 0.08. Nine alternative weightings are computed as a sensitivity test, each putting 0.32 to 0.40 on one dimension and sharing the rest; they were fixed in the script before any output was inspected.
+The composite is the weighted mean of the dimension scores a district actually has, renormalised over the measured dimensions only. A missing dimension contributes nothing at all: no midpoint, no zero, no draw. The formula is the sum of weight times score over the measured dimensions, divided by the sum of those weights. The same rule is used for the 200 draws, so a point score always sits inside its own interval; that was checked across all 709 districts. A district with fewer than eight dimensions is labelled X of 8 measured, and its score is a mean over what exists. The published default weights are in `BASE` in `rebuild_data.py`: health 0.18, housing 0.15, schooling 0.15, climate 0.14, air 0.11, work 0.10, power 0.09, water 0.08. Nine alternative weightings are computed as a sensitivity test, each putting 0.32 to 0.40 on one dimension and sharing the rest; they were fixed in the script before any output was inspected.
 
 ### The intervals and the bands
 
 Each dimension is nudged by a normal draw in each of 200 redraws, with a fixed width per dimension: 2.5 points for health, 2.0 for schooling, 15 per cent for air, 1.0 degree for climate, 3.0 points for work, 1.0 for housing, 1.0 for power, and 0.35 rupees a unit plus 4 points on the supply mix for power's two indicators. The generator is seeded from the district's LGD register code, not its name, so a spelling correction cannot move an interval. Census counts are treated as exact because a census counts everyone rather than sampling.
 
-The interval is the 5th to 95th percentile of the 200 composites. Two districts whose intervals overlap are placed in the same equivalence band; bands are assigned by sweeping the order and starting a new band wherever the interval no longer overlaps the running band. No ordinal place is printed anywhere on the page. The top-tenth probability is the share of the 200 draws in which the district lands in the top tenth.
+The interval is the 5th to 95th percentile of the 200 composites, each computed over the same measured dimensions as the point score. Two districts whose intervals overlap are placed in the same equivalence band; bands are assigned by sweeping the order and starting a new band wherever the interval no longer overlaps the running band. No ordinal place is printed anywhere on the page. The top-tenth probability is the share of the 200 draws in which the district lands in the top tenth.
 
 ### Smoothing
 

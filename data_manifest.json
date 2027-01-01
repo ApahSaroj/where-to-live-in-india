@@ -3,13 +3,13 @@
   "bands": [],
   "districts": 709,
   "migration_n": 583,
-  "migration_rho": 0.644,
+  "migration_rho": 0.659,
   "pca_pc1_share": 39.8,
   "sensitivity": [
    {
     "label": "Health first",
-    "max_shift": 152,
-    "tau": 0.858,
+    "max_shift": 179,
+    "tau": 0.852,
     "top": [
      "Thiruvananthapuram",
      "Ernakulam",
@@ -18,8 +18,18 @@
    },
    {
     "label": "Shelter first",
-    "max_shift": 180,
-    "tau": 0.857,
+    "max_shift": 201,
+    "tau": 0.849,
+    "top": [
+     "Chandigarh",
+     "Ernakulam",
+     "Thiruvananthapuram"
+    ]
+   },
+   {
+    "label": "Schools first",
+    "max_shift": 355,
+    "tau": 0.788,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -27,19 +37,9 @@
     ]
    },
    {
-    "label": "Schools first",
-    "max_shift": 251,
-    "tau": 0.798,
-    "top": [
-     "Ernakulam",
-     "Thiruvananthapuram",
-     "Kollam"
-    ]
-   },
-   {
     "label": "Clean air first",
-    "max_shift": 300,
-    "tau": 0.89,
+    "max_shift": 281,
+    "tau": 0.894,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
@@ -48,18 +48,18 @@
    },
    {
     "label": "Climate first",
-    "max_shift": 367,
-    "tau": 0.665,
+    "max_shift": 336,
+    "tau": 0.675,
     "top": [
+     "Siang",
      "Thiruvananthapuram",
-     "Ernakulam",
-     "Dakshina Kannada"
+     "Kanniyakumari"
     ]
    },
    {
     "label": "Work first",
-    "max_shift": 264,
-    "tau": 0.846,
+    "max_shift": 310,
+    "tau": 0.84,
     "top": [
      "Daman",
      "Ernakulam",
@@ -68,8 +68,8 @@
    },
    {
     "label": "Power first",
-    "max_shift": 433,
-    "tau": 0.745,
+    "max_shift": 434,
+    "tau": 0.736,
     "top": [
      "Chandigarh",
      "Ernakulam",
@@ -78,22 +78,22 @@
    },
    {
     "label": "Water first",
-    "max_shift": 515,
-    "tau": 0.597,
+    "max_shift": 482,
+    "tau": 0.58,
     "top": [
-     "Ernakulam",
      "Kanniyakumari",
+     "Ernakulam",
      "North Goa"
     ]
    },
    {
     "label": "Equal weights",
-    "max_shift": 111,
-    "tau": 0.902,
+    "max_shift": 136,
+    "tau": 0.898,
     "top": [
      "Ernakulam",
      "Thiruvananthapuram",
-     "Thrissur"
+     "Alappuzha"
     ]
    }
   ],
@@ -174,12 +174,12 @@
   }
  ],
  "payload": {
-  "bytes": 677217,
+  "bytes": 677221,
   "file": "data/data_709.json",
-  "sha256": "e3c560c9aadd481f0f7ecb4455c5471b3a2013dcab46562dd95daea0ac8902f8"
+  "sha256": "88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820"
  },
  "reproduces": "the scored district table, the intervals, the sensitivity table and the equivalence bands",
  "schema": "wtl-data-manifest/1",
- "seal": "dbe3eddfeabd1cd5494af5236deacd95432bbd5aaa4e5e82a6c6fd9841841fe4",
+ "seal": "fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf",
  "seed": "the district register code, hashed as wtl-v2|<mapkey>; draws 200"
 }

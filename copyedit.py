@@ -57,6 +57,41 @@ WATER_OLD = 'the BIS permissible limit for at least one of nitrate, fluoride, ar
 WATER_NEW = 'the BIS permissible limit for at least one of iron, arsenic or uranium'
 
 
+AIR_SRC_OLD = ('CPCB: 2024 for eight urban agglomerations, 2021 elsewhere (CSE analysis of CPCB realtime data). '
+ 'The eight agglomerations map to 4 district rows in this 709-district frame; 76 rows carry the 2021 CSE compilation, 80 rows in all')
+AIR_SRC_NEW = ('CPCB: 2024 for four cities, Chennai, Kolkata, Pune and Surat, and 2021 for 76 districts (CSE analysis of '
+ 'CPCB realtime data). Of the eight urban agglomerations named in the parliamentary answer, only Chennai, Kolkata and '
+ 'Pune carry a figure in this extract; Delhi, Mumbai, Bengaluru, Hyderabad and Ahmedabad are not in it, so those '
+ 'districts carry no air figure at all. 80 districts in all.')
+
+AIR_S10_OLD = ('air for the eight largest agglomerations is a 2024 figure from a parliamentary answer while everywhere '
+ 'else is a 2021 figure from a different compiler')
+AIR_S10_NEW = ('air for four cities, Chennai, Kolkata, Pune and Surat, is a 2024 figure from a parliamentary answer '
+ 'while 76 districts carry a 2021 figure from a different compiler')
+
+ECON_OLD = ('<td data-l="Status">Fails</td><td data-l="Evidence">Rent, wage level, cost of living and commute cost are '
+ 'absent. Work counts the shape of work, not what it pays.</td><td data-l="What would be needed">District rent and wage '
+ 'series, which do not exist at this scale in India.')
+ECON_NEW = ('<td data-l="Status">Not measured in this build</td><td data-l="Evidence">Rent, wage level, cost of living '
+ 'and commute cost are absent, and no national district series publishes them. Work counts the shape of work, not what '
+ 'it pays. District domestic product, the 2013 Economic Census and EPFO district subscriber counts do exist and were not '
+ 'obtained.</td><td data-l="What would be needed">A national district rent and wage series.')
+
+HERO_OLD = '<p class="lede">It ranks India\'s 709 districts'
+HERO_NEW = ('<p class="lede"><b>What this measures.</b> Public living essentials: health, schooling, air, water, climate '
+ 'and basic infrastructure. It does not measure IT or corporate salaries, house rent or crime safety, because no Indian '
+ 'government survey publishes those at district level. Housing and work figures come from the 2011 Census, so post-2011 '
+ 'electrification, taps, urban growth and districts split after 2011 are waiting on the delayed census.</p>\n  '
+ '<p class="lede">It ranks India\'s 709 districts')
+
+
+WATER_NOTE_OLD = 'Those districts are left out rather than read by eye.'
+WATER_NOTE_NEW = ('Those districts are left out rather than read by eye. A city that draws its water from rivers or '
+ 'reservoirs can still score low here, because this dimension measures groundwater and rural taps: Bengaluru draws 177 '
+ 'per cent of its annual extractable groundwater and has neither assayed samples nor a rural tap survey in this frame, '
+ 'so its water score is the pressure part alone and reads 0.')
+
+
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)
     html = _one(html, RANK_OLD, RANK_NEW)
@@ -64,6 +99,11 @@ def apply(html, js, css):
     html = _one(html, FOOT_OLD, FOOT_NEW)
     html = _one(html, PREV_OLD, PREV_NEW)
     html = _one(html, SEC_OLD, SEC_NEW)
+    html = _one(html, AIR_SRC_OLD, AIR_SRC_NEW)
+    html = _one(html, AIR_S10_OLD, AIR_S10_NEW)
+    html = _one(html, ECON_OLD, ECON_NEW)
+    html = _one(html, HERO_OLD, HERO_NEW)
+    html = _one(html, WATER_NOTE_OLD, WATER_NOTE_NEW)
     html = _one(html, SHRINK_OLD, SHRINK_NEW)
     if WATER_OLD in html:
         html = html.replace(WATER_OLD, WATER_NEW)
