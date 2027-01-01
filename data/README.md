@@ -8,7 +8,21 @@
 | `data_dictionary.md` | every column in both CSVs. |
 | `inputs/` | the small clean tables small enough to keep in git. |
 
-## The raw files that are not in git
+## The raw files
+
+They are in the repository now, under `data/raw/`, as well as in the release archive. Same bytes in both places: the manifest hashes are the same ones.
+
+| path | files | bytes |
+|---|---|---|
+| `data/raw/jjm/` | the 34 Jal Jeevan Mission FHTC state reports | 348 MB |
+| `data/raw/nwdp/` | the CGWB water-quality state CSVs from the National Water Data Portal | 38 MB |
+| `data/raw/LGD_Districts.parquet` | the LGD district register and boundaries | 34.5 MB |
+| `data/raw/cgwb2025.pdf` | the CGWB 2025 ground water assessment, Annexure II | 11 MB |
+| `data/raw/pgid.pdf` | the Ministry of Education PGI-D 2025-26 report, Annexure-1 | 3.1 MB |
+
+They are also in the release archive, and `fetch_inputs.py` still fetches from there into `inputs/`, so a cold run does not depend on the git copies. Committing them makes the repository complete on its own: a reader can open any source file without downloading anything.
+
+## The release archive
 
 The bulk of the inputs is 355.8 MB (355,769,435 bytes) and ships as one asset on the `v1.0-audit-rc1` release rather than in the tree: the 34 Jal Jeevan Mission FHTC state reports (316 MB), `LGD_Districts.parquet` (34.5 MB), `cgwb2025.pdf` (11 MB), `audit/pgid.pdf` (3.1 MB), and `where-to-live-d65cb912.html` (545 KB), the original standalone export the app was carried from.
 
