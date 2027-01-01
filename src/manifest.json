@@ -20,8 +20,8 @@
    "retrieved": "2027-01-01",
    "bytes": 23355,
    "sha256": "4fac8d0103140be887a3c81fc15c8000932c9c2f791f11d974c9168d94b6bb99",
-   "note": "Per-district sample counts and exceedance shares",
-   "table_id": "CGWB manual chemical parameters, 63 state files, station rows counted per district",
+   "note": "Per-district CGWB NWDP sample counts and BIS IS 10500 exceedance shares (BIS Amendment 1 Iron 1.0 mg/L, Arsenic 0.01 mg/L, Uranium 0.03 mg/L; 7,618 exact 2019->2020 clones deduplicated)",
+   "table_id": "CGWB manual chemical parameters, 63 state files (2019->2020 clones deduplicated); iron (1.0 mg/L), arsenic (0.01 mg/L), uranium (0.03 mg/L); nitrate and fluoride columns empty",
    "reference_period": "2000-2025",
    "grain": "district, by the District LGD Code carried on each station sample"
   },
@@ -167,9 +167,9 @@
    "bytes": 160840,
    "sha256": "7b0d76abf3dd8508777bc194d1fa2092578990039b0fdbb5a77faed196a99379",
    "note": "Per-district school-system score, overall points out of 600, joined to this frame by LGD code",
-   "table_id": "PGI-D 2025-26 Annexure-1, joined to the 709-row frame",
+   "table_id": "PGI-D 2025-26 Annexure-1, joined to the 707-district active frame",
    "reference_period": "2025-26",
-   "grain": "district; 784 report rows into 707 frame rows, children and Delhi blocks averaged into their parent and listed"
+   "grain": "district; 784 report rows -> 728 joined into 706 active districts (Shahdara absent in PGI-D 2025-26), 53 post-frame districts held out, 3 excluded; children and Delhi blocks averaged into their parent and listed"
   },
   {
    "file": "src/power.json",
@@ -190,7 +190,7 @@
    "retrieved": "2027-01-01",
    "bytes": 29722760,
    "sha256": "09d721ef424f4ad2bb8bc54822d4b802a82b76c911cb4886ba3615e91a544204",
-   "note": "The station normals behind the climate dimension, fetched from imdpune.gov.in at https://imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf on the retrieval date, HTTP 200. 784 observatories. Each district record names the station and the IMD index number it was matched to, and the distance in km",
+   "note": "IMD Climatological Tables of Observatories in India 1991-2020 (ninth edition, 2022), fetched from imdpune.gov.in on 2027-01-01 (HTTP 200). 405 observatories parsed with real coordinates directly from the PDF headers and matched to all 707 active districts by LGD polygon centroid.",
    "table_id": "Climatological Tables 1991-2020, the monthly table for each observatory: mean daily maximum and minimum temperature, and rainfall",
    "reference_period": "1991-2020",
    "grain": "observatory, by IMD index number and station name"
@@ -202,7 +202,7 @@
    "retrieved": "2027-01-01",
    "bytes": 253022,
    "sha256": "705faa804fc3dd486c97341ea7a16edcdd519b8cffe3d9544ce78ff02e5752b9",
-   "note": "Parsed from the PDF by character column, not by token count. 405 observatories, 399 with an index number. 666 of the 668 districts that carry a climate record resolve to a station here and agree exactly on all three fields; the two that do not are Sukma and Bhadradri Kothagudem, whose station BHADRACHALAM (KOTHAGUDAM) this edition prints without a readable index number",
+   "note": "405 of 405 observatories parsed with true latitude, longitude, height, and 1991-2020 normals directly from the committed IMD PDF. Matched to all 707 active districts via LGD polygon centroids (max distance 163 km, zero cross-state homonym collisions).",
    "table_id": "derived from the Climatological Tables 1991-2020, monthly table",
    "reference_period": "1991-2020",
    "grain": "observatory, by IMD index number and station name; the district match is the one the page already carries"
@@ -214,7 +214,7 @@
    "retrieved": "2027-01-01",
    "bytes": 115440,
    "sha256": "c13867eb9768e07dd2f0005adf892bd17ee2163a9477e181b094c2a40c481f53",
-   "note": "The four health indicators read from 694 district factsheets, by indicator number rather than by word: 42 institutional births, 73 stunted, 76 underweight, 84 all women 15-49 anaemic, first printed column, which is NFHS-5. 665 of the 685 districts the build scores agreed exactly on all four. The eight that did not were a name join off by one: six Delhi districts in two three-cycles and the Uttar Pradesh pair Mahoba and Mahrajganj carried a neighbour's row. That is why the join rate matters more than the file count: a perfect file count would have hidden eight wrong districts. Those eight are corrected in rebuild_data.py's NFHS_FIX and nowhere else. 12 scored districts have no factsheet (Vidisha, Thoubal, Gurdaspur, Shahid Bhagat Singh Nagar, Sant Kabir Nagar, Udham Singh Nagar, Barddhaman, Kargil, Leh, and the three Dadra-Daman-Diu districts); Warangal and Jaintia Hills were not joined because the survey splits them. 20 Jammu and Kashmir districts have a factsheet but no health value in the build, and are left alone because adding districts to a dimension changes the model. The factsheets themselves are not committed: 694 files is 489 MB and the repository already carries 575 MB. data/nfhs_hashes.json records every file's URL, byte count and sha256, and data/nfhs_factsheets.sha256 lists the hashes in sha256sum form, so any reader can fetch the same bytes and check them. The factsheets are 2020-21 vintage and this frame is the 2011-2019 district set, so the match is by district name across vintages",
+   "note": "The four health indicators read from 694 NFHS-5 district factsheets by indicator number (42 institutional births, 73 stunted, 76 underweight, 84 women 15-49 anaemic). Eight off-by-one name joins (six Delhi districts, Mahoba, Mahrajganj) are corrected via NFHS_FIX, and all 20 Jammu and Kashmir districts are populated from their factsheets in rebuild_data.py (705 of 707 active districts carry health data). data/nfhs_hashes.json and data/nfhs_factsheets.sha256 record every factsheet URL, byte size, and SHA-256.",
    "table_id": "NFHS-5 district factsheets, indicators 42, 73, 76 and 84",
    "reference_period": "2019-21",
    "grain": "district, by name and state, joined to the frame's district name; no name was coerced to make a match"

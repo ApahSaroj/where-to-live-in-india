@@ -115,4 +115,29 @@ def apply_v11_prose(html, js):
         return m.group(1) + ("%02d" % cnt[0]) + m.group(2)
     html = re.sub(r'(<span class="snum">)[^<]*(</span>)', _renum, html)
 
+
+    # v1.1.2 deep-audit prose closure (fixes leftover 709, Rankable 3->6, 2-var PCA, floor hint, housing rationale)
+    v112_reps = [
+        ("709-district", "707-district"),
+        ("709 district rows", "707 district rows"),
+        ("707 of the 709 rows carry a school score. Shahdara and the Jaintia Hills row have no district row in the 2025-26 report, so those two carry no school score",
+         "706 of the 707 active districts carry a school score. Shahdara has no district row in the 2025-26 report, so it carries no school score (undivided Jaintia Hills sits in DATA.parents as a historical outline)"),
+        ("so the frame reads 709 districts rather than 738",
+         "so the active frame reads 707 districts (plus 2 undivided parent outlines) rather than 738"),
+        ("638 of 709 districts matched", "638 of 707 active districts matched"),
+        ("A district is ranked once it has at least three of the eight dimensions; below that it is listed but not ranked.",
+         "A district enters national equivalence bands once it has at least six of the eight dimensions; below that it stays visible with its score on the map and search, but is held out of national bands so partial coverage cannot inflate its standing."),
+        ("A district scoring below this on that dimension is removed from the list rather than down-weighted. The floor uses the same 0 to 100 scale as the scores.",
+         "Removes districts whose 90% interval falls below this threshold or that carry no measurement on it; borderline districts whose interval straddles the threshold are kept and marked *."),
+        ("Indicators inside a dimension are weighted by their loading on the first factor of that dimension. The loading is computed once, over the districts that carry every indicator of it. An indicator that does not move with its neighbours therefore counts for less.",
+         "Inside the four-indicator dimensions (health and housing), indicators are weighted by their loading on the dimension's first principal component over complete cases, so an indicator that moves less with its neighbours counts for less. Two-indicator dimensions (work and power) are equal-weighted (50/50), because a two-variable correlation matrix always produces equal loading magnitudes."),
+        ("Indicators inside a dimension are then weighted by how strongly they move together, measured as their loading on the first principal component of that dimension, computed once over the districts that carry all of its indicators. A dimension's score is that weighted average.",
+         "Inside the four-indicator dimensions (health and housing), indicators are weighted by their loading on the first principal component over complete cases; the two-indicator dimensions (work and power) are equal-weighted (50/50). A dimension's score is that weighted average."),
+        ("Anything after the source dates</td><td>Inputs run from 2011 to 2025. A district that changed quickly since is described as it was.</td></tr>",
+         "Housing and work vintage (Census 2011)</td><td>Housing (latrine, tap, on-premises water, electricity) and work use the full-enumeration Census 2011 tables so post-2011 schemes (Swachh Bharat Mission, Saubhagya) are not yet reflected. Migrating housing indicators to NFHS-5 (2019-21) is scoped for v1.2 so v1.1 keeps the sealed v1.0 data model unchanged.</td></tr>\n      <tr><td>Anything after the source dates</td><td>Inputs run from 2011 to 2025. A district that changed quickly since is described as it was.</td></tr>"),
+    ]
+    for old, new in v112_reps:
+        html = html.replace(old, new)
+        js = js.replace(old, new)
+
     return html, js

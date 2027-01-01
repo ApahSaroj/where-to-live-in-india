@@ -1,10 +1,31 @@
 
 /* ==== v1.1 Product UX & Decision Card Layer (zero data/seal mutations) ==== */
 (function(){
+  /* ---- T1-1: Independent Gaussian draws for power (fixes 84% sign cancellation) ---- */
+  var _origDimScore = typeof dimScore === 'function' ? dimScore : null;
+  if(_origDimScore){
+    dimScore = function(r, k, j){
+      if(k === 'power' && j){
+        var pw = r && r.power;
+        if(!pw || pw.rate === null || pw.rate === undefined || pw.nonfossil === null || pw.nonfossil === undefined) return null;
+        var lw = (DATA.latent && DATA.latent.power && DATA.latent.power.weights) || { rate: 0.5, nonfossil: 0.5 };
+        var jr = gauss() * 0.35;
+        var jn = gauss() * 0.04;
+        var sr = scale(pw.rate + jr, IND_SCALE.rate[0], IND_SCALE.rate[1], IND_SCALE.rate[2]);
+        var sn = scale(pw.nonfossil + jn, IND_SCALE.nonfossil[0], IND_SCALE.nonfossil[1], IND_SCALE.nonfossil[2]);
+        var wsum = (lw.rate || 0.5) + (lw.nonfossil || 0.5);
+        return wsum ? ((lw.rate || 0.5) * sr + (lw.nonfossil || 0.5) * sn) / wsum : null;
+      }
+      return _origDimScore(r, k, j);
+    };
+    if(typeof window !== 'undefined') window.dimScore = dimScore;
+  }
+
   var _MED_CACHE = { comp: null, dims: {} };
   function _computeMedians(){
     if(_MED_CACHE.comp !== null) return _MED_CACHE;
-    var allComp = DATA.districts.map(function(r){ return composite(r, W).score; })
+    var allComp = DATA.districts.filter(function(r){ return (r.cov || 0) >= 6; })
+      .map(function(r){ return composite(r, W).score; })
       .filter(function(v){ return v !== null && !isNaN(v); }).sort(function(a,b){ return a-b; });
     _MED_CACHE.comp = allComp.length ? allComp[Math.floor(allComp.length/2)] : 50;
     DIMS.forEach(function(d){
@@ -161,10 +182,12 @@
 
     ctx.fillStyle = '#181611';
     ctx.font = '600 96px Georgia, serif';
-    ctx.fillText(score.toFixed(1), 92, 392);
+    var scoreStr = score.toFixed(1);
+    ctx.fillText(scoreStr, 92, 392);
+    var scoreW = (ctx.measureText(scoreStr).width || 195);
     ctx.fillStyle = '#625b4d';
     ctx.font = '500 28px ui-monospace, Menlo, monospace';
-    ctx.fillText('/ 100', 298, 390);
+    ctx.fillText('/ 100', Math.max(250, 92 + scoreW + 14), 390);
 
     var lo = lead && lead.lo != null ? lead.lo : score;
     var hi = lead && lead.hi != null ? lead.hi : score;
@@ -402,7 +425,7 @@
         '<div class="chip-top"><span class="k">' + _esc(d.label) + '</span>' +
           '<span class="chip-sc ' + rt.cls + '">' + (s===null?'n/a':s.toFixed(0)) + '</span></div>' +
         '<div class="chip-bar">' + (s!==null?'<span class="' + rt.cls + '" style="width:' + Math.max(2,Math.min(100,s)).toFixed(0) + '%"></span>':'') + '</div>' +
-        '<span class="v">' + _esc(chipValue(d.k, r)) + '</span>' +
+        '<span class="v">' + _esc(chipValue(d.k, r)) + (d.k==='edu' && r.school_footprint==='residual_current_boundary' ? '<i class="bd" title="School score covers the district as drawn today; districts created after this frame are not folded in">&#8225;</i>' : '') + '</span>' +
         '<span class="b">' + (miss?'no figure':_esc(b[0]+' \u00b7 '+b[1])) + '</span></div>';
     }).join('');
     var unvHtml = (x.missing && x.missing.length) ? ' \u00b7 <b class="unv">unmeasured: ' + x.missing.map(dimLabel).map(_esc).join(', ') + '</b>' : '';

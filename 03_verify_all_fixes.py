@@ -171,6 +171,64 @@ check("P0-11", "Live page footer carries exact data_manifest.json seal",
       bool(seal) and seal in LIVE_HTML,
       f"seal={seal[:16]}... in_html={seal in LIVE_HTML}")
 
+
+# --- v1.1.2 deep-audit regression gates (P1-7..P1-11) ---
+check("P1-7", "Power dimScore uses independent rate/nonfossil jitter draws",
+      "var jr = gauss() * 0.35;" in LIVE_JS and "var jn = gauss() * 0.04;" in LIVE_JS,
+      "checked independent jr/jn power draws in src/appRuntime.ts")
+
+check("P1-8", "stateTable keep() filter enforces cov >= 6",
+      "if(x.cov < 6) return false;" in LIVE_JS,
+      "checked cov >= 6 guard in keep() inside src/appRuntime.ts")
+
+check("P1-9", "rowHtml() preserves schooling footprint marker (&#8225;)",
+      "residual_current_boundary" in LIVE_JS and "&#8225;" in LIVE_JS,
+      "checked residual_current_boundary dagger in src/appRuntime.ts")
+
+_manifest_notes = " ".join(
+    (e.get("note", "") + " " + e.get("table_id", "") + " " + e.get("grain", ""))
+    for e in MF.get("entries", [])
+)
+_clean_html = re.sub(r"(?:districts|published_ranking|data)_709\.(?:csv|json)", "", LIVE_HTML)
+_v112_stale = [
+    s for s in (
+        "709 districts",
+        "709-district",
+        "709 district rows",
+        "at least three of the eight dimensions",
+        "left alone because adding districts",
+        "784 observatories",
+    )
+    if (s in _clean_html or s in _manifest_notes)
+]
+check("P1-10", "Zero stale 709 / J&K / 784-obs / Rankable-3 prose in live HTML or manifest notes",
+      len(_v112_stale) == 0,
+      f"stale_found={_v112_stale}")
+
+_node_script = (
+    "const { loadApp } = require('./tests/harness.js');\n"
+    "const a = loadApp();\n"
+    "const r0 = a.DATA.districts.find(d => d.power && d.power.rate > 3 && d.power.rate < 8 && d.power.nonfossil > 0.1 && d.power.nonfossil < 0.9);\n"
+    "const vals = [];\n"
+    "for (let i = 0; i < 200; i++) vals.push(a.dimScore(r0, 'power', 1));\n"
+    "const mean = vals.reduce((x,y)=>x+y,0)/vals.length;\n"
+    "const sd = Math.sqrt(vals.reduce((x,y)=>x+(y-mean)**2,0)/vals.length);\n"
+    "let outside = 0;\n"
+    "for (const d of a.DATA.districts) {\n"
+    "  const s = a.composite(d, a.W).score;\n"
+    "  const iv = a.bootstrap(d, 0, a.W);\n"
+    "  if (s !== null && (s < iv.lo - 1e-6 || s > iv.hi + 1e-6)) outside++;\n"
+    "}\n"
+    "a.setState('Telangana'); a.render();\n"
+    "const leak = (a.__ctx.window.__stateRows || []).filter(x => x.cov < 6).length;\n"
+    "console.log(JSON.stringify({ power_sd: +sd.toFixed(2), outside_iv: outside, state_cov_leak: leak }));\n"
+)
+_proc = subprocess.run(["node", "-e", _node_script], capture_output=True, text=True, check=True)
+_diag = json.loads(_proc.stdout.strip().splitlines()[-1])
+check("P1-11", "Runtime power SD > 2.0, 0 scores outside [lo,hi], 0 cov<6 stateTable leaks",
+      _diag["power_sd"] > 2.0 and _diag["outside_iv"] == 0 and _diag["state_cov_leak"] == 0,
+      f"diag={_diag}")
+
 failed = [r for r in RESULTS if not r[2]]
 # ---- IMD station coordinates are real, and the join is by distance from them
 _by = {(r["state"], r["district"]): r for r in DATA["districts"]}
