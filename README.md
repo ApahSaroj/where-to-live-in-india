@@ -34,7 +34,7 @@ python3 reproduce.py
 python3 make_source.py
 ```
 
-`fetch_inputs.py` downloads the raw-input archive from this repository's `v1.0-audit-rc1` release, 355.8 MB (355,769,435 bytes), checks its SHA-256 before unpacking it into `inputs/` beside the scripts, and then verifies all fifteen manifest entries by hash and byte count. Nothing outside the clone is written to. `reproduce.py` rebuilds the scored data from those files and prints the payload hash and the seal. The thirteen sealed inputs are the seven tables already in the repository and six fetched files; the thirty-four Jal Jeevan Mission reports are covered by a directory check, and `src/power.json` is verified separately so that the published seal does not move. `make_source.py` rebuilds the page source from the scored data and the manifest.
+`fetch_inputs.py` downloads the raw-input archive from this repository's `v1.0-audit-rc1` release, 355.8 MB (355,769,435 bytes), checks its SHA-256 before unpacking it into `inputs/` beside the scripts, and then verifies every input listed in `src/manifest.json` by hash and byte count. Nothing outside the clone is written to. `reproduce.py` rebuilds the scored data from those files and prints the payload hash and the seal. The sealed inputs are the tables that live in this repository plus the fetched files; the Jal Jeevan Mission state reports are covered by a directory check, and `src/power.json` is verified separately so that the published seal does not move. `make_source.py` rebuilds the page source from the scored data and the manifest.
 
 A correct run ends with:
 
@@ -51,8 +51,8 @@ manifest seal: fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf
 | Git tag | `v1.0-audit-rc1` |
 | Raw-input archive | `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes (355.8 MB), 79 members |
 | Archive SHA-256 | `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299` |
-| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `f964ab674af3515eba8ccc77add42a878af3f6a033cb8c788a02f5f8e25a366e` |
-| The same file, hashed as bytes | `b1313ef1388ce2f48f287ec0e5c3a03ad1809005b641993c5d55b57f801c64fa` |
+| Input manifest digest, as the page prints it (`src/manifest.json`, canonical entries) | `26d75fd7fdc7e36d29c7283ec884df38c2f6bbadfc392d3043ce3b3e4a9ebedf` |
+| The same file, hashed as bytes | `2e3a3e300fe6ca2b73aeaf540aa91d1d4a5951dda97694a5ed756962bdf383b8` |
 | Scored data payload (`data/data_709.json`) | `88750a424d718437011a525b9dc15117afcca496788c9043abebb5c5a3d00820` |
 | Data seal (`data_manifest.json`) | `fccd7d253729470b3f183a57b8771d8b1766c2605b2df08e18edcf9072adffaf` |
 
@@ -61,8 +61,8 @@ The seal is the SHA-256 of the body of `data_manifest.json`, which is the manife
 Two test suites, both runnable offline once the inputs are in place:
 
 ```
-node tests/test_pmo_audit_gates.js        # 30 source gates over the assembled page and the data
-python3 tests/test_dom_gates.py <url>     # 8 whole-DOM gates against a served copy, headless Chrome
+node tests/test_pmo_audit_gates.js        # the source gates over the assembled page and the data
+python3 tests/test_dom_gates.py <url>     # the whole-DOM gates against a served copy, headless Chrome
 ```
 
 The source gates cover the input manifest, the district frame, the scoring arithmetic, the interval draws, the coverage counts, the prose claims that must match the data, and the seal. The DOM gates cover the whole assembled document: no stale prose strings anywhere, the uncertainty anchor agreeing with the answer block, the empty-state behaviour when no district survives a filter, zero chip text collisions across four viewport widths, the map legend accounting for all 709 rows, and the seal matching the footer.

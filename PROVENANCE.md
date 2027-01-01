@@ -28,7 +28,7 @@ That is a known weakness, not a design. Replacing the chain with templates and M
 
 ## The tests that guard it
 
-- `tests/test_pmo_audit_gates.js` runs 30 source gates over the assembled page and the data, including the prose claims that must match the numbers.
+- `tests/test_pmo_audit_gates.js` runs the source gates over the assembled page and the data, including the prose claims that must match the numbers.
 - `tests/test_dom_gates.py` runs 8 whole-document gates against a served copy in headless Chrome.
 
 Both are described in `README.md`, and both pass on the committed build.

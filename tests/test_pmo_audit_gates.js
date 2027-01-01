@@ -502,6 +502,40 @@ test('R', 'R1 a cold rerun reproduces the payload and the manifest byte for byte
   return pass(`two cold runs byte-identical, ${dm.checks.districts} districts, seal ${dm.seal.slice(0, 16)} printed on the page`);
 });
 
+// ---------------------------------------------------------------- GATE R2
+test('R', 'R2 no document states a count that disagrees with src/manifest.json', () => {
+  const man = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/manifest.json'), 'utf8')).entries;
+  const n = man.length;
+  const sealed = man.filter(e => !e.file.startsWith('FHTC') && e.file !== 'src/power.json').length;
+  const districts = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/data_709.json'), 'utf8')).districts.length;
+  const docs = ['README.md', 'RELEASE-NOTES.md', 'METHODOLOGY.md', 'data/README.md', 'scripts/README.md', 'PROVENANCE.md'];
+  const words = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+    eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20 };
+  const num = '(\\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)';
+  const bad = []; let checked = 0;
+  for (const f of docs) {
+    const text = fs.readFileSync(path.join(ROOT, f), 'utf8');
+    const re = new RegExp('\\b' + num + '\\s+((?:[a-z-]+\\s+){0,2}?)(inputs|entries)\\b', 'gi');
+    let m;
+    while ((m = re.exec(text))) {
+      const v = /^\d+$/.test(m[1]) ? +m[1] : words[m[1].toLowerCase()];
+      const tail = text.slice(m.index + m[0].length, m.index + m[0].length + 10);
+      const want = (/sealed/i.test(m[0]) || /^\s+verified/i.test(tail)) ? sealed : n;
+      checked++;
+      if (v !== want) bad.push(f + ': "' + m[0].trim() + '" should read ' + want);
+    }
+    const rp = text.match(/OK:\s*(\d+)\s+inputs verified,\s*(\d+)\s+districts,\s*(\d+)\s+with a score/);
+    if (rp) {
+      checked += 3;
+      if (+rp[1] !== sealed) bad.push(f + ': "' + rp[1] + ' inputs verified" should read ' + sealed);
+      if (+rp[2] !== districts) bad.push(f + ': "' + rp[2] + ' districts" should read ' + districts);
+      if (+rp[3] !== districts) bad.push(f + ': "' + rp[3] + ' with a score" should read ' + districts);
+    }
+  }
+  if (bad.length) return fail(bad.join(' | '));
+  return pass(`manifest lists ${n} inputs, ${sealed} of them sealed; ${checked} stated counts across ${docs.length} documents, all agree`);
+});
+
 // ---------------------------------------------------------------- summary
 const byGate = {};
 results.forEach(r => { byGate[r.gate] = byGate[r.gate] || { pass: 0, fail: 0 }; byGate[r.gate][r.pass ? 'pass' : 'fail']++; });

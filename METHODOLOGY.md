@@ -2,7 +2,7 @@
 
 How the 709 district scores are made, from the published source to the number on the page. Part 1 is for a reader deciding where to live. Part 2 is for an auditor who wants to check the arithmetic.
 
-Everything here is implemented in `rebuild_data.py`, and `reproduce.py` re-runs it from the fifteen inputs listed in `src/manifest.json` and prints the seal the page prints.
+Everything here is implemented in `rebuild_data.py`, and `reproduce.py` re-runs it from the inputs listed in `src/manifest.json` and prints the seal the page prints.
 
 ## Part 1, in plain words
 
@@ -18,7 +18,7 @@ Everything here is implemented in `rebuild_data.py`, and `reproduce.py` re-runs 
 
 ## Part 2, for auditors
 
-### The fifteen inputs
+### The inputs
 
 `src/manifest.json` lists each file with its publisher, the year it covers, its byte count and its SHA-256. `reproduce.py` refuses to run if any of them has changed. The seven small ones are in the repository; the eight large ones are in the `v1.0-audit-rc1` release archive, fetched into `inputs/` by `fetch_inputs.py`.
 
@@ -95,4 +95,4 @@ The composite itself is the weighted mean above. There is no factor score and no
 
 ### Scripts
 
-`scripts/README.md` maps each extraction script to the input it produces. Scripts that produced nothing in the fifteen inputs are described there and not committed.
+`scripts/README.md` maps each extraction script to the input it produces. Scripts that produced nothing that reaches the inputs listed in `src/manifest.json` are described there and not committed.

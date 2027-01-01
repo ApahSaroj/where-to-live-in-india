@@ -11,4 +11,4 @@ Each script here turns a published source into a file that `src/manifest.json` l
 | `staging_datasets.py` | the CGWB assessment, the water-quality CSVs and the FHTC reports | the staged water, quality and tap tables | `src/water.json`, `src/jjm_tap.json` |
 | `assign_pgid_state.py` | the PGI rows | state assignment for folded districts | `src/pgid.json` |
 
-Left out on purpose, because they produced nothing that reaches the fifteen manifest entries: one-off probes of the tariff and safety inputs, the readability and viewport measurements, and the trial rebuilds used to check what a dimension contributed. `METHODOLOGY.md` says what each was for.
+Left out on purpose, because they produced nothing that reaches the inputs listed in `src/manifest.json`: one-off probes of the tariff and safety inputs, the readability and viewport measurements, and the trial rebuilds used to check what a dimension contributed. `METHODOLOGY.md` says what each was for.

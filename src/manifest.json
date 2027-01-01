@@ -44,19 +44,19 @@
    "retrieved": "2027-01-01",
    "bytes": 316297750,
    "sha256": "60568c237a297d93078bae27f7439de631a10bb16f671779d58958a0ce3fbd0b",
-   "note": "Combined hash over the sorted per-file hashes",
+   "note": "Combined hash over the sorted per-file hashes of the 34 state reports; kerala.pdf beside them is byte-identical to FHTC_Kerala_State Report.pdf and national.pdf is the national report, neither part of this hash",
    "table_id": "Functionality Assessment of Household Tap Connections 2024, state reports, table \"working status of tap connection at household level\"",
    "reference_period": "2024",
    "grain": "district, 522 parsed rows joined by LGD code, 418 matched"
   },
   {
    "file": "where-to-live-d65cb912.html",
-   "path": "inputs/where-to-live-d65cb912.html",
+   "path": "src/standalone_export.html",
    "publisher": "The user's own build of the app",
    "retrieved": "2026-12-31",
    "bytes": 545408,
    "sha256": "29f567ef39a032f2b5c1b7f4d77ac295e2582b9833948b92060fd876f748753e",
-   "note": "Base markup and script",
+   "note": "The app as originally built: markup and script, committed in this repository as src/standalone_export.html",
    "table_id": "the app as originally built: markup and script",
    "reference_period": "2026-12-31",
    "grain": "not applicable, this is the page shell"

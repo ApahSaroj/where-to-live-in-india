@@ -26,11 +26,11 @@ They are also in the release archive, and `fetch_inputs.py` still fetches from t
 
 The bulk of the inputs is 355.8 MB (355,769,435 bytes) and ships as one asset on the `v1.0-audit-rc1` release rather than in the tree: the 34 Jal Jeevan Mission FHTC state reports (316 MB), `LGD_Districts.parquet` (34.5 MB), `cgwb2025.pdf` (11 MB), `audit/pgid.pdf` (3.1 MB), and `where-to-live-d65cb912.html` (545 KB), the original standalone export the app was carried from.
 
-`python3 fetch_inputs.py` downloads that archive, checks it against `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299`, unpacks it into `inputs/` beside the scripts, and verifies all fifteen entries against `src/manifest.json`. Nothing outside the clone is written to.
+`python3 fetch_inputs.py` downloads that archive, checks it against `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299`, unpacks it into `inputs/` beside the scripts, and verifies every entry in `src/manifest.json` by hash and byte count. Nothing outside the clone is written to.
 
 ## Every input, with its provenance
 
-All fifteen entries are verified by `reproduce.py` against `src/manifest.json`. The seven that live in this repository are committed; the eight that are large ship in the release archive and are fetched into `inputs/` by `fetch_inputs.py`. Nothing here is unverified.
+Every entry is verified by `reproduce.py` against `src/manifest.json`. The tables that live in this repository are committed; the large ones ship in the release archive and are fetched into `inputs/` by `fetch_inputs.py`. Nothing here is unverified.
 
 | file | bytes | sha256 | publisher | where it comes from |
 |---|---|---|---|---|
