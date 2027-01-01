@@ -249,6 +249,12 @@ DICTATED += [
   'It verifies the SHA-256 of every cached input against the input manifest, then re-derives every score, interval, band, sensitivity and equivalence check from the district records with a fixed seed, and writes <code>data_manifest.json</code>, whose SHA-256 is printed in the row above. It re-derives the statistics from the district records, not the records themselves, and not the compiled page: the markup, the styles and the script that draw them are built separately.'),
 ]
 
+DICTATED += [
+ ('<table id="hashes"><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody></tbody></table>',
+  '<table id="hashes"><thead><tr><th>File</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody></tbody></table>\n  <p style="font-size:12.5px;color:var(--muted);margin-top:10px">Health, housing, work, climate and migration were compiled from the sources named in the source table: NFHS-5 for health, the Census 2011 HL-3 and HL-6 tables for housing, the Census 2011 worker tables for work, the IMD Climatological Tables 1991-2020 for climate, and the Census 2011 migration tables for migration. Those compiled files are not in this repository, so those five dimensions cannot be rebuilt from it. Water, schools, air, power and the boundaries are all in the repository and can be rebuilt.</p>'),
+ ('which verifies the thirteen inputs above and rewrites the scored data', 'which verifies the inputs listed in src/manifest.json and rewrites the scored data'),
+]
+
 
 def apply(html, js, css):
     html = _one(html, LEDE_OLD, LEDE_NEW)

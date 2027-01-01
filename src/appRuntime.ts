@@ -1123,8 +1123,8 @@ function renderStatic(){
   ];
   document.querySelector('#validity tbody').innerHTML = VAL.map(v=>'<tr><td>'+v[0]+'</td><td>'+v[1]+'</td><td>'+v[2]+'</td><td>'+v[3]+'</td></tr>').join('');
 
-  document.querySelector('#hashes tbody').innerHTML = DATA.hashes.map(h=>
-    '<tr><td>'+h.file+'</td><td class="n">'+h.bytes.toLocaleString()+'</td><td class="hash">'+h.sha256+'</td></tr>').join('');
+  document.querySelector('#hashes tbody').innerHTML = MANIFEST.entries.map(h=>
+    '<tr><td>'+h.path+'</td><td class="n">'+h.bytes.toLocaleString()+'</td><td class="hash">'+h.sha256+'</td></tr>').join('');
 }
 
 

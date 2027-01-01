@@ -221,3 +221,8 @@ EDITS.append(("js", "const cov = top.cov + ' of ' + DATA.counts.ndims + ' measur
                     "const yearsList = yearsOf(top.r);\n  const cov = (yearsList.length === DATA.counts.ndims) ? 'All eight dimensions were measured for this district.' : ((WORDS[yearsList.length]||yearsList.length).replace(/^./, function(ch){ return ch.toUpperCase(); }) + ' of the eight dimensions were measured for this district.');", 1))
 EDITS.append(("js", "drawCard(top.r, top.score, why, cov, yearsOf(top.r), level, chosen, dimStrip, rows.length, top.p);",
                     "drawCard(top.r, top.score, why, cov, yearsList, level, chosen, dimStrip, rows.length, top.p);", 1))
+
+EDITS.append(("js", """  document.querySelector('#hashes tbody').innerHTML = DATA.hashes.map(h=>
+    '<tr><td>'+h.file+'</td><td class="n">'+h.bytes.toLocaleString()+'</td><td class="hash">'+h.sha256+'</td></tr>').join('');""",
+                    """  document.querySelector('#hashes tbody').innerHTML = MANIFEST.entries.map(h=>
+    '<tr><td>'+h.path+'</td><td class="n">'+h.bytes.toLocaleString()+'</td><td class="hash">'+h.sha256+'</td></tr>').join('');""", 1))
