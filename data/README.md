@@ -13,3 +13,27 @@
 The bulk of the inputs is 355.8 MB (355,769,435 bytes) and ships as one asset on the `v1.0-audit-rc1` release rather than in the tree: the 34 Jal Jeevan Mission FHTC state reports (316 MB), `LGD_Districts.parquet` (34.5 MB), `cgwb2025.pdf` (11 MB), `audit/pgid.pdf` (3.1 MB), and `where-to-live-d65cb912.html` (545 KB), the original standalone export the app was carried from.
 
 `python3 fetch_inputs.py` downloads that archive, checks it against `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299`, unpacks it into `inputs/` beside the scripts, and verifies all fifteen entries against `src/manifest.json`. Nothing outside the clone is written to.
+
+## Every input, with its provenance
+
+All fifteen entries are verified by `reproduce.py` against `src/manifest.json`. The seven that live in this repository are committed; the eight that are large ship in the release archive and are fetched into `inputs/` by `fetch_inputs.py`. Nothing here is unverified.
+
+| file | bytes | sha256 | publisher | where it comes from |
+|---|---|---|---|---|
+| `cgwb2025.pdf` | 10,954,273 | `f2453ccf63576170…` | Central Ground Water Board, National Compilation on Dynamic Ground Wat | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
+| `gw_quality_by_code.csv` | 15,442 | `8007c0dbce641ef7…` | Derived from the National Water Data Portal CGWB water-quality collect | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
+| `LGD_Districts.parquet` | 34,454,472 | `3482b2d53e42a62b…` | Local Government Directory district boundaries, published by ramSeraph | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
+| `FHTC state reports (34 files)` | 316,297,750 | `60568c237a297d93…` | Department of Drinking Water and Sanitation, Ministry of Jal Shakti, J | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
+| `where-to-live-d65cb912.html` | 545,408 | `29f567ef39a032f2…` | The user's own build of the app | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
+| `src/water.json` | 46,539 | `2868fdea25994524…` | Derived in this build | committed in this repo |
+| `src/water_quality.json` | 86,734 | `29bc6281ec9b2487…` | Derived in this build | committed in this repo |
+| `src/jjm_tap.json` | 5,501 | `8fc5c7a435f3fb5d…` | Derived in this build | committed in this repo |
+| `src/lgd_codes.json` | 111,849 | `35a1e3a9b3634dea…` | Derived in this build | committed in this repo |
+| `src/lgd_neighbours.json` | 27,613 | `97d388d06d7b2db0…` | Derived in this build | committed in this repo |
+| `src/map_paths.json` | 408,687 | `25b756601053306a…` | Derived in this build | committed in this repo |
+| `src/air.json` | 9,527 | `f25a2faa83e7b237…` | Derived in this build from two upstream sources: annual average PM2.5  | committed in this repo |
+| `pgid.pdf` | 3,133,920 | `79fe716cdab29eab…` | Ministry of Education, Department of School Education and Literacy, Go | release asset `raw-inputs-v1.0.tar.gz` (v1.0-audit-rc1) |
+| `src/pgid.json` | 160,840 | `7b0d76abf3dd8508…` | Derived from the Ministry of Education PGI-D 2025-26 report, Annexure- | committed in this repo |
+| `src/power.json` | 34,990 | `f721376810421640…` | Tariff orders published at power.pras.fun for FY 2026-27, and the Cent | committed in this repo |
+
+The archive itself: `raw-inputs-v1.0.tar.gz`, 355,769,435 bytes, sha256 `08c3e851e309250f00ab2e023bd21a97f01be578161147e8e2d3886fc59d4299`, attached to the `v1.0-audit-rc1` release. `fetch_inputs.py` checks that hash before it unpacks anything.
